@@ -258,7 +258,28 @@ Menurut kamu, pemilik zirah besi 10 kilo ini jenderal atau pangeran? ⚔️👑
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir mengikuti take Akram).
+Video: `titik-heran-88-zirah-besi-pasukan-terakota.mp4` (30,0 detik, 1080x1920). Take Akram v4: 32,8 detik (64 kata terucap), satu take. 8 jeda biasa dirapatkan (setelah "Tiongkok!", "kulit.", "batu.", "asli:", "keping,", "pemiliknya?", "misteri!", "Follow,"), jeda dramatis setelah "karat...", "zirah...", "lebih..." dan "kaisar..." tetap dijaga, jadi 31,06 detik; atempo 1,056. Kata opsional "sekitar" dan "diperkirakan" tetap dibacakan. Pelafalan dicek dengan transkripsi ulang hasil take: Scribe mendengar semua kata sama dengan naskah, termasuk "delapan puluh tujuh", "sepuluh kilo" dan "Tiongkok" (Scribe menulis "Terakota" sebagai "Terracotta", bunyinya benar). Loudness -14,9 LUFS, true peak -2,2 dBFS. Waktu di bawah ini adalah waktu video.
+
+Gambar Higgsfield: atas permintaan Arif (29 Nov, "kali ini kamu yang kerjakan semua"), **Claude yang generate** lewat Higgsfield (Seedream 4.5, 1 kredit per gambar) dari prompt bagian 6b, dengan character sheet 88-CS (jenderal rekaan dan zirahnya) sebagai referensi: CS dan H1–H5, 8 kredit. H3 perlu 3 percobaan: dua yang pertama keluar sebagai patung batu berwajah dan helm ksatria Eropa, yang ketiga (rompi zirah batu dan helm tudung tanpa patung) dipakai. H1 dipotong untuk membuang wajah nyasar di tepi atas. Tidak ada wajah orang sungguhan.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / sumber | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,8 | Di dekat Pasukan Terakota, | `[curious]` | Barisan Pasukan Terakota di lubang galian (foto asli), punch-in, hangat | foto 1028104 | **PASUKAN TERAKOTA** · kecil: "kompleks makam Kaisar Pertama Qin, Xi'an, Tiongkok" · pojok: "foto: Pasukan Terakota, Xi'an" |
+| 2 | 0:01,8–0:04,1 | arkeolog menemukan segumpal karat... | `[curious]` | Prajurit terakota berdiri berdesakan (foto asli), dorong pelan | foto 2090558 | ARKEOLOG MENEMUKAN... **SEGUMPAL KARAT?** · pojok: "foto: Pasukan Terakota, Xi'an" |
+| 3 | 0:04,1–0:06,0 | tapi ternyata, itu diduga | `[excited]` | Gumpalan karat di tanah loess, tangan bersarung tangan membersihkan dengan kuas | Higgsfield H1 | **TERNYATA...** · pojok: "ilustrasi" |
+| 4 | 0:06,0–0:08,1 | baju zirah besi tertua di Tiongkok! | `[excited]` | Zirah besi utuh di penyangga kayu, lampu sorot, punch-in | Higgsfield H2 | BAJU ZIRAH BESI **TERTUA DI TIONGKOK!** · kecil: "diduga · baju zirah besi lengkap · jurnal Antiquity, 26 Nov 2026" · pojok: "ilustrasi" |
+| 5 | 0:08,1–0:10,7 | Kebanyakan prajurit terakota memakai zirah kulit. | `[curious]` | Patung prajurit terakota dengan zirah berpaku (foto asli) | foto 3180520 | KEBANYAKAN PAKAI **ZIRAH KULIT** · kecil: "patungnya meniru zirah kulit" · pojok: "foto: patung prajurit terakota" |
+| 6 | 0:10,7–0:13,8 | Ada juga 87 zirah... dari batu. | `[dramatic]` | Rompi zirah batu dan helm tudung batu di lubang galian | Higgsfield H3 | ADA JUGA **87 ZIRAH...**, lalu (13,2) 87 ZIRAH... **DARI BATU!** · kecil: "lubang K9801, kompleks yang sama" · pojok: "ilustrasi" |
+| 7 | 0:13,8–0:15,4 | Tapi yang ini besi asli: | `[curious]` | Permukaan besi berkarat (foto asli), dorong pelan | foto 3397227 | YANG INI **BESI ASLI** · pojok: "foto: karat besi" |
+| 8 | 0:15,4–0:18,5 | sekitar seribu keping, beratnya 10 kilo! | `[curious]` → `[excited]` | Skema: satu keping besi besar di samping koin Rp1.000 dengan label ukuran ("±3,3 × 2,9 cm · tebal 1,5 mm", "Ø 2,4 cm"); keping mengecil, baris keping mengisi bentuk zirah dan penghitung naik ke "1.000 keping" (16,0–16,7); zirah bergeser ke kiri, tanda "=" (17,1) dan karung "BERAS 10 kg" (17,3); pill "±10 kg = sekarung beras" (17,7) | skema88 (keping) | **±1.000 KEPING**, lalu (16,7) BERATNYA **±10 KG** · kecil di skema: "perkiraan 800–1.200 keping · jurnal Antiquity" · pojok: "skema" |
+| 9 | 0:18,5–0:21,1 | Membuatnya diperkirakan butuh satu bengkel, | `[dramatic]` | Bengkel era Qin: perajin menempa, keranjang berisi keping zirah | Higgsfield H4 | **1 BENGKEL** SETAHUN LEBIH · kecil: "perkiraan peneliti · zirah kulit saja 168–224 hari kerja (hukum Qin)" · pojok: "ilustrasi" |
+| 10 | 0:21,1–0:22,3 | setahun lebih... | `[dramatic]` | Palu menempa besi membara di landasan (foto asli), punch-in | foto 550622 | (judul dan label sama dengan #9) · pojok: "ilustrasi" |
+| 11 | 0:22,3–0:24,6 | dan pemiliknya? Mungkin jenderal, | `[curious]` | Sang jenderal (tokoh rekaan, berzirah besi) di lorong makam, satu lampu minyak | Higgsfield H5 | **PEMILIKNYA?** JENDERAL... · kecil: "makam M1, makam Qin terkaya yang pernah digali" · pojok: "ilustrasi" |
+| 12 | 0:24,6–0:26,2 | atau keluarga kaisar... | `[curious]` | Lubang Pasukan Terakota dari atas (foto asli) | foto 1864972 | ATAU **KELUARGA KAISAR?** · kecil: sama dengan #11 · pojok: "foto: Pasukan Terakota, Xi'an" |
+| 13 | 0:26,2–0:27,3 | masih misteri! | `[dramatic]` | Prajurit terakota dalam gelap, cahaya dari samping (foto asli), punch-in, dingin | foto 3074828 | **MASIH MISTERI** · pojok: "foto: patung prajurit terakota (pameran)" |
+| 14 | 0:27,3–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Prajurit terakota bertombak dalam gelap (foto asli) | foto 4720198 | **FOLLOW** @titikheran · kecil: "tebak: jenderal atau pangeran? tulis di komentar" · pojok: "foto: patung prajurit terakota (pameran)" |
+
+Catatan: tanpa `[whispers]`. Foto 3074828 dan 4720198 diberi label "(pameran)", bukan "replika museum", karena belum dipastikan patung asli atau replika; keduanya hanya muncul di bagian penutup. Sampul: H2 + judul "ZIRAH BESI / TERTUA DI TIONGKOK" (`titik-heran-88-zirah-besi-pasukan-terakota-sampul.jpg`). Kode: `videos/tools/skema88.py` (keping, sampul) dan blok `EP == "88"` di `videos/tools/render.py`.
 
 ---
 

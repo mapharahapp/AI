@@ -252,7 +252,30 @@ Komodo pertama di London dinamai Sumba dan Sumbawa, padahal di sana tak ada komo
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir mengikuti take Akram).
+Video: `titik-heran-89-komodo-jinak-london.mp4` (30,0 detik, 1080x1920). Take Akram v4: 33,0 detik (63 kata terucap), satu take. Karena lebih dari 33 detik, kata opsional **"Bahkan,"** di kalimat 7 dibuang (`videos/tools/prep89.py vocut`, 1,09 detik, dipotong di jeda sebelum dan sesudahnya), jadi 31,94 detik. "peliharaan" tetap dipakai karena ada di hook dan nadanya paling lucu. Lalu 4 jeda biasa dirapatkan (setelah "peliharaan!", "sana,", "komodo!", "ekornya!"), jeda dramatis setelah "London...", "kerbau..." dan "jalan-jalan..." tetap dijaga, jadi 31,54 detik; atempo 1,073. Pelafalan dicek dengan transkripsi ulang hasil take: Scribe mendengar "sembilan belas dua puluh tujuh", "Sumba", "Sumbawa", "kurator" dan "mengelusnya" dengan benar, semua kata sama dengan naskah. Loudness -14,9 LUFS, true peak -2,0 dBFS. Waktu di bawah ini adalah waktu video.
+
+Gambar Higgsfield: atas permintaan Arif (29 Nov, "kali ini kamu yang kerjakan semua"), **Claude yang generate** lewat Higgsfield (Seedream 4.5, 1 kredit per gambar) dari prompt bagian 6b: character sheet 89-CS lalu H1–H3, 4 kredit. CS keluar dengan tulisan "THE CURATOR" dan sebagian wajah, jadi hanya panel kurator dari belakang yang dipotong dan diunggah ulang sebagai referensi (89-CS-ref, tanpa kredit). Potongan H1k, H2k dan H3k dibuat dari H1–H3 (`prep89.py crops`); H2k digeser ke bawah supaya dagu kurator tidak masuk. **Wajah sang kurator tidak terlihat di gambar mana pun**, dan Joan Procter tidak pernah ditampilkan sebagai foto.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / sumber | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,8 | Komodo ternyata pernah dibawa ke | `[curious]` | Mata komodo berkedip dan mulut terbuka dari dekat (video asli, mulai detik 0,3), hangat | video 110536 | **KOMODO**, lalu (1,3) PERNAH DIBAWA KE **LONDON?!** · pojok: "video: komodo" |
+| 2 | 0:01,8–0:02,6 | London... | `[curious]` | Menara jam Big Ben, London (video asli, mulai detik 1), dingin | video 18792 | PERNAH DIBAWA KE **LONDON?!** · pojok: "video: London" |
+| 3 | 0:02,6–0:04,1 | dan malah jinak, | `[mischievously]` | Komodo santai berbaring di batu (video asli, mulai detik 2) | video 167285 | DAN MALAH **JINAK...** · pojok: "video: komodo" |
+| 4 | 0:04,1–0:05,8 | seperti anjing peliharaan! | `[mischievously]` | Anjing kecil berjalan dengan tali (foto asli), punch-in | foto 3832513 | SEPERTI **ANJING?!** · pojok: "ilustrasi" |
+| 5 | 0:05,8–0:07,8 | Tahun 1927, | `[curious]` | Halaman kebun binatang tahun 1927: dua penjaga (dari belakang) membuka tutup peti, satu komodo mengintip, satu lagi di jalan batu; nada foto lama | Higgsfield H1 | **1927** 2 KOMODO TIBA · kecil: "Kebun Binatang London (ZSL), Regent's Park" · pojok: "ilustrasi" |
+| 6 | 0:07,8–0:09,4 | dua komodo tiba di sana, | `[curious]` | Potongan H1 pada peti, penjaga dan komodo yang mengintip, punch-in | Higgsfield H1k | (judul dan label sama dengan #5) · pojok: "ilustrasi" |
+| 7 | 0:09,4–0:11,7 | dinamai Sumba dan Sumbawa. | `[curious]` | Komodo menjulurkan lidah (foto asli) | foto 2392146 | DINAMAI **"SUMBA" & "SUMBAWA"** · pojok: "foto: komodo" |
+| 8 | 0:11,7–0:14,9 | Padahal, di dua pulau itu tak ada komodo! | `[mischievously]` | Skema peta Nusa Tenggara: titik hijau berdenyut di Komodo, Rinca, serta pantai barat dan utara Flores (11,7), pill "komodo liar di sini" (12,2); Sumbawa menyala dengan namanya (12,8), lalu Sumba (13,1); silang merah besar di Sumbawa (13,7) dan Sumba (13,9) | skema89 (pulau) | PADAHAL DI SANA... **TAK ADA KOMODO!** · kecil: "komodo liar hanya di Komodo, Rinca, Flores, Gili Motang, Gili Dasami" · pojok: "skema" |
+| 9 | 0:14,9–0:16,7 | Gigitannya bisa merobohkan | `[dramatic]` | Komodo berbaring di kerikil (video asli, mulai detik 1) | video 167290 | GIGITANNYA BISA **ROBOHKAN KERBAU** · pojok: "video: komodo" |
+| 10 | 0:16,7–0:17,5 | kerbau... | `[dramatic]` | Kerbau (video asli, mulai detik 2) | video 369157 | (judul sama dengan #9) · pojok: "video: kerbau" |
+| 11 | 0:17,5–0:20,0 | tapi seorang kurator wanita menyuapinya | `[curious]` | Kurator berjas tahun 1920-an, wajah tertutup topi, menyodorkan telur di telapak tangan sambil mengelus kepala komodo | Higgsfield H2 | TAPI SEORANG **KURATOR WANITA...** · kecil: "Joan Procter, kurator reptil Kebun Binatang London · laporan 1928" · pojok: "ilustrasi" |
+| 12 | 0:20,0–0:21,9 | ayam dan telur dari tangan, | `[curious]` | Kepala komodo dari dekat di kebun binatang (foto asli) | foto 7766375 | DISUAPI **AYAM & TELUR** DARI TANGAN · kecil: sama dengan #11 · pojok: "foto: komodo di kebun binatang" |
+| 13 | 0:21,9–0:23,2 | sambil mengelusnya. | `[curious]` | Potongan H2 pada telur dan tangan yang mengelus kepala komodo, punch-in | Higgsfield H2k | SAMBIL **DIELUS** · pojok: "ilustrasi" |
+| 14 | 0:23,2–0:25,3 | komodo itu diajaknya jalan-jalan... | `[excited]` | Jalan berkerikil di taman kebun binatang, kurator (dari belakang) memegang ujung ekor komodo yang berjalan di depannya | Higgsfield H3 | DIAJAK **JALAN-JALAN...** · pojok: "ilustrasi" |
+| 15 | 0:25,3–0:27,0 | disetir lewat ekornya! | `[excited]` | Potongan H3 pada tangan, ekor dan kepala komodo, punch-in | Higgsfield H3k | DISETIR LEWAT **EKORNYA!** · kecil: "1928: komodo ini bahkan dibawa ke rapat para ilmuwan" · pojok: "ilustrasi" |
+| 16 | 0:27,0–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Kepala komodo dari dekat (foto asli) | foto 10532631 | **FOLLOW** @titikheran · kecil: "komodo kita, bikin heboh London" · pojok: "foto: komodo" |
+
+Catatan: tanpa `[whispers]`. Ilustrasi pertama baru muncul di detik 4,1 (hook 0–4 detik semuanya video asli komodo dan London). Sampul: H3 + judul "KOMODO DISETIR / LEWAT EKORNYA" (`titik-heran-89-komodo-jinak-london-sampul.jpg`). Kode: `videos/tools/skema89.py` (pulau, sampul), `videos/tools/prep89.py` (vocut, crops) dan blok `EP == "89"` di `videos/tools/render.py`.
 
 ---
 
