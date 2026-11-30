@@ -255,4 +255,30 @@ Bayangin jadi pemadam yang buru-buru berangkat... eh apinya ternyata di langit �
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir ikut take Akram).
+Video selesai 30 Nov 2026: `videos/titik-heran-91-krakatau-pemadam-kebakaran-amerika.mp4` (30,0 detik, 1080x1920). VO: satu take Akram v4, 32,8 detik; 8 jeda biasa dirapatkan (32,80 → 31,93 detik), jeda dramatis setelah "dikerahkan...", "jauhnya...", dan "menyala..." tetap utuh; atempo 1,086; CTA ditahan 0,6 detik. Transkripsi ulang hasil take mendengar "Krakatau", "dentumannya", dan "lima ribu" dengan benar. Master -15 LUFS, watermark tipis di tengah, subtitle karaoke.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / sumber | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,4 | Gara-gara Krakatau, | `[curious]` | Anak Krakatau meletus (foto asli), punch-in cepat | foto 6001245 | **KRAKATAU** · label "Selat Sunda, Indonesia" · pojok "foto: Anak Krakatau" |
+| 2 | 0:01,4–0:03,0 | pemadam kebakaran di Amerika | `[curious]` | Empire State saat senja merah (video asli), dorong pelan | video 231405 (mulai 0,5 dtk) | **PEMADAM AMERIKA** · pojok "video: New York hari ini" |
+| 3 | 0:03,0–0:04,3 | pernah dikerahkan... | `[curious]` | Mesin pemadam uap ditarik dua kuda berlari kencang, sang kapten menunjuk ke depan, punch-in | Higgsfield H2 | PERNAH **DIKERAHKAN?!** · "ilustrasi" |
+| 4 | 0:04,3–0:06,7 | padahal yang terbakar cuma langit! | `[mischievously]` | Langit merah menyala (foto asli), dorong pelan | foto 573566 | PADAHAL YANG **TERBAKAR...** → CUMA **LANGIT!** · pojok "foto: langit merah" |
+| 5 | 0:06,7–0:08,2 | Waktu Krakatau meletus, | `[curious]` | Awan letusan raksasa (grade abu), punch-in | foto 1867439 | KRAKATAU MELETUS **27 AGU 1883** · pojok "foto: letusan gunung lain" |
+| 6 | 0:08,2–0:11,7 | dentumannya terdengar hampir 5.000 kilometer jauhnya... | `[curious]` | Skema peta Samudra Hindia: Krakatau berdenyut, cincin suara menyebar, garis putus-putus ke Pulau Rodrigues (timur Mauritius), pil "±4.800 km" | skema91.py (peta) | DENTUMANNYA **TERDENGAR...** → HAMPIR **5.000 KM!** · di peta: "terdengar di Rodrigues, 27 Agustus 1883" · pojok "skema" |
+| 7 | 0:11,7–0:14,1 | dikira meriam kapal minta tolong! | `[mischievously]` | Polisi kolonial berseragam putih meneropong laut kosong, wajah tertutup teropong dan tangan, dorong pelan | Higgsfield H1 | DIKIRA MERIAM KAPAL **MINTA TOLONG!** · label "Pulau Rodrigues · laporan kepala polisi James Wallis" · "ilustrasi" |
+| 8 | 0:14,1–0:15,5 | Abunya naik tinggi, | `[dramatic]` | Kolom letusan dilihat dari luar angkasa, punch-in | foto 67668 | ABUNYA **NAIK TINGGI** · pojok "foto: letusan lain, dari luar angkasa (NASA)" |
+| 9 | 0:15,5–0:17,9 | lalu dibawa angin keliling dunia. | `[dramatic]` | Skema bola dunia berputar dari Indonesia ke Amerika; sabuk abu jingga keliling khatulistiwa lalu melebar ke utara dan selatan | skema91.py (abu) | DIBAWA ANGIN **KELILING DUNIA** · pil "abu & gas belerang Krakatau" · pojok "skema" |
+| 10 | 0:17,9–0:19,2 | Tiga bulan kemudian, | `[curious]` | Langit senja berawan (video asli) | video 7066 | 3 BULAN KEMUDIAN... tanggal berganti 27 AGU → SEP → OKT → **27 NOV 1883** · pojok "video: langit senja" |
+| 11 | 0:19,2–0:21,3 | langit Amerika merah menyala... | `[curious]` | Matahari merah di atas Sungai Hudson, New York (video asli), dorong pelan | video 231405 (mulai 5 dtk, crop ke matahari) | LANGIT AMERIKA **MERAH MENYALA** · label "Poughkeepsie & New Haven, Amerika Serikat, 27 November 1883" (sampai 0:24,2) · pojok "video: New York hari ini" |
+| 12 | 0:21,3–0:22,7 | pemadam berangkat mencari | `[excited]` | Sang kapten memegang selang, menatap langit merah, punch-in | Higgsfield H5 | PEMADAM **CARI API...** · "ilustrasi" |
+| 13 | 0:22,7–0:24,2 | api, yang tak ada! | `[excited]` | Mesin pemadam berhenti di bukit, sang kapten menggaruk helm, lembah di bawah damai | Higgsfield H3 (coretan api di bukit dihapus) | YANG **TAK ADA!** · "ilustrasi" |
+| 14 | 0:24,2–0:25,6 | Di London, orang juga | `[mischievously]` | London Bridge granit saat subuh, pejalan kaki bertopi tinggi menunjuk langit merah | Higgsfield H4 | DI **LONDON** · label "London Bridge, 30 November 1883" (sampai 0:27,2) · "ilustrasi" |
+| 15 | 0:25,6–0:27,2 | mengira kotanya terbakar! | `[mischievously]` | H4 di-crop ke pria bertopi tinggi yang menunjuk, punch-in | Higgsfield H4 (crop H4k) | JUGA DIKIRA **KOTA TERBAKAR!** · "ilustrasi" |
+| 16 | 0:27,2–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Senja merah di atas danau (video asli) | video 15779 | **FOLLOW** @titikheran · label "gunung kita bikin 2 benua panik" · pojok "video: langit senja" |
+
+Perubahan dari storyboard:
+- **Foto 4443451 tidak dipakai**: mesin pemadamnya asli, tapi fotonya diambil di pameran zaman sekarang (orang berkaus merah, spanduk, atap panel surya). Ganti dengan H2 di detik 3,0 (tepat setelah jendela 0–3 detik yang wajib foto/video asli), supaya hook langsung memperlihatkan pemadam yang berangkat.
+- **H5 dipakai di video** (untuk "pemadam berangkat mencari") sekaligus sebagai sampul; adegan London dibagi H4 → crop H4k.
+- **H3 dirapikan**: ada coretan api kecil di lereng bukit (melanggar aturan "yang merah hanya langit"); dihapus dengan tambalan rumput dari sekitarnya.
+- **Wajah polisi di H1** tidak terlihat (tertutup teropong dan tangan), jadi tidak perlu crop.
+- Tanggal di "tiga bulan kemudian" dihitung maju dari 27 Agustus ke 27 November 1883.
