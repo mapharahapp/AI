@@ -251,7 +251,7 @@ Pernah ngucek mata sampai muncul warna-warni? Newton menelitinya... pakai jarum 
 Kirim ke teman yang tiap ngucek mata bilang "kok ada warna-warni?" 😂
 Follow @titikheran, besok ada yang lebih aneh 👀
 
-Patung Newton dan foto Cambridge adalah foto asli; sketsa mata, lingkaran warna, dan bayangan adalah skema yang digambar ulang dari catatan Newton; adegan kamar, cermin, dan prisma adalah ilustrasi.
+Patung Newton, kampus Cambridge, mata, matahari, prisma, dan buku kuno adalah foto/video masa kini; sketsa mata dan jarum, lingkaran warna, dan bayangan adalah skema berdasarkan catatan Newton; adegan si pemuda di kamar, dengan cermin, dan dengan prisma adalah ilustrasi.
 Sumber: I. Newton, "Of Colours" (MS Add. 3975, Cambridge University Library), transkripsi The Newton Project (NATP00004), butir 48, 58-60, 63; Cambridge Digital Library; Wikipedia, "Isaac Newton"
 
 #titikheran #isaacnewton #sejarahdunia #sains #faktaunik
@@ -266,4 +266,30 @@ Pernah ngucek mata sampai muncul warna-warni? Itu yang diteliti Newton, tapi pak
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir mengikuti take Akram v4, ID Pixabay final, file Higgsfield 92-CS sampai 92-H4, dan perubahan dari storyboard).
+Video selesai 2 Des 2026 dini hari: `videos/titik-heran-92-newton-jarum-bola-mata.mp4` (30,0 detik, 1080x1920). VO: satu take Akram v4, 33,2 detik, 66 kata; 9 jeda biasa dirapatkan (33,20 → 31,78 detik), jeda dramatis setelah "sendiri...", "ditekan...", dan "matahari..." tetap utuh; atempo 1,081. Transkripsi ulang hasil take mendengar semua kata dengan benar, termasuk "Isaac Newton", "menyelipkan", dan "Cambridge". Master -14,9 LUFS (true peak -2,3 dBFS), watermark tipis di tengah, subtitle karaoke. Gambar Higgsfield dari Arif: 92-H1 sampai 92-H4 (H4 juga jadi sampul).
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / sumber | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,9 | Isaac Newton pernah menyelipkan | `[curious]` | Patung dada Isaac Newton (foto asli), punch-in | foto 4807089 | **ISAAC NEWTON** · pojok "foto: patung Isaac Newton" |
+| 2 | 0:01,9–0:04,3 | jarum ke belakang bola matanya sendiri... | `[curious]` | Mata cokelat makro (foto asli), dorong pelan | foto 4103308 | JARUM KE BELAKANG **BOLA MATA?!** · label merah "JANGAN DITIRU!" (sampai 0:06,3) · pojok "foto: mata manusia" |
+| 3 | 0:04,3–0:06,3 | lalu santai menggambarnya! | `[mischievously]` | Sketsa mata dan jarum tergambar garis demi garis di kertas tua (tinta cokelat, tanpa merah), huruf a–f lalu lingkaran r, s, t | skema92.py (sketsa) | LALU SANTAI **MENGGAMBARNYA!** · di gambar: "skema, digambar ulang dari catatan Newton, ±1666" · pojok "skema" |
+| 4 | 0:06,3–0:08,3 | Kampusnya tutup karena wabah, dan | `[curious]` | Kampus Cambridge dari udara (foto asli), dorong pelan | foto 5757815 | KAMPUS TUTUP: **WABAH** · label "Wabah Besar, 1665–1666" · pojok "foto: Cambridge hari ini" |
+| 5 | 0:08,3–0:10,7 | dia penasaran dari mana warna berasal. | `[curious]` | Si pemuda dari belakang menulis di meja kayu, lilin, prisma kecil, jarum tumpul tergeletak di meja | Higgsfield H1 | DARI MANA **WARNA** BERASAL? · pojok "ilustrasi" |
+| 6 | 0:10,7–0:14,2 | Saat matanya ditekan... muncul lingkaran warna-warni. | `[dramatic]` | Mata dengan pantulan pelangi (foto asli), zoom pelan; layar meredup saat "ditekan", lalu lingkaran putih, gelap, dan berwarna berdenyut keluar dari pupil | foto 3348431 + skema92.py (lingkaran) | MATANYA **DITEKAN...** → MUNCUL LINGKARAN **WARNA-WARNI** · label 'catatan Newton no. 58: "white, dark & coloured circles"' · pojok "foto: mata manusia · skema" |
+| 7 | 0:14,2–0:16,6 | Belum puas, dia menatap matahari... | `[excited]` | Si pemuda sebagai siluet di jendela, memegang cermin kecil berkilau | Higgsfield H2 (wajah profil digelapkan jadi siluet penuh, prep92.py) | BELUM PUAS... **MENATAP MATAHARI** · label merah "JANGAN DITIRU: merusak mata!" (sampai 0:19,0) · pojok "ilustrasi" |
+| 8 | 0:16,6–0:17,5 | sampai bayangannya | `[excited]` | Silau matahari di sela pepohonan (video asli) | video 128666 (mulai 2 dtk) | BAYANGANNYA **TERTINGGAL!** · pojok "video: matahari" |
+| 9 | 0:17,5–0:19,0 | tertinggal di matanya! | `[excited]` | Layar gelap: bulatan matahari memudar jadi bercak kemerahan, lalu biru, melayang pelan (afterimage) | skema92.py (bayangan) | BAYANGANNYA **TERTINGGAL!** · di gambar: "catatan Newton no. 63: bayangannya kemerahan, lalu biru di kamar gelap" · pojok "skema" |
+| 10 | 0:19,0–0:21,6 | Dari penelitian itu lahir temuan besarnya: | `[curious]` | Kamar gelap, sinar dari lubang jendela menembus prisma jadi pelangi di dinding, si pemuda dari belakang | Higgsfield H3 | DARI PENELITIAN ITU: **TEMUAN BESARNYA** · pojok "ilustrasi" |
+| 11 | 0:21,6–0:22,9 | cahaya putih adalah | `[curious]` | Prisma memecah cahaya putih jadi pelangi (foto asli), punch-in | foto 6174502 | CAHAYA PUTIH = **CAMPURAN SEMUA WARNA** · pojok "foto: prisma" |
+| 12 | 0:22,9–0:24,4 | campuran semua warna. | `[curious]` | Si pemuda dari belakang mengangkat prisma ke jendela, pelangi jatuh ke buku | Higgsfield H4 | CAHAYA PUTIH = **CAMPURAN SEMUA WARNA** · pojok "ilustrasi" |
+| 13 | 0:24,4–0:25,3 | Dan gambar jarumnya | `[excited]` | Buku kuno dan lilin (video asli), grade hangat | video 111281 (mulai 3 dtk) | GAMBAR **JARUMNYA...** · pojok "video: buku kuno" |
+| 14 | 0:25,3–0:27,3 | masih disimpan Cambridge sampai sekarang! | `[excited]` | Sketsa yang sama di kertas tua, dorong pelan, kartu katalog pop-in | skema92.py (arsip) | MASIH DISIMPAN **CAMBRIDGE!** · kartu "CAMBRIDGE UNIVERSITY LIBRARY / MS Add. 3975 · "Of Colours"" · pojok "skema" |
+| 15 | 0:27,3–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Pelangi dari prisma jatuh di lantai (foto asli), dorong pelan | foto 1657557 | **FOLLOW** @titikheran · label "Newton wafat di usia 84 tahun" · pojok "foto: pelangi dari prisma" |
+
+Perubahan dari storyboard:
+- **Urutan adegan matahari dibalik**: siluet H2 dipasang di "Belum puas, dia menatap matahari...", video matahari 128666 di "sampai bayangannya", lalu skema bayangan. Jadi kalimat tentang "dia" memang menampilkan si pemuda.
+- **H2 dirapikan**: hidung dan bibir di profil wajah masih tertangkap cahaya dari jendela, jadi bagian dalam profil digelapkan sampai jadi siluet penuh (prep92.py). Jendela di belakangnya tetap terang. Wajah di H1, H3, dan H4 tidak terlihat (dari belakang).
+- **H4 dipakai di video** (di "campuran semua warna") sekaligus jadi sampul.
+- **Label kecil diringkas** supaya muat satu baris dan tidak bertabrakan dengan catatan skema: "JANGAN DITIRU: merusak mata!" (semula "menatap matahari merusak mata") dan "Newton wafat di usia 84 tahun". Label "buku catatan 'Of Colours', MS Add. 3975" diganti kartu katalog di skema arsip.
+- **Judul yang terlalu lebar dikecilkan** supaya tidak keluar layar: "JARUM KE BELAKANG", "BOLA MATA?!", "MENGGAMBARNYA!", "MUNCUL LINGKARAN", "WARNA-WARNI", "TERTINGGAL!", "DARI PENELITIAN ITU:", "SEMUA WARNA", "JARUMNYA...".
+- Cadangan foto 261419, 3889124, 1680637 dan video 34848 tidak dipakai.
