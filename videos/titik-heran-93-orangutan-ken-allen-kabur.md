@@ -253,7 +253,7 @@ Orangutan Kalimantan kini berstatus Kritis (terancam punah). Rumah terbaiknya te
 Kirim ke teman yang suka kabur dari kantor cuma buat jajan 😂
 Follow @titikheran, besok ada yang lebih aneh 👀
 
-Foto dan video orangutan di video ini adalah orangutan lain, bukan Ken Allen; adegan kebun binatang tahun 1985 adalah ilustrasi (penjaga menyamarnya tokoh rekaan); kaus "Free Ken Allen" adalah skema.
+Foto orangutan di video ini adalah orangutan lain, bukan Ken Allen (dan bukan Otis); adegan kebun binatang tahun 1985 adalah ilustrasi (penjaga menyamarnya tokoh rekaan); hitungan dolar dan kaus "Free Ken Allen" adalah skema.
 Sumber: Wikipedia, "Ken Allen" (mengutip J. Hribal, Fear of the Animal Planet, 2001, dan arsip Los Angeles Times 1987); TIME, "Top 11 Zoo Escapes" (24 Juni 2013)
 
 #titikheran #orangutan #kalimantan #faktahewan #faktaunik
@@ -268,4 +268,31 @@ Penjaga sudah menyamar jadi turis, orangutannya tetap tahu 😂 Orangutan memang
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir mengikuti take Akram v4, ID Pixabay final, file Higgsfield 93-CS, 93-CS2, 93-H1 sampai 93-H6, dan perubahan dari storyboard).
+Video selesai 2 Des 2026 pagi: `videos/titik-heran-93-orangutan-ken-allen-kabur.mp4` (30,0 detik, 1080x1920). VO: satu take Akram v4, 31,4 detik, 65 kata terucap; 3 jeda biasa dirapatkan (31,36 → 30,92 detik), jeda dramatis setelah "kali...", "turis...", "benci...", dan "pijakan..." tetap utuh; atempo 1,052. Transkripsi ulang hasil take mendengar semua kata dengan benar, termasuk "Ken Allen" (2 kali), "San Diego", dan "empat puluh ribu dolar". Master -14,9 LUFS (true peak -2,2 dBFS), watermark tipis di tengah, subtitle karaoke ("empat puluh ribu dolar" tampil "$40.000", "tiga" tampil "3"). Gambar Higgsfield dari Arif: 93-H1 sampai 93-H6 (H6 juga jadi sampul); 93-CS dan 93-CS2 hanya referensi.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / sumber | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,6 | Orangutan Kalimantan ini | `[curious]` | Wajah orangutan menatap kamera (foto asli), punch-in | foto 455863 | ORANGUTAN **KALIMANTAN** · pojok "foto: orangutan (bukan Ken Allen)" |
+| 2 | 0:01,6–0:03,5 | kabur dari kandangnya di Amerika, | `[curious]` | Orangutan jantan bermulut "o" seperti kaget (foto asli), dorong pelan | foto 3508417 | KABUR DARI KANDANG **DI AMERIKA!** · pojok sama |
+| 3 | 0:03,5–0:04,8 | tiga kali... | `[curious]` | Orangutan muda menatap dari samping (foto asli), punch-in | foto 3747587 | **3 KALI!** · label "3 kali dalam 2 bulan, 1985" (sampai 0:07,0) · pojok sama |
+| 4 | 0:04,8–0:07,0 | tapi cuma untuk jalan-jalan! | `[mischievously]` | Si orangutan berjalan santai di jalan setapak berpohon palem, melirik kolam flamingo | Higgsfield H1 (digeser turun, prep93.py) | TAPI CUMA UNTUK... **JALAN-JALAN!** · pojok "ilustrasi" |
+| 5 | 0:07,0–0:08,7 | Namanya Ken Allen. | `[curious]` | Si orangutan mengintip dari atas tembok batu, wajah puas | Higgsfield H6 | NAMANYA **KEN ALLEN** · label "lahir 1971 di Kebun Binatang San Diego" · pojok "ilustrasi" |
+| 6 | 0:08,7–0:10,4 | Penjaga Kebun Binatang San Diego | `[mischievously]` | Teluk dan gedung San Diego malam hari (foto asli), dorong pelan | foto 742904 | KEBUN BINATANG **SAN DIEGO** · label "California, Amerika Serikat" · pojok "foto: San Diego hari ini" |
+| 7 | 0:10,4–0:12,4 | sampai menyamar jadi turis... | `[mischievously]` | Si penjaga berkemeja Hawaii, topi, kacamata hitam, kamera, pura-pura membaca peta sambil mengintip; si orangutan di kandang belakangnya | Higgsfield H2 (digeser turun) | PENJAGA MENYAMAR **JADI TURIS...** · pojok "ilustrasi · tokoh rekaan" |
+| 8 | 0:12,4–0:15,0 | tapi dia seperti tahu sedang diawasi. | `[dramatic]` | Si orangutan duduk, dagu di tangan, menatap kamera dengan wajah "aku tahu"; si penjaga kecil di belakang | Higgsfield H3 (diperkecil di atas salinan buramnya) | TAPI DIA... → TAPI DIA... **TAHU DIAWASI!** · pojok "ilustrasi" |
+| 9 | 0:15,0–0:16,6 | Sekali kabur, dia melempari | `[excited]` | Si orangutan berdiri di tembok rendah, tangan terangkat, kerikil kecil melayang; orangutan jantan besar di seberang | Higgsfield H4 | **SEKALI KABUR...** · pojok "ilustrasi" |
+| 10 | 0:16,6–0:18,0 | orangutan yang dia benci... | `[excited]` | Wajah orangutan jantan berpipi lebar yang tampak kesal (foto asli), utuh di atas salinan buramnya | foto 22054 | MELEMPARI ORANGUTAN **YANG DIA BENCI...** · label "namanya Otis" · pojok "foto: orangutan lain (bukan Otis)" |
+| 11 | 0:18,0–0:19,2 | pakai batu! | `[excited]` | H4 lagi, punch-in cepat | Higgsfield H4 | **PAKAI BATU!** · label "13 Agustus 1985" · pojok "ilustrasi" |
+| 12 | 0:19,2–0:22,0 | Kebun binatang menghabiskan 40.000 dolar | `[curious]` | Uang dolar bertumpuk (foto asli, digelapkan), angka kuning berhitung $0 → $40.000 lalu berdenyut | foto 84594 + skema93.py (hitung) | KEBUN BINATANG **HABISKAN...** · di gambar: "$40.000", "tahun 1987" · pojok "foto: dolar AS · skema" |
+| 13 | 0:22,0–0:23,7 | menutup setiap pijakan... | `[curious]` | Dua pemanjat tebing menandai pijakan di dinding kandang dengan kapur, petugas memegang papan catatan, si orangutan menonton dari balik pagar | Higgsfield H5 (diperkecil di atas salinan buramnya) | UNTUK MENUTUP **SETIAP PIJAKAN** · label "1987: sewa pemanjat tebing" · pojok "ilustrasi" |
+| 14 | 0:23,7–0:27,1 | penggemarnya malah membuat kaus "Bebaskan Ken Allen"! | `[mischievously]` | Kaus putih pop-in di atas foto pengunjung kebun binatang (buram); sablon wajah orangutan, lalu "FREE", lalu "KEN ALLEN" berdenyut; stiker bemper kuning "FREE KEN ALLEN" meluncur masuk | skema93.py (kaus) + foto 3532181 | PENGGEMARNYA MALAH **BIKIN KAUS...** → "BEBASKAN **KEN ALLEN!**" · di gambar: "skema, bukan desain aslinya · "Free Ken Allen" = "Bebaskan Ken Allen"" · pojok "skema · foto: pengunjung kebun binatang" |
+| 15 | 0:27,1–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Orangutan jantan berpipi lebar menatap kamera (foto asli, digeser turun), dorong pelan | foto 7760085 | **FOLLOW** @titikheran · label "Ken Allen wafat 1 Des 2000, umur 29" · pojok "foto: orangutan jantan (bukan Ken Allen)" |
+
+Perubahan dari storyboard:
+- **Video 180691 tidak dipakai**: ternyata induk orangutan menggendong anak, sedangkan Ken Allen jantan. Diganti **H6** (mengintip dari atas tembok) di "Namanya Ken Allen", yang juga jadi sampul.
+- **Foto 3747587 ditambahkan** di "tiga kali..." supaya tidak ada foto diam lebih dari 3 detik di hook.
+- **Adegan Otis dipisah**: H4 di "Sekali kabur, dia melempari", foto orangutan jantan 22054 (label "orangutan lain (bukan Otis)") di "orangutan yang dia benci...", lalu H4 lagi di "pakai batu!".
+- **Adegan $40.000 dibalik urutannya** supaya ikut VO: hitungan dolar dulu, baru H5 pemanjat tebing di "menutup setiap pijakan". Foto pemanjat 4196577 tidak dipakai.
+- **Gambar dibingkai ulang** (prep93.py) supaya judul tidak menutupi wajah: H1, H2, dan foto CTA 7760085 digeser turun; H3 dan H5 diperkecil di atas salinan buramnya (si penjaga di H3 dan si orangutan di H5 ada di bagian atas gambar). H1, H2, H6 dikirim persegi, jadi dipotong 9:16 di sekitar tokohnya.
+- **Label**: "California, Amerika Serikat" ditambahkan di adegan San Diego; label CTA tanpa emoji (font tidak punya emoji). Pojok si penjaga menyamar: "ilustrasi · tokoh rekaan". Foto CTA dilabeli "orangutan jantan (bukan Ken Allen)" tanpa menyebut spesies, karena spesiesnya tidak dicek.
+- Cadangan foto 6814771 dan 3305001 tidak dipakai.
