@@ -2789,6 +2789,60 @@ elif EP == "91":
                ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
                ("follow", "end", "gunung kita bikin 2 benua panik", LB)]
     FIX = {}  # numbers are in NUMS
+elif EP == "95":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo95c.wav"  # one v4 take, 33,9 s (TTS "Peta" and "ei-ai"); prep95.py vocut drops the optional "Kini,"
+    # (-0,76 s); plain pauses tightened, the dramatic ones after "sendiri...", "itu..." and "contoh..." kept
+    TIGHT = {"sendiri": 1.0, "itu": 1.0, "contoh": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBH = {"style": "Label", "pos": (5, 540, 760)}   # H2: the yaki's face sits at y ~1110
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay yaki photos (all labelled "bukan Naruto"; the real selfie is never shown) open the reel; Arif's Higgsfield
+    # images framed by prep95.py: H1 (the photographer from behind, the yaki touching the camera on its tripod), H2 (the yaki
+    # in the plaintiff's chair, a made-up lawyer), H3 (the yaki before a laptop showing a digital painting; letterbox cut),
+    # H4 (the yaki behind a judge's bench, cover only). skema95.py: hapus (the takedown request card), ditolak (DITOLAK stamp,
+    # then "PEMILIK HAK CIPTA: TIDAK ADA"), lineup (three real yakis in a police line-up), ai (an "AI image" frame stamped).
+    SHOTS = [
+        (0, "lalu", "img/8222038.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.29, "grade": "pop", "tag": "foto: yaki (bukan Naruto)"}),
+        ("lalu", "fotografernya#2", "img/898931.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.52, "grade": "warm", "tag": "foto: ruang sidang di AS (bukan sidang aslinya)"}),
+        ("fotografernya#2", "menghapus", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("menghapus", "ditolak", "clips/skema_hapus.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · foto: kamera di tripod"}),
+        ("ditolak", "peta", "clips/skema_ditolak.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · foto: yaki (bukan Naruto)"}),
+        ("peta", "naruto", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("naruto", "pengacara", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("pengacara", "hakim", "clips/skema_lineup.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · foto: yaki lain (bukan Naruto)"}),
+        ("hakim", "monyet#4", "img/898931.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "warm", "tag": "foto: ruang sidang di AS (bukan sidang aslinya)"}),
+        ("monyet#4", "kasus", "img/1587300.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.67, "grade": "warm", "tag": "foto: palu sidang"}),
+        ("kasus", "untuk", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("untuk", "follow", "clips/skema_ai.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · ilustrasi"}),
+        ("follow", "end", "img/7430422.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.52, "grade": "pop", "tag": "foto: yaki (bukan Naruto)"}),
+    ]
+    TITLES = [
+        (0, "lalu", f"{{\\fs84}}{WT}MONYET SULAWESI INI\\N{{\\fs120}}{Y}MEMOTRET\\NDIRINYA SENDIRI"),
+        ("memotret", "memotret+0.22", FLASH, {"raw": True}),
+        ("lalu", "di", f"{WT}LALU\\N{{\\fs140}}{Y}\"MENGGUGAT\"\\N{{\\fs84}}{WT}FOTOGRAFERNYA"),
+        ("di", "fotografernya#2", f"{WT}DI PENGADILAN\\N{{\\fs150}}{Y}AMERIKA!"),
+        ("fotografernya#2", "menghapus", f"{{\\fs84}}{WT}FOTOGRAFER INGGRIS\\N{{\\fs130}}{Y}DAVID SLATER"),
+        ("fotografernya#2", "menghapus", "2011 · hutan Sulawesi Utara · kamera di tripod", LB),
+        ("menghapus", "ditolak", f"{{\\fs84}}{WT}MINTA {Y}WIKIPEDIA\\N{WT}MENGHAPUS FOTONYA"),
+        ("ditolak", "yang", f"{{\\fs190}}{Y}DITOLAK!"),
+        ("yang", "peta", f"{{\\fs80}}{WT}YANG MEMOTRET MONYET\\N{{\\fs130}}{Y}TAK ADA\\NPEMILIKNYA!"),
+        ("peta", "naruto", f"{{\\fs84}}{WT}PETA MENGGUGAT\\N{{\\fs120}}{Y}ATAS NAMA\\NSI MONYET"),
+        ("peta", "naruto", "PETA = organisasi pembela hewan · 2015, pengadilan federal AS", LBH),
+        ("naruto", "pengacara", f"{WT}NAMANYA\\N{{\\fs170}}{Y}\"NARUTO\""),
+        ("pengacara", "janganjangan", f"{WT}PENGACARA LAWAN\\N{{\\fs150}}{Y}CURIGA..."),
+        ("janganjangan", "hakim", f"{{\\fs84}}{WT}\"JANGAN-JANGAN\\N{{\\fs96}}{Y}MONYETNYA SALAH!\""),
+        ("hakim", "monyet#4", f"{WT}HAKIM\\N{{\\fs140}}{Y}MEMUTUSKAN:"),
+        ("monyet#4", "kasus", f"{WT}MONYET {Y}TIDAK BISA\\N{WT}PUNYA {Y}HAK CIPTA"),
+        ("monyet#4", "kasus", "Januari 2016 · dikuatkan pengadilan banding AS, April 2018", LB),
+        ("kasus", "untuk", f"{{\\fs84}}{WT}KASUS MONYET INI\\N{{\\fs134}}{Y}JADI CONTOH..."),
+        ("kasus", "untuk", "panduan Kantor Hak Cipta AS, Maret 2023", {"style": "Label", "pos": (5, 540, 1182)}),  # under the screen
+        ("untuk", "follow", f"{{\\fs84}}{WT}UNTUK MENOLAK\\N{{\\fs120}}{Y}HAK CIPTA\\NGAMBAR AI!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "yaki kini berstatus Kritis (terancam punah)", LB),
+    ]
+    FIX = {"Peta": "PETA", "ei-ai!": "AI!", "kasus": "Kasus"}  # TTS spellings
 elif EP == "94":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo94.mp3"  # one v4 take, 31,1 s (TTS "Huan Puhol" and "dua puluh tujuh"); plain pauses tightened, the
@@ -4230,6 +4284,7 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "91": [("lima ribu", "5.000"), ("tiga", "3")],
         "93": [("empat puluh ribu dolar", "$40.000"), ("tiga", "3")],
         "94": [("dua puluh tujuh", "27"), ("tiga", "3")],
+        "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],
         "86": [("tiga puluh tiga", "33"), ("delapan ratus", "800"), ("sembilan ratus", "900")],
