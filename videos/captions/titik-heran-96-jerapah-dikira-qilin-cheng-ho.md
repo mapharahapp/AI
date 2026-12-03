@@ -11,7 +11,7 @@ Seekor jerapah dari Afrika pernah bikin seluruh pejabat istana China bersujud ğŸ
 
 Setahun kemudian, Malindi (sekarang Kenya) mengirim jerapah lagi. Jerapah-jerapah ini dibawa ke Nanjing oleh armada Laksamana Cheng Ho, armada yang juga singgah di Jawa dan Sumatra. Catatan resmi istana menulis: 20 Desember 1415, kaisar menerima "qilin" itu di Gerbang Fengtian, dan seluruh pejabat sipil dan militer bersujud memberi selamat.
 
-Lucunya, dua minggu sebelumnya kaisar menolak usul memberi selamat: "Apa untung-ruginya jerapah ini?" Di gerbang istana dia malah merendah: semua ini berkat ayahnya. Padahal dia naik takhta setelah perang saudara melawan keponakannya sendiri, Kaisar Jianwen (1399-1402). Jadi "restu langit" ini datang di saat yang pas sekali.
+Lucunya, dua minggu sebelumnya kaisar menolak usul memberi selamat: "Apa untung-ruginya jerapah ini?" Di gerbang istana dia malah merendah: ini berkat kebajikan mendiang ayahnya dan bantuan para menterinya. Padahal dia naik takhta setelah perang saudara melawan keponakannya sendiri, Kaisar Jianwen (1399-1402). Jadi "restu langit" ini datang di saat yang pas sekali.
 
 Pelukis istana Shen Du melukis jerapah itu, lengkap dengan puisi pujian untuk "qilin". Dan sampai hari ini, kata untuk jerapah dalam bahasa Jepang adalah kirin, dalam bahasa Korea girin.
 
