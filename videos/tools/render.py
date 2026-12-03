@@ -2789,6 +2789,64 @@ elif EP == "91":
                ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
                ("follow", "end", "gunung kita bikin 2 benua panik", LB)]
     FIX = {}  # numbers are in NUMS
+elif EP == "96":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo96.mp3"  # one v4 take, 31,0 s (TTS "Cina"); plain pauses tightened, the dramatic ones after "bersujud...",
+    # "lembut..." and the third "jerapah..." (before "kirin!") kept
+    TIGHT = {"bersujud": 1.0, "lembut": 1.0, "jerapah#3": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    MID = {"pos": (8, 540, 640)}   # H1: between the giraffe's head (y ~300-420) and the kneeling official (y ~1080)
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay photos open the reel (a giraffe today, the Forbidden City); Arif's Higgsfield images framed by
+    # prep96.py: H5 (the giraffe among kneeling rows), H1 (led through the gate, the crane-badge official looking up), H2
+    # (on a treasure junk's deck), H3 (the official's amazed close-up), H4 (the emperor from behind, face never shown).
+    # skema96.py: qilin (the qilin stamp 9972066 = the giraffe 5739828?), takhta (nephew's crown slides to the uncle),
+    # kirin (キリン = KIRIN over the Asahikawa giraffe).
+    SHOTS = [
+        (0, "pernah", "img/8435292.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "pop", "tag": "foto: jerapah hari ini"}),
+        ("pernah", "bersujud", "img/8385647.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.5, "grade": "warm", "tag": "foto: Kota Terlarang, Beijing (istana Dinasti Ming)"}),
+        ("bersujud", "karena", "img/H5.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("karena", "jerapah#2", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("jerapah#2", "tanduknya", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("tanduknya", "pejabat#2", "img/5739828.jpg", 0, "b", False, {"zoom": 0.1, "grade": "pop", "tag": "foto: jerapah hari ini"}),
+        ("pejabat#2", "hewan#2", "img/H3.jpg", 0, "f", False, {"zoom": 0.06, "grade": "base", "tag": "ilustrasi"}),
+        ("hewan#2", "padahal", "clips/skema_qilin.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · ilustrasi qilin · foto: jerapah"}),
+        ("padahal", "dari#2", "img/H4.jpg", 0, "f", False, {"zoom": 0.06, "grade": "base", "tag": "ilustrasi"}),
+        ("dari#2", "dan", "clips/skema_takhta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · ilustrasi"}),
+        ("dan", "orang", "img/2988411.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.5, "grade": "base", "tag": "foto: Jembatan Nihonbashi, Tokyo"}),
+        ("orang", "jerapah#3", "img/856839.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.34, "grade": "base", "tag": "foto: jerapah di Asahikawa, Jepang"}),
+        ("jerapah#3", "follow", "clips/skema_kirin.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto: jerapah di Asahikawa, Jepang · skema"}),
+        ("follow", "end", "img/850984.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": "foto: jerapah hari ini"}),
+    ]
+    TITLES = [
+        (0, "pernah", f"{{\\fs84}}{WT}SEEKOR {Y}JERAPAH\\N{WT}DARI AFRIKA"),
+        ("pernah", "bersujud", f"{{\\fs76}}{WT}PERNAH BIKIN SELURUH\\N{{\\fs104}}{Y}PEJABAT ISTANA\\NCHINA..."),
+        ("bersujud", "karena", f"{{\\fs170}}{Y}BERSUJUD!"),
+        ("bersujud", "bersujud+0.2", FLASH, {"raw": True}),
+        ("bersujud", "karena", "memberi selamat kepada kaisar · 20 Desember 1415", LB),
+        ("karena", "jerapah#2", f"{{\\fs84}}{WT}KARENA DIKIRA\\N{{\\fs130}}{Y}HEWAN SUCI!", MID),
+        ("jerapah#2", "tanduknya", f"{{\\fs84}}{WT}DIBAWA ARMADA\\N{{\\fs112}}{Y}LAKSAMANA\\NCHENG HO"),
+        ("jerapah#2", "tanduknya", "1414–1415 · armada ini juga singgah di Jawa & Sumatra", LB),
+        ("tanduknya", "sifatnya", f"{{\\fs84}}{WT}TANDUKNYA\\N{{\\fs120}}{Y}BERBALUT KULIT"),
+        ("sifatnya", "pejabat#2", f"{{\\fs84}}{WT}SIFATNYA\\N{{\\fs150}}{Y}LEMBUT..."),
+        ("pejabat#2", "ini#2", f"{{\\fs84}}{WT}PEJABAT ISTANA {Y}YAKIN..."),
+        ("ini#2", "hewan#2", f"{{\\fs120}}{WT}INI {Y}QILIN!"),
+        ("ini#2", "hewan#2", "qilin (dibaca chi-lin; di Indonesia: kilin)", {"style": "Label", "pos": (5, 540, 470)}),
+        ("hewan#2", "padahal", f"{{\\fs84}}{WT}HEWAN SUCI\\N{{\\fs110}}{Y}TANDA RAJA\\NBIJAKSANA"),
+        ("padahal", "merebut", f"{{\\fs84}}{WT}PADAHAL\\N{{\\fs110}}{Y}KAISARNYA..."),
+        ("merebut", "dari#2", f"{{\\fs84}}{WT}MEREBUT\\N{{\\fs130}}{Y}TAKHTA"),
+        ("padahal", "dari#2", "Kaisar Yongle · wajahnya sengaja tidak ditampilkan", LB),
+        ("dari#2", "dan", f"{{\\fs84}}{WT}DARI\\N{{\\fs112}}{Y}KEPONAKANNYA\\NSENDIRI!"),
+        ("dan", "orang", f"{{\\fs84}}{WT}DAN SAMPAI\\N{{\\fs130}}{Y}HARI INI,"),
+        ("orang", "menyebut", f"{{\\fs84}}{WT}ORANG\\N{{\\fs140}}{Y}JEPANG"),
+        ("menyebut", "kirin", f"{{\\fs84}}{WT}MENYEBUT\\N{{\\fs130}}{Y}JERAPAH..."),
+        ("kirin", "follow", f"{{\\fs200}}{Y}\"KIRIN!\""),
+        ("kirin", "kirin+0.2", FLASH, {"raw": True}),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "kaisarnya malah merendah:\\N\"ini berkat kebajikan mendiang ayahku\"", LB),
+    ]
+    FIX = {"Cina": "China", "kilin:": "qilin:"}  # TTS spellings ("kilin" is how Akram should say qilin here)
 elif EP == "95":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo95c.wav"  # one v4 take, 33,9 s (TTS "Peta" and "ei-ai"); prep95.py vocut drops the optional "Kini,"
@@ -4284,6 +4342,7 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "91": [("lima ribu", "5.000"), ("tiga", "3")],
         "93": [("empat puluh ribu dolar", "$40.000"), ("tiga", "3")],
         "94": [("dua puluh tujuh", "27"), ("tiga", "3")],
+        "96": [],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],
