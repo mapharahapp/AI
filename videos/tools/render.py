@@ -2789,6 +2789,65 @@ elif EP == "91":
                ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
                ("follow", "end", "gunung kita bikin 2 benua panik", LB)]
     FIX = {}  # numbers are in NUMS
+elif EP == "97":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo97pad.wav"  # one v4 take (vo97.mp3, 28,96 s; TTS "Holiwud", "Syeron Ston") with the pauses after the first
+    # "kakinya!" (+0,15 s) and "kakinya..." (+0,25 s, before the sock reveal) grown in their own room tone by prep97.py
+    TIGHT = None
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    MID = {"pos": (8, 540, 600)}   # H1: under the keeper's waving hand (y ~300), over his legs
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    KH = "foto: komodo hari ini (bukan komodo yang sama)"
+    # Real Pixabay photos open the reel (a Komodo today, sneakers, a white rat); Arif's Higgsfield images, prepped by
+    # prep97.py: H5 (the Komodo's tongue at the white sneakers), H1 (the husband from behind, barefoot, shoes in hand, the
+    # keeper waving him in), H2 (the keeper crouching with a hand on the Komodo), H3 (his hands forcing the jaws open),
+    # H4 (the wife's hands tying the sock; faces cut off). The bite itself is a real open-mouth clip (no blood anywhere),
+    # and a real calm Komodo clip (167285) sits under "anak-anak biasa mengelusnya". 110536 is cropped to the front of
+    # the open mouth (pos 0.35): further right, dark-red marks on its lip could pass for blood.
+    # skema97.py: kaki (foot outline, big toe flashing: tendon, operasi) and kaus (the sock turned inside out = torniket).
+    SHOTS = [
+        (0, "disuruh", "img/10532631.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.42, "grade": "pop", "tag": KH}),
+        ("disuruh", "di", "img/7103597.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.34, "grade": "base", "tag": "foto: bukan sepatunya"}),
+        ("di", "supaya", "img/H5.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("supaya", "dia", "img/6848160v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": "foto: tikus putih"}),
+        ("dia", "dan", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dan", "itu#2", "clips/110536.mp4", 0.2, "v", False, {"zoom": "punch", "pos": 0.35, "grade": "pop", "tag": KH.replace("foto", "video")}),
+        ("itu#2", "padahal", "img/3782913.jpg", 0, "b", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: Hollywood, Los Angeles"}),
+        ("padahal", "anak-anak", "img/H2.jpg", 0, "f", False, {"zoom": 0.06, "grade": "base", "tag": "ilustrasi"}),
+        ("anak-anak", "jempol", "clips/167285.mp4", 4.0, "v", False, {"zoom": 0.05, "pos": 0.12, "grade": "base", "tag": KH.replace("foto", "video")}),
+        ("jempol", "dia#2", "clips/skema_kaki.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("dia#2", "dan#2", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dan#2", "pakai", "img/H4.jpg", 0, "f", False, {"zoom": 0.06, "grade": "base", "tag": "ilustrasi"}),
+        ("pakai", "follow", "clips/skema_kaus.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("follow", "end", "img/10518741.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.41, "grade": "pop", "tag": "foto: komodo di Pulau Rinca, NTT"}),
+    ]
+    TITLES = [
+        (0, "disuruh", f"{{\\fs84}}{WT}SUAMI {Y}SHARON STONE\\N{{\\fs130}}{WT}vs {Y}KOMODO"),
+        ("disuruh", "di", f"{{\\fs84}}{WT}DISURUH LEPAS\\N{{\\fs120}}{Y}SEPATU PUTIH"),
+        ("di", "supaya", f"{{\\fs84}}{WT}DI KANDANG\\N{{\\fs140}}{Y}KOMODO..."),
+        ("supaya", "dia", f"{{\\fs84}}{WT}SUPAYA TIDAK\\NDIKIRA {{\\fs130}}{Y}TIKUS!"),
+        ("supaya", "dia", "kata penjaga: sepatu putih bisa dikira\\Ntikus putih, makanannya", LB),
+        ("dia", "dan", f"{{\\fs84}}{WT}DIA {{\\fs120}}{Y}MENURUT...", MID),
+        ("dan", "menggigit", f"{{\\fs84}}{WT}DAN KOMODO ITU {Y}MALAH...", ),
+        ("menggigit", "itu#2", f"{{\\fs120}}{Y}MENGGIGIT\\NKAKINYA!"),
+        ("menggigit", "menggigit+0.2", FLASH, {"raw": True}),
+        ("itu#2", "padahal", f"{{\\fs84}}{WT}ITU KADO\\N{{\\fs130}}{Y}HARI AYAH\\N{{\\fs84}}{WT}DARI {Y}SHARON STONE"),
+        ("itu#2", "padahal", "Kebun Binatang Los Angeles, 9 Juni 2001\\Nsuaminya: Phil Bronstein, pemimpin redaksi koran", {"style": "Label", "pos": (5, 540, 735)}),
+        ("padahal", "anak-anak", f"{{\\fs84}}{WT}PADAHAL KATA\\N{{\\fs120}}{Y}PENJAGANYA..."),
+        ("anak-anak", "jempol", f"{{\\fs84}}{WT}\"ANAK-ANAK BIASA\\N{{\\fs120}}{Y}MENGELUSNYA\""),
+        ("anak-anak", "jempol", "menurut cerita Sharon Stone", LB),
+        ("jempol", "dia#2", f"{{\\fs84}}{WT}JEMPOL KAKINYA\\N{{\\fs150}}{Y}REMUK..."),
+        ("dia#2", "dengan", f"{{\\fs84}}{WT}DIA MEMBUKA\\N{{\\fs120}}{Y}RAHANG KOMODO"),
+        ("dengan", "dan#2", f"{{\\fs84}}{WT}DENGAN\\N{{\\fs120}}{Y}TANGANNYA\\NSENDIRI!"),
+        ("dan#2", "pakai", f"{{\\fs84}}{WT}SHARON STONE\\N{{\\fs120}}{Y}MENGIKAT\\NKAKINYA..."),
+        ("dan#2", "pakai", "wajah Sharon Stone dan suaminya\\Nsengaja tidak ditampilkan", {"style": "Label", "pos": (5, 540, 1560)}),
+        ("pakai", "follow", f"{{\\fs84}}{WT}PAKAI\\N{{\\fs120}}{Y}KAUS KAKI\\NSUAMINYA!"),
+        ("pakai", "pakai+0.2", FLASH, {"raw": True}),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "komodo: kadal terbesar di dunia, liarnya hanya di Indonesia\\Nkomodo di kejadian itu tidak terluka", LB),
+    ]
+    FIX = {"Holiwud": "Hollywood", "Syeron": "Sharon", "Ston": "Stone", "Ston.": "Stone."}  # TTS spellings
 elif EP == "96":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo96.mp3"  # one v4 take, 31,0 s (TTS "Cina"); plain pauses tightened, the dramatic ones after "bersujud...",
@@ -4343,6 +4402,7 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "93": [("empat puluh ribu dolar", "$40.000"), ("tiga", "3")],
         "94": [("dua puluh tujuh", "27"), ("tiga", "3")],
         "96": [],
+        "97": [],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],
