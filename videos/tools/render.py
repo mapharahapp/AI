@@ -2789,6 +2789,118 @@ elif EP == "91":
                ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
                ("follow", "end", "gunung kita bikin 2 benua panik", LB)]
     FIX = {}  # numbers are in NUMS
+elif EP == "99":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo99.mp3"  # one v4 take, 32,16 s (TTS "Sayens"); plain pauses tightened, the dramatic ones after "Maluku...",
+    # "terdekat..." and "menyebutnya..." kept; TARGET speeds the rest up a little
+    TIGHT = {"maluku": 1.0, "terdekat": 1.0, "menyebutnya": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1490)}   # under the captions, clear of the wallabies in H1
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay photos open the reel (an agile wallaby today, Maluku islands); the Higgsfield images of this batch,
+    # framed by prep99.py: H1 (the raft at sea, two wallabies in a cage), H2 (wading ashore with a wallaby), H3 (feeding
+    # wallabies at the rock shelter, dusk), H4 (the cliff at sunset). All people in them are made up.
+    # skema99.py: peta (Fordata on a Natural Earth map, 42.000 TAHUN chips), jarak (ice-age Sahul shelf, >100 km arrow,
+    # the 10 km a wallaby can swim), rekor (a timeline over H4: Tanimbar 42.000 years ago, the old record ±20.000 later).
+    SHOTS = [
+        (0, "menyeberangi", "img/9341341.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.42, "grade": "pop", "tag": "foto: walabi lincah hari ini"}),
+        ("menyeberangi", "diduga", "img/5779375.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.3, "grade": "pop", "tag": "foto: pulau-pulau Maluku hari ini"}),
+        ("diduga", "tulang", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("tulang", "umurnya", "img/5969049.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.4, "grade": "pop", "tag": "foto: Larat, Tanimbar Utara, hari ini"}),
+        ("umurnya", "padahal", "clips/skema_peta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · peta"}),
+        ("padahal", "lebih", "clips/33194.mp4", 1.0, "v", False, {"zoom": 0.05, "pos": 0.5, "grade": "base", "tag": "video: laut lepas"}),
+        ("lebih", "satu-satunya", "clips/skema_jarak.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · garis pantai zaman es: perkiraan"}),
+        ("satu-satunya", "studi", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("studi", "menyebutnya", "img/10277256.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.55, "grade": "pop", "tag": "foto: pademelon hari ini (kerabat walabi Fordata)"}),
+        ("menyebutnya", "bukti", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("bukti", "follow", "clips/skema_rekor.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("follow", "end", "clips/119508.mp4", 0.5, "v", False, {"zoom": 0.05, "pos": 0.5, "grade": "pop", "tag": "video: walabi hari ini"}),
+    ]
+    TITLES = [
+        (0, "menyeberangi", f"{{\\fs76}}{WT}PELAUT ZAMAN ES BAWA\\N{{\\fs120}}{Y}KANGURU KECIL"),
+        ("menyeberangi", "diduga", f"{{\\fs76}}{WT}MENYEBERANGI LAUT KE\\N{{\\fs160}}{Y}MALUKU..."),
+        ("diduga", "tulang", f"{{\\fs84}}{WT}DIDUGA JADI\\N{{\\fs96}}{Y}KULKAS BERJALAN!"),
+        ("kulkas", "kulkas+0.2", FLASH, {"raw": True}),
+        ("diduga", "tulang", "= stok daging yang masih hidup (dugaan kuat peneliti)", LBL),
+        ("tulang", "pulau", f"{{\\fs84}}{WT}TULANG {Y}WALABI\\N{WT}DITEMUKAN DI..."),
+        ("tulang", "pulau", "walabi = kerabat kanguru yang lebih kecil", LB),
+        ("pulau", "umurnya", f"{{\\fs84}}{WT}PULAU\\N{{\\fs150}}{Y}FORDATA"),
+        ("pulau", "umurnya", "Kepulauan Tanimbar, Maluku", LB),
+        ("umurnya", "42", f"{{\\fs84}}{WT}UMURNYA..."),
+        ("42", "padahal", f"{{\\fs84}}{WT}UMURNYA\\N{{\\fs124}}{Y}42.000 TAHUN!"),
+        ("42", "42+0.2", FLASH, {"raw": True}),
+        ("padahal", "lebih", f"{{\\fs84}}{WT}PADAHAL WALABI\\N{{\\fs120}}{Y}LIAR TERDEKAT..."),
+        ("lebih", "satu-satunya", f"{{\\fs84}}{WT}LEBIH DARI\\N{{\\fs150}}{Y}100 KM\\N{{\\fs76}}{WT}DI SEBERANG LAUT"),
+        ("satu-satunya", "manusia", f"{{\\fs84}}{WT}SATU-SATUNYA\\N{{\\fs130}}{Y}PENJELASAN:"),
+        ("manusia", "studi", f"{{\\fs84}}{WT}MANUSIA\\N{{\\fs130}}{Y}MEMBAWANYA!"),
+        ("manusia", "studi", "minimal sepasang, kemungkinan bolak-balik berkali-kali", LB),
+        ("studi", "menyebutnya", f"{{\\fs84}}{WT}STUDI DI JURNAL\\N{{\\fs150}}{Y}SCIENCE"),
+        ("studi", "menyebutnya", "terbit 3 Des 2026 · tim ANU (Australia) + BRIN (Indonesia)", LB),
+        ("menyebutnya", "bukti", f"{{\\fs84}}{WT}MINGGU INI\\N{{\\fs130}}{Y}MENYEBUTNYA..."),
+        ("bukti", "manusia#2", f"{{\\fs84}}{WT}BUKTI {Y}TERTUA\\N{{\\fs150}}{Y}DI DUNIA!"),
+        ("bukti", "bukti+0.2", FLASH, {"raw": True}),
+        ("manusia#2", "follow", f"{{\\fs84}}{WT}MANUSIA SENGAJA\\N{{\\fs110}}{Y}MEMINDAHKAN\\NHEWAN!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "walabi di Tanimbar punah sekitar abad 17–19", LB),
+    ]
+    FIX = {"Sayens": "Science"}  # TTS spelling
+elif EP == "98":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo98.mp3"  # one v4 take, 30,96 s (TTS "Di-Dei", "Kamembér"); plain pauses tightened, the dramatic ones after
+    # "Prancis...", "ini..." and "kadaverin..." kept
+    TIGHT = {"prancis": 1.0, "ini": 1.0, "kadaverin": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay photos open the reel (the archive photo of Omaha Beach, 6 June 1944, then a camembert); the Higgsfield
+    # images of this batch, prepped by prep98.py: H1 (three GIs pinching their noses in a cheese cellar), H2 (a GI leaning
+    # in, wide-eyed), H5 (a GI facing the camera, pinching his nose), H3 (the toppled shelf, cheeses rolling), H4 (outside,
+    # a GI holding a cheese at arm's length, the cheesemaker laughing). All people in them are made up.
+    # skema98.py: kadaverin (the molecule chain over a darkened brie, "cadaver = MAYAT") and bangkai (a red "BAU BANGKAI!"
+    # stamp and wavy smell lines over a camembert).
+    SHOTS = [
+        (0, "pabrik", "img/63137.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "base", "tag": "foto arsip: Pantai Omaha, 6 Juni 1944"}),
+        ("pabrik", "karena", "img/2068748.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.5, "grade": "pop", "tag": "foto: camembert hari ini"}),
+        ("karena", "setelah", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("setelah", "kampung", "img/203495.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.38, "grade": "pop", "tag": "foto: Pantai Omaha hari ini"}),
+        ("kampung", "bagi", "img/630511.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.62, "grade": "pop", "tag": "foto: camembert hari ini"}),
+        ("bagi", "bau#2", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("bau#2", "seperti", "img/2786.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.5, "grade": "warm", "tag": "foto: rak keju (bukan di Normandia)"}),
+        ("seperti", "solusinya", "img/H5.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("solusinya", "lucunya", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("lucunya", "keju#4", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("keju#4", "zat", "clips/skema_kadaverin.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · foto: keju brie hari ini"}),
+        ("zat", "follow", "clips/skema_bangkai.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · foto: camembert hari ini"}),
+        ("follow", "end", "img/975976.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.12, "grade": "pop", "tag": "foto: sapi Normandia hari ini"}),
+    ]
+    TITLES = [
+        (0, "pabrik", f"{{\\fs84}}{WT}TENTARA\\N{{\\fs170}}{Y}AMERIKA"),
+        ("pabrik", "karena", f"{{\\fs76}}{WT}MENGHANCURKAN\\N{{\\fs120}}{Y}PABRIK KEJU\\N{{\\fs84}}{WT}DI PRANCIS..."),
+        ("karena", "setelah", f"{{\\fs80}}{WT}KARENA BAUNYA DIKIRA\\N{{\\fs150}}{Y}BAU MAYAT!"),
+        ("mayat", "mayat+0.2", FLASH, {"raw": True}),
+        ("karena", "setelah", "dicatat antropolog Claude Lévi-Strauss (1966)", LB),
+        ("setelah", "normandia", f"{{\\fs84}}{WT}SETELAH PENDARATAN\\N{{\\fs150}}{Y}D-DAY"),
+        ("normandia", "kampung", f"{{\\fs84}}{WT}DI\\N{{\\fs150}}{Y}NORMANDIA"),
+        ("setelah", "kampung", "Prancis, 6 Juni 1944", LB),
+        ("kampung", "bagi", f"{{\\fs84}}{WT}KAMPUNG HALAMAN\\N{{\\fs130}}{Y}KEJU\\NCAMEMBERT"),
+        ("bagi", "bau#2", f"{{\\fs84}}{WT}BARU LEWAT\\N{{\\fs120}}{Y}MEDAN PERANG..."),
+        ("bau#2", "seperti", f"{{\\fs84}}{WT}BAU GUDANG\\N{{\\fs140}}{Y}KEJU INI..."),
+        ("seperti", "solusinya", f"{{\\fs84}}{WT}SEPERTI\\N{{\\fs150}}{Y}BAU MAYAT?!"),
+        ("mayat#2", "mayat#2+0.2", FLASH, {"raw": True}),
+        ("solusinya", "hancurkan", f"{{\\fs140}}{WT}SOLUSINYA?"),
+        ("hancurkan", "lucunya", f"{{\\fs170}}{Y}HANCURKAN!"),
+        ("hancurkan", "hancurkan+0.2", FLASH, {"raw": True}),
+        ("hancurkan", "lucunya", "kata Lévi-Strauss: \"kadang-kadang\"", LB),
+        ("lucunya", "hidung", f"{{\\fs150}}{Y}LUCUNYA..."),
+        ("hidung", "keju#4", f"{{\\fs76}}{WT}HIDUNG MEREKA TIDAK\\N{{\\fs104}}{Y}SEPENUHNYA SALAH"),
+        ("keju#4", "kadaverin", f"{{\\fs84}}{WT}KEJU SEPERTI INI\\N{{\\fs96}}{Y}BISA MENGANDUNG..."),
+        ("kadaverin", "zat", f"{{\\fs84}}{WT}BISA MENGANDUNG\\N{{\\fs150}}{Y}KADAVERIN"),
+        ("zat", "follow", f"{{\\fs84}}{WT}ZAT YANG IKUT BIKIN..."),   # skema98 bangkai stamps "BAU BANGKAI!" on the word
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "untung mereka belum kenal durian", LB),
+    ]
+    FIX = {"Di-Dei": "D-Day", "Kamembér.": "Camembert."}  # TTS spellings
 elif EP == "97":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo97pad.wav"  # one v4 take (vo97.mp3, 28,96 s; TTS "Holiwud", "Syeron Ston") with the pauses after the first
@@ -4403,6 +4515,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "94": [("dua puluh tujuh", "27"), ("tiga", "3")],
         "96": [],
         "97": [],
+        "98": [],
+        "99": [],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],

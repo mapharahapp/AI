@@ -268,4 +268,34 @@ Untung mereka tidak mampir ke Indonesia waktu musim durian 😂 Di Singapura saj
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (setelah Arif review naskah dan mengirim gambar 98-CS1, 98-CS2, 98-H1 sampai 98-H4).
+Video selesai 4 Des 2026 malam (WIB): `videos/titik-heran-98-tentara-amerika-keju-bau-mayat.mp4` (30,0 detik, 1080x1920), sampul `videos/titik-heran-98-tentara-amerika-keju-bau-mayat-sampul.jpg`. VO: satu take Akram v4, 30,96 detik, 62 kata terucap (ejaan TTS "Di-Dei" dan "Kamembér", tampil "D-Day" dan "Camembert" lewat FIX di subtitle). 7 jeda biasa dirapatkan (30,96 → 29,85 detik), jeda dramatis setelah "Prancis...", "ini..." dan "kadaverin..." dibiarkan utuh; tempo 1,015. Master -15 LUFS, watermark tipis di tengah, subtitle karaoke. Gambar Higgsfield: 98-CS1 dan 98-CS2 (character sheet, Seedream 4.5) lalu 98-H1 (Seedream 4.5) dan 98-H2 sampai 98-H5 (Nano Banana Pro), dibuat lewat MCP atas persetujuan Arif dan dirapikan dengan prep98.py; skema dari skema98.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / sumber | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:02,1 | Tentara Amerika pernah menghancurkan | `[curious]` | Foto arsip asli: tentara Amerika turun dari kapal pendarat ke Pantai Omaha (hitam-putih), punch-in cepat | foto 63137 | TENTARA **AMERIKA** · pojok "foto arsip: Pantai Omaha, 6 Juni 1944" |
+| 2 | 0:02,1–0:04,1 | pabrik keju di Prancis... | `[curious]` | Camembert dalam kotak kayu di atas kain kotak-kotak (foto asli), dorong maju | foto 2068748 | MENGHANCURKAN **PABRIK KEJU** DI PRANCIS... · pojok "foto: camembert hari ini" |
+| 3 | 0:04,1–0:06,8 | karena mengira baunya bau mayat! | `[mischievously]` | Tiga tentara menutup hidung di pintu gudang keju, pembuat keju bertolak pinggang; kilatan putih di "mayat" | Higgsfield H1 | KARENA BAUNYA DIKIRA **BAU MAYAT!** · label "dicatat antropolog Claude Lévi-Strauss (1966)" · pojok "ilustrasi" |
+| 4 | 0:06,8–0:09,2 | Setelah pendaratan D-Day di Normandia, | `[curious]` | Pantai Omaha hari ini, dorong pelan | foto 203495 | SETELAH PENDARATAN **D-DAY** → DI **NORMANDIA** · label "Prancis, 6 Juni 1944" · pojok "foto: Pantai Omaha hari ini" |
+| 5 | 0:09,2–0:11,1 | kampung halaman keju Camembert. | `[curious]` | Roda camembert yang dipotong di atas papan (foto asli) | foto 630511 | KAMPUNG HALAMAN **KEJU CAMEMBERT** · pojok "foto: camembert hari ini" |
+| 6 | 0:11,1–0:13,8 | Bagi tentara yang baru melewati medan perang, | `[dramatic]` | Tentara mencondongkan badan dengan mata terbelalak, pembuat keju membalik keju, rak keju di depan | Higgsfield H2 | BARU LEWAT **MEDAN PERANG...** · pojok "ilustrasi" |
+| 7 | 0:13,8–0:15,5 | bau gudang keju ini... | `[dramatic]` | Rak keju bertumpuk di ruang pemeraman (foto asli), dorong maju | foto 2786 | BAU GUDANG **KEJU INI...** · pojok "foto: rak keju (bukan di Normandia)" |
+| 8 | 0:15,5–0:16,9 | seperti bau mayat. | `[dramatic]` | Tentara menghadap kamera sambil menutup hidung, rak keju di belakang, punch-in; kilatan putih di "mayat" | Higgsfield H5 | SEPERTI **BAU MAYAT?!** · pojok "ilustrasi" |
+| 9 | 0:16,9–0:19,1 | Solusinya? Hancurkan! | `[mischievously]` | Rak roboh, keju menggelinding, pembuat keju memegang kepala, tentara di pintu menutup hidung; kilatan putih di "Hancurkan" | Higgsfield H3 | SOLUSINYA? → **HANCURKAN!** · label "kata Lévi-Strauss: "kadang-kadang"" · pojok "ilustrasi" |
+| 10 | 0:19,1–0:22,0 | Lucunya, hidung mereka tidak sepenuhnya salah: | `[curious]` | Di luar gudang: tentara memegang camembert sejauh tangan sambil menutup hidung, pembuat keju tertawa, sapi di padang rumput | Higgsfield H4 | **LUCUNYA...** → HIDUNG MEREKA TIDAK **SEPENUHNYA SALAH** · pojok "ilustrasi" |
+| 11 | 0:22,0–0:24,9 | keju seperti ini bisa mengandung kadaverin... | `[curious]` | Potongan brie digelapkan; di "kadaverin" rantai molekul H₂N–(CH₂)₅–NH₂ tergambar satu per satu, lalu chip "cadaver (bahasa Latin) = MAYAT"; catatan di bawah subtitle | foto 3497 + skema98.py (kadaverin) | KEJU SEPERTI INI **BISA MENGANDUNG...** → BISA MENGANDUNG **KADAVERIN** · catatan "studi 2020: kadar kadaverin tinggi di keju brie & camembert" · pojok "skema · foto: keju brie hari ini" |
+| 12 | 0:24,9–0:27,0 | zat yang ikut bikin bau bangkai! | `[excited]` | Camembert didorong maju, garis bau bergelombang naik; di "bangkai" cap merah **BAU BANGKAI!** menghentak dengan getar | foto 630511 + skema98.py (bangkai) | ZAT YANG IKUT BIKIN... · cap **"BAU BANGKAI!"** · catatan "bersama putresin, zat ini ikut bikin bau daging busuk" · pojok "skema · foto: camembert hari ini" |
+| 13 | 0:27,0–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Sapi Normandia menatap kamera (foto asli), dorong pelan | foto 975976 | **FOLLOW** @titikheran · label "untung mereka belum kenal durian" · pojok "foto: sapi Normandia hari ini" |
+
+Sampul: H1 (tiga tentara menutup hidung di pintu gudang keju), bagian atas digelapkan, judul "TENTARA AMERIKA HANCURKAN / PABRIK KEJU / KARENA DIKIRA BAU MAYAT!", label "ilustrasi".
+
+Perubahan dari storyboard:
+- **H5 (rencananya opsional) masuk video** di "seperti bau mayat.": wajah tentara menutup hidung menghadap kamera paling kuat untuk baris itu. Supaya wajahnya di bawah judul dan di atas pita watermark, H5 diperbesar 8% dan dipotong dari bawah (prep98.py); H3 digeser 60 px ke bawah supaya wajah tentara di pintu tidak tertutup judul.
+- **H4 pindah ke "Lucunya..."** (tentara menutup hidung sambil memegang keju, pembuat keju tertawa: cocok dengan "hidung mereka"), dan **CTA memakai foto sapi Normandia** 975976. Foto sapi di detik 8,4 dibuang (hanya 0,7 detik, labelnya tidak sempat terbaca); "kampung halaman keju Camembert" langsung ke foto camembert 630511.
+- **"BAU BANGKAI!" jadi cap merah di skema**, bukan judul, supaya tidak dobel. Judul baris itu "ZAT YANG IKUT BIKIN...".
+- Foto 3497 (brie, hanya 1024 px) dipasang selebar layar di atas salinan buramnya, tidak diperbesar penuh.
+- Cadangan 1046105 dan video 93888 tidak dipakai. Teks layar tanpa emoji (font tidak punya emoji).
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar; paket Unlimited tidak berlaku lewat MCP):** 98-CS1 dan 98-CS2 Seedream 4.5 (2 × 1 kredit), 98-H1 Seedream 4.5 (1 kredit), 98-H2 sampai 98-H5 Nano Banana Pro 2K (4 × 2 kredit) = **11 kredit** untuk #98. Bersama #99 (juga 11 kredit): 22 kredit, saldo 453,5 → 431,5.
+- **ElevenLabs:** 1 take Akram v4, 539,9 kredit (±$0,10).
+- Pixabay gratis, skema buatan sendiri.
