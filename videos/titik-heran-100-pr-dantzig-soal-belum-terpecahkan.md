@@ -250,7 +250,7 @@ Semua ini cerita Dantzig sendiri dalam wawancara tahun 1986.
 Kirim ke teman yang selalu telat masuk kelas 😂📚
 Follow @titikheran, besok ada yang lebih aneh 👀
 
-Gambar kelas, ruang dosen, dan pintu rumah adalah ilustrasi (wajah tokoh nyata sengaja tidak diperlihatkan). Cap "belum terpecahkan" dan "disertasi" adalah skema. Foto papan tulis dan kertas adalah foto stok; foto kampus Berkeley adalah foto hari ini.
+Gambar kelas, ruang dosen, dan pintu rumah adalah ilustrasi (wajah tokoh nyata sengaja tidak diperlihatkan). Cap "belum terpecahkan" dan buku "disertasi" adalah skema. Foto orang di depan papan rumus, papan tulis, dan kertas kusut adalah foto stok; foto kampus dan perpustakaan Berkeley adalah foto hari ini.
 Sumber: Albers & Reid, "An Interview with George B. Dantzig", The College Mathematics Journal 17(4), 1986; MacTutor History of Mathematics, "George Bernard Dantzig"; Wikipedia, "George Dantzig"
 
 #titikheran #faktaunik #matematika #mahasiswa #kisahinspiratif
@@ -265,4 +265,32 @@ Bayangkan dibangunkan dosen hari Minggu jam 8 pagi, kayak sekarang ini... tapi b
 
 ## 8. Shot list final
 
-(Diisi saat video dibuat, setelah take Akram.)
+Video selesai 5 Des 2026 malam (WIB): `videos/titik-heran-100-pr-dantzig-soal-belum-terpecahkan.mp4` (30,0 detik, 1080x1920), sampul `videos/titik-heran-100-pr-dantzig-soal-belum-terpecahkan-sampul.jpg`. VO: satu take Akram v4, 31,28 detik, 63 kata terucap (ejaan TTS "pe-er", "Jorj Dantsig", "Bérkli", tampil "PR", "George Dantzig", "Berkeley" lewat FIX di subtitle; "dua soal", "enam minggu", "dua pe-er" tampil sebagai angka). 7 jeda biasa dirapatkan (31,28 → 30,28 detik), jeda dramatis setelah "pe-er...", "rumahnya:" dan "itu..." dibiarkan utuh; tempo 1,03 (tidak ada kata yang dibuang, "malah" dan "pagi-pagi" tetap ada). Master -14,9 LUFS, true peak -2,3 dBFS, watermark tipis di tengah, subtitle karaoke. Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep100.py; skema dari skema100.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:01,6 | Seorang mahasiswa telat masuk | `[curious]` | Orang dari belakang, kedua tangan di kepala, menghadap papan penuh rumus (foto asli), punch-in | foto 2853022 | MAHASISWA **TELAT** MASUK KELAS · pojok "foto stok" |
+| 2 | 0:01,6–0:03,8 | kelas, dan mengira 2 soal di | `[curious]` | Papan tulis hitam penuh rumus (foto asli), dorong maju | foto 4855963 | DAN MENGIRA **2 SOAL...** · pojok "foto stok" |
+| 3 | 0:03,8–0:06,1 | papan tulis itu PR... | `[curious]` | Si mahasiswa dari belakang menyalin dua blok kapur di kelas yang mulai kosong, sinar sore | Higgsfield H1 | DI PAPAN TULIS **ITU...** → DIKIRA **PR!** · pojok "ilustrasi" |
+| 4 | 0:06,1–0:09,1 | padahal itu soal yang belum terpecahkan! | `[mischievously]` | Papan tulis digelapkan; kartu kapur SOAL 1 dan SOAL 2 muncul, cap merah "BELUM TERPECAHKAN!" menghantam dengan getar di "terpecahkan" | foto 4855963 + skema100.py (belum) | PADAHAL ITU **SOAL...** · catatan "2 soal statistik terkenal yang belum terpecahkan (cerita Dantzig sendiri, 1986)" · pojok "skema · foto stok" |
+| 5 | 0:09,1–0:12,0 | Namanya George Dantzig, mahasiswa Berkeley. | `[curious]` | Menara Sather (Campanile) UC Berkeley (foto asli), dorong maju | foto 989035 | NAMANYA **GEORGE DANTZIG** · label "mahasiswa doktoral UC Berkeley, Amerika · 1939" · pojok "foto: kampus Berkeley hari ini" |
+| 6 | 0:12,0–0:14,9 | Dia malah minta maaf, PR-nya telat: | `[mischievously]` | Ruang dosen: punggung si dosen di jendela menunjuk tumpukan kertas di meja, di bawah tangan si mahasiswa memegang lembar jawabannya | Higgsfield H2 (take 2, di-crop) | DIA MALAH **MINTA MAAF** → **PR-NYA** TELAT... · label 'kata dosennya: "taruh saja di meja"' · pojok "ilustrasi" |
+| 7 | 0:14,9–0:17,4 | soalnya agak lebih susah dari biasanya. | `[mischievously]` | Kertas kusut di atas buku catatan (foto asli), dorong maju | foto 3259455 | "SOALNYA AGAK **LEBIH SUSAH** DARI BIASANYA" · label "kata Dantzig sendiri (wawancara 1986)" · pojok "foto stok" |
+| 8 | 0:17,4–0:20,2 | 6 minggu kemudian, pagi-pagi, dosennya | `[dramatic]` | Lorong rumah: Dantzig berjubah mandi dan istrinya dari belakang, di balik kaca buram pintu bayangan pria bertopi mengangkat kepalan | Higgsfield H3 (take 2) | **6 MINGGU** KEMUDIAN... → DOSENNYA **MENGGEDOR PINTU RUMAHNYA!** · label "Minggu, sekitar jam 8 pagi" · pojok "ilustrasi" |
+| 9 | 0:20,2–0:21,7 | menggedor pintu rumahnya: | `[dramatic]` | H3 punch-in ke pintu, kilatan putih di "menggedor" | Higgsfield H3 | (sama) |
+| 10 | 0:21,7–0:23,7 | "Jawabanmu mau langsung saya terbitkan!" | `[excited]` | Di ambang pintu: tangan si dosen (mantel, rantai jam emas) menyodorkan lembaran ke tangan berlengan piyama bergaris | Higgsfield H4 | "JAWABANMU MAU LANGSUNG **SAYA TERBITKAN!**" · label "kata Jerzy Neyman, dosennya (diceritakan Dantzig)" · pojok "ilustrasi" |
+| 11 | 0:23,7–0:27,2 | Dan 2 PR itu... jadi disertasi doktornya! | `[dramatic]` → `[excited]` | Ruang baca perpustakaan Berkeley digelapkan; dua lembar "PR" muncul di "dua" dan "PR", lalu terbang masuk ke buku biru bertulisan emas DISERTASI DOKTOR yang bercahaya | foto 1014434 + skema100.py (disertasi) | DAN **2 PR ITU...** → JADI **DISERTASI DOKTORNYA!** · catatan "diterima Neyman sebagai disertasinya, gelar doktor 1946 (tertunda perang)" · pojok "skema · foto: perpustakaan Berkeley hari ini" |
+| 12 | 0:27,2–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Campanile dan taman kampus (foto asli), zoom pelan | foto 1014231 | **FOLLOW** @titikheran · label "kerjakan PR-mu, siapa tahu..." · pojok "foto: kampus Berkeley hari ini" |
+
+Sampul: H1 (si mahasiswa dari belakang menyalin dua blok kapur), bagian atas digelapkan, judul "MENGIRA INI PR... / TERNYATA SOAL / YANG BELUM TERPECAHKAN!", label "ilustrasi".
+
+Perubahan dari storyboard:
+- **H2 dan H3 dibuat dua kali.** Take pertama H2 memperlihatkan profil samping si mahasiswa, take pertama H3 memperlihatkan profil istrinya (Anne) dan pose yang aneh. Take kedua H3 bersih (keduanya dari belakang, Neyman hanya bayangan di kaca buram). Take kedua H2 masih memperlihatkan profil si mahasiswa di kiri, jadi di-crop ke bagian kanan: punggung Neyman, tumpukan kertas, dan tangan si mahasiswa. Di H1 si mahasiswa terlihat dari belakang; hanya garis pipinya yang tampak sedikit, tanpa mata atau hidung.
+- **Adegan pintu digedor dipecah dua** (H3 biasa, lalu punch-in di "menggedor" dengan kilatan putih) supaya tidak ada gambar diam lebih dari 3 detik.
+- **Skema disertasi** memakai buku tesis biru bertulisan emas, bukan cap emas; judul layar dua baris supaya tidak menabrak buku.
+- H5 (sampul opsional) tidak dibuat; sampul dari H1. Teks layar tanpa emoji (font tidak punya emoji).
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar; paket Unlimited tidak berlaku lewat MCP):** 100-CS1 dan 100-CS2 Seedream 4.5 (2 × 1 kredit), 100-H1 Seedream 4.5 (1 kredit), 100-H2 sampai 100-H4 Nano Banana Pro 2K (3 × 2 kredit), ulang H2 dan H3 Nano Banana Pro 2K (2 × 2 kredit) = **13 kredit** untuk #100. Bersama #101 (11 kredit): 24 kredit (estimasi awal 20, batas 26), saldo 324,5 → 300,5.
+- **ElevenLabs:** 1 take Akram v4, 538,9 kredit (±$0,10); transkrip gratis.
+- Pixabay gratis, skema buatan sendiri.

@@ -2789,6 +2789,118 @@ elif EP == "91":
                ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
                ("follow", "end", "gunung kita bikin 2 benua panik", LB)]
     FIX = {}  # numbers are in NUMS
+elif EP == "101":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo101.mp3"  # one v4 take, 31,56 s; plain pauses tightened, the dramatic ones after "Bengkulu...",
+    # "ngambek?" and "inilah..." kept; TARGET speeds the rest up a little
+    TIGHT = {"bengkulu": 1.0, "ngambek": 1.0, "inilah": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}   # under the captions
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    BH = "foto: beruang madu hari ini"
+    # Real Pixabay photos open the reel (Raffles' statue in Singapore, a Rafflesia, a sun bear's face); the Higgsfield
+    # images of this batch (generated via MCP, 5 Dec 2026), framed by prep101.py: H1 (the bear at the candlelit table with
+    # a champagne flute, only Raffles' hand), H2 (nursery: the bear on its back, the dog, two children from behind), H3
+    # (family lunch, Raffles and his wife from behind), H4 (bear, dog, cat and lory at one dish), H5 (the sulk, an empty
+    # unlabelled bottle, Raffles' hand offering a mangosteen). No face of Raffles or his family is ever shown.
+    # skema101.py: london (Regent's Park darkened, a gold "1826" seal for the Zoological Society of London).
+    SHOTS = [
+        (0, "yang", "img/1419597.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.18, "grade": "pop", "tag": "foto: patung Raffles di Singapura"}),
+        ("yang", "memelihara", "img/2780849.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.95, "grade": "pop", "tag": "foto: bunga Rafflesia (Thailand)"}),
+        ("memelihara", "dan", "img/19360.jpg", 0, "b", False, {"zoom": 0.1, "grade": "pop", "tag": BH}),  # kind b: the eyes sit under the title
+        ("dan", "selain", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("selain", "beruangnya", "img/H1.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("beruangnya", "dan#2", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dan#2", "buah", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("buah", "dia", "img/2126750.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.47, "grade": "pop", "tag": "foto: manggis hari ini"}),
+        ("dia", "kucing", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("kucing", "satusatunya", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("satusatunya", "waktu", "img/1421786.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.46, "grade": "pop", "tag": BH}),
+        ("waktu", "dan#4", "img/H5.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dan#4", "dan#5", "img/1419597.jpg", 0, "b", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: patung Raffles di Singapura"}),
+        ("dan#5", "follow", "clips/skema_london.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · foto: Regent's Park, London"}),
+        ("follow", "end", "img/10229820.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": BH}),
+    ]
+    TITLES = [
+        (0, "yang", f"{{\\fs170}}{Y}RAFFLES"),
+        ("yang", "memelihara", f"{{\\fs84}}{WT}NAMANYA JADI\\N{{\\fs120}}{Y}BUNGA\\NRAFFLESIA"),
+        ("memelihara", "dan", f"{{\\fs84}}{WT}MEMELIHARA\\N{{\\fs124}}{Y}BERUANG MADU\\N{{\\fs84}}{WT}DI {Y}BENGKULU..."),
+        ("dan", "selain", f"{{\\fs84}}{WT}DAN BERUANG ITU\\N{{\\fs100}}{Y}OGAH MINUM\\NANGGUR..."),
+        ("selain", "beruangnya", f"{{\\fs84}}{WT}SELAIN\\N{{\\fs170}}{Y}SAMPANYE!"),
+        ("sampanye", "sampanye+0.2", FLASH, {"raw": True}),
+        ("dan", "beruangnya", "ditulis Raffles sendiri di laporan ilmiahnya, 1821", LBL),  # under the captions, clear of the glass
+        ("beruangnya", "dan#2", f"{{\\fs84}}{WT}DIBESARKAN BARENG\\N{{\\fs120}}{Y}ANAK-ANAK\\NRAFFLES"),
+        ("dan#2", "buah", f"{{\\fs84}}{WT}DAN DIAJAK\\N{{\\fs130}}{Y}MAKAN\\NSEMEJA"),
+        ("buah", "cuma", f"{{\\fs160}}{Y}BUAH?"),
+        ("cuma", "dia", f"{{\\fs84}}{WT}CUMA MAU\\N{{\\fs160}}{Y}MANGGIS"),
+        ("dia", "kucing", f"{{\\fs84}}{WT}DIA MAKAN\\N{{\\fs150}}{Y}SEPIRING..."),
+        ("kucing", "satusatunya", f"{{\\fs84}}{WT}DENGAN\\N{{\\fs110}}{Y}KUCING, ANJING,\\NDAN NURI!"),
+        ("satusatunya", "waktu", f"{{\\fs84}}{WT}SATU-SATUNYA SAAT\\N{{\\fs150}}{Y}DIA NGAMBEK?"),
+        ("waktu", "dan#4", f"{{\\fs84}}{WT}WAKTU SAMPANYENYA\\N{{\\fs150}}{Y}TIDAK ADA!"),
+        ("tidak", "tidak+0.2", FLASH, {"raw": True}),
+        ("dan#4", "pendiri", f"{{\\fs84}}{WT}DAN RAFFLES\\N{{\\fs130}}{Y}INILAH..."),
+        ("pendiri", "dan#5", f"{{\\fs84}}{WT}PENDIRI\\N{{\\fs150}}{Y}SINGAPURA"),
+        ("pendiri", "dan#5", "mendirikan pos dagang Inggris di Singapura, 1819", LB),
+        ("dan#5", "follow", f"{{\\fs84}}{WT}DAN {Y}KEBUN BINATANG\\N{{\\fs150}}{Y}LONDON!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "beruang madu satwa dilindungi · jangan dipelihara\\Nalkohol berbahaya untuk hewan", LBL),
+    ]
+    FIX = {}
+elif EP == "100":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo100.mp3"  # one v4 take, 31,32 s (TTS "pe-er", "Jorj Dantsig", "Bérkli"); plain pauses tightened, the
+    # dramatic ones after "pe-er...", "rumahnya:" and the third "itu..." (before the thesis reveal) kept
+    TIGHT = {"peer": 1.0, "rumahnya": 1.0, "itu#3": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay photos open the reel (a man from behind at a board of formulas, a blackboard); the Higgsfield images of
+    # this batch (generated via MCP, 5 Dec 2026), framed by prep100.py: H1 (the student from behind copying the two chalk
+    # blocks), H2 (the professor's back at the window, the heap of papers, the student's hands with his pages), H3 (the
+    # couple from behind in the hallway, the professor a shadow behind frosted glass), H4 (hands passing the pages at the
+    # door). Dantzig, his wife Anne and Neyman never show a face.
+    # skema100.py: belum (SOAL 1 + SOAL 2 on the dark blackboard, a red "BELUM TERPECAHKAN!" stamp) and disertasi (two
+    # "PR" sheets fly into a thesis book over the darkened Berkeley library).
+    SHOTS = [
+        (0, "kelas", "img/2853022.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.47, "grade": "base", "tag": "foto stok"}),
+        ("kelas", "papan", "img/4855963.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.5, "grade": "base", "tag": "foto stok"}),
+        ("papan", "padahal", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("padahal", "namanya", "clips/skema_belum.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · foto stok"}),
+        ("namanya", "dia", "img/989035.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.5, "grade": "pop", "tag": "foto: kampus Berkeley hari ini"}),
+        ("dia", "soalnya", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("soalnya", "enam", "img/3259455.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.55, "grade": "base", "tag": "foto stok"}),
+        ("enam", "menggedor", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("menggedor", "jawabanmu", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("jawabanmu", "dan#2", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dan#2", "follow", "clips/skema_disertasi.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema · foto: perpustakaan Berkeley hari ini"}),
+        ("follow", "end", "img/1014231.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": "foto: kampus Berkeley hari ini"}),
+    ]
+    TITLES = [
+        (0, "kelas", f"{{\\fs84}}{WT}MAHASISWA\\N{{\\fs150}}{Y}TELAT\\N{{\\fs84}}{WT}MASUK KELAS"),
+        ("kelas", "papan", f"{{\\fs84}}{WT}DAN MENGIRA\\N{{\\fs170}}{Y}2 SOAL..."),
+        ("papan", "peer", f"{{\\fs84}}{WT}DI PAPAN TULIS\\N{{\\fs110}}{Y}ITU..."),
+        ("peer", "padahal", f"{{\\fs84}}{WT}DIKIRA\\N{{\\fs200}}{Y}PR!"),
+        ("padahal", "namanya", f"{{\\fs84}}{WT}PADAHAL ITU\\N{{\\fs130}}{Y}SOAL..."),
+        ("namanya", "dia", f"{{\\fs76}}{WT}NAMANYA\\N{{\\fs110}}{Y}GEORGE\\NDANTZIG"),
+        ("namanya", "dia", "mahasiswa doktoral UC Berkeley, Amerika · 1939", LB),
+        ("dia", "peernya", f"{{\\fs84}}{WT}DIA MALAH\\N{{\\fs140}}{Y}MINTA MAAF"),
+        ("peernya", "soalnya", f"{{\\fs140}}{Y}PR-NYA\\N{{\\fs110}}{WT}TELAT..."),
+        ("dia", "soalnya", "kata dosennya: \"taruh saja di meja\"", LB),
+        ("soalnya", "enam", f"{{\\fs76}}{WT}\"SOALNYA AGAK\\N{{\\fs110}}{Y}LEBIH SUSAH\\N{{\\fs76}}{WT}DARI BIASANYA\""),
+        ("soalnya", "enam", "kata Dantzig sendiri (wawancara 1986)", LB),
+        ("enam", "dosennya", f"{{\\fs150}}{Y}6 MINGGU\\N{{\\fs84}}{WT}KEMUDIAN..."),
+        ("dosennya", "jawabanmu", f"{{\\fs84}}{WT}DOSENNYA\\N{{\\fs120}}{Y}MENGGEDOR\\NPINTU RUMAHNYA!"),
+        ("menggedor", "menggedor+0.2", FLASH, {"raw": True}),
+        ("pagipagi", "jawabanmu", "Minggu, sekitar jam 8 pagi", LB),
+        ("jawabanmu", "dan#2", f"{{\\fs76}}{WT}\"JAWABANMU MAU LANGSUNG\\N{{\\fs100}}{Y}SAYA TERBITKAN!\""),
+        ("jawabanmu", "dan#2", "kata Jerzy Neyman, dosennya (diceritakan Dantzig)", LB),
+        ("dan#2", "jadi", f"{{\\fs84}}{WT}DAN\\N{{\\fs150}}{Y}2 PR ITU..."),
+        ("jadi", "follow", f"{{\\fs84}}{WT}JADI {Y}DISERTASI\\N{{\\fs120}}{Y}DOKTORNYA!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "kerjakan PR-mu, siapa tahu...", LB),
+    ]
+    FIX = {"pe-er...": "PR...", "pe-ernya": "PR-nya", "Jorj": "George", "Dantsig,": "Dantzig,", "Bérkli.": "Berkeley."}  # TTS spellings
 elif EP == "99":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo99.mp3"  # one v4 take, 32,16 s (TTS "Sayens"); plain pauses tightened, the dramatic ones after "Maluku...",
@@ -4517,6 +4629,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "97": [],
         "98": [],
         "99": [],
+        "100": [("dua soal", "2 soal"), ("enam minggu", "6 minggu"), ("dua pe-er", "2 PR")],
+        "101": [],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],

@@ -247,7 +247,7 @@ Aturan pakai: **Raffles, istrinya, dan anak-anaknya tidak boleh terlihat wajahny
 Opsional: ganti nama audio asli menjadi **"Beruang Madu Raffles yang Cuma Mau Sampanye · Titik Heran"**.
 
 ### Judul sampul (pilih satu)
-- Beruang Madu Ini Ogah Minum Selain Sampanye 🐻🍾
+- Beruang Madu Ini Ogah Minum Anggur Selain Sampanye 🐻🍾
 - Peliharaan Raffles di Bengkulu: Beruang Madu Selera Sultan
 
 ### Caption Instagram, salin dari sini
@@ -258,14 +258,14 @@ Ini ditulis Thomas Stamford Raffles sendiri di laporan ilmiahnya tahun 1821. See
 
 Beruang ini jinak dan suka bermain, tidak pernah perlu dirantai. Teman main favoritnya: anjing keluarga. Dia, kucing, anjing, dan seekor burung nuri biru kecil biasa makan bersama dari satu piring.
 
-Waktu itu Raffles memimpin Bengkulu untuk Inggris (1818–1824). Di laporan yang sama dia memberi beruang madu nama ilmiahnya. Raffles juga pendiri Singapura (1819), dan tahun 1826 dia mendirikan Zoological Society of London, yang dua tahun kemudian membuka Kebun Binatang London, kebun binatang ilmiah pertama di dunia. Tahun ini kebun binatang itu berumur 200 tahun.
+Waktu itu Raffles memimpin Bengkulu untuk Inggris (1818–1824). Di laporan yang sama dia memberi beruang madu nama ilmiahnya. Raffles juga pendiri Singapura (1819), dan tahun 1826 dia mendirikan Zoological Society of London (ZSL), yang dua tahun kemudian membuka Kebun Binatang London, kebun binatang ilmiah pertama di dunia. Tahun ini ZSL, pengelola Kebun Binatang London, berumur 200 tahun.
 
 Penting: beruang madu sekarang satwa dilindungi di Indonesia, tidak boleh dipelihara, dan alkohol berbahaya untuk hewan. Jangan ditiru, ya 🙏
 
 Kirim ke teman yang seleranya mahal kayak beruang ini 🐻🍾
 Follow @titikheran, besok ada yang lebih aneh 👀
 
-Gambar beruang di rumah Raffles adalah ilustrasi (wajah tokoh nyata sengaja tidak diperlihatkan). Garis waktu London adalah skema. Foto beruang madu dan manggis adalah foto hari ini; patung Raffles di Singapura; bunga Rafflesia di foto ada di Thailand.
+Gambar beruang di rumah Raffles adalah ilustrasi (wajah tokoh nyata sengaja tidak diperlihatkan). Cap "1826" di atas foto Regent's Park, London, adalah skema. Foto beruang madu dan manggis adalah foto hari ini; patung Raffles ada di Singapura; bunga Rafflesia di foto ada di Thailand.
 Sumber: T. S. Raffles, "Descriptive Catalogue of a Zoological Collection... in the Island of Sumatra", Transactions of the Linnean Society of London 13, 1821, hlm. 255; BiblioAsia (NLB Singapura), 2015; Wikipedia, "Zoological Society of London", "Sun bear"; royal.uk, 13 Juli 2026
 
 #titikheran #beruangmadu #sejarahindonesia #bengkulu #faktaunik
@@ -280,4 +280,37 @@ Catatan: beruang madu sekarang satwa dilindungi dan alkohol berbahaya buat hewan
 
 ## 8. Shot list final
 
-(Diisi saat video dibuat, setelah take Akram.)
+Video selesai 5 Des 2026 malam (WIB): `videos/titik-heran-101-beruang-madu-raffles-sampanye.mp4` (30,0 detik, 1080x1920), sampul `videos/titik-heran-101-beruang-madu-raffles-sampanye-sampul.jpg`. VO: satu take Akram v4, 31,52 detik, 63 kata terucap ("Raffles" dan "Rafflesia" dalam ejaan biasa, terbaca wajar). 2 jeda biasa dirapatkan (31,52 → 31,41 detik), jeda dramatis setelah "Bengkulu...", "ngambek?" dan "inilah..." dibiarkan utuh; tempo 1,068 (tidak ada kata yang dibuang, "Dan" dan "Singapura, dan" tetap ada). Master -14,9 LUFS, true peak -2,3 dBFS, watermark tipis di tengah, subtitle karaoke. Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep101.py; skema dari skema101.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:00,9 | Raffles, | `[curious]` | Patung Raffles di depan Victoria Memorial Hall, Singapura (foto asli), punch-in | foto 1419597 | **RAFFLES** · pojok "foto: patung Raffles di Singapura" |
+| 2 | 0:00,9–0:03,0 | yang namanya jadi bunga Rafflesia, | `[curious]` | Bunga Rafflesia merah berbintik putih (foto asli), dorong maju | foto 2780849 | NAMANYA JADI **BUNGA RAFFLESIA** · pojok "foto: bunga Rafflesia (Thailand)" |
+| 3 | 0:03,0–0:05,2 | memelihara beruang madu di Bengkulu... | `[curious]` | Wajah beruang madu close-up (foto asli, utuh selebar layar di atas salinan buramnya) | foto 19360 | MEMELIHARA **BERUANG MADU** DI **BENGKULU...** · pojok "foto: beruang madu hari ini" |
+| 4 | 0:05,2–0:07,5 | dan beruang itu ogah minum anggur | `[mischievously]` | Beruang madu duduk di kursi rotan di meja makan bercahaya lilin, gelas sampanye di depannya; hanya tangan Raffles yang mengangkat gelas | Higgsfield H1 (di-crop) | DAN BERUANG ITU **OGAH MINUM ANGGUR...** · catatan "ditulis Raffles sendiri di laporan ilmiahnya, 1821" (di bawah subtitle) · pojok "ilustrasi" |
+| 5 | 0:07,5–0:08,9 | selain sampanye! | `[mischievously]` | H1 punch-in, kilatan putih di "sampanye" | Higgsfield H1 | SELAIN **SAMPANYE!** · pojok "ilustrasi" |
+| 6 | 0:08,9–0:11,6 | Beruangnya dibesarkan bareng anak-anak Raffles, | `[curious]` | Kamar anak berkelambu: beruang telentang bermain dengan anjing, dua anak kecil dari belakang menepuk dadanya | Higgsfield H2 | DIBESARKAN BARENG **ANAK-ANAK RAFFLES** · pojok "ilustrasi" |
+| 7 | 0:11,6–0:13,2 | dan diajak makan semeja. | `[curious]` | Makan siang keluarga di meja jati panjang; Raffles dan istrinya dari belakang, beruang duduk di seberang menghadap kamera | Higgsfield H3 | DAN DIAJAK **MAKAN SEMEJA** · pojok "ilustrasi" |
+| 8 | 0:13,2–0:15,3 | Buah? Cuma mau manggis. | `[mischievously]` | Manggis terbelah (foto asli), dorong maju | foto 2126750 | **BUAH?** → CUMA MAU **MANGGIS** · pojok "foto: manggis hari ini" |
+| 9 | 0:15,3–0:16,6 | Dia makan sepiring dengan | `[curious]` | Di beranda: beruang, anjing, kucing belang, dan burung nuri makan dari satu piring | Higgsfield H4 | DIA MAKAN **SEPIRING...** · pojok "ilustrasi" |
+| 10 | 0:16,6–0:19,0 | kucing, anjing, dan nuri. | `[curious]` | H4 punch-in | Higgsfield H4 | DENGAN **KUCING, ANJING, DAN NURI!** · pojok "ilustrasi" |
+| 11 | 0:19,0–0:20,8 | Satu-satunya saat dia ngambek? | `[dramatic]` | Beruang madu rebahan di batang kayu, wajah cemberut (foto asli) | foto 1421786 | SATU-SATUNYA SAAT **DIA NGAMBEK?** · pojok "foto: beruang madu hari ini" |
+| 12 | 0:20,8–0:22,7 | Waktu sampanyenya tidak ada! | `[mischievously]` | Beruang tengkurap cemberut di lantai, botol hijau kosong tanpa label dan gelas terguling, tangan Raffles menyodorkan manggis; kilatan putih di "tidak" | Higgsfield H5 | WAKTU SAMPANYENYA **TIDAK ADA!** · pojok "ilustrasi" |
+| 13 | 0:22,7–0:25,4 | Dan Raffles inilah... pendiri Singapura, | `[dramatic]` → `[excited]` | Patung Raffles dan Victoria Memorial Hall utuh selebar layar (foto asli), dorong maju | foto 1419597 | DAN RAFFLES **INILAH...** → PENDIRI **SINGAPURA** · label "mendirikan pos dagang Inggris di Singapura, 1819" · pojok "foto: patung Raffles di Singapura" |
+| 14 | 0:25,4–0:27,0 | dan Kebun Binatang London! | `[excited]` | Regent's Park, London digelapkan; cap emas "DIDIRIKAN RAFFLES / 1826 / Zoological Society of London" muncul di "Kebun" | foto 833755 + skema101.py (london) | DAN **KEBUN BINATANG LONDON!** · catatan "ZSL didirikan Raffles 1826 (200 tahun di 2026) · kebun binatangnya dibuka 1828, setelah ia wafat" · pojok "skema · foto: Regent's Park, London" |
+| 15 | 0:27,0–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Beruang madu liar di hutan hujan menjulurkan lidah (foto asli), zoom pelan | foto 10229820 | **FOLLOW** @titikheran · catatan "beruang madu satwa dilindungi · jangan dipelihara / alkohol berbahaya untuk hewan" · pojok "foto: beruang madu hari ini" |
+
+Sampul: H1 (beruang madu di meja makan bercahaya lilin, hanya tangan Raffles), bagian atas digelapkan, judul "BERUANG MADU INI / OGAH MINUM ANGGUR / SELAIN SAMPANYE!", label "ilustrasi". Kata "anggur" dipertahankan di sampul supaya klaimnya tidak berubah jadi "tidak mau minum apa pun selain sampanye".
+
+Perubahan dari storyboard:
+- **H1 di-crop** (x 400–1280, y 500–2064 dari 1440x2560): take aslinya memperlihatkan profil samping Raffles (berjanggut) di kiri dan label di botol di kanan. Yang tersisa hanya tangan Raffles dan gelasnya. H1 juga tidak dipakai sebagai referensi untuk adegan yang ada Raffles (H3, H5), supaya profil itu tidak ikut tergambar.
+- **Hidung beruang tidak masuk ke gelas** di H1 (beruang duduk di samping gelas, mata setengah terpejam); tetap terbaca "beruang yang minum sampanye".
+- **Adegan sampanye dan makan sepiring dipecah dua** (gambar biasa, lalu punch-in) supaya tidak ada gambar diam lebih dari 3 detik.
+- **Skema London jadi cap 1826, bukan garis waktu tiga titik**: di take ini "dan Kebun Binatang London!" cuma ±1,5 detik, tidak cukup untuk tiga chip. Tahun 1828 dan 200 tahun pindah ke catatan kecil. Catatan dan caption sekarang menulis "ZSL berumur 200 tahun" (didirikan 1826); kebun binatangnya sendiri dibuka 1828.
+- **Foto 19360 dipasang utuh** (jenis b) supaya mata beruang tidak tertutup judul; catatan "ditulis Raffles sendiri..." dipindah ke bawah subtitle supaya gelas sampanye tidak tertutup.
+- H6 (sampul opsional) tidak dibuat; sampul dari H1. Teks layar tanpa emoji (font tidak punya emoji).
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar; paket Unlimited tidak berlaku lewat MCP):** 101-CS1 dan 101-CS2 Seedream 4.5 (2 × 1 kredit), 101-H1 Seedream 4.5 (1 kredit), 101-H2 sampai 101-H5 Nano Banana Pro 2K (4 × 2 kredit) = **11 kredit** untuk #101. Bersama #100 (13 kredit): 24 kredit (estimasi awal 20, batas 26), saldo 324,5 → 300,5.
+- **ElevenLabs:** 1 take Akram v4, 564,9 kredit (±$0,10); transkrip gratis.
+- Pixabay gratis, skema buatan sendiri.
