@@ -287,4 +287,39 @@ Jujur, dulu kamu lebih takut sama rumus Pythagoras atau sama kacangnya? 😂📐
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir ikut take Akram, perubahan dari storyboard, biaya produksi).
+Video selesai 6 Des 2026 siang (WIB): `videos/titik-heran-102-pythagoras-mati-demi-kebun-kacang.mp4` (30,0 detik, 1080x1920), sampul `videos/titik-heran-102-pythagoras-mati-demi-kebun-kacang-sampul.jpg`. VO: satu take Akram v4, 32,08 detik, 63 kata terucap ("Pitagoras" terbaca *pi-ta-go-ras*, "favisme" dan "fava" jelas). 7 jeda biasa dirapatkan (32,08 → 31,01 detik), jeda dramatis setelah "mati...", "kabur...", "kacang..." (ketiga) dan "Konyol?" dibiarkan utuh; tempo 1,055 (tidak ada kata yang dibuang, "Konyol?" dan "lalu" tetap ada). Master -14,9 LUFS, true peak -1,9 dBFS, watermark tipis di tengah, subtitle karaoke ("Pitagoras" dikembalikan ke "Pythagoras"). Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep102.py; animasi sel dan peta dari skema102.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:01,0 | Pythagoras, | `[curious]` | Patung dada marmer "PITAGORA" di taman (foto asli), punch-in | foto 4670070 | **PYTHAGORAS** · pojok "foto: patung dada Pythagoras di Roma" |
+| 2 | 0:01,0–0:02,6 | pemilik rumus segitiga, | `[curious]` | Papan tulis kapur a² + b² = c² dengan segitiga (foto asli, utuh selebar layar di atas salinan buramnya), dorong maju | foto 5974278 | PEMILIK RUMUS **a² + b² = c²** · pojok "foto stok" |
+| 3 | 0:02,6–0:04,4 | konon memilih mati... | `[curious]` | Monumen Pythagoras dan segitiga raksasa di Samos (foto asli), dorong maju | foto 3754825 | KONON **MEMILIH MATI...** · label "salah satu versi legenda kuno" · pojok "foto: monumen Pythagoras di Samos, Yunani" |
+| 4 | 0:04,4–0:06,5 | daripada menginjak kebun kacang! | `[dramatic]` | Tanaman kacang berpolong, kamera bergerak pelan (video asli); kilatan putih di "kacang" | video 21476 | DARIPADA MENGINJAK **KEBUN KACANG!** · pojok "video: tanaman kacang hari ini" |
+| 5 | 0:06,5–0:08,5 | Muridnya dilarang makan kacang, | `[mischievously]` | Halaman rumah Yunani: Pythagoras dari belakang mengangkat telapak tangan di atas mangkuk kacang fava, murid berjubah putih di bangku batu | Higgsfield H1 | MURIDNYA **DILARANG MAKAN KACANG** · pojok "ilustrasi" |
+| 6 | 0:08,5–0:10,6 | katanya mirip gerbang alam baka! | `[mischievously]` | Satu biji kacang fava di tanah gelap, gerbang batu dunia bawah berkabut biru di belakangnya | Higgsfield H2 | KATANYA MIRIP **GERBANG ALAM BAKA!** · label "salah satu alasan, dicatat Aristoteles" · pojok "ilustrasi" |
+| 7 | 0:10,6–0:13,0 | Musuh membakar rumah tempatnya berkumpul. | `[dramatic]` | Rumah Yunani beratap genteng terbakar malam hari, pembawa obor, sosok berjubah putih menjauh | Higgsfield H3 | MUSUH **MEMBAKAR RUMAH** · label "rumah Milo di Kroton, Italia selatan" · pojok "ilustrasi" |
+| 8 | 0:13,0–0:14,0 | Dia kabur... | `[dramatic]` | H3 punch-in ke sosok berjubah putih (dari belakang) yang lari ke kegelapan | Higgsfield H3b | DIA **KABUR...** · pojok "ilustrasi" |
+| 9 | 0:14,0–0:16,4 | lalu berhenti di depan kebun kacang... | `[dramatic]` | Pythagoras dari belakang berdiri di jalan setapak, tepat di tepi kebun kacang fava berbunga putih di bawah bulan; obor di kejauhan | Higgsfield H4 | BERHENTI DI DEPAN **KEBUN KACANG...** · pojok "ilustrasi" |
+| 10 | 0:16,4–0:17,8 | dan memilih tertangkap. | `[dramatic]` | Tumit bersandal dan ujung jubah putih dari belakang, diam di batas kebun kacang; cahaya obor dan bayangan pengejar jatuh dari belakang | Higgsfield H5 | DAN **MEMILIH TERTANGKAP.** · label "ada versi lain: mati kelaparan di Metapontum" (di bawah subtitle) · pojok "ilustrasi" |
+| 11 | 0:17,8–0:18,8 | Konyol? | `[curious]` | Kacang fava tumpah dari cangkir (foto asli), punch-in | foto 9400499 | **KONYOL?** · pojok "foto: kacang fava" |
+| 12 | 0:18,8–0:20,2 | Ternyata kacang fava bisa | `[curious]` | Polong kacang fava terbuka dan mangkuk biji (foto asli), dorong maju | foto 5479434 | TERNYATA **KACANG FAVA** BISA... · pojok "foto: kacang fava" |
+| 13 | 0:20,2–0:22,6 | menghancurkan sel darah merah sebagian orang! | `[curious]` | Render 3D sel darah merah digelapkan; tiga sel skema muncul, retak di "merah", lalu pecah jadi serpihan; catatan "pemicunya: zat vicine dan convicine dalam kacang fava" | foto 3188223 + skema102.py (sel) | **MENGHANCURKAN SEL DARAH MERAH** SEBAGIAN ORANG! · label "pada orang yang kekurangan enzim G6PD" · pojok "ilustrasi 3D · skema" |
+| 14 | 0:22,6–0:25,5 | Namanya favisme, banyak di sekitar Laut Tengah... | `[excited]` | Peta Laut Tengah; pesisirnya berpendar merah, tulisan "LAUT TENGAH", catatan "sebaran kira-kira (skema), bukan peta data" | skema102.py (peta) | NAMANYA **FAVISME** · BANYAK DI SEKITAR **LAUT TENGAH...** · pojok "skema" |
+| 15 | 0:25,5–0:27,0 | tempat Pythagoras tinggal! | `[excited]` | Peta mendekat ke Italia selatan dan Yunani: pin KROTON "(kini Crotone, Italia) · sekolahnya", lalu pin SAMOS "kampung halamannya" | skema102.py (peta) | TEMPAT **PYTHAGORAS TINGGAL!** · label "dugaan sebagian dokter (BMJ 2005), belum terbukti" · pojok "skema" |
+| 16 | 0:27,0–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Patung dada Pythagoras (foto asli, utuh di atas salinan buramnya), zoom pelan | foto 4670070 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" (di bawah subtitle) · pojok "foto: patung dada Pythagoras di Roma" |
+
+Sampul: H4 (Pythagoras dari belakang di tepi kebun kacang bermandi cahaya bulan), bagian atas digelapkan, judul "PYTHAGORAS MEMILIH MATI / DARIPADA MENGINJAK / KEBUN KACANG?!", label "ilustrasi".
+
+Perubahan dari storyboard:
+- **H1 di-crop** (x 0–1080, y 560–2480): model menggambar Pythagoras dua kali (satu lagi di kanan), jadi salinan kedua dipotong. Crop ini juga dipakai sebagai referensi untuk H3–H5.
+- **H4 dibuat ulang** (take kedua): take pertama menaruh Pythagoras di tengah kebun (berarti dia sudah menginjak kacang, bertentangan dengan cerita). Take kedua: dia berdiri di jalan setapak tanah, tepat di tepi kebun.
+- **H5 dibuat ulang** (take kedua): take pertama jadi kolase dua panel dan kakinya menghadap kamera (seolah berjalan ke arah pengejar). Take kedua satu foto utuh: tumit dan ujung jubah dari belakang, bayangan pengejar jatuh melewatinya.
+- **Adegan 13**: render 3D 3188223 dan animasi sel digabung dalam satu klip skema; catatan vicine/convicine ditambahkan supaya jelas zat apa yang memicu.
+- **Adegan 14–15**: peta tetap satu klip (4,4 detik) dengan dorongan kamera ke Kroton di detik 25,5; pin Samos ditambah keterangan "kampung halamannya".
+- **Foto 5974278 dan penutup 4670070 dipasang utuh** (jenis b) supaya rumus dan wajah patung tidak terpotong; label H5 dan CTA dipindah ke bawah subtitle supaya sandal dan wajah patung tidak tertutup.
+- H6 (sampul opsional) tidak dibuat; sampul dari H4. Teks layar tanpa emoji.
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar; paket Unlimited tidak berlaku lewat MCP):** 102-CS, 102-H1, 102-H2 Seedream 4.5 (3 × 1 kredit), 102-H3 Nano Banana Pro 2K (2 kredit), 102-H4 dan 102-H5 Nano Banana Pro 2K masing-masing dua take (4 × 2 kredit) = **13 kredit** untuk #102. Bersama #103 (10 kredit): **23 kredit** (estimasi awal 19, batas 25; selisih 4 kredit untuk H4 dan H5 yang dibuat ulang).
+- **ElevenLabs:** 1 take Akram v4, 551,94 kredit (±$0,10); transkrip gratis.
+- Pixabay gratis, peta buatan sendiri dari Natural Earth (gratis), vidIQ 0 kredit untuk video ini.

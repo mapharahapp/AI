@@ -2789,6 +2789,125 @@ elif EP == "91":
                ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
                ("follow", "end", "gunung kita bikin 2 benua panik", LB)]
     FIX = {}  # numbers are in NUMS
+elif EP == "102":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
+    # "mati...", "kabur...", the third "kacang..." and "Konyol?" kept; TARGET speeds the rest up a little
+    TIGHT = {"mati": 1.0, "kabur": 1.0, "kacang#3": 1.0, "konyol": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}   # under the captions, clear of the sandals in H5 and the bust's face
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay photos open the reel (the "PITAGORA" bust in Rome, a chalkboard a²+b²=c², the Samos monument, a bean
+    # plant); the Higgsfield images of this batch (generated via MCP, 6 Dec 2026), framed by prep102.py: H1 (courtyard,
+    # Pythagoras from behind forbidding the bowl of fava beans), H2 (a bean before a glowing gate of the underworld),
+    # H3 (the burning house, torch-bearers, Pythagoras walking off; H3b its punch-in), H4 (he stops at the edge of the
+    # moonlit bean field), H5 (his heels and robe hem from behind at the first bean plants, torchlight and the pursuers' shadows). He never shows a face.
+    # skema102.py: sel (3D blood cells darkened, cells crack and burst) and peta (Mediterranean, coasts glow red,
+    # FAVISME chip, then a push to southern Italy: KROTON pin lit, small SAMOS pin).
+    SHOTS = [
+        (0, "pemilik", "img/4670070.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "pop", "tag": "foto: patung dada Pythagoras di Roma"}),
+        ("pemilik", "konon", "img/5974278.jpg", 0, "b", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok"}),
+        ("konon", "daripada", "img/3754825.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.6, "grade": "pop", "tag": "foto: monumen Pythagoras di Samos, Yunani"}),
+        ("daripada", "muridnya", "clips/21476.mp4", 0, "v", False, {"zoom": 0.06, "pos": 0.5, "grade": "pop", "tag": "video: tanaman kacang hari ini"}),
+        ("muridnya", "katanya", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("katanya", "musuh", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("musuh", "dia", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dia", "lalu", "img/H3b.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("lalu", "dan", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dan", "konyol", "img/H5.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("konyol", "ternyata", "img/9400499.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "pop", "tag": "foto: kacang fava"}),
+        ("ternyata", "menghancurkan", "img/5479434.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.75, "grade": "pop", "tag": "foto: kacang fava"}),
+        ("menghancurkan", "namanya", "clips/skema_sel.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi 3D · skema"}),
+        ("namanya", "follow", "clips/skema_peta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "img/4670070.jpg", 0, "b", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: patung dada Pythagoras di Roma"}),
+    ]
+    TITLES = [
+        (0, "pemilik", f"{{\\fs160}}{Y}PYTHAGORAS"),
+        ("pemilik", "konon", f"{{\\fs84}}{WT}PEMILIK RUMUS\\N{{\\fs140}}{Y}a² + b² = c²"),
+        ("konon", "daripada", f"{{\\fs84}}{WT}KONON\\N{{\\fs140}}{Y}MEMILIH\\NMATI..."),
+        ("konon", "daripada", "salah satu versi legenda kuno", LB),
+        ("daripada", "muridnya", f"{{\\fs84}}{WT}DARIPADA MENGINJAK\\N{{\\fs140}}{Y}KEBUN\\NKACANG!"),
+        ("kacang", "kacang+0.2", FLASH, {"raw": True}),
+        ("muridnya", "katanya", f"{{\\fs84}}{WT}MURIDNYA\\N{{\\fs120}}{Y}DILARANG\\NMAKAN KACANG"),
+        ("katanya", "musuh", f"{{\\fs84}}{WT}KATANYA MIRIP\\N{{\\fs120}}{Y}GERBANG\\NALAM BAKA!"),
+        ("katanya", "musuh", "salah satu alasan, dicatat Aristoteles", LB),
+        ("musuh", "dia", f"{{\\fs84}}{WT}MUSUH\\N{{\\fs130}}{Y}MEMBAKAR\\NRUMAH"),
+        ("musuh", "dia", "rumah Milo di Kroton, Italia selatan", LB),
+        ("dia", "lalu", f"{{\\fs84}}{WT}DIA\\N{{\\fs170}}{Y}KABUR..."),
+        ("lalu", "dan", f"{{\\fs84}}{WT}BERHENTI DI DEPAN\\N{{\\fs140}}{Y}KEBUN\\NKACANG..."),
+        ("dan", "konyol", f"{{\\fs84}}{WT}DAN MEMILIH\\N{{\\fs130}}{Y}TERTANGKAP."),
+        ("dan", "konyol", "ada versi lain: mati kelaparan di Metapontum", LBL),
+        ("konyol", "ternyata", f"{{\\fs180}}{Y}KONYOL?"),
+        ("ternyata", "menghancurkan", f"{{\\fs84}}{WT}TERNYATA\\N{{\\fs130}}{Y}KACANG FAVA\\N{{\\fs84}}{WT}BISA..."),
+        ("menghancurkan", "namanya", f"{{\\fs84}}{WT}MENGHANCURKAN\\N{{\\fs110}}{Y}SEL DARAH MERAH\\N{{\\fs76}}{WT}SEBAGIAN ORANG!"),
+        ("menghancurkan", "namanya", "pada orang yang kekurangan enzim G6PD", LB),
+        ("namanya", "banyak", f"{{\\fs84}}{WT}NAMANYA\\N{{\\fs170}}{Y}FAVISME"),
+        ("banyak", "tempat", f"{{\\fs84}}{WT}BANYAK DI SEKITAR\\N{{\\fs140}}{Y}LAUT\\NTENGAH..."),
+        ("tempat", "follow", f"{{\\fs84}}{WT}TEMPAT\\N{{\\fs120}}{Y}PYTHAGORAS\\NTINGGAL!"),
+        ("tempat", "follow", "dugaan sebagian dokter (BMJ 2005), belum terbukti", LB),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"Pitagoras,": "Pythagoras,", "Pitagoras": "Pythagoras"}  # TTS spelling
+elif EP == "103":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo103.mp3"  # one v4 take, 30,04 s; plain pauses tightened, the dramatic ones after "Tidore...", "sana,",
+    # "tangannya..." and "Kini..." kept; TARGET speeds the rest up a little
+    TIGHT = {"tidore": 1.0, "sana": 1.0, "tangannya": 1.0, "kini": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}   # under the captions, clear of the pages in H4 and the case in H5
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    BK = "foto: Bo-Kaap, Cape Town hari ini"
+    # Real Pixabay photos open the reel (the Robben Island cell block, Mandela's statue, Tidore, Robben Island seen from
+    # Table Mountain); the Higgsfield images of this batch (generated via MCP, 6 Dec 2026), framed by prep103.py: H1 (Tuan
+    # Guru from behind writing in his cell, the pages blurred), H2 (rowing boat to the island), H3 (at the mosque door,
+    # 1794), H4 (attic: hands lifting the pages from a paper bag; H4b its punch-in, pages blurred), H5 (the open
+    # manuscript in a thick glass case, blurred). Tuan Guru never shows a face; no AI script can be read.
+    # skema103.py: peta (Indian Ocean, Tidore pin, dashed arc to Cape Town, 1780 chip, ±11.800 km).
+    SHOTS = [
+        (0, "nelson", "img/589020.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "bw", "tag": "foto: penjara Pulau Robben hari ini"}),
+        ("nelson", "ternyata", "img/997563.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.3, "grade": "pop", "tag": "foto: patung Nelson Mandela"}),
+        ("ternyata", "dan", "img/2547776.jpg", 0, "b", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: Tidore hari ini"}),
+        ("dan", "dia", "img/4605969.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.42, "grade": "pop", "tag": "foto: Pulau Robben dilihat dari Table Mountain"}),
+        ("dia", "belanda", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("belanda", "mengira", "clips/skema_peta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("mengira", "setelah", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("setelah", "dan#2", "img/8683881.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": BK}),
+        ("dan#2", "alquran#2", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("alquran#2", "ditemukan", "img/5385906.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.6, "grade": "base", "tag": "foto: mushaf modern, bukan tulisan Tuan Guru"}),
+        ("ditemukan", "dalam", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dalam", "kini", "img/H4b.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("kini", "dijaga", "img/3349542.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.4, "grade": "pop", "tag": BK}),
+        ("dijaga", "follow", "img/H5.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("follow", "end", "img/5004905.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": "foto: Table Mountain, Cape Town"}),
+    ]
+    TITLES = [
+        (0, "nelson", f"{{\\fs84}}{WT}PULAU\\N{{\\fs150}}{Y}PENJARA..."),
+        ("nelson", "ternyata", f"{{\\fs120}}{Y}NELSON\\NMANDELA"),
+        ("ternyata", "dan", f"{{\\fs76}}{WT}PERNAH MENGURUNG\\N{{\\fs110}}{Y}PANGERAN\\NDARI TIDORE..."),
+        ("dan", "dia", f"{{\\fs84}}{WT}DI {Y}PULAU ROBBEN\\N{{\\fs84}}{WT}ITU..."),
+        ("dia", "belanda", f"{{\\fs84}}{WT}MENULIS\\N{{\\fs140}}{Y}AL-QUR'AN\\N{{\\fs84}}{WT}DARI {Y}INGATAN!"),
+        ("dia", "belanda", "menurut riwayat", LB),
+        ("belanda", "mengira", f"{{\\fs76}}{WT}DIBUANG {Y}BELANDA (VOC)\\N{{\\fs110}}{Y}KE UJUNG\\NAFRIKA"),
+        ("mengira", "setelah", f"{{\\fs84}}{WT}MENGIRA RIWAYATNYA\\N{{\\fs140}}{Y}BAKAL\\NTAMAT..."),
+        ("setelah", "dan#2", f"{{\\fs76}}{WT}SETELAH BEBAS (1793)\\NDIPANGGIL\\N{{\\fs130}}{Y}\"TUAN GURU\""),
+        ("setelah", "dan#2", "bahasa Melayu: guru yang dihormati", LB),
+        ("dan#2", "alquran#2", f"{{\\fs84}}{WT}MENDIRIKAN\\N{{\\fs120}}{Y}MASJID PERTAMA\\N{{\\fs84}}{WT}DI AFRIKA SELATAN!"),
+        ("dan#2", "alquran#2", "Masjid Auwal, Bo-Kaap, 1794 · ia imam pertamanya", LB),
+        ("alquran#2", "ditemukan", f"{{\\fs130}}{Y}AL-QUR'AN\\N{{\\fs84}}{WT}TULISAN TANGANNYA..."),
+        ("ditemukan", "dalam", f"{{\\fs84}}{WT}DITEMUKAN DI\\N{{\\fs130}}{Y}LOTENG\\NMASJID"),
+        ("ditemukan", "dalam", "pertengahan 1980-an, saat renovasi", LBL),
+        ("dalam", "kini", f"{{\\fs84}}{WT}DALAM\\N{{\\fs140}}{Y}KANTONG\\NKERTAS!"),
+        ("kini", "dijaga", f"{{\\fs180}}{Y}KINI..."),
+        ("dijaga", "follow", f"{{\\fs84}}{WT}DIJAGA DALAM\\N{{\\fs130}}{Y}KOTAK\\NANTIPELURU!"),
+        ("antipeluru", "antipeluru+0.2", FLASH, {"raw": True}),
+        ("dijaga", "follow", "tahan api dan antipeluru · dipajang di Masjid Auwal", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LB),
+    ]
+    FIX = {}
 elif EP == "101":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo101.mp3"  # one v4 take, 31,56 s; plain pauses tightened, the dramatic ones after "Bengkulu...",
@@ -4631,6 +4750,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "99": [],
         "100": [("dua soal", "2 soal"), ("enam minggu", "6 minggu"), ("dua pe-er", "2 PR")],
         "101": [],
+        "102": [],
+        "103": [],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],

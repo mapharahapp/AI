@@ -282,4 +282,37 @@ Dibuang sejauh ±11.800 km dari Tidore, malah jadi "Tuan Guru" di ujung Afrika �
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir ikut take Akram, perubahan dari storyboard, biaya produksi).
+Video selesai 6 Des 2026 siang (WIB): `videos/titik-heran-103-pangeran-tidore-penjara-mandela.mp4` (30,0 detik, 1080x1920), sampul `videos/titik-heran-103-pangeran-tidore-penjara-mandela-sampul.jpg`. VO: satu take Akram v4, 30,04 detik, 62 kata terucap ("Al-Qur'an", "Tidore", "Tuan Guru" terbaca wajar). 5 jeda biasa dirapatkan (30,00 → 29,48 detik), jeda dramatis setelah "Tidore...", "di sana,", "tangannya..." dan "Kini..." dibiarkan utuh; tempo 1,003 (tidak ada kata yang dibuang). Master -14,9 LUFS, true peak -2,1 dBFS, watermark tipis di tengah, subtitle karaoke. Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep103.py; peta dari skema103.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:00,8 | Pulau penjara | `[curious]` | Blok sel penjara Pulau Robben, hitam-putih (foto asli), punch-in | foto 589020 | PULAU **PENJARA...** · pojok "foto: penjara Pulau Robben hari ini" |
+| 2 | 0:00,8–0:01,8 | Nelson Mandela | `[curious]` | Patung Nelson Mandela mengangkat kepalan tangan (foto asli), dorong maju | foto 997563 | **NELSON MANDELA** · pojok "foto: patung Nelson Mandela" |
+| 3 | 0:01,8–0:04,6 | ternyata pernah mengurung pangeran dari Tidore... | `[curious]` | Gunung dan dermaga Tidore (foto asli, utuh selebar layar di atas salinan buramnya) | foto 2547776 | PERNAH MENGURUNG **PANGERAN DARI TIDORE...** · pojok "foto: Tidore hari ini" |
+| 4 | 0:04,6–0:05,9 | dan di sana, | `[dramatic]` | Pulau Robben di tengah laut biru dari Table Mountain (foto asli), punch-in | foto 4605969 | DI **PULAU ROBBEN** ITU... · pojok "foto: Pulau Robben dilihat dari Table Mountain" |
+| 5 | 0:05,9–0:08,4 | dia menulis Al-Qur'an dari ingatan! | `[dramatic]` | Sel batu malam hari: Tuan Guru dari belakang menulis di bangku rendah, pelita tanah liat, tumpukan lembaran di depan (buram) | Higgsfield H1 | MENULIS **AL-QUR'AN** DARI **INGATAN!** · label "menurut riwayat" · pojok "ilustrasi" |
+| 6 | 0:08,4–0:10,8 | Belanda membuangnya ke ujung Afrika, | `[curious]` | Peta: mulai dekat di pin merah TIDORE, mundur ke Samudra Hindia, chip 1780, garis putus-putus kuning ke CAPE TOWN (Tanjung Harapan), lalu "±11.800 km (garis lurus)" | skema103.py (peta) | DIBUANG **BELANDA (VOC)** KE **UJUNG AFRIKA** · pojok "skema" |
+| 7 | 0:10,8–0:13,1 | mengira riwayatnya bakal tamat. | `[dramatic]` | Perahu dayung di laut kelabu menuju pulau datar; Tuan Guru dari belakang, pendayung bertopi tricorn | Higgsfield H2 | MENGIRA RIWAYATNYA **BAKAL TAMAT...** · pojok "ilustrasi" |
+| 8 | 0:13,1–0:15,9 | Setelah bebas, dia dipanggil Tuan Guru, | `[excited]` | Rumah warna-warni Bo-Kaap (foto asli), dorong maju | foto 8683881 | SETELAH BEBAS (1793) DIPANGGIL **"TUAN GURU"** · label "bahasa Melayu: guru yang dihormati" · pojok "foto: Bo-Kaap, Cape Town hari ini" |
+| 9 | 0:15,9–0:18,7 | dan mendirikan masjid pertama di Afrika Selatan! | `[excited]` | Jalan berbatu, rumah putih; Tuan Guru dari belakang di ambang pintu melambai, jemaah berdatangan, Table Mountain di belakang | Higgsfield H3 | MENDIRIKAN **MASJID PERTAMA** DI AFRIKA SELATAN! · label "Masjid Auwal, Bo-Kaap, 1794 · ia imam pertamanya" · pojok "ilustrasi" |
+| 10 | 0:18,7–0:20,7 | Al-Qur'an tulisan tangannya... | `[curious]` | Mushaf bersampul emas di atas kain (foto asli), dorong pelan | foto 5385906 | **AL-QUR'AN** TULISAN TANGANNYA... · pojok "foto: mushaf modern, bukan tulisan Tuan Guru" |
+| 11 | 0:20,7–0:22,6 | ditemukan di loteng masjid itu, | `[dramatic]` | Loteng kayu berdebu, seberkas cahaya; dua tangan mengangkat lembaran dari kantong kertas cokelat | Higgsfield H4 | DITEMUKAN DI **LOTENG MASJID** · label "pertengahan 1980-an, saat renovasi" (di bawah subtitle) · pojok "ilustrasi" |
+| 12 | 0:22,6–0:24,1 | dalam kantong kertas! | `[dramatic]` | H4 punch-in ke kantong kertas dan lembaran (tulisan buram) | Higgsfield H4b | DALAM **KANTONG KERTAS!** · pojok "ilustrasi" |
+| 13 | 0:24,1–0:24,9 | Kini... | `[dramatic]` | Rumah kuning-hijau Bo-Kaap (foto asli) | foto 3349542 | **KINI...** · pojok "foto: Bo-Kaap, Cape Town hari ini" |
+| 14 | 0:24,9–0:27,0 | dijaga dalam kotak antipeluru! | `[excited]` | Mushaf tua terbuka di kotak kaca di ruang masjid berkarpet hijau (halaman buram); kilatan putih di "antipeluru" | Higgsfield H5 | DIJAGA DALAM **KOTAK ANTIPELURU!** · label "tahan api dan antipeluru · dipajang di Masjid Auwal" (di bawah subtitle) · pojok "ilustrasi" |
+| 15 | 0:27,0–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Table Mountain saat senja dari seberang teluk (foto asli), zoom pelan | foto 5004905 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "foto: Table Mountain, Cape Town" |
+
+Sampul: H1 (Tuan Guru dari belakang menulis di sel, lembaran di depan buram), bagian atas digelapkan, judul "PANGERAN TIDORE / DI PENJARA MANDELA / TULIS AL-QUR'AN DARI INGATAN!", label "ilustrasi".
+
+Perubahan dari storyboard:
+- **Tulisan di semua gambar AI diburamkan** (prep103.py): model menggambar naskahnya sebagai tulisan tangan mirip huruf Latin, bukan huruf Arab. Di H1 tumpukan lembaran di depan, di H4 bagian halaman yang bertulisan (tangan pekerja tetap tajam), di H5 halaman mushaf, lembaran lepas, dan pantulannya di kaca. Tidak ada huruf yang bisa dibaca.
+- **103-CS di-crop** ke dua panel kanan (duduk dan menulis dari belakang): dua panel berdiri menggambar Tuan Guru bertelanjang bahu, jadi tidak dipakai sebagai referensi.
+- **Peta dibuka dekat di Tidore lalu mundur** ke Samudra Hindia, supaya pin Tidore langsung terbaca; garis putus-putus hanya sketsa, bukan rute kapal. Label 1780 dan ±11.800 km ada di dalam peta, tidak jadi label terpisah.
+- **H3 (masjid 1794)**: rumahnya satu lantai beratap jerami, bukan dua lantai beratap datar seperti di prompt; tetap rumah Tanjung bergaya Belanda, dan tidak ada tulisan.
+- **Foto Tidore 2547776 dipasang utuh** (jenis b) karena fotonya sangat lebar; label H4 dan H5 dipindah ke bawah subtitle supaya lembaran dan kotak kaca tidak tertutup.
+- H6 (sampul opsional) tidak dibuat; sampul dari H1. Teks layar tanpa emoji (font tidak punya emoji).
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar; paket Unlimited tidak berlaku lewat MCP):** 103-CS dan 103-H1 Seedream 4.5 (2 × 1 kredit), 103-H2 sampai 103-H5 Nano Banana Pro 2K (4 × 2 kredit) = **10 kredit** untuk #103. Bersama #102 (13 kredit, termasuk H4 dan H5 yang dibuat ulang): **23 kredit** (estimasi awal 19, batas 25).
+- **ElevenLabs:** 1 take Akram v4, 547,95 kredit (±$0,10); transkrip gratis.
+- Pixabay gratis, peta buatan sendiri dari Natural Earth (gratis), vidIQ 0 kredit untuk video ini.
