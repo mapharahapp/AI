@@ -120,7 +120,7 @@ Alurnya: Ikan arwana ini dioperasi plastik di Singapura... tapi di Sumatra, jadi
 
 ## 5. Naskah VO dengan arahan suara (siap dibacakan Akram v4)
 
-64 kata terucap (tanpa angka tahun di VO; tahun hanya di layar dan caption). Kalau take Akram lebih dari 33 detik, buang kata opsional **"cuma"** di baris 4 dulu, lalu **"super red"** (ganti jadi "arwana ayahnya"). Kata **"minta digoreng"** dan **"dulu"** jangan dibuang. **Tanpa `[whispers]`.** Kata kunci SEO yang diucapkan: "ikan arwana", "arwana" (4 kali), "operasi plastik", "Singapura", "Sumatra", "Tanjungbalai", "arwana super red", "digoreng", "ikan lauk".
+65 kata terucap (satu kata di atas target 60–64; tanpa angka tahun di VO, tahun hanya di layar dan caption). Kalau take Akram lebih dari 33 detik, buang kata opsional **"cuma"** di baris 4 dulu, lalu **"super red"** (ganti jadi "arwana ayahnya"). Kata **"minta digoreng"** dan **"dulu"** jangan dibuang. **Tanpa `[whispers]`.** Kata kunci SEO yang diucapkan: "ikan arwana", "arwana" (4 kali), "operasi plastik", "Singapura", "Sumatra", "Tanjungbalai", "arwana super red", "digoreng", "ikan lauk".
 
 ```
 [curious] Ikan arwana ini dioperasi plastik di Singapura... [mischievously] tapi di Sumatra, jadi lauk anak SD!
