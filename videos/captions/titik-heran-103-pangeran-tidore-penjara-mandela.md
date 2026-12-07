@@ -5,7 +5,7 @@
 **Caption Instagram, salin dari sini:**
 
 ```
-Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore... dan di sana, menurut riwayat, dia menulis Al-Qur'an dari ingatan 📖
+Pangeran dari Tidore ini, menurut riwayat, menulis Al-Qur'an dari ingatan... di pulau penjara yang kelak mengurung Nelson Mandela 📖
 
 Namanya Imam Abdullah ibn Qadi Abdus Salaam, pangeran dari Tidore, Maluku Utara (lahir 1712). Tahun 1780, VOC membuangnya ke Tanjung Harapan, ujung selatan Afrika, karena dituduh bersekongkol dengan Inggris melawan Belanda. Dia dipenjara di Pulau Robben, pulau yang 184 tahun kemudian jadi penjara Nelson Mandela.
 
@@ -34,3 +34,5 @@ Dibuang sejauh ±11.800 km dari Tidore, malah jadi "Tuan Guru" di ujung Afrika �
 **Nama audio (opsional):** Pangeran Tidore di Penjara Mandela · Titik Heran
 
 **Jadwal:** Senin 7 Desember 2026, sore 17.00–18.00 WIB. Evergreen (VO tidak menyebut waktu).
+
+**Versi:** dipotong ulang Senin 7 Des 2026 siang (kalimat pertama baru: "Pangeran dari Tidore ini menulis Al-Qur'an dari ingatan..."). Unggah mp4 versi ini dan baris pertama caption di atas; sampul tidak berubah.

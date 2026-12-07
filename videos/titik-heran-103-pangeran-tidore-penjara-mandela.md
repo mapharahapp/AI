@@ -1,20 +1,22 @@
-# Titik Heran #103: Pulau Penjara Nelson Mandela Pernah Mengurung Pangeran dari Tidore... yang Menulis Al-Qur'an dari Ingatan!
+# Titik Heran #103: Pangeran dari Tidore Ini Menulis Al-Qur'an dari Ingatan... di Pulau Penjara yang Kelak Mengurung Nelson Mandela!
 
 Seri: #102 luar negeri, **#103 Indonesia** (selang-seling), lalu #104 luar negeri.
 Tayang: **Senin 7 Desember 2026, sore 17.00–18.00 WIB**. #102 Pythagoras dan kebun kacang (LN) paginya, 06.00–07.00 WIB. VO tidak terikat tanggal (evergreen).
-Durasi target: 30 detik, vertikal 9:16. Produksi seperti #16–#102: VO **Akram di Eleven v4**, b-roll Pixabay (penjara Pulau Robben, patung Nelson Mandela, Tidore, Pulau Robben dari Table Mountain, Bo-Kaap, mushaf Al-Qur'an, Table Mountain), skema buatan sendiri (peta pembuangan Tidore → Cape Town), subtitle karaoke, watermark "@titikheran" tipis di tengah layar, tanpa avatar, musik, atau efek suara. Master **-15 LUFS**. Prompt Higgsfield dengan **character sheet Tuan Guru (selalu dari belakang)** di bagian 6b.
+
+**Dipotong ulang Senin 7 Des 2026 siang, sebelum tayang (pilihan Arif "Ganti kalimat pertama"):** saringan topik dan hook mulai #104 (topic-hook-gate) menilai pembuka versi 6 Des berisiko, karena kalimat pertamanya dibuka dengan tempat dan cermin "hafalan" baru muncul di ketukan kedua. Kalimat pertama sekarang dibuka dengan tokoh: **"Pangeran dari Tidore ini menulis Al-Qur'an dari ingatan... di pulau penjara yang kelak mengurung Nelson Mandela!"** Tuan Guru (ilustrasi, dari belakang) ada di layar sejak detik 0. VO baru satu take Akram v4; sisa naskah tidak berubah. Foto Tidore (2547776) dan Pulau Robben dari Table Mountain (4605969) tidak dipakai lagi. Bagian yang berubah: kalimat pembuka di bawah, §4 hook, §5, baris awal §6, §7 baris pertama caption, §8.
+Durasi target: 30 detik, vertikal 9:16. Produksi seperti #16–#102: VO **Akram di Eleven v4**, b-roll Pixabay (penjara Pulau Robben, patung Nelson Mandela, Bo-Kaap, mushaf Al-Qur'an, Table Mountain), skema buatan sendiri (peta pembuangan Tidore → Cape Town), subtitle karaoke, watermark "@titikheran" tipis di tengah layar, tanpa avatar, musik, atau efek suara. Master **-15 LUFS**. Prompt Higgsfield dengan **character sheet Tuan Guru (selalu dari belakang)** di bagian 6b.
 
 **Skor viral: 9/10** (alasan di bagian 3)
 
 **Kenapa topik ini:** **Pulau Robben** di Afrika Selatan terkenal di seluruh dunia sebagai penjara **Nelson Mandela** (1964–1982). Hampir 200 tahun sebelumnya, tahun 1780, **VOC (Belanda)** membuang ke sana seorang **pangeran dari Tidore**, Imam Abdullah ibn Qadi Abdus Salaam, karena dituduh **bersekongkol dengan Inggris melawan Belanda**. Di masa tahanannya, menurut riwayat, dia **menulis Al-Qur'an dari ingatan**. Setelah bebas (1793) dia mengajar, dipanggil **"Tuan Guru"**, dan menjadi imam **Masjid Auwal**, **masjid pertama di Afrika Selatan** (1794). Pertengahan 1980-an, Al-Qur'an tulisan tangannya **ditemukan dalam kantong kertas di loteng masjid itu**. Sekarang mushaf itu **dijaga dalam kotak tahan api dan antipeluru**.
 
 **Pedoman review minggu ke-6 (30 Nov, Claude Doc + content-rules.md + performance-log.md) dan data terbaru:**
-- **Kalimat pertama harus ADEGAN dua ketukan** (aturan 30 Nov): "Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore..." (ikon dunia + orang Indonesia), lalu twist "dan di sana, dia menulis Al-Qur'an dari ingatan!".
+- **Kalimat pertama harus ADEGAN dua ketukan, dibuka dengan tokoh** (aturan 30 Nov + saringan 7 Des): "Pangeran dari Tidore ini menulis Al-Qur'an dari ingatan..." (orang Indonesia melakukan sesuatu; cermin: hafalan), lalu twist "di pulau penjara yang kelak mengurung Nelson Mandela!" (ikon dunia). Versi 6 Des membuka dengan tempat ("Pulau penjara Nelson Mandela ternyata pernah mengurung...").
 - **Reel ID butuh tokoh/ikon yang dikenal + panggung dunia** (topic-rules.md): **Nelson Mandela** dan **Pulau Robben** untuk panggung dunia, **Tidore** dan **Tuan Guru** untuk penonton Indonesia.
 - **Pola "salah kira" (pola terkuat akun)**: Belanda **mengira** pembuangan itu akan menamatkan riwayatnya, padahal dia malah mendirikan masjid pertama di Afrika Selatan.
 - **Sudut baru, bukan ulangan**: Shorts Indonesia "Pangeran Tidore Dipenjara di Ujung Afrika..." (Kilas Peta, 9 Nov, 246 rb) menutup dengan nama "Tuan Guru". #103 membuka dengan **penjara Nelson Mandela** dan menutup dengan **kantong kertas → kotak antipeluru**; "Tuan Guru" hanya di tengah.
-- **Kejadian baru tiap 2–4 detik**: penjara (0) → Mandela (0,9) → Tidore (1,8) → Pulau Robben (4,4) → menulis Al-Qur'an (5,3) → peta pembuangan (7,2) → perahu ke pulau (9,2) → Tuan Guru di Bo-Kaap (11,2) → masjid pertama (13,6) → mushaf (16,4) → loteng (18,4) → kantong kertas (20,4) → **reveal terbesar: kotak antipeluru di detik ±22–27**.
-- **Detik 0–5 hanya foto asli**: penjara Pulau Robben (0), patung Mandela (0,9), Tidore (1,8), Pulau Robben dari Table Mountain (4,4). Ilustrasi pertama di detik 5,3.
+- **Kejadian baru tiap 1–3 detik** (re-cut 7 Des): Tuan Guru di sel (0) → menulis Al-Qur'an (1,6) → penjara Pulau Robben (3,7) → Mandela (5,1) → peta pembuangan (7,7) → perahu ke pulau (10,1) → Bo-Kaap (12,6) → masjid pertama (15,3) → mushaf (18,2) → loteng (20,2) → kantong kertas (22,2) → **reveal terbesar: kotak antipeluru di detik ±24,6–26,9**.
+- **Tokoh di layar detik 0–1** (saringan 7 Des, pertanyaan 5): Tuan Guru dari belakang menulis di sel (ilustrasi H1b, lalu H1), lalu foto asli penjara Pulau Robben (3,7) dan patung Mandela (5,1). Versi 6 Des membuka dengan foto asli saja dan ilustrasi pertama di detik 5,9.
 - **Tidak menjawab hook di 5 detik pertama**: "siapa dia? kenapa dibuang? apa yang terjadi dengan tulisannya?" baru terjawab di detik ±7–27.
 - **Tokoh nyata tidak pernah diperlihatkan wajahnya**: Tuan Guru di ilustrasi selalu dari belakang atau tangannya saja.
 - **Agama ditangani dengan hormat**: tidak ada nada `[mischievously]` di kalimat tentang Al-Qur'an; **tulisan Arab di gambar AI selalu buram** (tidak boleh ada huruf Arab palsu yang terbaca); untuk mushaf yang tajam dipakai foto asli Pixabay dengan label jelas.
@@ -105,14 +107,15 @@ Alurnya: Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Ti
 
 | Bagian | Isi |
 |---|---|
-| **Hook** | Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore... dan di sana, dia menulis Al-Qur'an dari ingatan! |
+| **Hook** | Pangeran dari Tidore ini menulis Al-Qur'an dari ingatan... di pulau penjara yang kelak mengurung Nelson Mandela! |
 | **Latar belakang** | Belanda membuangnya ke ujung Afrika, mengira riwayatnya bakal tamat. |
 | **Konflik/permasalahan → balikan** | Setelah bebas, dia dipanggil Tuan Guru, dan mendirikan masjid pertama di Afrika Selatan! Al-Qur'an tulisan tangannya... ditemukan di loteng masjid itu, dalam kantong kertas! |
 | **Resolusi/solusi (reveal)** | Kini... dijaga dalam kotak antipeluru! |
 | **CTA** | Follow, besok ada yang lebih aneh. (≤3 detik) |
 
-Alternatif hook (3 varian):
-- **A (dipakai) · Mandela duluan:** "Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore... dan di sana, dia menulis Al-Qur'an dari ingatan!"
+Alternatif hook:
+- **D (dipakai mulai 7 Des) · tokoh duluan:** "Pangeran dari Tidore ini menulis Al-Qur'an dari ingatan... di pulau penjara yang kelak mengurung Nelson Mandela!" (lolos saringan: tokoh melakukan sesuatu di kalimat 1, cermin "hafalan" di ketukan 1, ikon dunia sebagai twist)
+- **A (versi 6 Des) · Mandela duluan:** "Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore... dan di sana, dia menulis Al-Qur'an dari ingatan!"
 - **B · waktu duluan:** "184 tahun sebelum Nelson Mandela, sel di pulau ini mengurung pangeran dari Tidore..." (membuka dengan angka, melanggar aturan "jangan buka dengan tahun"; hanya untuk judul sampul)
 - **C · kantong kertas duluan:** "Al-Qur'an tulisan tangan pangeran Tidore ini ditemukan dalam kantong kertas... di ujung Afrika!" (membocorkan reveal; cadangan kalau Arif mau kantong kertas jadi gambar detik 0)
 
@@ -120,10 +123,10 @@ Alternatif hook (3 varian):
 
 ## 5. Naskah VO dengan arahan suara (siap dibacakan Akram v4)
 
-62 kata tertulis dan terucap (tanpa angka tahun di VO; tahun hanya di teks layar dan caption). Kalau take Akram lebih dari 33 detik, buang kata opsional **"ternyata"** dulu, lalu **"itu"** di baris 4. Kata **"pangeran"**, **"dari ingatan"** dan **"pertama"** jangan dibuang. **Tanpa `[whispers]`**, dan **tanpa `[mischievously]`** (tema agama). Kata kunci SEO yang diucapkan: "Nelson Mandela", "pangeran dari Tidore", "Al-Qur'an" (2 kali), "Belanda", "Afrika" (2 kali), "Tuan Guru", "masjid pertama di Afrika Selatan".
+60 kata tertulis dan terucap (versi 7 Des; versi 6 Des 62 kata), tanpa angka tahun di VO; tahun hanya di teks layar dan caption. Kalau take Akram lebih dari 33 detik, buang **"itu"** di baris 4 dulu. Kata **"pangeran"**, **"dari ingatan"** dan **"pertama"** jangan dibuang. **Tanpa `[whispers]`**, dan **tanpa `[mischievously]`** (tema agama). Kata kunci SEO yang diucapkan: "Nelson Mandela", "pangeran dari Tidore", "Al-Qur'an" (2 kali), "Belanda", "Afrika" (2 kali), "Tuan Guru", "masjid pertama di Afrika Selatan".
 
 ```
-[curious] Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore... [dramatic] dan di sana, dia menulis Al-Qur'an dari ingatan!
+[curious] Pangeran dari Tidore ini menulis Al-Qur'an dari ingatan... [dramatic] di pulau penjara yang kelak mengurung Nelson Mandela!
 [curious] Belanda membuangnya ke ujung Afrika, [dramatic] mengira riwayatnya bakal tamat.
 [excited] Setelah bebas, dia dipanggil Tuan Guru, dan mendirikan masjid pertama di Afrika Selatan!
 [curious] Al-Qur'an tulisan tangannya... [dramatic] ditemukan di loteng masjid itu, dalam kantong kertas!
@@ -133,8 +136,8 @@ Alternatif hook (3 varian):
 
 | # | Kalimat | Arahan suara | Tempo dan jeda | Kata yang ditekan | Maksudnya |
 |---|---|---|---|---|---|
-| 1 | Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore... | `[curious]` | Cepat dan yakin; jeda ±0,3 detik setelah "Tidore" | "Nelson Mandela", "pangeran dari Tidore" | Hook ketukan 1 (ikon dunia + orang Indonesia) |
-| 2 | dan di sana, dia menulis Al-Qur'an dari ingatan! | `[dramatic]` | Melambat sedikit di "dari ingatan", penuh hormat, bukan heboh | "Al-Qur'an", "dari ingatan" | Hook ketukan 2 (twist) |
+| 1 | Pangeran dari Tidore ini menulis Al-Qur'an dari ingatan... | `[curious]` | Cepat dan yakin, penuh hormat; jeda ±0,5 detik setelah "ingatan" | "pangeran dari Tidore", "Al-Qur'an", "dari ingatan" | Hook ketukan 1 (tokoh + cermin hafalan) |
+| 2 | di pulau penjara yang kelak mengurung Nelson Mandela! | `[dramatic]` | Naik di "Nelson Mandela" | "pulau penjara", "Nelson Mandela" | Hook ketukan 2 (twist: ikon dunia) |
 | 3 | Belanda membuangnya ke ujung Afrika, | `[curious]` | Sedang | "ujung Afrika" | Latar |
 | 4 | mengira riwayatnya bakal tamat. | `[dramatic]` | Pelan, menggantung; jeda ±0,3 detik sesudahnya | "mengira", "tamat" | Salah kira |
 | 5 | Setelah bebas, dia dipanggil Tuan Guru, dan mendirikan masjid pertama di Afrika Selatan! | `[excited]` | Naik, bangga; jeda pendek setelah "Tuan Guru," | "Tuan Guru", "masjid pertama" | Balikan (salah kira terbukti) |
@@ -144,7 +147,7 @@ Alternatif hook (3 varian):
 | 9 | dijaga dalam kotak antipeluru! | `[excited]` | Puncak energi, tegas | "kotak antipeluru" | Reveal terbesar (kontras) |
 | 10 | Follow, besok ada yang lebih aneh. | `[curious]` | Cepat, maksimal 3 detik | "Follow", "lebih aneh" | CTA follow |
 
-Peta emosi: kaget (pulau Mandela?) → bangga dan penasaran (pangeran dari Tidore!) → kagum (menulis Al-Qur'an dari ingatan) → geram (dibuang Belanda) → puas dan bangga (masjid pertama di Afrika Selatan) → kaget (kantong kertas!) → takjub (kotak antipeluru) → santai mengajak.
+Peta emosi: bangga dan kagum (pangeran dari Tidore menulis Al-Qur'an dari ingatan!) → kaget (di penjara Nelson Mandela?) → geram (dibuang Belanda) → puas dan bangga (masjid pertama di Afrika Selatan) → kaget (kantong kertas!) → takjub (kotak antipeluru) → santai mengajak.
 
 Catatan produksi:
 - Ejaan untuk TTS: "Al-Qur'an" dibiarkan; kalau v4 membacanya aneh (misalnya *al-kur-ʔan* terpotong), tetap pakai take itu (satu take saja) dan catat di §8; untuk naskah berikutnya pakai "Alquran". "Tidore", "Mandela", "Tuan Guru", "antipeluru" aman.
@@ -159,30 +162,29 @@ Catatan produksi:
 Format 1080x1920, STYLE 2, watermark otomatis. Label pojok: "foto: penjara Pulau Robben hari ini" (589020), "foto: patung Nelson Mandela" (997563), "foto: Tidore hari ini" (2547776), "foto: Pulau Robben dilihat dari Table Mountain" (4605969), "foto: Bo-Kaap, Cape Town hari ini" (8683881, 3349542), "foto: mushaf modern, bukan tulisan Tuan Guru" (5385906), "foto: Table Mountain, Cape Town" (5004905), "ilustrasi" untuk Higgsfield, "skema" untuk grafik buatan sendiri. Grade: hangat, redup ala lukisan akhir 1700-an untuk ilustrasi, warna alami untuk foto modern.
 
 Rencana skema di skema103.py:
-- **Peta pembuangan** (detik 7,2–9,2, Natural Earth; geojson di /home/user/work/geo, unduh ulang kalau hilang): peta Samudra Hindia; pin **TIDORE** menyala, garis putus-putus melengkung ke **CAPE TOWN (Tanjung Harapan)**, chip **1780**, label kecil "±11.800 km (garis lurus)".
+- **Peta pembuangan** (detik 7,7–10,1, Natural Earth; geojson di /home/user/work/geo, unduh ulang kalau hilang): peta Samudra Hindia; pin **TIDORE** menyala, garis putus-putus melengkung ke **CAPE TOWN (Tanjung Harapan)**, chip **1780**, label kecil "±11.800 km (garis lurus)".
 
 | # | Waktu (perkiraan) | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
 |---|---|---|---|---|---|---|
-| 1 | 0:00–0:00,9 | Pulau penjara | `[curious]` | Blok sel penjara Pulau Robben, hitam-putih (foto asli), punch-in cepat | foto 589020 | **PULAU PENJARA...** · pojok "foto: penjara Pulau Robben hari ini" |
-| 2 | 0:00,9–0:01,8 | Nelson Mandela | `[curious]` | Patung Nelson Mandela mengangkat kepalan tangan (foto asli, vertikal), dorong maju | foto 997563 | **NELSON MANDELA** · pojok "foto: patung Nelson Mandela" |
-| 3 | 0:01,8–0:04,4 | ternyata pernah mengurung pangeran dari Tidore... | `[curious]` | Gunung Kie Matubu dan dermaga, Tidore (foto asli), geser pelan | foto 2547776 | PERNAH MENGURUNG **PANGERAN DARI TIDORE...** · pojok "foto: Tidore hari ini" |
-| 4 | 0:04,4–0:05,3 | dan di sana, | `[dramatic]` | Pulau Robben datar di tengah laut biru, dilihat dari Table Mountain (foto asli), punch-in ke pulau | foto 4605969 | DI **PULAU ROBBEN** ITU... · pojok "foto: Pulau Robben dilihat dari Table Mountain" |
-| 5 | 0:05,3–0:07,2 | dia menulis Al-Qur'an dari ingatan! | `[dramatic]` | Sel batu bercahaya pelita: Tuan Guru dari belakang menulis dengan kalam bambu, tumpukan lembaran di sampingnya (tulisan buram) | Higgsfield H1 | MENULIS **AL-QUR'AN** DARI **INGATAN!** · kecil "menurut riwayat" · pojok "ilustrasi" |
-| 6 | 0:07,2–0:09,2 | Belanda membuangnya ke ujung Afrika, | `[curious]` | Peta: pin Tidore → garis putus-putus → Cape Town, chip 1780 | skema103.py (peta) | DIBUANG **BELANDA (VOC)** KE **UJUNG AFRIKA** · kecil "1780 · ±11.800 km" · pojok "skema" |
-| 7 | 0:09,2–0:11,2 | mengira riwayatnya bakal tamat. | `[dramatic]` | Perahu dayung di laut kelabu menuju Pulau Robben; Tuan Guru dari belakang di haluan | Higgsfield H2 | MENGIRA RIWAYATNYA **BAKAL TAMAT...** · pojok "ilustrasi" |
-| 8 | 0:11,2–0:13,6 | Setelah bebas, dia dipanggil Tuan Guru, | `[excited]` | Rumah-rumah warna-warni Bo-Kaap di kaki Signal Hill (foto asli, vertikal), tilt up | foto 8683881 | SETELAH BEBAS (1793), DIPANGGIL **"TUAN GURU"** · kecil "bahasa Melayu: guru yang dihormati" · pojok "foto: Bo-Kaap, Cape Town hari ini" |
-| 9 | 0:13,6–0:16,4 | dan mendirikan masjid pertama di Afrika Selatan! | `[excited]` | Rumah putih bergaya Belanda-Tanjung yang jadi masjid, 1794; Tuan Guru dari belakang di ambang pintu, jemaah berdatangan; Table Mountain di belakang | Higgsfield H3 | **MASJID PERTAMA** DI AFRIKA SELATAN! · kecil "Masjid Auwal, Bo-Kaap, 1794 · ia imam pertamanya" · pojok "ilustrasi" |
-| 10 | 0:16,4–0:18,4 | Al-Qur'an tulisan tangannya... | `[curious]` | Mushaf Al-Qur'an terbuka close-up (foto asli, vertikal), dorong pelan | foto 5385906 | AL-QUR'AN **TULISAN TANGANNYA...** · pojok "foto: mushaf modern, bukan tulisan Tuan Guru" |
-| 11 | 0:18,4–0:20,4 | ditemukan di loteng masjid itu, | `[dramatic]` | Loteng berdebu, balok kayu, seberkas cahaya; dua tangan mengangkat kantong kertas cokelat dari balok di bawah atap | Higgsfield H4 (lebar) | DITEMUKAN DI **LOTENG MASJID** · kecil "pertengahan 1980-an, saat renovasi" · pojok "ilustrasi" |
-| 12 | 0:20,4–0:22,4 | dalam kantong kertas! | `[dramatic]` | H4 punch-in ke kantong kertas, ujung tumpukan lembaran menguning menyembul (tulisan buram) | Higgsfield H4 (punch-in) | DALAM **KANTONG KERTAS!** · pojok "ilustrasi" |
-| 13 | 0:22,4–0:24,0 | Kini... | `[dramatic]` | Jalan Wale Street, Bo-Kaap, rumah warna-warni (foto asli), geser pelan | foto 3349542 | **KINI...** · pojok "foto: Bo-Kaap, Cape Town hari ini" |
-| 14 | 0:24,0–0:27,0 | dijaga dalam kotak antipeluru! | `[excited]` | Mushaf tua terbuka di dalam kotak kaca tebal berbingkai logam di ruang masjid yang tenang (tulisan buram), punch-in; kilatan putih di "antipeluru" | Higgsfield H5 | DIJAGA DALAM **KOTAK ANTIPELURU!** · kecil "tahan api dan antipeluru · dipajang di Masjid Auwal" · pojok "ilustrasi" |
-| 15 | 0:27,0–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Table Mountain saat senja dari seberang teluk (foto asli), zoom pelan | foto 5004905 | **FOLLOW @titikheran** · besok ada yang **lebih aneh** · pojok "foto: Table Mountain, Cape Town" |
+| 1 | 0:00–0:01,6 | Pangeran dari Tidore ini | `[curious]` | Tuan Guru dari belakang menulis di sel batu, pelita di sampingnya; punch-in cepat ke orang dan pelita | Higgsfield H1b (potongan H1) | **PANGERAN DARI TIDORE** · pojok "ilustrasi" |
+| 2 | 0:01,6–0:03,7 | menulis Al-Qur'an dari ingatan... | `[curious]` | H1 lebar: sel batu, pelita, tumpukan lembaran di depan (tulisan buram), zoom pelan | Higgsfield H1 | MENULIS **AL-QUR'AN** DARI **INGATAN...** · kecil "menurut riwayat" · pojok "ilustrasi" |
+| 3 | 0:03,7–0:05,1 | di pulau penjara | `[dramatic]` | Blok sel penjara Pulau Robben, hitam-putih (foto asli), punch-in | foto 589020 | DI PULAU **PENJARA...** · pojok "foto: penjara Pulau Robben hari ini" |
+| 4 | 0:05,1–0:07,7 | yang kelak mengurung Nelson Mandela! | `[dramatic]` | Patung Nelson Mandela mengangkat kepalan tangan (foto asli), dorong maju; kilatan putih di "Mandela" | foto 997563 | YANG KELAK **MENGURUNG...** lalu **NELSON MANDELA!** · pojok "foto: patung Nelson Mandela" |
+| 5 | 0:07,7–0:10,1 | Belanda membuangnya ke ujung Afrika, | `[curious]` | Peta: pin Tidore → garis putus-putus → Cape Town, chip 1780 | skema103.py (peta) | DIBUANG **BELANDA (VOC)** KE **UJUNG AFRIKA** · kecil "1780 · ±11.800 km" · pojok "skema" |
+| 6 | 0:10,1–0:12,6 | mengira riwayatnya bakal tamat. | `[dramatic]` | Perahu dayung di laut kelabu menuju Pulau Robben; Tuan Guru dari belakang di haluan | Higgsfield H2 | MENGIRA RIWAYATNYA **BAKAL TAMAT...** · pojok "ilustrasi" |
+| 7 | 0:12,6–0:15,3 | Setelah bebas, dia dipanggil Tuan Guru, | `[excited]` | Rumah-rumah warna-warni Bo-Kaap di kaki Signal Hill (foto asli, vertikal), tilt up | foto 8683881 | SETELAH BEBAS (1793), DIPANGGIL **"TUAN GURU"** · kecil "bahasa Melayu: guru yang dihormati" · pojok "foto: Bo-Kaap, Cape Town hari ini" |
+| 8 | 0:15,3–0:18,2 | dan mendirikan masjid pertama di Afrika Selatan! | `[excited]` | Rumah putih bergaya Belanda-Tanjung yang jadi masjid, 1794; Tuan Guru dari belakang di ambang pintu, jemaah berdatangan; Table Mountain di belakang | Higgsfield H3 | **MASJID PERTAMA** DI AFRIKA SELATAN! · kecil "Masjid Auwal, Bo-Kaap, 1794 · ia imam pertamanya" · pojok "ilustrasi" |
+| 9 | 0:18,2–0:20,2 | Al-Qur'an tulisan tangannya... | `[curious]` | Mushaf Al-Qur'an terbuka close-up (foto asli, vertikal), dorong pelan | foto 5385906 | AL-QUR'AN **TULISAN TANGANNYA...** · pojok "foto: mushaf modern, bukan tulisan Tuan Guru" |
+| 10 | 0:20,2–0:22,2 | ditemukan di loteng masjid itu, | `[dramatic]` | Loteng berdebu, balok kayu, seberkas cahaya; dua tangan mengangkat kantong kertas cokelat dari balok di bawah atap | Higgsfield H4 (lebar) | DITEMUKAN DI **LOTENG MASJID** · kecil "pertengahan 1980-an, saat renovasi" · pojok "ilustrasi" |
+| 11 | 0:22,2–0:23,9 | dalam kantong kertas! | `[dramatic]` | H4 punch-in ke kantong kertas, ujung tumpukan lembaran menguning menyembul (tulisan buram) | Higgsfield H4 (punch-in) | DALAM **KANTONG KERTAS!** · pojok "ilustrasi" |
+| 12 | 0:23,9–0:24,6 | Kini... | `[dramatic]` | Jalan Wale Street, Bo-Kaap, rumah warna-warni (foto asli), geser pelan | foto 3349542 | **KINI...** · pojok "foto: Bo-Kaap, Cape Town hari ini" |
+| 13 | 0:24,6–0:26,9 | dijaga dalam kotak antipeluru! | `[excited]` | Mushaf tua terbuka di dalam kotak kaca tebal berbingkai logam di ruang masjid yang tenang (tulisan buram), punch-in; kilatan putih di "antipeluru" | Higgsfield H5 | DIJAGA DALAM **KOTAK ANTIPELURU!** · kecil "tahan api dan antipeluru · dipajang di Masjid Auwal" · pojok "ilustrasi" |
+| 14 | 0:26,9–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Table Mountain saat senja dari seberang teluk (foto asli), zoom pelan | foto 5004905 | **FOLLOW @titikheran** · besok ada yang **lebih aneh** · pojok "foto: Table Mountain, Cape Town" |
 
 Catatan visual:
-- **Detik 0–5,3 hanya foto asli**: **PULAU PENJARA** sebelum detik 1, **NELSON MANDELA** sebelum detik 1,8, **PANGERAN DARI TIDORE** sebelum detik 3,5. Ilustrasi Higgsfield pertama (H1) di detik 5,3.
-- **Kejadian baru sebelum detik 9**: menulis Al-Qur'an (5,3), peta pembuangan (7,2).
-- Foto asli diselipkan di tengah supaya tidak ada lebih dari 2 ilustrasi berturut-turut: Bo-Kaap (11,2), mushaf (16,4), Wale Street (22,4), Table Mountain (27,0).
+- **Re-cut 7 Des:** **PANGERAN DARI TIDORE** di layar sejak detik 0 bersama Tuan Guru (H1b), **AL-QUR'AN DARI INGATAN** sebelum detik 2, **PULAU PENJARA** sebelum detik 4, **NELSON MANDELA** sebelum detik 6,5. (Versi 6 Des: detik 0–5,9 hanya foto asli, termasuk Tidore 2547776 dan Pulau Robben 4605969, yang kini tidak dipakai.)
+- **Kejadian baru sebelum detik 9**: penjara (3,7), Mandela (5,1), peta pembuangan (7,7).
+- Foto asli diselipkan di tengah supaya tidak ada lebih dari 2 ilustrasi berturut-turut: Bo-Kaap (12,6), mushaf (18,2), Wale Street (23,9), Table Mountain (26,9).
 - Tidak ada satu gambar diam lebih dari 3 detik; H4 dipecah jadi lebar + punch-in.
 - **Mushaf yang tulisannya tajam hanya dari foto asli** (5385906), dengan label "mushaf modern, bukan tulisan Tuan Guru". Gambar AI hanya menampilkan tulisan yang buram.
 - **Jangan dipakai**: 150383 dan 156732 (vektor/ilustrasi Mandela, bukan foto), 9124359 (bertag "ai generated"), 553836 (jeruji penjara umum, bukan Pulau Robben; hanya cadangan dengan label "foto: jeruji penjara"), foto masjid Istanbul/Abu Dhabi/Casablanca (bukan Masjid Auwal).
@@ -256,7 +258,7 @@ Opsional: ganti nama audio asli menjadi **"Pangeran Tidore di Penjara Nelson Man
 
 ### Caption Instagram, salin dari sini
 ```
-Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore... dan di sana, menurut riwayat, dia menulis Al-Qur'an dari ingatan 📖
+Pangeran dari Tidore ini, menurut riwayat, menulis Al-Qur'an dari ingatan... di pulau penjara yang kelak mengurung Nelson Mandela 📖
 
 Namanya Imam Abdullah ibn Qadi Abdus Salaam, pangeran dari Tidore, Maluku Utara (lahir 1712). Tahun 1780, VOC membuangnya ke Tanjung Harapan, ujung selatan Afrika, karena dituduh bersekongkol dengan Inggris melawan Belanda. Dia dipenjara di Pulau Robben, pulau yang 184 tahun kemudian jadi penjara Nelson Mandela.
 
@@ -282,37 +284,39 @@ Dibuang sejauh ±11.800 km dari Tidore, malah jadi "Tuan Guru" di ujung Afrika �
 
 ## 8. Shot list final
 
-Video selesai 6 Des 2026 siang (WIB): `videos/titik-heran-103-pangeran-tidore-penjara-mandela.mp4` (30,0 detik, 1080x1920), sampul `videos/titik-heran-103-pangeran-tidore-penjara-mandela-sampul.jpg`. VO: satu take Akram v4, 30,04 detik, 62 kata terucap ("Al-Qur'an", "Tidore", "Tuan Guru" terbaca wajar). 5 jeda biasa dirapatkan (30,00 → 29,48 detik), jeda dramatis setelah "Tidore...", "di sana,", "tangannya..." dan "Kini..." dibiarkan utuh; tempo 1,003 (tidak ada kata yang dibuang). Master -14,9 LUFS, true peak -2,1 dBFS, watermark tipis di tengah, subtitle karaoke. Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep103.py; peta dari skema103.py.
+**Dipotong ulang Senin 7 Des 2026 siang WIB, sebelum tayang 17.00** (kalimat pertama tokoh dulu): `videos/titik-heran-103-pangeran-tidore-penjara-mandela.mp4` (30,0 detik, 1080x1920; file versi 6 Des ditimpa), sampul tetap `videos/titik-heran-103-pangeran-tidore-penjara-mandela-sampul.jpg`. VO: satu take baru Akram v4, 29,28 detik, 60 kata; dicek dengan transkrip ElevenLabs Scribe: "Tidore", "Al-Qur'an", "Nelson Mandela", "Tuan Guru" terbaca benar. Tidak ada jeda yang dirapatkan, tempo 1,0, jeda akhir 0,7 detik. Master -14,9 LUFS, true peak -2,4 dBFS, watermark tipis di tengah, subtitle karaoke. Gambar Higgsfield sama dengan versi 6 Des (dibuat lewat MCP atas permintaan Arif, dirapikan dengan prep103.py, ditambah H1b); peta dari skema103.py.
+
+Versi 6 Des (diganti): take 30,04 detik, 62 kata, 5 jeda dirapatkan, pembuka "Pulau penjara Nelson Mandela ternyata pernah mengurung pangeran dari Tidore..." dengan foto penjara, Mandela, Tidore dan Pulau Robben di detik 0–5,9.
 
 | # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
 |---|---|---|---|---|---|---|
-| 1 | 0:00–0:00,8 | Pulau penjara | `[curious]` | Blok sel penjara Pulau Robben, hitam-putih (foto asli), punch-in | foto 589020 | PULAU **PENJARA...** · pojok "foto: penjara Pulau Robben hari ini" |
-| 2 | 0:00,8–0:01,8 | Nelson Mandela | `[curious]` | Patung Nelson Mandela mengangkat kepalan tangan (foto asli), dorong maju | foto 997563 | **NELSON MANDELA** · pojok "foto: patung Nelson Mandela" |
-| 3 | 0:01,8–0:04,6 | ternyata pernah mengurung pangeran dari Tidore... | `[curious]` | Gunung dan dermaga Tidore (foto asli, utuh selebar layar di atas salinan buramnya) | foto 2547776 | PERNAH MENGURUNG **PANGERAN DARI TIDORE...** · pojok "foto: Tidore hari ini" |
-| 4 | 0:04,6–0:05,9 | dan di sana, | `[dramatic]` | Pulau Robben di tengah laut biru dari Table Mountain (foto asli), punch-in | foto 4605969 | DI **PULAU ROBBEN** ITU... · pojok "foto: Pulau Robben dilihat dari Table Mountain" |
-| 5 | 0:05,9–0:08,4 | dia menulis Al-Qur'an dari ingatan! | `[dramatic]` | Sel batu malam hari: Tuan Guru dari belakang menulis di bangku rendah, pelita tanah liat, tumpukan lembaran di depan (buram) | Higgsfield H1 | MENULIS **AL-QUR'AN** DARI **INGATAN!** · label "menurut riwayat" · pojok "ilustrasi" |
-| 6 | 0:08,4–0:10,8 | Belanda membuangnya ke ujung Afrika, | `[curious]` | Peta: mulai dekat di pin merah TIDORE, mundur ke Samudra Hindia, chip 1780, garis putus-putus kuning ke CAPE TOWN (Tanjung Harapan), lalu "±11.800 km (garis lurus)" | skema103.py (peta) | DIBUANG **BELANDA (VOC)** KE **UJUNG AFRIKA** · pojok "skema" |
-| 7 | 0:10,8–0:13,1 | mengira riwayatnya bakal tamat. | `[dramatic]` | Perahu dayung di laut kelabu menuju pulau datar; Tuan Guru dari belakang, pendayung bertopi tricorn | Higgsfield H2 | MENGIRA RIWAYATNYA **BAKAL TAMAT...** · pojok "ilustrasi" |
-| 8 | 0:13,1–0:15,9 | Setelah bebas, dia dipanggil Tuan Guru, | `[excited]` | Rumah warna-warni Bo-Kaap (foto asli), dorong maju | foto 8683881 | SETELAH BEBAS (1793) DIPANGGIL **"TUAN GURU"** · label "bahasa Melayu: guru yang dihormati" · pojok "foto: Bo-Kaap, Cape Town hari ini" |
-| 9 | 0:15,9–0:18,7 | dan mendirikan masjid pertama di Afrika Selatan! | `[excited]` | Jalan berbatu, rumah putih; Tuan Guru dari belakang di ambang pintu melambai, jemaah berdatangan, Table Mountain di belakang | Higgsfield H3 | MENDIRIKAN **MASJID PERTAMA** DI AFRIKA SELATAN! · label "Masjid Auwal, Bo-Kaap, 1794 · ia imam pertamanya" · pojok "ilustrasi" |
-| 10 | 0:18,7–0:20,7 | Al-Qur'an tulisan tangannya... | `[curious]` | Mushaf bersampul emas di atas kain (foto asli), dorong pelan | foto 5385906 | **AL-QUR'AN** TULISAN TANGANNYA... · pojok "foto: mushaf modern, bukan tulisan Tuan Guru" |
-| 11 | 0:20,7–0:22,6 | ditemukan di loteng masjid itu, | `[dramatic]` | Loteng kayu berdebu, seberkas cahaya; dua tangan mengangkat lembaran dari kantong kertas cokelat | Higgsfield H4 | DITEMUKAN DI **LOTENG MASJID** · label "pertengahan 1980-an, saat renovasi" (di bawah subtitle) · pojok "ilustrasi" |
-| 12 | 0:22,6–0:24,1 | dalam kantong kertas! | `[dramatic]` | H4 punch-in ke kantong kertas dan lembaran (tulisan buram) | Higgsfield H4b | DALAM **KANTONG KERTAS!** · pojok "ilustrasi" |
-| 13 | 0:24,1–0:24,9 | Kini... | `[dramatic]` | Rumah kuning-hijau Bo-Kaap (foto asli) | foto 3349542 | **KINI...** · pojok "foto: Bo-Kaap, Cape Town hari ini" |
-| 14 | 0:24,9–0:27,0 | dijaga dalam kotak antipeluru! | `[excited]` | Mushaf tua terbuka di kotak kaca di ruang masjid berkarpet hijau (halaman buram); kilatan putih di "antipeluru" | Higgsfield H5 | DIJAGA DALAM **KOTAK ANTIPELURU!** · label "tahan api dan antipeluru · dipajang di Masjid Auwal" (di bawah subtitle) · pojok "ilustrasi" |
-| 15 | 0:27,0–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Table Mountain saat senja dari seberang teluk (foto asli), zoom pelan | foto 5004905 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "foto: Table Mountain, Cape Town" |
+| 1 | 0:00–0:01,6 | Pangeran dari Tidore ini | `[curious]` | Tuan Guru dari belakang menulis di sel batu, pelita tanah liat di sampingnya; punch-in cepat (potongan H1 ke orang dan pelita) | Higgsfield H1b | PANGERAN **DARI TIDORE** · pojok "ilustrasi" |
+| 2 | 0:01,6–0:03,7 | menulis Al-Qur'an dari ingatan... | `[curious]` | H1 lebar: sel batu malam hari, jendela berjeruji, tumpukan lembaran di depan (buram), zoom pelan | Higgsfield H1 | MENULIS **AL-QUR'AN** DARI **INGATAN...** · label "menurut riwayat" · pojok "ilustrasi" |
+| 3 | 0:03,7–0:05,1 | di pulau penjara | `[dramatic]` | Blok sel penjara Pulau Robben, hitam-putih (foto asli), punch-in | foto 589020 | DI PULAU **PENJARA...** · pojok "foto: penjara Pulau Robben hari ini" |
+| 4 | 0:05,1–0:07,7 | yang kelak mengurung Nelson Mandela! | `[dramatic]` | Patung Nelson Mandela mengangkat kepalan tangan (foto asli), dorong maju; kilatan putih di "Mandela" | foto 997563 | YANG KELAK **MENGURUNG...**, lalu **NELSON MANDELA!** · pojok "foto: patung Nelson Mandela" |
+| 5 | 0:07,7–0:10,1 | Belanda membuangnya ke ujung Afrika, | `[curious]` | Peta: mulai dekat di pin merah TIDORE, mundur ke Samudra Hindia, chip 1780, garis putus-putus kuning ke CAPE TOWN (Tanjung Harapan), lalu "±11.800 km (garis lurus)" | skema103.py (peta) | DIBUANG **BELANDA (VOC)** KE **UJUNG AFRIKA** · pojok "skema" |
+| 6 | 0:10,1–0:12,6 | mengira riwayatnya bakal tamat. | `[dramatic]` | Perahu dayung di laut kelabu menuju pulau datar; Tuan Guru dari belakang, pendayung bertopi tricorn | Higgsfield H2 | MENGIRA RIWAYATNYA **BAKAL TAMAT...** · pojok "ilustrasi" |
+| 7 | 0:12,6–0:15,3 | Setelah bebas, dia dipanggil Tuan Guru, | `[excited]` | Rumah warna-warni Bo-Kaap (foto asli), dorong maju | foto 8683881 | SETELAH BEBAS (1793) DIPANGGIL **"TUAN GURU"** · label "bahasa Melayu: guru yang dihormati" · pojok "foto: Bo-Kaap, Cape Town hari ini" |
+| 8 | 0:15,3–0:18,2 | dan mendirikan masjid pertama di Afrika Selatan! | `[excited]` | Jalan berbatu, rumah putih; Tuan Guru dari belakang di ambang pintu melambai, jemaah berdatangan, Table Mountain di belakang | Higgsfield H3 | MENDIRIKAN **MASJID PERTAMA** DI AFRIKA SELATAN! · label "Masjid Auwal, Bo-Kaap, 1794 · ia imam pertamanya" · pojok "ilustrasi" |
+| 9 | 0:18,2–0:20,2 | Al-Qur'an tulisan tangannya... | `[curious]` | Mushaf bersampul emas di atas kain (foto asli), dorong pelan | foto 5385906 | **AL-QUR'AN** TULISAN TANGANNYA... · pojok "foto: mushaf modern, bukan tulisan Tuan Guru" |
+| 10 | 0:20,2–0:22,2 | ditemukan di loteng masjid itu, | `[dramatic]` | Loteng kayu berdebu, seberkas cahaya; dua tangan mengangkat lembaran dari kantong kertas cokelat | Higgsfield H4 | DITEMUKAN DI **LOTENG MASJID** · label "pertengahan 1980-an, saat renovasi" (di bawah subtitle) · pojok "ilustrasi" |
+| 11 | 0:22,2–0:23,9 | dalam kantong kertas! | `[dramatic]` | H4 punch-in ke kantong kertas dan lembaran (tulisan buram) | Higgsfield H4b | DALAM **KANTONG KERTAS!** · pojok "ilustrasi" |
+| 12 | 0:23,9–0:24,6 | Kini... | `[dramatic]` | Rumah kuning-hijau Bo-Kaap (foto asli) | foto 3349542 | **KINI...** · pojok "foto: Bo-Kaap, Cape Town hari ini" |
+| 13 | 0:24,6–0:26,9 | dijaga dalam kotak antipeluru! | `[excited]` | Mushaf tua terbuka di kotak kaca di ruang masjid berkarpet hijau (halaman buram); kilatan putih di "antipeluru" | Higgsfield H5 | DIJAGA DALAM **KOTAK ANTIPELURU!** · label "tahan api dan antipeluru · dipajang di Masjid Auwal" (di bawah subtitle) · pojok "ilustrasi" |
+| 14 | 0:26,9–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Table Mountain saat senja dari seberang teluk (foto asli), zoom pelan | foto 5004905 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "foto: Table Mountain, Cape Town" |
 
 Sampul: H1 (Tuan Guru dari belakang menulis di sel, lembaran di depan buram), bagian atas digelapkan, judul "PANGERAN TIDORE / DI PENJARA MANDELA / TULIS AL-QUR'AN DARI INGATAN!", label "ilustrasi".
 
 Perubahan dari storyboard:
+- **Re-cut 7 Des:** pembuka tokoh dulu. H1b (potongan H1: x 293–1200, y 333–1945 di prep103.py) membuka video, disusul H1 lebar; foto Tidore 2547776 dan Pulau Robben 4605969 tidak dipakai lagi. Teks layar "PULAU PENJARA" dipecah jadi DI PULAU PENJARA / YANG KELAK MENGURUNG / NELSON MANDELA! mengikuti VO.
 - **Tulisan di semua gambar AI diburamkan** (prep103.py): model menggambar naskahnya sebagai tulisan tangan mirip huruf Latin, bukan huruf Arab. Di H1 tumpukan lembaran di depan, di H4 bagian halaman yang bertulisan (tangan pekerja tetap tajam), di H5 halaman mushaf, lembaran lepas, dan pantulannya di kaca. Tidak ada huruf yang bisa dibaca.
 - **103-CS di-crop** ke dua panel kanan (duduk dan menulis dari belakang): dua panel berdiri menggambar Tuan Guru bertelanjang bahu, jadi tidak dipakai sebagai referensi.
 - **Peta dibuka dekat di Tidore lalu mundur** ke Samudra Hindia, supaya pin Tidore langsung terbaca; garis putus-putus hanya sketsa, bukan rute kapal. Label 1780 dan ±11.800 km ada di dalam peta, tidak jadi label terpisah.
 - **H3 (masjid 1794)**: rumahnya satu lantai beratap jerami, bukan dua lantai beratap datar seperti di prompt; tetap rumah Tanjung bergaya Belanda, dan tidak ada tulisan.
-- **Foto Tidore 2547776 dipasang utuh** (jenis b) karena fotonya sangat lebar; label H4 dan H5 dipindah ke bawah subtitle supaya lembaran dan kotak kaca tidak tertutup.
+- (Versi 6 Des) **Foto Tidore 2547776 dipasang utuh** (jenis b) karena fotonya sangat lebar. Label H4 dan H5 dipindah ke bawah subtitle supaya lembaran dan kotak kaca tidak tertutup.
 - H6 (sampul opsional) tidak dibuat; sampul dari H1. Teks layar tanpa emoji (font tidak punya emoji).
 
 Biaya produksi:
 - **Higgsfield (MCP, kredit berbayar; paket Unlimited tidak berlaku lewat MCP):** 103-CS dan 103-H1 Seedream 4.5 (2 × 1 kredit), 103-H2 sampai 103-H5 Nano Banana Pro 2K (4 × 2 kredit) = **10 kredit** untuk #103. Bersama #102 (13 kredit, termasuk H4 dan H5 yang dibuat ulang): **23 kredit** (estimasi awal 19, batas 25).
-- **ElevenLabs:** 1 take Akram v4, 547,95 kredit (±$0,10); transkrip gratis.
+- **ElevenLabs:** versi 6 Des 1 take Akram v4, 547,95 kredit (±$0,10); re-cut 7 Des 1 take baru, 533 kredit, ditambah transkrip Scribe untuk cek pelafalan, 161 kredit (±$0,03).
 - Pixabay gratis, peta buatan sendiri dari Natural Earth (gratis), vidIQ 0 kredit untuk video ini.

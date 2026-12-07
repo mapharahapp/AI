@@ -2851,10 +2851,11 @@ elif EP == "102":
     ]
     FIX = {"Pitagoras,": "Pythagoras,", "Pitagoras": "Pythagoras"}  # TTS spelling
 elif EP == "103":
-    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
-    AUDIO = "vo103.mp3"  # one v4 take, 30,04 s; plain pauses tightened, the dramatic ones after "Tidore...", "sana,",
-    # "tangannya..." and "Kini..." kept; TARGET speeds the rest up a little
-    TIGHT = {"tidore": 1.0, "sana": 1.0, "tangannya": 1.0, "kini": 1.0}
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.7, 30.0
+    AUDIO = "vo103.mp3"  # 7 Dec re-cut: new v4 take, 29,28 s, person-first hook ("Pangeran dari Tidore ini menulis
+    # Al-Qur'an dari ingatan... di pulau penjara yang kelak mengurung Nelson Mandela!"), no pause tightened.
+    # (6 Dec take: 30,04 s, opened "Pulau penjara Nelson Mandela...")
+    TIGHT = None  # the 29,28 s take is kept whole (natural pauses), PAD 0,7 lands it on 30,0 s
     Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
     LB = {"style": "Label", "pos": (5, 540, 1120)}
     LBL = {"style": "Label", "pos": (5, 540, 1500)}   # under the captions, clear of the pages in H4 and the case in H5
@@ -2867,15 +2868,15 @@ elif EP == "103":
     # manuscript in a thick glass case, blurred). Tuan Guru never shows a face; no AI script can be read.
     # skema103.py: peta (Indian Ocean, Tidore pin, dashed arc to Cape Town, 1780 chip, ±11.800 km).
     SHOTS = [
-        (0, "nelson", "img/589020.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "bw", "tag": "foto: penjara Pulau Robben hari ini"}),
-        ("nelson", "ternyata", "img/997563.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.3, "grade": "pop", "tag": "foto: patung Nelson Mandela"}),
-        ("ternyata", "dan", "img/2547776.jpg", 0, "b", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: Tidore hari ini"}),
-        ("dan", "dia", "img/4605969.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.42, "grade": "pop", "tag": "foto: Pulau Robben dilihat dari Table Mountain"}),
-        ("dia", "belanda", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        # 7 Dec hook: the person first (H1b punch on Tuan Guru writing, then H1 wide), the prison and Mandela as the twist
+        (0, "menulis", "img/H1b.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("menulis", "di", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("di", "yang", "img/589020.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "bw", "tag": "foto: penjara Pulau Robben hari ini"}),
+        ("yang", "belanda", "img/997563.jpg", 0, "f", False, {"zoom": 0.1, "pos": 0.3, "grade": "pop", "tag": "foto: patung Nelson Mandela"}),
         ("belanda", "mengira", "clips/skema_peta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
         ("mengira", "setelah", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
-        ("setelah", "dan#2", "img/8683881.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": BK}),
-        ("dan#2", "alquran#2", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("setelah", "dan", "img/8683881.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": BK}),
+        ("dan", "alquran#2", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
         ("alquran#2", "ditemukan", "img/5385906.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.6, "grade": "base", "tag": "foto: mushaf modern, bukan tulisan Tuan Guru"}),
         ("ditemukan", "dalam", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
         ("dalam", "kini", "img/H4b.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
@@ -2884,18 +2885,19 @@ elif EP == "103":
         ("follow", "end", "img/5004905.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": "foto: Table Mountain, Cape Town"}),
     ]
     TITLES = [
-        (0, "nelson", f"{{\\fs84}}{WT}PULAU\\N{{\\fs150}}{Y}PENJARA..."),
-        ("nelson", "ternyata", f"{{\\fs120}}{Y}NELSON\\NMANDELA"),
-        ("ternyata", "dan", f"{{\\fs76}}{WT}PERNAH MENGURUNG\\N{{\\fs110}}{Y}PANGERAN\\NDARI TIDORE..."),
-        ("dan", "dia", f"{{\\fs84}}{WT}DI {Y}PULAU ROBBEN\\N{{\\fs84}}{WT}ITU..."),
-        ("dia", "belanda", f"{{\\fs84}}{WT}MENULIS\\N{{\\fs140}}{Y}AL-QUR'AN\\N{{\\fs84}}{WT}DARI {Y}INGATAN!"),
-        ("dia", "belanda", "menurut riwayat", LB),
+        (0, "menulis", f"{{\\fs84}}{WT}PANGERAN\\N{{\\fs130}}{Y}DARI TIDORE"),
+        ("menulis", "di", f"{{\\fs84}}{WT}MENULIS\\N{{\\fs140}}{Y}AL-QUR'AN\\N{{\\fs84}}{WT}DARI {Y}INGATAN..."),
+        ("menulis", "di", "menurut riwayat", LB),
+        ("di", "yang", f"{{\\fs84}}{WT}DI PULAU\\N{{\\fs150}}{Y}PENJARA..."),
+        ("yang", "nelson", f"{{\\fs84}}{WT}YANG KELAK\\N{{\\fs110}}{Y}MENGURUNG..."),
+        ("nelson", "belanda", f"{{\\fs120}}{Y}NELSON\\NMANDELA!"),
+        ("mandela", "mandela+0.2", FLASH, {"raw": True}),
         ("belanda", "mengira", f"{{\\fs76}}{WT}DIBUANG {Y}BELANDA (VOC)\\N{{\\fs110}}{Y}KE UJUNG\\NAFRIKA"),
         ("mengira", "setelah", f"{{\\fs84}}{WT}MENGIRA RIWAYATNYA\\N{{\\fs140}}{Y}BAKAL\\NTAMAT..."),
-        ("setelah", "dan#2", f"{{\\fs76}}{WT}SETELAH BEBAS (1793)\\NDIPANGGIL\\N{{\\fs130}}{Y}\"TUAN GURU\""),
-        ("setelah", "dan#2", "bahasa Melayu: guru yang dihormati", LB),
-        ("dan#2", "alquran#2", f"{{\\fs84}}{WT}MENDIRIKAN\\N{{\\fs120}}{Y}MASJID PERTAMA\\N{{\\fs84}}{WT}DI AFRIKA SELATAN!"),
-        ("dan#2", "alquran#2", "Masjid Auwal, Bo-Kaap, 1794 · ia imam pertamanya", LB),
+        ("setelah", "dan", f"{{\\fs76}}{WT}SETELAH BEBAS (1793)\\NDIPANGGIL\\N{{\\fs130}}{Y}\"TUAN GURU\""),
+        ("setelah", "dan", "bahasa Melayu: guru yang dihormati", LB),
+        ("dan", "alquran#2", f"{{\\fs84}}{WT}MENDIRIKAN\\N{{\\fs120}}{Y}MASJID PERTAMA\\N{{\\fs84}}{WT}DI AFRIKA SELATAN!"),
+        ("dan", "alquran#2", "Masjid Auwal, Bo-Kaap, 1794 · ia imam pertamanya", LB),
         ("alquran#2", "ditemukan", f"{{\\fs130}}{Y}AL-QUR'AN\\N{{\\fs84}}{WT}TULISAN TANGANNYA..."),
         ("ditemukan", "dalam", f"{{\\fs84}}{WT}DITEMUKAN DI\\N{{\\fs130}}{Y}LOTENG\\NMASJID"),
         ("ditemukan", "dalam", "pertengahan 1980-an, saat renovasi", LBL),
