@@ -297,4 +297,39 @@ Jujur: kalau ditawari jadi pegawai toilet raja, gaji besar dan bisa curhat langs
 
 ## 8. Shot list final
 
-Diisi setelah video dibuat (waktu akhir mengikuti take Akram).
+Video selesai 7 Des 2026 malam (WIB): `videos/titik-heran-104-pegawai-toilet-raja-henry-viii.mp4` (30,0 detik, 1080x1920), subtitle `videos/titik-heran-104-pegawai-toilet-raja-henry-viii.srt`, sampul di Canva (lihat catatan sampul di bawah). VO: satu take Akram v4, 32,00 detik, 63 kata terucap ("Henri kedelapan", "Henri Noris" dan "be-a-be" terbaca benar). 7 jeda biasa dirapatkan (32,00 → 31,37 detik); jeda dramatis setelah "khusus...", "ratu...", "mati." dan "bos..." dibiarkan utuh; tempo 1,067, tidak ada kata yang dibuang ("Anehnya," dan "khusus" tetap ada). Master -14,9 LUFS, true peak -2,2 dBFS, watermark tipis di tengah, subtitle karaoke (FIX: "Henri kedelapan" → "Henry VIII", "Noris" → "Norris", "be-a-be" → "BAB"). Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep104.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:01,2 | Raja Henry VIII | `[curious]` | Lukisan Henry VIII berdiri (karya asli bengkel Holbein), punch-in ke bagian atas | foto 91067 | RAJA **HENRY VIII** · label "raja Inggris yang beristri 6" · pojok "lukisan: Henry VIII, bengkel Hans Holbein" |
+| 2 | 0:01,2–0:03,0 | menggaji pegawai khusus... | `[curious]` | Istana Hampton Court dari taman (utuh di atas salinan buramnya), dorong maju | foto 2299220 | MENGGAJI **PEGAWAI KHUSUS...** · pojok "foto: Istana Hampton Court, istana Henry VIII" |
+| 3 | 0:03,0–0:04,0 | untuk menemaninya | `[dramatic]` | Pispot keramik antik, punch-in | foto 2803939 | UNTUK MENEMANINYA... · pojok "foto: pispot antik" |
+| 4 | 0:04,0–0:05,4 | buang air besar! | `[dramatic]` | Kamar tidur kayu kuno dengan pispot di lantai; kilatan putih di "besar" | foto 1413522 | **BUANG AIR BESAR!** · pojok "foto: kamar tidur kuno" |
+| 5 | 0:05,4–0:07,5 | Tugasnya menyiapkan kain lap... | `[mischievously]` | Bilik Tudor berpanel kayu ek: si pegawai (dari belakang) berlutut di samping kursi toilet beludru, kain linen, baskom, kendi, lilin | Higgsfield H1 | TUGASNYA MENYIAPKAN **KAIN LAP...** · label "jabatannya: Groom of the Stool" · pojok "ilustrasi" |
+| 6 | 0:07,5–0:09,9 | dan melaporkan BAB raja ke dokter! | `[mischievously]` | Dari balik bahu si pegawai: tangannya menulis catatan dengan pena bulu; dokter istana berjubah hitam mengangkat labu kaca di belakang | Higgsfield H2 (take ke-2) | MELAPORKAN **BAB RAJA** KE DOKTER! · label "1539: BAB raja dilaporkan 'sangat bagus'" · pojok "ilustrasi" |
+| 7 | 0:09,9–0:12,7 | Anehnya, bangsawan berebut jabatan ini, | `[curious]` | Lorong istana: bangsawan muda berbaju beludru warna-warni (dari belakang) berdesakan meraih si pegawai di depan pintu ek | Higgsfield H3 | BANGSAWAN **BEREBUT** JABATAN INI · pojok "ilustrasi" |
+| 8 | 0:12,7–0:14,9 | karena bisa berduaan dengan raja! | `[curious]` | Bilik pribadi: raja berjubah brokat merah-emas (dari belakang, berjubah lengkap) duduk di kursi toilet, si pegawai membungkuk berbisik di telinganya | Higgsfield H4 | BISA **BERDUAAN DENGAN RAJA!** · label "akses pribadi ke raja = kekuasaan" · pojok "ilustrasi" |
+| 9 | 0:14,9–0:17,1 | Henry Norris, sahabat raja, | `[dramatic]` | Galeri panjang istana bermandi cahaya: raja merangkul si pegawai, berjalan menjauhi kamera | Higgsfield H5 | **HENRY NORRIS** SAHABAT RAJA · label "Groom of the Stool 1526-1536" · pojok "ilustrasi" |
+| 10 | 0:17,1–0:19,5 | jadi lebih kaya dari banyak bangsawan. | `[dramatic]` | Tumpukan koin emas kuno, dorong maju | foto 4744216 | LEBIH KAYA DARI **BANYAK BANGSAWAN** · label "dapat jabatan, tanah, dan rumah dari raja" · pojok "foto stok" |
+| 11 | 0:19,5–0:21,2 | Lalu dia dituduh selingkuh | `[dramatic]` | Gravir lama Henry VIII dikelilingi 6 istrinya (asli, PNG di atas kertas krem) | foto 1297149 | DITUDUH **SELINGKUH** · pojok "gravir lama: Henry VIII dan 6 istrinya" |
+| 12 | 0:21,2–0:22,5 | dengan sang ratu... | `[dramatic]` | Si pegawai (dari belakang) digiring dua penjaga berseragam merah bertombak melewati gerbang batu saat senja | Higgsfield H6 | DENGAN **RATU ANNE BOLEYN...** · label "kebanyakan sejarawan: tuduhannya rekayasa" · pojok "ilustrasi" |
+| 13 | 0:22,5–0:24,0 | dan dihukum mati. | `[dramatic]` | Menara Putih, Menara London, warna diredam | foto 1780559 | DAN **DIHUKUM MATI.** · label "Tower Hill, London, 17 Mei 1536" · pojok "foto: Menara London" |
+| 14 | 0:24,0–0:25,7 | Terlalu dekat dengan bos... | `[mischievously]` | Kantor modern: atasan membungkuk di belakang karyawan (video asli, mulai detik 1,0) | video 202135 | TERLALU DEKAT DENGAN **BOS...** · pojok "video stok" |
+| 15 | 0:25,7–0:27,1 | ternyata bahaya! | `[mischievously]` | Lukisan Henry VIII lagi, zoom pelan | foto 91067 | TERNYATA **BAHAYA!** · pojok "lukisan: Henry VIII, bengkel Hans Holbein" |
+| 16 | 0:27,1–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Kaca patri Henry VIII di Katedral Bristol, zoom pelan | foto 425568 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "foto: kaca patri Henry VIII, Katedral Bristol" |
+
+Sampul: dibuat di Canva (desain "Instagram Reels cover sejarah Henry VIII", 1080x1920, link: https://www.canva.com/d/GxDQH6GEBoKIHI2; unduh JPG dari Canva, file ekspor tidak bisa diambil dari server kerja Claude karena host unduhan Canva diblokir jaringan). Latar 104-H1 (si pegawai dari belakang di samping kursi toilet beludru), bingkai kecil lukisan Henry VIII di atas, judul "DIGAJI UNTUK MENEMANI RAJA BUANG AIR BESAR?!" (kuning-putih), "RAJA HENRY VIII", "@titikheran". Judul ada di dalam area tengah 3:4 (aman untuk potongan grid profil); bingkai lukisan di atas ikut terpotong sebagian di grid.
+
+Perubahan dari storyboard:
+- **H2 dibuat ulang** (take ke-2, Nano Banana Pro): take pertama (Seedream) memperlihatkan wajah si pegawai. Take kedua dari balik bahu, tapi pipi dan rahangnya masih terlihat, jadi digelapkan menjadi bayangan (prep104.py); coretan AI di kertas dibuat buram.
+- **H4**: pipi dan telinga si pegawai di dekat tangannya digelapkan supaya tidak ada wajah.
+- **H7 (sampul) tidak dibuat**; sampul dibuat di Canva dari H1 + lukisan 91067.
+- Label adegan 6 dipendekkan jadi "1539: BAB raja dilaporkan 'sangat bagus'"; label adegan 9 cukup "Groom of the Stool 1526-1536" (kutipan Eric Ives ada di caption).
+- Gravir 1297149 (PNG transparan) ditempel di atas latar krem; foto 252839 (cadangan) tidak dipakai.
+- Waktu akhir lebih panjang di adegan 1–4 dari perkiraan karena take 32,0 detik; "BUANG AIR BESAR" tetap muncul sebelum detik 4,1.
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar; paket Unlimited tidak berlaku lewat MCP):** 104-CS dan 104-H1 Seedream 4.5 (2 × 1 kredit), 104-H2 take pertama Seedream 4.5 (1 kredit, tidak dipakai), 104-H2 take kedua, 104-H3, 104-H4, 104-H5, 104-H6 Nano Banana Pro 2K (5 × 2 kredit) = **13 kredit** untuk #104. Bersama #105 (10 kredit): **23 kredit** (estimasi awal 20, batas 26; selisih 3 kredit untuk dua gambar yang dibuat ulang). Saldo 96 → 73.
+- **ElevenLabs:** 1 take Akram v4, 533 kredit (±$0,10); transkrip gratis.
+- **Canva:** sampul dibuat dengan fitur desain Canva (tanpa biaya tambahan yang terlihat dari sini).
+- Pixabay gratis, vidIQ 0 kredit untuk video ini.

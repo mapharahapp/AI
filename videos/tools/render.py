@@ -2789,6 +2789,134 @@ elif EP == "91":
                ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
                ("follow", "end", "gunung kita bikin 2 benua panik", LB)]
     FIX = {}  # numbers are in NUMS
+elif EP == "104":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo104.mp3"  # one v4 take, 32,0 s (TTS "Henri kedelapan", "be-a-be", "Henri Noris"); plain pauses tightened, the
+    # dramatic ones after "khusus...", "ratu...", "mati." and "bos..." kept; TARGET speeds the rest up a little
+    TIGHT = {"khusus": 1.0, "ratu": 1.0, "mati": 1.0, "bos": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    HOL = "lukisan: Henry VIII, bengkel Hans Holbein"
+    # Real pictures open the reel (the Holbein-workshop portrait, Hampton Court, an antique chamber pot, an old bedroom
+    # with a pot); the Higgsfield images of this batch (generated via MCP, 7 Dec 2026), framed by prep104.py: H1 (the
+    # groom kneels by the velvet close stool), H2 (over his shoulder he writes the note, the physician holds up a flask),
+    # H3 (nobles crowd him at the door), H4 (the king on the close stool, the groom bends to his ear), H5 (king and groom
+    # walk down the gallery), H6 (the groom led through a gate by two yeomen). Nobody's face shows. No skema.
+    SHOTS = [
+        (0, "menggaji", "img/91067.jpg", 0, "f", False, {"zoom": "punch", "top": 0.25, "grade": "pop", "tag": HOL}),
+        ("menggaji", "untuk", "img/2299220.jpg", 0, "b", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: Istana Hampton Court, istana Henry VIII"}),
+        ("untuk", "buang", "img/2803939.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.45, "grade": "base", "tag": "foto: pispot antik"}),
+        ("buang", "tugasnya", "img/1413522.jpg", 0, "b", False, {"zoom": 0.1, "grade": "base", "tag": "foto: kamar tidur kuno"}),
+        ("tugasnya", "dan", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dan", "anehnya", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("anehnya", "karena", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("karena", "henri#2", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("henri#2", "jadi", "img/H5.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("jadi", "lalu", "img/4744216.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.5, "grade": "pop", "tag": "foto stok"}),
+        ("lalu", "dengan#2", "img/1297149w.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "gravir lama: Henry VIII dan 6 istrinya"}),
+        ("dengan#2", "dan#2", "img/H6.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dan#2", "terlalu", "img/1780559.jpg", 0, "f", False, {"zoom": 0.08, "pos": 0.45, "grade": "muted", "tag": "foto: Menara London"}),
+        ("terlalu", "ternyata", "clips/202135.mp4", 1.0, "v", False, {"zoom": 0.06, "pos": 0.57, "grade": "base", "tag": "video stok"}),
+        ("ternyata", "follow", "img/91067.jpg", 0, "f", False, {"zoom": 0.12, "top": 0.1, "grade": "pop", "tag": HOL}),
+        ("follow", "end", "img/425568.jpg", 0, "f", False, {"zoom": 0.06, "grade": "pop", "tag": "foto: kaca patri Henry VIII, Katedral Bristol"}),
+    ]
+    TITLES = [
+        (0, "menggaji", f"{{\\fs84}}{WT}RAJA\\N{{\\fs150}}{Y}HENRY VIII"),
+        (0, "menggaji", "raja Inggris yang beristri 6", LB),
+        ("menggaji", "untuk", f"{{\\fs84}}{WT}MENGGAJI\\N{{\\fs130}}{Y}PEGAWAI\\NKHUSUS..."),
+        ("untuk", "buang", f"{{\\fs110}}{WT}UNTUK\\NMENEMANINYA..."),
+        ("buang", "tugasnya", f"{{\\fs150}}{Y}BUANG\\NAIR BESAR!"),
+        ("besar", "besar+0.2", FLASH, {"raw": True}),
+        ("tugasnya", "dan", f"{{\\fs84}}{WT}TUGASNYA MENYIAPKAN\\N{{\\fs140}}{Y}KAIN LAP..."),
+        ("tugasnya", "dan", "jabatannya: Groom of the Stool", LB),
+        ("dan", "anehnya", f"{{\\fs84}}{WT}MELAPORKAN\\N{{\\fs140}}{Y}BAB RAJA\\N{{\\fs84}}{WT}KE DOKTER!"),
+        ("dan", "anehnya", "1539: BAB raja dilaporkan 'sangat bagus'", LB),
+        ("anehnya", "karena", f"{{\\fs84}}{WT}BANGSAWAN\\N{{\\fs150}}{Y}BEREBUT\\N{{\\fs84}}{WT}JABATAN INI"),
+        ("karena", "henri#2", f"{{\\fs84}}{WT}BISA\\N{{\\fs130}}{Y}BERDUAAN\\NDENGAN RAJA!"),
+        ("karena", "henri#2", "akses pribadi ke raja = kekuasaan", LB),
+        ("henri#2", "jadi", f"{{\\fs150}}{Y}HENRY\\NNORRIS\\N{{\\fs84}}{WT}SAHABAT RAJA"),
+        ("henri#2", "jadi", "Groom of the Stool 1526-1536", LB),
+        ("jadi", "lalu", f"{{\\fs84}}{WT}LEBIH KAYA DARI\\N{{\\fs130}}{Y}BANYAK\\NBANGSAWAN"),
+        ("jadi", "lalu", "dapat jabatan, tanah, dan rumah dari raja", LB),
+        ("lalu", "dengan#2", f"{{\\fs84}}{WT}DITUDUH\\N{{\\fs160}}{Y}SELINGKUH"),
+        ("dengan#2", "dan#2", f"{{\\fs84}}{WT}DENGAN\\N{{\\fs120}}{Y}RATU ANNE\\NBOLEYN..."),
+        ("dengan#2", "dan#2", "kebanyakan sejarawan: tuduhannya rekayasa", LB),
+        ("dan#2", "terlalu", f"{{\\fs84}}{WT}DAN\\N{{\\fs140}}{Y}DIHUKUM\\NMATI."),
+        ("dan#2", "terlalu", "Tower Hill, London, 17 Mei 1536", LB),
+        ("terlalu", "ternyata", f"{{\\fs84}}{WT}TERLALU DEKAT\\N{{\\fs140}}{Y}DENGAN\\NBOS..."),
+        ("ternyata", "follow", f"{{\\fs84}}{WT}TERNYATA\\N{{\\fs170}}{Y}BAHAYA!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"Henri": "Henry", "kedelapan": "VIII", "Noris,": "Norris,", "be-a-be": "BAB"}  # TTS spellings
+elif EP == "105":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo105c.wav"  # one v4 take, 33,7 s (TTS "es-de", "Tanjung Balai"), "super red" cut by prep105.py vocut (the
+    # optional "cuma" has no quiet edge); plain pauses tightened a little more than the default, the dramatic ones after
+    # "Singapura..." and "perdagangannya..." kept; TARGET speeds the rest up
+    TIGHT = {"singapura": 1.0, "perdagangannya": 1.0, "esde": 0.24, "melorot": 0.2, "digoreng": 0.26,
+             "kenangkenangan": 0.26, "lauk#2": 0.2, "duri": 0.26, "meledak": 0.26}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    ARW = "foto: arwana super red"
+    # Real pictures open the reel (a super red arwana side-on and face-on, fish frying in a wok); the Higgsfield images
+    # of this batch (generated via MCP, 7 Dec 2026), framed by prep105.py: H1 (gloved hands with tweezers at the eye of
+    # the sedated arwana), H2 (the girls from behind at the tank), H3 (small hands net the arwana out), H4 (the father
+    # films the fried fish; faces blurred) and H4b (its punch-in on the phone), H5 (a 1970s fisherman, a wild silvery
+    # arwana on a basket of common fish). skema105.py: cites (1975, CITES Lampiran I, a red DILARANG DIPERDAGANGKAN stamp
+    # over an arwana outline) and harga (the rupiah photo darkened, a price line shooting up, axis without numbers).
+    SHOTS = [
+        (0, "dioperasi", "img/9086899.jpg", 0, "b", False, {"zoom": "punch", "grade": "pop", "tag": ARW}),
+        ("dioperasi", "tapi", "img/7297720.jpg", 0, "f", False, {"zoom": 0.12, "pos": 0.25, "top": 0.2, "grade": "pop", "tag": ARW}),
+        # 8 Dec QA: the frying clip alone held 4 s of the hook; split at "jadi" so the golden fried-fish photo lands on
+        # "lauk anak SD!", and the frying clip returns on "minta digoreng!" (its later seconds).
+        ("tapi", "jadi", "clips/221198.mp4", 0, "v", False, {"zoom": 0.06, "pos": 0.5, "grade": "base", "tag": "video: ikan digoreng (bukan arwana)"}),
+        ("jadi", "dokter", "img/7581019.jpg", 0, "f", False, {"zoom": "punch", "pos": 0.5, "grade": "pop", "tag": "foto: ikan goreng (bukan arwana)"}),
+        ("dokter", "karena", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("karena", "di#3", "clips/198477.mp4", 2.0, "v", False, {"zoom": 0.05, "pos": 0.03, "grade": "pop", "tag": "video: Marina Bay, Singapura"}),
+        ("di#3", "menjala", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("menjala", "minta", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("minta", "ayahnya#2", "clips/221198.mp4", 3.0, "v", False, {"zoom": 0.1, "pos": 0.5, "grade": "pop", "tag": "video: ikan digoreng (bukan arwana)"}),
+        ("ayahnya#2", "videokan", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("videokan", "padahal", "img/H4b.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("padahal", "hambar", "clips/86180.mp4", 1.0, "v", False, {"zoom": 0.05, "pos": 0.5, "grade": "muted", "tag": "video: rawa dan sungai hutan tropis"}),
+        ("hambar", "begitu", "img/H5.jpg", 0, "f", False, {"zoom": 0.07, "grade": "muted", "tag": "ilustrasi"}),
+        ("begitu", "harganya", "clips/skema_cites.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("harganya", "follow", "clips/skema_harga.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto: uang rupiah · skema"}),
+        ("follow", "end", "img/8260979.jpg", 0, "b", False, {"zoom": 0.08, "grade": "pop", "tag": ARW}),
+    ]
+    TITLES = [
+        (0, "dioperasi", f"{{\\fs84}}{WT}IKAN\\N{{\\fs150}}{Y}ARWANA\\NSUPER RED"),
+        ("dioperasi", "tapi", f"{{\\fs84}}{WT}DIOPERASI\\N{{\\fs140}}{Y}PLASTIK\\N{{\\fs84}}{WT}DI SINGAPURA..."),
+        ("tapi", "dokter", f"{{\\fs84}}{WT}TAPI DI SUMATRA, JADI\\N{{\\fs140}}{Y}LAUK\\NANAK SD!"),
+        ("tapi", "dokter", "dua kejadian berbeda, ikan sejenis", LB),
+        ("lauk", "lauk+0.2", FLASH, {"raw": True}),
+        ("dokter", "karena", f"{{\\fs84}}{WT}DOKTER IKAN\\N{{\\fs120}}{Y}MENGANGKAT\\NMATANYA"),
+        ("dokter", "karena", "operasi angkat mata ±90 dolar (NYT 2018)", LB),
+        ("karena", "di#3", f"{{\\fs84}}{WT}ARWANA =\\N{{\\fs130}}{Y}LAMBANG\\NSTATUS"),
+        ("karena", "di#3", "dan dipercaya membawa hoki", LB),
+        ("di#3", "menjala", f"{{\\fs84}}{WT}DI\\N{{\\fs120}}{Y}TANJUNGBALAI\\N{{\\fs76}}{WT}SUMATRA UTARA"),
+        ("di#3", "menjala", "Januari 2023", LB),
+        ("menjala", "minta", f"{{\\fs120}}{Y}MENJALA\\N{{\\fs84}}{WT}ARWANA SUPER RED\\NAYAHNYA..."),
+        ("menjala", "minta", "±Rp 5 juta kata sang ayah", LB),
+        ("minta", "ayahnya#2", f"{{\\fs90}}{WT}MINTA\\N{{\\fs160}}{Y}DIGORENG!"),
+        ("ayahnya#2", "videokan", f"{{\\fs100}}{WT}AYAHNYA\\NCUMA BILANG:"),
+        ("videokan", "padahal", f"{{\\fs90}}{WT}\"VIDEOKAN SAJA,\\N{{\\fs110}}{Y}BUAT\\NKENANG-KENANGAN\""),
+        ("videokan", "padahal", "kata sang ayah, Nizam Nababan (detikSumut)", LB),
+        ("padahal", "hambar", f"{{\\fs84}}{WT}PADAHAL DULU, ARWANA\\N{{\\fs140}}{Y}CUMA\\NIKAN LAUK"),
+        ("padahal", "hambar", "sebelum 1970-an", LB),
+        ("hambar", "begitu", f"{{\\fs150}}{Y}HAMBAR,\\NBANYAK\\NDURI!"),
+        ("hambar", "begitu", "kata Emily Voigt (National Geographic 2016)", LB),
+        # no title on "Begitu dunia melarang...": skema_cites fills the title area (1975, CITES, the stamp)
+        ("harganya", "follow", f"{{\\fs84}}{WT}HARGANYA\\N{{\\fs150}}{Y}MALAH\\NMELEDAK!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"es-de!": "SD!", "es-de": "SD"}  # TTS spelling
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -4754,6 +4882,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "101": [],
         "102": [],
         "103": [],
+        "104": [],
+        "105": [],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],

@@ -275,7 +275,7 @@ Yang bikin heran: dulu arwana memang cuma ikan lauk biasa, malah dianggap hambar
 Kirim ke teman yang bapaknya lebih sayang ikan hias daripada anaknya 🐟😂
 Follow @titikheran, besok ada yang lebih aneh 👀
 
-Gambar klinik ikan, keluarga, dan nelayan Kapuas adalah ilustrasi (wajah sengaja tidak diperlihatkan). Video dan foto ikan goreng adalah ikan konsumsi biasa, bukan arwana. Garis waktu dan panah harga adalah skema.
+Gambar klinik ikan, keluarga, dan nelayan Kapuas adalah ilustrasi (wajah sengaja tidak diperlihatkan). Video dan foto ikan goreng adalah ikan konsumsi biasa, bukan arwana. Animasi CITES 1975 dan panah harga adalah skema.
 Sumber: The New York Times 2018 (via Gulf News, "And now, cosmetic surgery for a pet fish"); detikSumut 12 dan 14 Jan 2023; Kompas 17 Jan 2023; National Geographic 2016 (wawancara Emily Voigt, "The Dragon Behind the Glass"); CITES; Republika Okt 2025
 
 #titikheran #arwana #ikanarwana #ikanhias #faktaunik
@@ -290,4 +290,41 @@ Bapak-bapak pecinta ikan hias, kalau arwana kalian dijala anak buat digoreng, bi
 
 ## 8. Shot list final
 
-Diisi setelah video dibuat (waktu akhir mengikuti take Akram).
+Video selesai 7 Des 2026 malam (WIB): `videos/titik-heran-105-arwana-oplas-jadi-lauk.mp4` (30,0 detik, 1080x1920), subtitle `videos/titik-heran-105-arwana-oplas-jadi-lauk.srt`, sampul di Canva (lihat catatan sampul di bawah). VO: satu take Akram v4, 33,68 detik, 65 kata ("es-de", "Tanjung Balai", "melorot", "kenang-kenangan" terbaca benar). Karena take di atas batas 33 detik, potongan opsional kedua dipakai: **"super red" dibuang dari VO** (prep105.py vocut; "cuma" tidak punya jeda bersih untuk dipotong), 33,68 → 32,98 detik; lalu 8 jeda biasa dirapatkan (→ 31,72 detik); jeda dramatis setelah "Singapura...", "ayahnya..." dan "perdagangannya..." dibiarkan utuh; tempo 1,079. VO kini 63 kata terucap. Master -14,9 LUFS, true peak -1,7 dBFS, watermark tipis di tengah, subtitle karaoke (FIX: "es-de" → "SD"). Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep105.py; dua animasi dari skema105.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:01,0 | Ikan arwana ini | `[curious]` | Arwana super red berenang (foto asli, utuh di atas salinan buramnya), punch-in | foto 9086899 | IKAN **ARWANA SUPER RED** · pojok "foto: arwana super red" |
+| 2 | 0:01,0–0:03,2 | dioperasi plastik di Singapura... | `[curious]` | Kepala arwana super red dari depan, mata besar, dorong maju | foto 7297720 | DIOPERASI **PLASTIK** DI SINGAPURA... · pojok "foto: arwana super red" |
+| 3 | 0:03,2–0:04,9 | tapi di Sumatra, | `[mischievously]` | Ikan digoreng di wajan berminyak mendidih (video asli) | video 221198 | TAPI DI SUMATRA, JADI **LAUK ANAK SD!** · label "dua kejadian berbeda, ikan sejenis" · pojok "video: ikan digoreng (bukan arwana)" |
+| 4 | 0:04,9–0:06,4 | jadi lauk anak SD! | `[mischievously]` | Ikan goreng keemasan di piring (foto asli), punch-in; kilatan putih di "lauk" | foto 7581019 | (judul dan label adegan 3 tetap) · pojok "foto: ikan goreng (bukan arwana)" |
+| 5 | 0:06,4–0:08,5 | Dokter ikan mengangkat matanya yang melorot, | `[curious]` | Klinik ikan: arwana super red di atas handuk basah, tangan bersarung biru memegang pinset di dekat matanya, selang air di mulutnya (tanpa wajah dokter) | Higgsfield H1 (crop mulai y 420) | DOKTER IKAN **MENGANGKAT MATANYA** · label "operasi angkat mata ±90 dolar (NYT 2018)" · pojok "ilustrasi" |
+| 6 | 0:08,5–0:10,4 | karena arwana lambang status! | `[curious]` | Marina Bay Sands dan kota Singapura senja (video asli, mulai detik 2,0) | video 198477 | ARWANA = **LAMBANG STATUS** · label "dan dipercaya membawa hoki" · pojok "video: Marina Bay, Singapura" |
+| 7 | 0:10,4–0:12,6 | Di Tanjungbalai, dua bocah SD | `[mischievously]` | Ruang tamu: dua anak berkaus rumah (dari belakang) di depan akuarium berisi arwana super red, satu memegang jaring | Higgsfield H2 | DI **TANJUNGBALAI** SUMATRA UTARA · label "Januari 2023" · pojok "ilustrasi" |
+| 8 | 0:12,6–0:14,2 | menjala arwana ayahnya... | `[mischievously]` | Tangan kecil mengangkat arwana super red dengan jaring hijau keluar dari akuarium, air memercik | Higgsfield H3 | **MENJALA** ARWANA SUPER RED AYAHNYA... · label "±Rp 5 juta kata sang ayah" · pojok "ilustrasi" |
+| 9 | 0:14,2–0:15,4 | minta digoreng! | `[mischievously]` | Ikan digoreng di wajan (video asli, detik 3,0 dst.) | video 221198 | MINTA **DIGORENG!** · pojok "video: ikan digoreng (bukan arwana)" |
+| 10 | 0:15,4–0:16,8 | Ayahnya cuma bilang: | `[warmly]` | Meja makan: sang ayah merekam piring ikan goreng dengan ponsel, dua anak duduk di seberang (wajah dan pipi dibuat buram) | Higgsfield H4 | AYAHNYA CUMA BILANG: · pojok "ilustrasi" |
+| 11 | 0:16,8–0:19,0 | videokan saja, buat kenang-kenangan. | `[warmly]` | Punch-in H4 ke ponsel yang merekam piring ikan goreng | Higgsfield H4b | "VIDEOKAN SAJA, **BUAT KENANG-KENANGAN**" · label "kata sang ayah, Nizam Nababan (detikSumut)" · pojok "ilustrasi" |
+| 12 | 0:19,0–0:21,8 | Padahal dulu, arwana cuma ikan lauk: | `[curious]` | Sungai berair gelap di hutan rawa tropis (video asli, mulai detik 1,0), warna diredam | video 86180 | PADAHAL DULU, ARWANA **CUMA IKAN LAUK** · label "sebelum 1970-an" · pojok "video: rawa dan sungai hutan tropis" |
+| 13 | 0:21,8–0:23,2 | hambar, banyak duri! | `[curious]` | Nelayan bercaping (dari belakang) di sampan, keranjang berisi arwana liar keperakan dan ikan sungai kecil, rumah panggung di tepi sungai; warna diredam | Higgsfield H5 (take ke-2) | **HAMBAR, BANYAK DURI!** · label "kata Emily Voigt (National Geographic 2016)" · pojok "ilustrasi" |
+| 14 | 0:23,2–0:25,6 | Begitu dunia melarang perdagangannya... | `[dramatic]` | Skema: "1975" pop-in, "CITES Lampiran I / perjanjian dagang satwa liar sedunia", siluet garis arwana, cap merah DILARANG DIPERDAGANGKAN menghantam layar (goyang + pendar merah); catatan "larangan perdagangan antarnegara; kini arwana hasil penangkaran berizin boleh diekspor (ber-microchip)" | skema105.py (skema_cites) | (tanpa judul render; teks ada di skema) · pojok "skema" |
+| 15 | 0:25,6–0:27,1 | harganya malah meledak! | `[excited]` | Uang rupiah digelapkan + garis harga kuning melesat naik dengan panah dan pendar; label "1970-an: ikan lauk" dan "kini: jutaan sampai ratusan juta rupiah"; catatan "larangan bikin langka, kolektor makin memburu (penjelasan Emily Voigt, National Geographic 2016)" | foto 7304261 + skema105.py (skema_harga) | HARGANYA **MALAH MELEDAK!** · pojok "foto: uang rupiah · skema" |
+| 16 | 0:27,1–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Arwana super red berenang (foto asli, utuh di atas salinan buramnya), zoom pelan | foto 8260979 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "foto: arwana super red" |
+
+Sampul: dibuat di Canva (desain "Super red arowana fact cover", 1080x1920, link: https://www.canva.com/d/KYpL_UD2owY6sMJ; unduh JPG dari Canva, file ekspor tidak bisa diambil dari server kerja Claude karena host unduhan Canva diblokir jaringan). Layout belah dua: atas 105-H1 (operasi mata arwana) berlabel "SINGAPURA: DIOPERASI PLASTIK", pita tengah "OPLAS ATAU DIGORENG?!" (kuning-putih), bawah 105-H4b (ayah merekam ikan goreng, wajah buram) berlabel "SUMATRA: JADI LAUK", "@titikheran". Canva awalnya menulis "@titkheran"; sudah dibetulkan. Judul utama ada di area tengah 3:4 (aman untuk grid profil); label Singapura di atas ikut terpotong di grid.
+
+Perubahan dari storyboard:
+- **"super red" dibuang dari VO** (baris 3) supaya tempo tidak lebih dari ±8%; teks layar adegan 1 dan 8 tetap menyebut ARWANA SUPER RED.
+- **Adegan 3 dipecah dua** (QA 7 Des): video wajan sendirian menahan hook 4 detik dan terlihat keruh; kini "tapi di Sumatra," di video wajan, lalu "jadi lauk anak SD!" di foto ikan goreng 7581019 yang keemasan. Video wajan kembali di "minta digoreng!" (detik 3,0 dst. dari klip), menggantikan foto 7581019.
+- **H1 di-crop** mulai y 420 karena model menggambar wajah dokter di bagian atas.
+- **H4**: telinga dan pipi sang ayah serta pipi kedua anak dibuat buram (mereka mewakili orang sungguhan); H4b punch-in ke ponsel dan piring.
+- **H5 dibuat ulang** (take ke-2): take pertama menggambar ikan bandeng berekor cagak, bukan arwana.
+- **H6 (sampul) tidak dibuat**; sampul dibuat di Canva dari H1 dan H4b.
+- Adegan 14: judul render dihapus karena menimpa tulisan "1975 / CITES" di skema; cap dibuat merah padat supaya terbaca di atas pendar merah.
+- Label adegan 8 dipendekkan jadi "±Rp 5 juta kata sang ayah" (angka penghobi ada di caption).
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar; paket Unlimited tidak berlaku lewat MCP):** 105-CS dan 105-H1 Seedream 4.5 (2 × 1 kredit), 105-H2, 105-H3, 105-H4 Nano Banana Pro 2K (3 × 2 kredit), 105-H5 dua take Seedream 4.5 (2 × 1 kredit; take pertama tidak dipakai) = **10 kredit** untuk #105. Bersama #104 (13 kredit): **23 kredit** (estimasi awal 20, batas 26). Saldo 96 → 73.
+- **ElevenLabs:** 1 take Akram v4, 566 kredit (±$0,10); transkrip gratis.
+- **Canva:** sampul dibuat dengan fitur desain Canva (tanpa biaya tambahan yang terlihat dari sini).
+- Pixabay gratis, vidIQ 0 kredit untuk video ini.
