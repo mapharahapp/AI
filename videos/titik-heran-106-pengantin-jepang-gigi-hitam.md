@@ -269,6 +269,7 @@ Dan ternyata... nenek moyang kita juga! Menghitamkan gigi tercatat di Aceh, Bata
 
 Kirim ke teman yang sebentar lagi nikah 💍🖤
 
+Catatan gambar: foto pengantin adalah foto masa kini dan cetakan kayu Kitagawa Utamaro adalah karya asli zaman Edo; gambar gigi hitam, toples paku, dan wanita Jawa adalah ilustrasi (tokoh rekaan); peta adalah skema.
 Sumber: National Diet Library Jepang (Kaleido, "Ohaguro"); Zumbroich (2009), Ethnobotany Research & Applications 7: 381–398.
 
 #titikheran #ohaguro #gigihitam #sejarahjepang #faktaunik
@@ -289,4 +290,43 @@ Kalau tradisi ini masih ada, kamu berani nikah dengan gigi hitam? 🖤😁 Nenek
 
 ## 8. Shot list final
 
-(Diisi saat video dibuat: waktu akhir per adegan mengikuti take Akram, VO, arahan suara, visual, ID Pixabay/Higgsfield, teks layar.)
+Video selesai 8 Des 2026 siang (WIB): `videos/titik-heran-106-pengantin-jepang-gigi-hitam.mp4` (30,0 detik, 1080x1920), subtitle `videos/titik-heran-106-pengantin-jepang-gigi-hitam.srt`, sampul di Canva (lihat catatan sampul di bawah). VO: satu take Akram v4, 32,40 detik, 64 kata terucap ("sake" dieja "saké" untuk TTS dan terbaca "sa-ke"; "manjakani" jelas). 5 jeda biasa dirapatkan (32,40 → 31,77 detik); jeda setelah "hitam...", "Kenapa?" dan "Tapi tunggu..." dibiarkan utuh; tempo 1,081, tidak ada kata yang dibuang setelah take. Master -14,9 LUFS, true peak -1,9 dBFS, watermark tipis di tengah, subtitle karaoke (FIX: "saké" → "sake"). Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep106.py; peta dibuat skema106.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:01,9 | Pengantin wanita Jepang zaman dulu | `[curious]` | Pengantin Jepang berkimono putih, kepala sedikit menunduk; punch-in. Tepi atas foto dipanjangkan (buram) supaya judul tidak menutupi hiasan rambut | foto 7486230 | **PENGANTIN JEPANG** · label "zaman Edo (1603-1868)" · pojok "foto stok: pengantin Jepang, masa kini" |
+| 2 | 0:01,9–0:03,8 | mengecat giginya hitam... | `[curious]` | Cetakan kayu asli Kitagawa Utamaro (wanita Edo menyeka wajah), zoom pelan | foto 74007 | MENGECAT GIGINYA **HITAM...** · label "namanya: ohaguro" · pojok "cetakan kayu: Kitagawa Utamaro, zaman Edo" |
+| 3 | 0:03,8–0:06,2 | pakai air rendaman besi tua! | `[dramatic]` | Paku berkarat makro, punch-in; kilatan putih di kata "besi" (detik 5,0) | foto 4544466 | PAKAI AIR **RENDAMAN...** lalu **BESI TUA!** · pojok "foto: paku berkarat" |
+| 4 | 0:06,2–0:08,8 | Paku berkarat direndam cuka dan sake | `[mischievously]` | Toples tanah liat berisi paku berkarat dalam cairan cokelat keruh, gayung bambu, botol sake, kendi cuka, teko, mangkuk air beras; dapur Edo remang | Higgsfield H1 | PAKU BERKARAT DIRENDAM **CUKA + SAKE** · label "plus air beras dan teh (kanemizu)" · pojok "ilustrasi" |
+| 5 | 0:08,8–0:09,8 | sampai busuk, | `[mischievously]` | Oharu di samping toples, menjepit hidung, mata terpejam, wajah mengernyit; punch-in | Higgsfield H2 | SAMPAI **BUSUK** · pojok "ilustrasi" |
+| 6 | 0:09,8–0:11,2 | lalu dioles bersama | `[curious]` | Puru pohon ek dan biji ek di atas kayu, dorong maju | foto 1720391 | label "puru: benjolan pohon kaya tanin" · pojok "foto: puru pohon ek (manjakani)" |
+| 7 | 0:11,2–0:12,8 | serbuk mirip manjakani. | `[curious]` | Oharu di depan pintu shoji, mengoles gigi dengan sikat ranting; giginya sudah hitam | Higgsfield H3 | SERBUK MIRIP **MANJAKANI** · label "fushiko: serbuk puru daun sumak" · pojok "ilustrasi" |
+| 8 | 0:12,8–0:13,7 | Kenapa? | `[dramatic]` | Oharu tersenyum lebar, gigi hitam mengilap (bidikan lebar), punch-in | Higgsfield H4 | **KENAPA?** · pojok "ilustrasi" |
+| 9 | 0:13,7–0:16,1 | Hitam tak bisa diubah jadi warna lain... | `[dramatic]` | Gambar yang sama, crop dekat ke senyum gigi hitam, zoom pelan | Higgsfield H4 (crop dekat) | HITAM TAK BISA **DIUBAH** JADI WARNA LAIN... · pojok "ilustrasi" |
+| 10 | 0:16,1–0:17,2 | tanda setia, | `[dramatic]` | Pasangan pengantin Jepang dari belakang di bawah payung merah | foto 1867933 | TANDA **SETIA** · label "dimulai saat menikah" · pojok "foto stok: pengantin Jepang, masa kini" |
+| 11 | 0:17,2–0:18,6 | semacam cincin kawin! | `[dramatic]` | Tangan pengantin bercincin kawin di atas buket bunga, punch-in | foto 1837148 | SEMACAM **CINCIN KAWIN!** · pojok "foto stok" |
+| 12 | 0:18,6–0:21,4 | Ramuannya dipercaya mencegah gigi berlubang. | `[curious]` | Model gigi (foto utuh di atas salinan buramnya), dorong maju pelan | foto 1514697 | DIPERCAYA MENCEGAH **GIGI BERLUBANG** · label "dipercaya, bukan terbukti: asamnya juga bisa merusak gigi" · pojok "foto stok: model gigi" |
+| 13 | 0:21,4–0:22,4 | Tapi tunggu... | `[dramatic]` | Kilatan putih, lalu peta Nusantara gelap; pulau-pulau menyala dan tulisan "NUSANTARA" muncul | skema106 (kosong) | TAPI **TUNGGU...** · pojok "skema" |
+| 14 | 0:22,4–0:24,1 | nenek moyang kita di Jawa, | `[dramatic]` | Wanita desa Jawa berkebaya cokelat, sanggul berhias melati, tersenyum bergigi hitam di beranda rumah kayu | Higgsfield H5 (take ke-2) | NENEK MOYANG KITA **DI JAWA** · pojok "ilustrasi" |
+| 15 | 0:24,1–0:24,8 | Batak, | `[dramatic]` | Rumah adat Batak di tepi Danau Toba (foto utuh di atas salinan buramnya) | foto 3801729 | **BATAK** · pojok "foto: rumah Batak, Danau Toba" |
+| 16 | 0:24,8–0:25,7 | sampai Minang | `[dramatic]` | Istana Pagaruyung, atap gonjong (foto utuh di atas salinan buramnya) | foto 3541493 | SAMPAI **MINANG** · pojok "foto: Istana Pagaruyung, Sumatra Barat" |
+| 17 | 0:25,7–0:27,2 | juga menghitamkan gigi! | `[dramatic]` | Peta Nusantara: 9 titik menyala satu per satu dengan namanya (Aceh, Batak Karo, Minangkabau, Sunda, Jawa, Madura, Bali, Dayak, Bugis-Makassar) | skema106 (titik) | JUGA MENGHITAMKAN **GIGI!** · label "tercatat di banyak suku (Zumbroich 2009)" · pojok "skema" |
+| 18 | 0:27,2–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Senyum gigi hitam Oharu (bidikan lebar), zoom keluar pelan | Higgsfield H4 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "ilustrasi" |
+
+Sampul: dibuat di Canva (desain "Titik Heran #106 sampul - Gigi dicat hitam pakai besi tua", 1080x1920, link: https://www.canva.com/d/vwNUf3YqPePUrl3; unduh JPG dari Canva, file ekspor tidak bisa diambil dari server kerja Claude karena host unduhan Canva diblokir jaringan). Latar 106-H4 (senyum gigi hitam Oharu, bagian kimono digelapkan halus untuk judul; `videos/sampul/src/106-latar-sampul.jpg`), tag "PENGANTIN JEPANG ZAMAN DULU", judul "GIGI DICAT HITAM" (putih) "PAKAI BESI TUA?!" (kuning), "@titikheran". Semua teks ada di dalam area tengah 3:4 (aman untuk potongan grid profil). Kuota "buat desain dengan AI" di Canva sedang habis hari ini, jadi sampul dibuat dengan menyalin tata letak sampul #104 lalu mengganti gambar dan teksnya.
+
+Perubahan dari storyboard:
+- **VO 64 kata**: kata opsional "malah" dibuang sebelum take ("Ramuannya dipercaya mencegah gigi berlubang."). Take 32,4 detik, jadi adegan 1–3 lebih panjang dari perkiraan: "HITAM..." muncul di detik 1,9, "BESI TUA!" di detik 5,0, ilustrasi pertama (H1) di detik 6,2.
+- **Adegan 8 dipecah dua**: bidikan lebar H4 untuk "Kenapa?" (0,9 detik), lalu crop dekat ke senyum untuk "Hitam tak bisa diubah jadi warna lain...", supaya tidak ada gambar diam 3 detik. H4 keluar dari model dengan pita buram di atas dan bawah; dirapikan prep106.py (bagian bawah digambar ulang dari kimono dan digelapkan).
+- **H2, H3, H4 dan H5 dibuat di Nano Banana Pro 2K** (lebih patuh untuk "semua gigi hitam"). **H5 take pertama (Seedream 4.5) tidak dipakai**; take kedua di Nano Banana Pro yang masuk video.
+- **Peta dipakai dua kali**: versi kosong untuk "Tapi tunggu..." dan versi 9 titik untuk "juga menghitamkan gigi!". Nama 9 suku ditulis langsung di peta, jadi labelnya cukup "tercatat di banyak suku (Zumbroich 2009)".
+- **Label dipendekkan**: adegan 4 "plus air beras dan teh (kanemizu)"; adegan 6 "puru: benjolan pohon kaya tanin" dan adegan 7 "fushiko: serbuk puru daun sumak" (menggantikan "mirip, bukan sama"); adegan 12 "dipercaya, bukan terbukti: asamnya juga bisa merusak gigi".
+- **Tanpa emoji di judul layar** (font judul tidak punya emoji); emoji tetap ada di caption.
+- Beberapa gambar digeser atau di-crop (prep106.py) supaya wajah, gigi, paku dan cincin tidak tertutup judul atau subtitle.
+- Foto cadangan 428557 tidak dipakai (ternyata pelat logam berpaku bengkok). **H6 (sampul) tidak dibuat**; sampul dibuat di Canva dari H4.
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar):** 106-CS dan 106-H1 Seedream 4.5 (2 × 1 kredit), 106-H5 take pertama Seedream 4.5 (1 kredit, tidak dipakai), 106-H2, 106-H3, 106-H4, 106-H5 take kedua Nano Banana Pro 2K (4 × 2 kredit) = **11 kredit** untuk #106. Bersama #107 (14 kredit): **25 kredit** (estimasi awal 21, batas 27; selisih 4 kredit: 106-H5 diulang di Nano Banana Pro dan satu gambar tambahan 107-H8 untuk hook). Saldo 5.991 → 5.966.
+- **ElevenLabs:** 1 take Akram v4, 524 kredit (±$0,10); transkrip gratis. Bersama #107: 1.073 kredit (±$0,20).
+- **Canva:** sampul dibuat dengan menyalin dan mengedit desain (tanpa biaya tambahan yang terlihat dari sini).
+- Pixabay gratis, vidIQ 0 kredit untuk video ini.

@@ -270,6 +270,7 @@ Rekornya? Lykke 🎓 Datang tahun 2003 umur ±1 bulan, beratnya cuma 1,3 kg, dit
 
 Kirim ke teman yang kuliahnya nggak lulus-lulus 🎓😂
 
+Catatan gambar: foto dan video orangutan adalah stok (sebagian dari kebun binatang, bukan dari BOS, dan bukan Lykke); gambar gerobak, pengasuh, ular mainan, dan Lykke adalah ilustrasi (pengasuhnya tokoh rekaan).
 Sumber: BOS Australia (Forest Schools), Red Apes/BOS UK (Juni 2026), CNN Indonesia (1 Des 2026), Upworthy.
 
 #titikheran #orangutan #sekolahhutan #kalimantan #faktaunik
@@ -294,4 +295,46 @@ Orangutan aja akhirnya lulus setelah hampir 22 tahun... kamu udah semester berap
 
 ## 8. Shot list final
 
-(Diisi saat video dibuat: waktu akhir per adegan mengikuti take Akram, VO, arahan suara, visual, ID Pixabay/Higgsfield, teks layar.)
+Video selesai 8 Des 2026 siang (WIB): `videos/titik-heran-107-sekolah-hutan-orangutan.mp4` (30,0 detik, 1080x1920), subtitle `videos/titik-heran-107-sekolah-hutan-orangutan.srt`, sampul di Canva (lihat catatan sampul di bawah). VO: satu take Akram v4, 33,12 detik, 64 kata terucap ("Lykke" dieja "Likke" untuk TTS dan terbaca benar; "orangutan" jelas; "delapan" dan "dua puluh" ditulis huruf di teks TTS). 7 jeda biasa dirapatkan (33,12 → 32,00 detik); jeda setelah "sekolah...", "kuliahnya..." dan "lulus-lulus." dibiarkan utuh; tempo 1,088, tidak ada kata yang dibuang. Master -14,9 LUFS, true peak -2,3 dBFS, watermark tipis di tengah, subtitle karaoke (FIX: "Likke" → "Lykke"; angka "8" dan "20" sebagai digit). Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep107.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:01,6 | Bayi orangutan di Kalimantan | `[curious]` | Wajah bayi orangutan dari dekat (crop), punch-in | foto 2943873 | BAYI **ORANGUTAN** DI KALIMANTAN · pojok "foto: bayi orangutan Kalimantan (kebun binatang)" |
+| 2 | 0:01,6–0:03,0 | berangkat sekolah... | `[curious]` | Foto yang sama lebih lebar: memegang ranting di dekat kepala seperti sedang berpikir (foto utuh di atas salinan buramnya) | foto 2943873 | BERANGKAT **SEKOLAH...** · pojok "foto: bayi orangutan Kalimantan (kebun binatang)" |
+| 3 | 0:03,0–0:04,5 | naik gerobak dorong! | `[dramatic]` | Gerobak dorong hijau berisi tiga bayi orangutan berselimut biru di jalan setapak hutan, didorong pengasuh (wajahnya di luar frame); kilatan putih, punch-in | Higgsfield H8 | NAIK GEROBAK **DORONG!** · label "julukannya: bus sekolah hutan" · pojok "ilustrasi" |
+| 4 | 0:04,5–0:06,1 | Mereka kehilangan induk, | `[curious]` | Orangutan muda bermuka murung di antara tali, warna diredam | foto 2130974 | MEREKA **KEHILANGAN INDUK** · label "yatim atau terpisah dari induknya" · pojok "foto stok" |
+| 5 | 0:06,1–0:07,4 | yang mengajari anaknya | `[curious]` | Induk dan anak orangutan di dahan pohon hutan (foto utuh di atas salinan buramnya) | foto 3985939 | INDUK MENGAJARI **ANAKNYA** · pojok "foto: induk dan anak orangutan di Kalimantan" |
+| 6 | 0:07,4–0:08,7 | sampai 8 tahun. | `[curious]` | Induk orangutan memeluk anaknya | foto 3534153 | SAMPAI **8 TAHUN** · pojok "foto stok" |
+| 7 | 0:08,7–0:10,5 | Pengasuhnya jadi guru: | `[mischievously]` | Bu Sari (pengasuh rekaan, berjilbab biru) berjongkok menunjukkan ranting kepada tiga bayi orangutan yang duduk berjajar | Higgsfield H2 | PENGASUHNYA JADI **GURU** · pojok "ilustrasi" |
+| 8 | 0:10,5–0:11,4 | memanjat, | `[mischievously]` | Orangutan bergelantungan di pohon (video asli) | video 180691 | **MEMANJAT** · pojok "video stok" |
+| 9 | 0:11,4–0:12,5 | bikin sarang... | `[mischievously]` | Bu Sari dan tiga bayi melipat dahan berdaun menjadi sarang di lantai hutan | Higgsfield H3 | BIKIN **SARANG...** · pojok "ilustrasi" |
+| 10 | 0:12,5–0:13,2 | sampai pura-pura | `[mischievously]` | Ular sanca hijau melingkar di dahan (video asli) | video 212324 | SAMPAI **PURA-PURA...** · label "di hutan, ular = bahaya" · pojok "video stok" |
+| 11 | 0:13,2–0:14,8 | menjerit lihat ular mainan! | `[mischievously]` | Bu Sari jatuh terduduk, mulut terbuka menjerit pura-pura; ular plastik hijau mengilap di tanah; tiga bayi berpelukan melongo; punch-in | Higgsfield H4 | MENJERIT LIHAT **ULAR MAINAN!** · label "supaya mereka belajar takut ular" · pojok "ilustrasi" |
+| 12 | 0:14,8–0:17,4 | Lulus, lanjut "kuliah" di pulau, | `[curious]` | Sungai cokelat di antara hutan lebat dari udara (video asli, mulai detik 2,0) | video 90029 | LULUS? LANJUT **"KULIAH"** DI PULAU · label "pulau pra-pelepasliaran, mis. Pulau Salat" · pojok "video stok" |
+| 13 | 0:17,4–0:18,7 | baru dilepas ke hutan. | `[curious]` | Kandang kayu terbuka di tepi sungai, orangutan memanjat batang pohon, dua petugas terlihat dari belakang | Higgsfield H5 | BARU DILEPAS **KE HUTAN** · label "26 Nov 2026: 7 orangutan dilepas (BOS)" · pojok "ilustrasi" |
+| 14 | 0:18,7–0:20,7 | Tapi ada yang kuliahnya... | `[dramatic]` | Orangutan dewasa menopang dagu di lengan, tatapan bosan (foto utuh di atas salinan buramnya) | foto 10524944 | TAPI ADA YANG **KULIAHNYA...** · pojok "foto stok (bukan Lykke)" |
+| 15 | 0:20,7–0:22,1 | nggak lulus-lulus. | `[dramatic]` | Foto yang sama, crop dekat ke wajah, punch-in | foto 10524944 | **NGGAK LULUS-LULUS** · pojok "foto stok (bukan Lykke)" |
+| 16 | 0:22,1–0:24,0 | Lykke masuk sejak bayi... | `[mischievously]` | Pengasuh menggendong bayi orangutan mungil berselimut biru di pondok kayu | Higgsfield H6 | **LYKKE** MASUK SEJAK BAYI · label "datang 2003, umur ±1 bulan" · pojok "ilustrasi" |
+| 17 | 0:24,0–0:25,2 | baru lulus Juni lalu, | `[mischievously]` | Orangutan dewasa duduk di dahan, tajuk hutan berkabut saat pagi | Higgsfield H7 | BARU LULUS **JUNI 2026** · label "dilepas ke TN Bukit Baka Bukit Raya" · pojok "ilustrasi" |
+| 18 | 0:25,2–0:27,3 | setelah lebih dari 20 tahun! | `[mischievously]` | Topi toga dilempar ke langit biru (video asli, mulai detik 4,0) | video 370206 | SETELAH LEBIH DARI **20 TAHUN!** · label "hampir 22 tahun rehabilitasi (BOS)" · pojok "video stok" |
+| 19 | 0:27,3–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Induk dan bayi orangutan berpelukan di rumput (foto utuh di atas salinan buramnya), zoom keluar pelan | foto 5088615 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "foto stok" |
+
+Sampul: dibuat di Canva (desain "Titik Heran #107 sampul - Bayi orangutan sekolah naik gerobak", 1080x1920, link: https://www.canva.com/d/B1WApuKFZHRSpTD; unduh JPG dari Canva, file ekspor tidak bisa diambil dari server kerja Claude karena host unduhan Canva diblokir jaringan). Latar 107-H8 (tiga bayi orangutan di gerobak, digeser turun dan bagian atas digelapkan halus untuk judul; `videos/sampul/src/107-latar-sampul.jpg`), tag "SEKOLAH HUTAN DI KALIMANTAN", judul "BAYI ORANGUTAN" (kuning) "SEKOLAH NAIK GEROBAK?!" (putih), "@titikheran". Semua teks ada di dalam area tengah 3:4 (aman untuk potongan grid profil). Kuota "buat desain dengan AI" di Canva sedang habis hari ini, jadi sampul dibuat dengan menyalin tata letak sampul #104 lalu mengganti gambar dan teksnya.
+
+Perubahan dari storyboard:
+- **Hook pakai H8 (gambar tambahan), bukan H1.** Di H1 wajah pengasuh jatuh tepat di area judul, dan kalau digeser bayi-bayinya tertutup subtitle. H8 adalah bidikan depan yang lebih dekat: tiga bayi di gerobak, wajah pengasuh di luar frame. H1 tetap dipakai sebagai jangkar tokoh untuk H2–H4.
+- **Pembuka diganti**: foto 3085394 ternyata gelap dan posisinya miring, jadi detik 0–3 memakai foto 2943873 dalam dua potongan (wajah dekat, lalu lebih lebar dengan rantingnya). Foto ini bertag Borneo dan kebun binatang, jadi labelnya "foto: bayi orangutan Kalimantan (kebun binatang)".
+- **Adegan 4**: foto 2130974 (orangutan muda bermuka murung) menggantikan 4164889.
+- **Adegan 5 dipecah dua**: 3985939 untuk "yang mengajari anaknya" dan 3534153 (tadinya cadangan) untuk "sampai 8 tahun", supaya angka 8 punya gambarnya sendiri.
+- **Adegan 13 dipecah dua**: foto 10524944 utuh untuk "Tapi ada yang kuliahnya...", lalu crop dekat ke wajah untuk "nggak lulus-lulus." Foto ini diambil di Perth Zoo, jadi labelnya "foto stok (bukan Lykke)".
+- **Label dipendekkan**: adegan 12 "pulau pra-pelepasliaran, mis. Pulau Salat"; adegan 13 "26 Nov 2026: 7 orangutan dilepas (BOS)" (nama taman nasional pindah ke adegan 17); adegan 16 "datang 2003, umur ±1 bulan" (berat 1,3 kg ada di caption).
+- **Tanpa emoji di judul layar** (font judul tidak punya emoji); emoji tetap ada di caption.
+- **Tempo 1,088**, sedikit di atas patokan ±8%, supaya pas 30,0 detik tanpa membuang kata "sampai" atau "di Kalimantan".
+- Beberapa gambar digeser atau di-crop (prep107.py) supaya wajah orangutan dan pengasuh tidak tertutup judul atau subtitle. Di H6 wajah pengasuh terlihat sebagian (tokoh rekaan, bukan orang nyata).
+- Aset yang diunduh tapi tidak dipakai: foto 3085394, 4164889, 3980202.
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar):** 107-CS, 107-H1, 107-H5, 107-H7 Seedream 4.5 (4 × 1 kredit), 107-H2, 107-H3, 107-H4, 107-H6, 107-H8 Nano Banana Pro 2K (5 × 2 kredit) = **14 kredit** untuk #107. Bersama #106 (11 kredit): **25 kredit** (estimasi awal 21, batas 27; selisih 4 kredit: 106-H5 diulang di Nano Banana Pro dan satu gambar tambahan 107-H8 untuk hook). Saldo 5.991 → 5.966.
+- **ElevenLabs:** 1 take Akram v4, 549 kredit (±$0,10); transkrip gratis. Bersama #106: 1.073 kredit (±$0,20).
+- **Canva:** sampul dibuat dengan menyalin dan mengedit desain (tanpa biaya tambahan yang terlihat dari sini).
+- Pixabay gratis, vidIQ 0 kredit untuk video ini.

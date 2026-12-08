@@ -2917,6 +2917,145 @@ elif EP == "105":
         ("follow", "end", "besok ada yang lebih aneh", LBL),
     ]
     FIX = {"es-de!": "SD!", "es-de": "SD"}  # TTS spelling
+elif EP == "106":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo106.mp3"  # one v4 take, 32,4 s (TTS "saké"; "malah" dropped from the script before the take); plain pauses
+    # tightened, the dramatic ones after "hitam...", "Kenapa?" and "tunggu..." kept; TARGET speeds the rest up a little
+    TIGHT = {"hitam": 1.0, "kenapa": 1.0, "tunggu": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    BRIDE = "foto stok: pengantin Jepang, masa kini"
+    # Real pictures open the reel (a present-day bride in a white kimono, an Utamaro woodblock print of the Edo period, a
+    # rusty nail); the Higgsfield images of this batch (generated via MCP, 8 Dec 2026), framed by prep106.py: H1 (the clay
+    # jar of rusty nails with sake, vinegar and rice water), H2 (the bride pinches her nose at the jar), H3 (she paints
+    # her teeth at the bronze mirror), H4 (her wide smile, all teeth black; H4c its closer cut), H5 (a Javanese village
+    # woman of the 19th century with black teeth). skema106.py: kosong (western Nusantara lights up) and titik (nine
+    # dots with names, Zumbroich 2009).
+    SHOTS = [
+        (0, "mengecat", "img/7486230.jpg", 0, "f", False, {"zoom": "punch", "top": 0.27, "grade": "pop", "tag": BRIDE}),
+        ("mengecat", "pakai", "img/74007v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "cetakan kayu: Kitagawa Utamaro, zaman Edo"}),
+        ("pakai", "paku", "img/4544466v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto: paku berkarat"}),
+        ("paku", "sampai", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("sampai", "lalu", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("lalu", "serbuk", "img/1720391v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": "foto: puru pohon ek (manjakani)"}),
+        ("serbuk", "kenapa", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("kenapa", "hitam#2", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("hitam#2", "tanda", "img/H4c.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("tanda", "semacam", "img/1867933.jpg", 0, "f", False, {"zoom": 0.08, "top": 0.25, "pos": 0.35, "grade": "pop", "tag": BRIDE}),
+        ("semacam", "ramuannya", "img/1837148v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("ramuannya", "tapi", "img/1514697v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "foto stok: model gigi"}),
+        ("tapi", "nenek", "clips/skema_kosong.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("nenek", "batak", "img/H5.jpg", 0, "f", False, {"zoom": 0.09, "grade": "base", "tag": "ilustrasi"}),
+        ("batak", "sampai#2", "img/3801729v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: rumah Batak, Danau Toba"}),
+        ("sampai#2", "juga", "img/3541493v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: Istana Pagaruyung, Sumatra Barat"}),
+        ("juga", "follow", "clips/skema_titik.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "img/H4.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "mengecat", f"{{\\fs84}}{WT}PENGANTIN\\N{{\\fs150}}{Y}JEPANG"),
+        (0, "mengecat", "zaman Edo (1603-1868)", LBL),
+        ("mengecat", "pakai", f"{{\\fs84}}{WT}MENGECAT GIGINYA\\N{{\\fs170}}{Y}HITAM..."),
+        ("mengecat", "pakai", "namanya: ohaguro", LBL),
+        ("pakai", "besi", f"{{\\fs84}}{WT}PAKAI AIR\\N{{\\fs130}}{Y}RENDAMAN..."),
+        ("besi", "paku", f"{{\\fs190}}{Y}BESI TUA!"),
+        ("besi", "besi+0.2", FLASH, {"raw": True}),
+        ("paku", "sampai", f"{{\\fs84}}{WT}PAKU BERKARAT DIRENDAM\\N{{\\fs140}}{Y}CUKA + SAKE"),
+        ("paku", "sampai", "plus air beras dan teh (kanemizu)", LB),
+        ("sampai", "lalu", f"{{\\fs84}}{WT}SAMPAI\\N{{\\fs190}}{Y}BUSUK"),
+        ("lalu", "serbuk", "puru: benjolan pohon kaya tanin", LBL),
+        ("serbuk", "kenapa", f"{{\\fs84}}{WT}SERBUK MIRIP\\N{{\\fs120}}{Y}MANJAKANI"),
+        ("serbuk", "kenapa", "fushiko: serbuk puru daun sumak", LBL),
+        ("kenapa", "hitam#2", f"{{\\fs190}}{Y}KENAPA?"),
+        ("hitam#2", "tanda", f"{{\\fs84}}{WT}HITAM TAK BISA\\N{{\\fs130}}{Y}DIUBAH\\N{{\\fs84}}{WT}JADI WARNA LAIN..."),
+        ("tanda", "semacam", f"{{\\fs84}}{WT}TANDA\\N{{\\fs190}}{Y}SETIA"),
+        ("tanda", "semacam", "dimulai saat menikah", LBL),
+        ("semacam", "ramuannya", f"{{\\fs84}}{WT}SEMACAM\\N{{\\fs110}}{Y}CINCIN KAWIN!"),
+        ("ramuannya", "tapi", f"{{\\fs84}}{WT}DIPERCAYA MENCEGAH\\N{{\\fs120}}{Y}GIGI\\NBERLUBANG"),
+        ("ramuannya", "tapi", "dipercaya, bukan terbukti: asamnya juga bisa merusak gigi", LBL),
+        ("tapi", "nenek", f"{{\\fs84}}{WT}TAPI\\N{{\\fs170}}{Y}TUNGGU..."),
+        ("tapi", "tapi+0.2", FLASH, {"raw": True}),
+        ("nenek", "batak", f"{{\\fs84}}{WT}NENEK MOYANG KITA\\N{{\\fs150}}{Y}DI JAWA"),
+        ("batak", "sampai#2", f"{{\\fs190}}{Y}BATAK"),
+        ("sampai#2", "juga", f"{{\\fs84}}{WT}SAMPAI\\N{{\\fs170}}{Y}MINANG"),
+        ("juga", "follow", f"{{\\fs84}}{WT}JUGA MENGHITAMKAN\\N{{\\fs170}}{Y}GIGI!"),
+        ("juga", "follow", "tercatat di banyak suku (Zumbroich 2009)", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"saké": "sake"}  # TTS spelling
+elif EP == "107":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo107.mp3"  # one v4 take, 33,1 s (TTS "Likke"); plain pauses tightened, the dramatic ones after "sekolah...",
+    # "kuliahnya..." and "lulus-lulus." kept; TARGET speeds the rest up
+    TIGHT = {"sekolah": 1.0, "kuliahnya": 1.0, "luluslulus": 1.0, "dorong": 0.28, "tahun": 0.26, "mainan": 0.28,
+             "hutan": 0.28, "tahun#2": 0.28}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    BABY = "foto: bayi orangutan Kalimantan (kebun binatang)"
+    # One real photo opens the reel in two cuts (a Bornean orangutan baby close, then wider with the stick at its head); the
+    # Higgsfield images of this batch (generated via MCP, 8 Dec 2026), framed by prep107.py: H8 (three babies in the green
+    # wheelbarrow, the babysitter's face out of frame), H2 (the babies in a row on a log, the babysitter as teacher), H3
+    # (nest building), H4 (her pretend scream at the plastic snake), H5 (a young orangutan climbs out of the crate on the
+    # river bank), H6 (the newborn in a blue blanket), H7 (adult Lykke in the canopy). The babysitter is an invented
+    # person. No skema.
+    SHOTS = [
+        (0, "berangkat", "img/2943873v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": BABY}),
+        ("berangkat", "naik", "img/2943873w.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": BABY}),
+        ("naik", "mereka", "img/H8.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("mereka", "yang", "img/2130974v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "muted", "tag": "foto stok"}),
+        ("yang", "sampai", "img/3985939v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto: induk dan anak orangutan di Kalimantan"}),
+        ("sampai", "pengasuhnya", "img/3534153v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "foto stok"}),
+        ("pengasuhnya", "memanjat", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("memanjat", "bikin", "clips/180691v.mp4", 0, "v", False, {"zoom": 0.06, "grade": "pop", "tag": "video stok"}),
+        ("bikin", "sampai#2", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("sampai#2", "menjerit", "clips/212324v.mp4", 0, "v", False, {"zoom": 0.1, "grade": "base", "tag": "video stok"}),
+        ("menjerit", "lulus", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("lulus", "baru", "clips/90029.mp4", 2.0, "v", False, {"zoom": 0.06, "pos": 0.43, "grade": "pop", "tag": "video stok"}),
+        ("baru", "tapi", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("tapi", "nggak", "img/10524944v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "foto stok (bukan Lykke)"}),
+        ("nggak", "likke", "img/10524944c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "foto stok (bukan Lykke)"}),
+        ("likke", "baru#2", "img/H6.jpg", 0, "f", False, {"zoom": 0.09, "grade": "base", "tag": "ilustrasi"}),
+        ("baru#2", "setelah", "img/H7.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("setelah", "follow", "clips/370206.mp4", 4.0, "v", False, {"zoom": 0.05, "pos": 0.64, "grade": "pop", "tag": "video stok"}),
+        ("follow", "end", "img/5088615v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "berangkat", f"{{\\fs84}}{WT}BAYI\\N{{\\fs140}}{Y}ORANGUTAN\\N{{\\fs84}}{WT}DI KALIMANTAN"),
+        ("berangkat", "naik", f"{{\\fs84}}{WT}BERANGKAT\\N{{\\fs170}}{Y}SEKOLAH..."),
+        ("naik", "mereka", f"{{\\fs84}}{WT}NAIK GEROBAK\\N{{\\fs190}}{Y}DORONG!"),
+        ("naik", "naik+0.2", FLASH, {"raw": True}),
+        ("naik", "mereka", "julukannya: bus sekolah hutan", LBL),
+        ("mereka", "yang", f"{{\\fs84}}{WT}MEREKA\\N{{\\fs120}}{Y}KEHILANGAN\\NINDUK"),
+        ("mereka", "yang", "yatim atau terpisah dari induknya", LBL),
+        ("yang", "sampai", f"{{\\fs84}}{WT}INDUK MENGAJARI\\N{{\\fs130}}{Y}ANAKNYA"),
+        ("sampai", "pengasuhnya", f"{{\\fs84}}{WT}SAMPAI\\N{{\\fs190}}{Y}8 TAHUN"),
+        ("pengasuhnya", "memanjat", f"{{\\fs84}}{WT}PENGASUHNYA JADI\\N{{\\fs190}}{Y}GURU"),
+        ("memanjat", "bikin", f"{{\\fs130}}{Y}MEMANJAT"),
+        ("bikin", "sampai#2", f"{{\\fs84}}{WT}BIKIN\\N{{\\fs160}}{Y}SARANG..."),
+        ("sampai#2", "menjerit", f"{{\\fs84}}{WT}SAMPAI\\N{{\\fs130}}{Y}PURA-PURA..."),
+        ("sampai#2", "menjerit", "di hutan, ular = bahaya", LBL),
+        ("menjerit", "lulus", f"{{\\fs84}}{WT}MENJERIT LIHAT\\N{{\\fs110}}{Y}ULAR MAINAN!"),
+        ("menjerit", "lulus", "supaya mereka belajar takut ular", LB),
+        ("lulus", "baru", f"{{\\fs84}}{WT}LULUS? LANJUT\\N{{\\fs150}}{Y}\"KULIAH\"\\N{{\\fs84}}{WT}DI PULAU"),
+        ("lulus", "baru", "pulau pra-pelepasliaran, mis. Pulau Salat", LBL),
+        ("baru", "tapi", f"{{\\fs84}}{WT}BARU DILEPAS\\N{{\\fs150}}{Y}KE HUTAN"),
+        ("baru", "tapi", "26 Nov 2026: 7 orangutan dilepas (BOS)", LBL),
+        ("tapi", "nggak", f"{{\\fs84}}{WT}TAPI ADA YANG\\N{{\\fs120}}{Y}KULIAHNYA..."),
+        ("nggak", "likke", f"{{\\fs110}}{Y}NGGAK\\NLULUS-LULUS"),
+        ("likke", "baru#2", f"{{\\fs150}}{Y}LYKKE\\N{{\\fs84}}{WT}MASUK SEJAK BAYI"),
+        ("likke", "baru#2", "datang 2003, umur ±1 bulan", LBL),
+        ("baru#2", "setelah", f"{{\\fs84}}{WT}BARU LULUS\\N{{\\fs150}}{Y}JUNI 2026"),
+        ("baru#2", "setelah", "dilepas ke TN Bukit Baka Bukit Raya", LBL),
+        ("setelah", "follow", f"{{\\fs84}}{WT}SETELAH LEBIH DARI\\N{{\\fs190}}{Y}20 TAHUN!"),
+        ("setelah", "follow", "hampir 22 tahun rehabilitasi (BOS)", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"Likke": "Lykke"}  # TTS spelling
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -4884,6 +5023,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "103": [],
         "104": [],
         "105": [],
+        "106": [],
+        "107": [("delapan", "8"), ("dua puluh", "20")],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],
