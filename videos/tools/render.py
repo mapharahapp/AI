@@ -3056,6 +3056,158 @@ elif EP == "107":
         ("follow", "end", "besok ada yang lebih aneh", LBL),
     ]
     FIX = {"Likke": "Lykke"}  # TTS spelling
+elif EP == "108":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo108.mp3"  # one v4 take, 33,15 s (TTS "remot tivi", "Jein Snoubol", "Tesko", "kornfleks", "Cé-O-Dé", the year
+    # in words); plain pauses tightened, the dramatic ones after "Tapi..." and "Iya..." kept whole, those after
+    # "nenek-nenek..." and "kurir..." trimmed to 0,42 s; TARGET speeds the rest up
+    TIGHT = {"neneknenek": 0.42, "tapi": 1.0, "kurir": 0.42, "iya": 1.0, "tivi": 0.3, "gimana": 0.3, "telur#2": 0.3,
+             "empat": 0.3, "patah": 0.3, "tesko": 0.3}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    GRAN = "foto stok, bukan Jane Snowball"
+    # Real pictures open the reel (a stock photo of an older woman, eggs, a TV remote on a British TV guide, the Angel of
+    # the North in Gateshead); the Higgsfield images of this batch (generated via MCP, 9 Dec 2026), framed by prep108.py:
+    # H1 (the granny from behind at the window), H3 (a technician plugs the adapter box into the phone socket; H3b its
+    # closer cut), H2 (over her shoulder, the remote, the TV glowing; H2c its cut on the TV), H4 (the delivery man at the
+    # door), H5 (her hand puts notes and coins into his palm). She never shows a face (a real person); the delivery man
+    # and the technician are invented. skema108.py: jalur (TV -> phone line -> computer -> supermarket).
+    SHOTS = [
+        (0, "ternyata", "img/1280445a.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": GRAN}),
+        ("ternyata", "belanja", "img/1280445b.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": GRAN}),
+        ("belanja", "pakai", "img/6254861a.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("pakai", "namanya", "img/525705v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("namanya", "pinggulnya", "img/2924508v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "foto: Gateshead, Inggris, masa kini"}),
+        ("pinggulnya", "pemerintah", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("pemerintah", "memasang", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("memasang", "tersambung", "img/H3b.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("tersambung", "tinggal", "clips/skema_jalur.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("tinggal", "margarin", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("margarin", "kornfleks", "img/1920670v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("kornfleks", "telur#2", "img/4907490v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("telur#2", "tapi", "img/6254861b.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("tapi", "belanjaan", "img/H2c.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("belanjaan", "uangnya", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("uangnya", "iya", "img/H5.jpg", 0, "f", False, {"zoom": 0.09, "grade": "base", "tag": "ilustrasi"}),
+        ("iya", "tahun", "img/6753797v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok, masa kini"}),
+        ("tahun", "follow", "clips/29483v.mp4", 0, "v", False, {"zoom": 0.06, "grade": "base", "tag": "video stok"}),
+        ("follow", "end", "img/H2.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "ternyata", f"{{\\fs84}}{WT}PEMBELI ONLINE\\N{{\\fs130}}{Y}PERTAMA\\NDI DUNIA"),
+        ("ternyata", "belanja", f"{{\\fs84}}{WT}TERNYATA\\N{{\\fs130}}{Y}NENEK\\N72 TAHUN!"),
+        ("ternyata", "belanja", "pembeli rumahan pertama yang tercatat", LBL),
+        ("belanja", "pakai", f"{{\\fs84}}{WT}BELANJA\\N{{\\fs190}}{Y}TELUR"),
+        ("pakai", "namanya", f"{{\\fs84}}{WT}PAKAI\\N{{\\fs150}}{Y}REMOTE TV!"),
+        ("remot", "remot+0.2", FLASH, {"raw": True}),
+        ("namanya", "pinggulnya", f"{{\\fs84}}{WT}NAMANYA\\N{{\\fs130}}{Y}JANE\\NSNOWBALL"),
+        ("namanya", "pinggulnya", "Gateshead, Inggris", LBL),
+        ("pinggulnya", "pemerintah", f"{{\\fs84}}{WT}PINGGULNYA\\N{{\\fs190}}{Y}PATAH"),
+        ("pinggulnya", "pemerintah", "susah pergi ke toko", LBL),
+        ("pemerintah", "memasang", f"{{\\fs84}}{WT}PEMERINTAH KOTA\\N{{\\fs130}}{Y}DI INGGRIS"),
+        ("memasang", "tersambung", f"{{\\fs84}}{WT}MEMASANG\\N{{\\fs150}}{Y}TV KHUSUS"),
+        ("pemerintah", "tersambung", "uji coba belanja dari rumah untuk lansia", LBL),
+        ("tersambung", "tinggal", f"{{\\fs84}}{WT}TERSAMBUNG\\N{{\\fs110}}{Y}KABEL TELEPON"),
+        ("tersambung", "tinggal", "sistem Videotex, Michael Aldrich (1979)", LBL),
+        ("tinggal", "margarin", f"{{\\fs84}}{WT}TINGGAL\\N{{\\fs190}}{Y}PENCET"),
+        ("margarin", "kornfleks", f"{{\\fs150}}{Y}MARGARIN"),
+        ("kornfleks", "telur#2", f"{{\\fs130}}{Y}CORNFLAKES"),
+        ("telur#2", "tapi", f"{{\\fs190}}{Y}TELUR!"),
+        ("tapi", "bayarnya", f"{{\\fs190}}{Y}TAPI..."),
+        ("bayarnya", "belanjaan", f"{{\\fs84}}{WT}BAYARNYA\\N{{\\fs170}}{Y}GIMANA?"),
+        ("bayarnya", "belanjaan", "belum ada m-banking, belum ada e-wallet", LBL),
+        ("belanjaan", "uangnya", f"{{\\fs84}}{WT}BELANJAAN DIANTAR\\N{{\\fs150}}{Y}KE RUMAH"),
+        ("uangnya", "iya", f"{{\\fs84}}{WT}UANGNYA DISERAHKAN\\N{{\\fs150}}{Y}KE KURIR..."),
+        ("iya", "céodé", f"{{\\fs190}}{Y}IYA..."),
+        ("céodé", "tahun", f"{{\\fs240}}{Y}COD!"),
+        ("céodé", "céodé+0.2", FLASH, {"raw": True}),
+        ("céodé", "tahun", "bayar di tempat", LB),
+        ("tahun", "follow", f"{{\\fs84}}{WT}TAHUN\\N{{\\fs240}}{Y}1984!"),
+        ("sembilan", "sembilan+0.2", FLASH, {"raw": True}),
+        ("tahun", "follow", "42 tahun sebelum Harbolnas 2026", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"remot": "remote", "tivi!": "TV!", "tivi": "TV", "Jein": "Jane", "Snoubol,": "Snowball,", "Tesko.": "Tesco.",
+           "kornfleks,": "cornflakes,", "Cé-O-Dé!": "COD!"}  # TTS spelling
+elif EP == "109":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo109c.wav"  # one v4 take, 35,84 s (TTS "si-di Békstrit Bois", "Snoubol"): too long even with the naskah's two
+    # optional words cut (tempo 1,15), so prep109.py vocut drops one whole sentence at its own pauses ("Gerakannya ada
+    # empat belas, nggak pernah dilatih."; its fact stays on screen as a label); plain pauses tightened, the dramatic one
+    # after "kakatuanya..." kept whole, those after "penampungan...", "diputar..." and "diperlambat..." trimmed; TARGET
+    # speeds the rest up
+    TIGHT = {"penampungan": 0.4, "diputar": 0.34, "diperlambat": 0.36, "kakatuanya": 1.0, "bois": 0.3, "joget": 0.3,
+             "ketukan": 0.3, "menyesuaikan": 0.3, "maluku": 0.3}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    NOT = "video stok, bukan Snowball"
+    # Real footage opens the reel (a cockatoo behind aviary mesh, a CD in a player's tray); the Higgsfield images of this
+    # batch (generated via MCP, 9 Dec 2026), framed by prep109.py: H1 (the carrier on the rescue's counter with a plain
+    # CD on top), H2 (a hand presses play), H3 (the head bob), H4 (one foot lifted, wings open), H5 (the experiment:
+    # camera, speaker, laptop). People appear only as hands; no album art, the song is not played. H3 and H4 alternate
+    # fast on "pas di ketukan!" and "joget mengikuti irama!" (the dance). skema109.py: tempo (a metronome arm swings
+    # faster, then slower; "+20%" and "-20%", the range of Patel et al. 2009) and peta (Indonesia, a push in to the Aru
+    # Islands, Maluku).
+    SHOTS = [
+        (0, "ke", "clips/48731a.mp4", 0, "v", False, {"zoom": 0.08, "grade": "pop", "tag": NOT}),
+        ("ke", "bersama", "clips/48731b.mp4", 0, "v", False, {"zoom": 0.08, "grade": "pop", "tag": NOT}),
+        ("bersama", "katanya", "img/864402v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("katanya", "lagunya", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("lagunya", "dan", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("dan", "angkat", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("angkat", "pas", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("pas", "pas+0.35", "img/H3.jpg", 0, "f", False, {"zoom": 0.0, "grade": "base", "tag": "ilustrasi"}),
+        ("pas+0.35", "pas+0.7", "img/H4.jpg", 0, "f", False, {"zoom": 0.0, "grade": "base", "tag": "ilustrasi"}),
+        ("pas+0.7", "ilmuwan", "img/H3.jpg", 0, "f", False, {"zoom": 0.0, "grade": "base", "tag": "ilustrasi"}),
+        ("ilmuwan", "tempo", "img/220005v.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "foto stok"}),
+        ("tempo", "dia#2", "clips/skema_tempo.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("dia#2", "hewan", "clips/190511v.mp4", 0, "v", False, {"zoom": 0.06, "grade": "pop", "tag": NOT}),
+        ("hewan", "bisa", "img/H5.jpg", 0, "f", False, {"zoom": 0.09, "grade": "base", "tag": "ilustrasi"}),
+        ("bisa", "bisa+0.38", "img/H4.jpg", 0, "f", False, {"zoom": 0.0, "grade": "base", "tag": "ilustrasi"}),
+        ("bisa+0.38", "bisa+0.76", "img/H3.jpg", 0, "f", False, {"zoom": 0.0, "grade": "base", "tag": "ilustrasi"}),
+        ("bisa+0.76", "bisa+1.14", "img/H4.jpg", 0, "f", False, {"zoom": 0.0, "grade": "base", "tag": "ilustrasi"}),
+        ("bisa+1.14", "bisa+1.52", "img/H3.jpg", 0, "f", False, {"zoom": 0.0, "grade": "base", "tag": "ilustrasi"}),
+        ("bisa+1.52", "dan#2", "img/H4.jpg", 0, "f", False, {"zoom": 0.0, "grade": "base", "tag": "ilustrasi"}),
+        ("dan#2", "asli", "img/8409655v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": "foto stok, bukan Snowball"}),
+        ("asli", "follow", "clips/skema_peta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "img/H4.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "ke", f"{{\\fs84}}{WT}KAKATUA INI\\N{{\\fs120}}{Y}DISERAHKAN\\NPEMILIKNYA"),
+        ("ke", "bersama", f"{{\\fs84}}{WT}KE\\N{{\\fs110}}{Y}PENAMPUNGAN..."),
+        ("ke", "bersama", "Indiana, Amerika Serikat, 2007", LBL),
+        ("bersama", "katanya", f"{{\\fs84}}{WT}BERSAMA CD\\N{{\\fs120}}{Y}BACKSTREET\\NBOYS!"),
+        ("sidi", "sidi+0.2", FLASH, {"raw": True}),
+        ("katanya", "lagunya", f"{{\\fs84}}{WT}KATANYA:\\N{{\\fs100}}{Y}\"DIA SUKA JOGET\""),
+        ("lagunya", "dan", f"{{\\fs84}}{WT}LAGUNYA\\N{{\\fs150}}{Y}DIPUTAR..."),
+        ("lagunya", "dan", "\"Everybody (Backstreet's Back)\"", LBL),
+        ("dan", "angkat", f"{{\\fs84}}{WT}SNOWBALL\\N{{\\fs110}}{Y}GOYANG KEPALA"),
+        ("angkat", "pas", f"{{\\fs84}}{WT}ANGKAT\\N{{\\fs190}}{Y}KAKI"),
+        ("pas", "ilmuwan", f"{{\\fs84}}{WT}PAS DI\\N{{\\fs150}}{Y}KETUKAN!"),
+        ("pas", "ilmuwan", "videonya ditonton ±7 juta kali (YouTube)", LBL),
+        ("ilmuwan", "tempo", f"{{\\fs84}}{WT}ILMUWAN\\N{{\\fs150}}{Y}MENGUJI"),
+        ("tempo", "diperlambat", f"{{\\fs84}}{WT}TEMPO LAGUNYA\\N{{\\fs130}}{Y}DIPERCEPAT"),
+        ("diperlambat", "dia#2", f"{{\\fs84}}{WT}LALU\\N{{\\fs120}}{Y}DIPERLAMBAT..."),
+        ("dia#2", "hewan", f"{{\\fs84}}{WT}DIA IKUT\\N{{\\fs100}}{Y}MENYESUAIKAN!"),
+        ("dia#2", "hewan", "tidak selalu pas, tapi berkali-kali sinkron", LBL),
+        ("hewan", "terbukti", f"{{\\fs84}}{WT}HEWAN\\N{{\\fs150}}{Y}PERTAMA"),
+        ("terbukti", "bisa", f"{{\\fs84}}{WT}YANG TERBUKTI\\N{{\\fs150}}{Y}ILMIAH"),
+        ("hewan", "bisa", "bukti eksperimen pertama (Current Biology, 2009)", LBL),
+        ("bisa", "dan#2", f"{{\\fs84}}{WT}BISA JOGET\\N{{\\fs130}}{Y}IKUT IRAMA!"),
+        ("bisa", "dan#2", "14 gerakan berbeda, tanpa dilatih (Keehn dkk. 2019)", LBL),
+        ("dan#2", "asli", f"{{\\fs84}}{WT}DAN JENIS\\N{{\\fs110}}{Y}KAKATUANYA..."),
+        ("asli", "follow", f"{{\\fs84}}{WT}ASLI\\N{{\\fs110}}{Y}KEPULAUAN ARU,\\N{{\\fs150}}MALUKU!"),
+        ("asli", "asli+0.2", FLASH, {"raw": True}),
+        ("asli", "follow", "kakatua koki subspesies Eleonora", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"si-di": "CD", "Békstrit": "Backstreet", "Bois!": "Boys!", "Snoubol": "Snowball"}  # TTS spelling
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -5025,6 +5177,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "105": [],
         "106": [],
         "107": [("delapan", "8"), ("dua puluh", "20")],
+        "108": [("sembilan belas delapan puluh empat!", "1984!")],
+        "109": [],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],

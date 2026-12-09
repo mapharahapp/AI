@@ -275,7 +275,7 @@ Hari ini Harbolnas 2026 dimulai (10–16 Desember) dengan target transaksi Rp 40
 
 Kirim ke teman yang checkout duluan tiap Harbolnas 🛒😂
 
-Catatan gambar: foto nenek, telur, remote, uang, dan kurir adalah foto stok (bukan Jane Snowball); adegan di rumahnya adalah ilustrasi dan wajahnya sengaja tidak ditampilkan; diagram adalah skema.
+Catatan gambar: foto nenek, telur, remote TV, margarin, cornflakes, serah-terima uang, dan video TV tabung adalah stok (bukan Jane Snowball; foto Gateshead adalah patung Angel of the North masa kini). Adegan di rumahnya adalah ilustrasi, wajahnya sengaja tidak ditampilkan, petugas dan kurirnya tokoh rekaan. Diagram adalah skema.
 Sumber: BBC News Magazine (16 Sep 2013); Michael Aldrich Archive, University of Brighton; Katadata (5 Des 2026) soal Harbolnas.
 
 #titikheran #belanjaonline #harbolnas #faktaunik #sejarah
@@ -292,3 +292,52 @@ Barang pertama yang kamu beli online apa? 🛒 Dan dulu bayarnya transfer atau C
 - Wikipedia, "Michael Aldrich": https://en.wikipedia.org/wiki/Michael_Aldrich dan "Online shopping": https://en.wikipedia.org/wiki/Online_shopping
 - Katadata, 5 Des 2026: peluncuran Harbolnas 2026 (10–16 Des) oleh Mendag Budi Santoso, target Rp 40 triliun, realisasi 2025 Rp 36,4 triliun.
 - Bukti viral (vidIQ, 9 Des 2026): Entertainment Tonight "Sandra Bullock first to buy a movie ticket online" (IG 5,4 jt, TikTok 2 jt, 9 Sep 2026); reel "grandma HDMI1 to HDMI2" (6,9 jt, 5 Nov 2026); Shorts YouTube soal Jane Snowball 25 Nov–8 Des 2026 (maksimal 1,3 rb).
+
+---
+
+## 8. Shot list final
+
+Video selesai 9 Des 2026 siang (WIB): `videos/titik-heran-108-nenek-pembeli-online-pertama.mp4` (30,0 detik, 1080x1920), subtitle `videos/titik-heran-108-nenek-pembeli-online-pertama.srt`, sampul di Canva (lihat catatan sampul di bawah). VO: satu take Akram v4, 33,15 detik, 62 kata terucap. Ejaan TTS: "remot tivi", "Jein Snoubol", "Tesko", "kornfleks", "Cé-O-Dé", "sembilan belas delapan puluh empat"; transkrip take-nya terbaca benar ("remote TV", "Tesco", "cornflakes", "COD", "1984"; "Snowball" terdengar seperti "Snobel", masih wajar). 10 jeda biasa dirapatkan (33,12 → 31,75 detik); jeda setelah "Tapi..." dan "Iya..." dibiarkan utuh, jeda setelah "nenek-nenek..." dan "kurir..." disisakan 0,42 detik; tempo 1,08, **tidak ada kata yang dibuang** ("lalu", "langsung", "Tesco" tetap terucap). Master -14,9 LUFS, true peak -2,2 dBFS, watermark tipis di tengah, subtitle karaoke (FIX: "remot" → "remote", "tivi" → "TV", "Jein Snoubol" → "Jane Snowball", "Tesko" → "Tesco", "kornfleks" → "cornflakes", "Cé-O-Dé" → "COD"; "1984" sebagai digit). Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep108.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:01,7 | Pembeli online pertama di dunia | `[curious]` | Nenek berkardigan putih di depan bunga hortensia (foto utuh di atas salinan buramnya), punch-in | foto 1280445 | PEMBELI ONLINE **PERTAMA DI DUNIA** · pojok "foto stok, bukan Jane Snowball" |
+| 2 | 0:01,7–0:03,5 | ternyata nenek-nenek... | `[curious]` | Foto yang sama, potongan lebih dekat, zoom pelan | foto 1280445 | TERNYATA **NENEK 72 TAHUN!** · label "pembeli rumahan pertama yang tercatat" · pojok "foto stok, bukan Jane Snowball" |
+| 3 | 0:03,5–0:04,4 | belanja telur | `[dramatic]` | Telur putih di nampan karton, punch-in | foto 6254861 | BELANJA **TELUR** · pojok "foto stok" |
+| 4 | 0:04,4–0:05,9 | pakai remote TV! | `[dramatic]` | Remote TV di atas jadwal acara TV Inggris, punch-in, kilatan putih di "remote" | foto 525705 | PAKAI **REMOTE TV!** · pojok "foto stok" |
+| 5 | 0:05,9–0:07,7 | Namanya Jane Snowball, | `[curious]` | Patung Angel of the North, Gateshead (foto utuh di atas salinan buramnya), dorong maju pelan | foto 2924508 | NAMANYA **JANE SNOWBALL** · label "Gateshead, Inggris" · pojok "foto: Gateshead, Inggris, masa kini" |
+| 6 | 0:07,7–0:08,9 | pinggulnya patah. | `[curious]` | Nenek dari belakang di kursi berlengan dekat jendela bertirai renda, tongkat di samping kursi, memandang jalan rumah bata yang basah | Higgsfield H1 | PINGGULNYA **PATAH** · label "susah pergi ke toko" · pojok "ilustrasi" |
+| 7 | 0:08,9–0:10,6 | Pemerintah kota di Inggris lalu | `[curious]` | Petugas rekaan berlutut di samping TV kayu, menyambung kotak adaptor krem bertombol merah; nenek dari belakang di depan | Higgsfield H3 | PEMERINTAH KOTA **DI INGGRIS** · label "uji coba belanja dari rumah untuk lansia" · pojok "ilustrasi" |
+| 8 | 0:10,6–0:12,0 | memasang TV khusus, | `[curious]` | Gambar yang sama, potongan dekat ke TV, kotak adaptor dan tangan petugas | Higgsfield H3 (crop) | MEMASANG **TV KHUSUS** · label "uji coba belanja dari rumah untuk lansia" · pojok "ilustrasi" |
+| 9 | 0:12,0–0:14,4 | tersambung kabel telepon ke supermarket Tesco. | `[curious]` | Skema: ikon TV "RUMAH NENEK" → garis putus-putus berjalan dengan ikon gagang telepon → ikon toko "SUPERMARKET" lalu "TESCO" kuning | skema108 (skema_jalur) | TERSAMBUNG **KABEL TELEPON** · label "sistem Videotex, Michael Aldrich (1979)" · pojok "skema" |
+| 10 | 0:14,4–0:15,5 | Tinggal pencet: | `[mischievously]` | Dari balik bahu nenek: tangannya memegang remote, layar TV menyala biru, perapian di kiri | Higgsfield H2 | TINGGAL **PENCET** · pojok "ilustrasi" |
+| 11 | 0:15,5–0:16,2 | margarin, | `[mischievously]` | Wadah margarin terbuka (foto utuh di atas salinan buramnya) | foto 1920670 | **MARGARIN** · pojok "foto stok" |
+| 12 | 0:16,2–0:17,0 | cornflakes, | `[mischievously]` | Cornflakes berjatuhan ke mangkuk hitam | foto 4907490 | **CORNFLAKES** · pojok "foto stok" |
+| 13 | 0:17,0–0:17,5 | telur! | `[mischievously]` | Telur, potongan lain dari adegan 3 | foto 6254861 | **TELUR!** · pojok "foto stok" |
+| 14 | 0:17,5–0:19,6 | Tapi... bayarnya gimana? | `[dramatic]` | Potongan ketat H2 ke TV yang menyala biru, zoom pelan | Higgsfield H2 (crop) | TAPI... lalu BAYARNYA **GIMANA?** · label "belum ada m-banking, belum ada e-wallet" · pojok "ilustrasi" |
+| 15 | 0:19,6–0:21,4 | Belanjaan diantar ke rumah, | `[curious]` | Kurir rekaan di depan pintu rumah bata memeluk kotak belanjaan, van putih polos di jalan, nenek dari belakang di ambang pintu | Higgsfield H4 | BELANJAAN DIANTAR **KE RUMAH** · pojok "ilustrasi" |
+| 16 | 0:21,4–0:23,3 | uangnya diserahkan langsung ke kurir... | `[curious]` | Tangan keriput bercincin menyerahkan uang kertas dan koin ke telapak tangan kurir; kotak belanjaan di anak tangga | Higgsfield H5 | UANGNYA DISERAHKAN **KE KURIR...** · pojok "ilustrasi" |
+| 17 | 0:23,3–0:25,2 | Iya... COD! | `[dramatic]` | Dua tangan berjas hujan menyerahkan uang di atas keranjang motor (foto dicerahkan), punch-in, kilatan putih di "COD" | foto 6753797 | IYA... lalu **COD!** · label "bayar di tempat" · pojok "foto stok, masa kini" |
+| 18 | 0:25,2–0:27,2 | Tahun 1984! | `[dramatic]` | TV tabung jingga dengan layar berkedip putih (video asli, potongan vertikal), kilatan putih di "1984" | video 29483 | TAHUN **1984!** · label "42 tahun sebelum Harbolnas 2026" · pojok "video stok" |
+| 19 | 0:27,2–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | H2 utuh, zoom keluar pelan | Higgsfield H2 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "ilustrasi" |
+
+Sampul: dibuat di Canva (desain "Titik Heran #108 sampul - Nenek ini belanja online tahun 1984", 1080x1920, link: https://www.canva.com/d/kNCFxNr_NbXuJyY; unduh JPG dari Canva, file ekspor tidak bisa diambil dari server kerja Claude karena host unduhan Canva diblokir jaringan). Latar 108-H2 (bagian atas digelapkan halus untuk judul; `videos/sampul/src/108-latar-sampul.jpg`), tag "PEMBELI ONLINE PERTAMA DI DUNIA", judul "NENEK INI BELANJA" (putih) "ONLINE TAHUN 1984?!" (kuning), "@titikheran". Semua teks ada di dalam area tengah 3:4 (aman untuk potongan grid profil). Dibuat dengan menyalin tata letak sampul #104 lalu mengganti gambar dan teksnya.
+
+Perubahan dari storyboard:
+- **Adegan 7 dipecah dua**: H3 utuh untuk "Pemerintah kota di Inggris lalu", lalu potongan dekat ke TV dan kotak adaptor untuk "memasang TV khusus", supaya tidak ada gambar diam lebih dari 2 detik.
+- **Skema dipersingkat**: hanya TV "RUMAH NENEK" → kabel telepon → "SUPERMARKET TESCO" (2,4 detik). Ikon komputer dan van tidak dimasukkan karena waktunya tidak cukup untuk dibaca; judul di dalam skema diganti judul layar biasa.
+- **Label adegan 9 dipendekkan** jadi "sistem Videotex, Michael Aldrich (1979)" (versi "ciptaan" terlalu lebar untuk layar).
+- **Label adegan 14 diganti** dari "belum ada transfer, belum ada e-wallet" jadi "belum ada m-banking, belum ada e-wallet": transfer antarbank sudah ada di Inggris tahun 1984, yang belum ada itu layanan bank di HP.
+- **Label adegan 18 dipendekkan** jadi "42 tahun sebelum Harbolnas 2026"; tanggal 10–16 Des dan target Rp 40 triliun ada di caption.
+- **Layar TV di ilustrasi polos biru** (tanpa kotak-kotak teletext): tidak ada huruf atau logo yang bisa salah.
+- **Tanpa emoji di judul layar** (font judul tidak punya emoji); emoji tetap ada di caption.
+- Foto 6753797 aslinya gelap (malam, hujan), jadi dicerahkan sebelum dipakai.
+- Di H1 terlihat telinga dan sedikit tepi pipi nenek dari belakang; mata, hidung, dan mulut tidak terlihat. Wajah petugas (H3) dan kurir (H4) terlihat: keduanya tokoh rekaan, bukan orang nyata. Uang kertas di H5 kehijauan seperti pecahan £1 lama, tanpa tulisan terbaca.
+- Semua aset Pixabay yang diunduh terpakai.
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar):** 108-CS dan 108-H2 Seedream 4.5 (2 × 1 kredit), 108-H1, 108-H3, 108-H4, 108-H5 Nano Banana 2 2K (4 × 2 kredit) = **10 kredit** untuk #108. Bersama #109 (12 kredit): **22 kredit** (estimasi awal ±20, batas 26; selisih 2 kredit karena satu gambar #109 diulang). Saldo 5.908 → 5.886.
+- **ElevenLabs:** 1 take Akram v4, 557 kredit (±$0,10); cek pelafalan lewat transkrip 182 kredit (±$0,03; perkiraan alatnya 11 kredit, tagihannya ternyata jauh lebih besar). Bersama #109: 1.134 kredit untuk 2 take (sesuai estimasi ±1.134) + 379 kredit cek pelafalan = **±1.513 kredit (±$0,28)**. Saldo akun ElevenLabs tidak bisa dibaca dari sini (konektornya minta izin tambahan).
+- **Canva:** sampul dibuat dengan menyalin dan mengedit desain (tanpa biaya tambahan yang terlihat dari sini).
+- Pixabay gratis, vidIQ 0 kredit untuk video ini.
+

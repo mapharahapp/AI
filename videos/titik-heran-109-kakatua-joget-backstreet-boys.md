@@ -267,14 +267,14 @@ Fakta unik hewan: kakatua bernama Snowball ini diserahkan pemiliknya ke penampun
 
 Benar saja: begitu lagu "Everybody (Backstreet's Back)" diputar, Snowball goyang kepala dan angkat kaki mengikuti ketukan. Videonya ditonton jutaan kali.
 
-Ilmuwan saraf Aniruddh Patel lalu mengujinya: lagu yang sama diputar lebih cepat dan lebih lambat, dan Snowball ikut menyesuaikan gerakannya. Tahun 2009 ini jadi bukti eksperimen pertama bahwa hewan selain manusia bisa bergerak mengikuti irama musik (jurnal Current Biology). Tahun 2019 peneliti mencatat 14 gerakan joget berbeda, dan tidak ada yang melatihnya.
+Ilmuwan saraf Aniruddh Patel lalu mengujinya: lagu yang sama diputar lebih cepat dan lebih lambat (sampai 20%), dan Snowball ikut menyesuaikan gerakannya. Tahun 2009 ini jadi bukti eksperimen pertama bahwa hewan selain manusia bisa bergerak mengikuti irama musik (jurnal Current Biology). Tahun 2019 peneliti mencatat 14 gerakan joget berbeda, dan tidak ada yang melatihnya.
 
 Bagian paling bikin bangga: Snowball adalah kakatua koki Eleonora (Cacatua galerita eleonora), jenis kakatua yang aslinya hidup di Kepulauan Aru, Maluku 🇮🇩 Sayangnya di alam, kakatua kita masih terus diburu untuk diperdagangkan (Mongabay, 2024).
 
 Kirim ke teman yang paling jago joget TikTok 🕺🦜
 
-Catatan gambar: video dan foto kakatua adalah stok (bukan Snowball); adegan Snowball adalah ilustrasi; peta adalah skema.
-Sumber: Patel dkk. (2009), Current Biology 19: 827–830; Keehn dkk. (2019), Current Biology 29: R621–R622; Wikipedia "Snowball (cockatoo)".
+Catatan gambar: video dan foto kakatua adalah stok (bukan Snowball), begitu juga foto CD dan laboratorium; adegan Snowball adalah ilustrasi (CD dan pemutarnya polos, bukan album asli); metronom dan peta adalah skema.
+Sumber: Patel dkk. (2009), Current Biology 19: 827–830; Keehn dkk. (2019), Current Biology 29: R621–R622; National Geographic (2009); Wikipedia "Snowball (cockatoo)".
 
 #titikheran #kakatua #faktahewan #maluku #faktaunik
 ```
@@ -289,6 +289,51 @@ Jujur, waktu kecil kamu nyanyi "Burung kakak tua, hinggap di jendela" sambil jog
 - Keehn, R. J. J., Iversen, J. R., Schulz, I., & Patel, A. D. (2019). "Spontaneity and diversity of movement to music are not uniquely human." *Current Biology* 29(13): R621–R622.
 - Schachner, A., Brady, T. F., Pepperberg, I. M., & Hauser, M. D. (2009). "Spontaneous motor entrainment to music in multiple vocal mimicking species." *Current Biology* 19(10): 831–836 (edisi yang sama, juga memakai Snowball).
 - Wikipedia, "Snowball (cockatoo)": https://en.wikipedia.org/wiki/Snowball_(cockatoo) dan "Sulphur-crested cockatoo" (subspesies eleonora, Kepulauan Aru): https://en.wikipedia.org/wiki/Sulphur-crested_cockatoo
+- National Geographic (Ed Yong, 2009), 11 versi lagu, 2,5% sampai 20% lebih cepat atau lebih lambat, Snowball sinkron di sekitar 60% percobaan: https://www.nationalgeographic.com/science/article/alex-the-parrot-and-snowball-the-cockatoo-show-that-birds-can-dance
 - YouTube, "Snowball (TM) - Our Dancing Cockatoo" (Okt 2007), 7,02 jt tayangan saat dicek.
 - Mongabay Indonesia, "Kakatua terus diburu untuk diperdagangkan, mengapa?" (19 Jun 2024): https://mongabay.co.id/2024/06/19/kakatua-terus-diburu-untuk-diperdagangkan-mengapa/
 - Bukti viral (vidIQ, 9 Des 2026): TikTok @kennyslowbird 13,2 jt (11 Nov), @skylens40 5,1 jt (18 Okt); Reels @jackson_huhniverses 3,1 jt (16 Nov), @legacyranchandrescueinc 921,6 rb (28 Okt).
+
+---
+
+## 8. Shot list final
+
+Video selesai 9 Des 2026 siang (WIB): `videos/titik-heran-109-kakatua-joget-backstreet-boys.mp4` (30,0 detik, 1080x1920), subtitle `videos/titik-heran-109-kakatua-joget-backstreet-boys.srt`, sampul di Canva (lihat catatan sampul di bawah). VO: satu take Akram v4, 35,84 detik, 63 kata terekam. Ejaan TTS: "si-di", "Békstrit Bois", "Snoubol", "empat belas"; transkrip take-nya terbaca benar semua. **Take ini kepanjangan**: walau semua jeda dirapatkan dan dua kata opsional dibuang, temponya masih harus 1,15 (terdengar terburu-buru). Jadi satu kalimat utuh dipotong di jedanya sendiri, tanpa sambungan di tengah frasa: **"Gerakannya ada 14, nggak pernah dilatih."** (7 kata, 25,50–29,02 detik di take). Faktanya tetap tampil sebagai teks layar di detik 21–23 dan ada di caption. Hasilnya 56 kata terucap, 32,31 detik; 11 jeda biasa dirapatkan (32,31 → 30,84 detik); jeda setelah "Dan jenis kakatuanya..." dibiarkan utuh; tempo 1,049. Aturan satu take dijaga (tidak ada take ulang). Master -14,9 LUFS, true peak -2,2 dBFS, watermark tipis di tengah, subtitle karaoke (FIX: "si-di" → "CD", "Békstrit Bois" → "Backstreet Boys", "Snoubol" → "Snowball"). Tanpa musik: lagu Backstreet Boys tidak diputar dan tidak ada sampul album. Gambar Higgsfield dibuat lewat MCP atas permintaan Arif ("kamu yang kerjakan semua") dan dirapikan dengan prep109.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:02,1 | Kakatua ini diserahkan pemiliknya | `[curious]` | Kakatua jambul kuning di balik kawat kandang, jambul tegak, menunduk merapikan bulu (video asli, potongan persegi di atas salinan buramnya, dicerahkan) | video 48731 | KAKATUA INI **DISERAHKAN PEMILIKNYA** · pojok "video stok, bukan Snowball" |
+| 2 | 0:02,1–0:03,3 | ke penampungan... | `[curious]` | Video yang sama, potongan lebih dekat ke kepala dan dada | video 48731 | KE **PENAMPUNGAN...** · label "Indiana, Amerika Serikat, 2007" · pojok "video stok, bukan Snowball" |
+| 3 | 0:03,3–0:06,1 | bersama CD Backstreet Boys! | `[dramatic]` | Baki CD player terbuka dengan cakram mengilap (foto utuh di atas salinan buramnya), punch-in, kilatan putih di "CD" | foto 864402 | BERSAMA CD **BACKSTREET BOYS!** · pojok "foto stok" |
+| 4 | 0:06,1–0:08,5 | Katanya: dia suka joget. | `[mischievously]` | Meja penerimaan penampungan: kandang bawa abu-abu berisi kakatua, di atasnya CD polos dan secarik kertas kosong; dua tangan memegang kandang | Higgsfield H1 | KATANYA: **"DIA SUKA JOGET"** · pojok "ilustrasi" |
+| 5 | 0:08,5–0:10,1 | Lagunya diputar... | `[curious]` | Jari menekan tombol pemutar CD perak; Snowball di dahan tenggeran menoleh ke arahnya | Higgsfield H2 | LAGUNYA **DIPUTAR...** · label "Everybody (Backstreet's Back)" (dalam tanda kutip) · pojok "ilustrasi" |
+| 6 | 0:10,1–0:12,0 | dan Snowball goyang kepala, | `[curious]` | Snowball menunduk mengangguk, jambul tegak melengkung ke depan, di samping pemutar CD; punch-in | Higgsfield H3 (versi ulang, H3b) | SNOWBALL **GOYANG KEPALA** · pojok "ilustrasi" |
+| 7 | 0:12,0–0:13,1 | angkat kaki, | `[curious]` | Snowball mengangkat satu kaki tinggi, sayap terbuka; punch-in | Higgsfield H4 | ANGKAT **KAKI** · pojok "ilustrasi" |
+| 8 | 0:13,1–0:14,1 | pas di ketukan! | `[curious]` | Potongan cepat H3 → H4 → H3, tiap 0,33 detik (kesan joget, tanpa musik) | Higgsfield H3 + H4 | PAS DI **KETUKAN!** · label "videonya ditonton ±7 juta kali (YouTube)" · pojok "ilustrasi" |
+| 9 | 0:14,1–0:15,2 | Ilmuwan menguji: | `[curious]` | Tangan bersarung biru dengan pipet dan cawan petri (potongan di bawah wajah), punch-in | foto 220005 | ILMUWAN **MENGUJI** · pojok "foto stok" |
+| 10 | 0:15,2–0:17,7 | tempo lagunya dipercepat, diperlambat... | `[curious]` | Skema metronom: lengannya berayun sedang, lalu cepat ("+20% lebih cepat" kuning di kanan), lalu lambat ("-20% lebih lambat" putih di kiri) | skema109 (skema_tempo) | TEMPO LAGUNYA **DIPERCEPAT** lalu LALU **DIPERLAMBAT...** · pojok "skema" |
+| 11 | 0:17,7–0:19,4 | dia ikut menyesuaikan! | `[dramatic]` | Kakatua jambul kuning mengangkat kaki ke paruh (video asli, potongan persegi) | video 190511 | DIA IKUT **MENYESUAIKAN!** · label "tidak selalu pas, tapi berkali-kali sinkron" · pojok "video stok, bukan Snowball" |
+| 12 | 0:19,4–0:21,3 | Hewan pertama yang terbukti ilmiah | `[dramatic]` | Snowball di tenggeran di depan kamera video bertripod, speaker, dan laptop bergambar gelombang suara; zoom pelan | Higgsfield H5 | HEWAN **PERTAMA** lalu YANG TERBUKTI **ILMIAH** · label "bukti eksperimen pertama (Current Biology, 2009)" · pojok "ilustrasi" |
+| 13 | 0:21,3–0:23,3 | bisa joget mengikuti irama! | `[dramatic]` | Potongan cepat H4 ↔ H3 lima kali, tiap 0,37 detik | Higgsfield H3 + H4 | BISA JOGET **IKUT IRAMA!** · label "14 gerakan berbeda, tanpa dilatih (Keehn dkk. 2019)" · pojok "ilustrasi" |
+| 14 | 0:23,3–0:24,9 | Dan jenis kakatuanya... | `[dramatic]` | Kakatua koki bertengger di dahan eukaliptus, jambul tegak, dorong maju pelan | foto 8409655 | DAN JENIS **KAKATUANYA...** · pojok "foto stok, bukan Snowball" |
+| 15 | 0:24,9–0:27,1 | asli Kepulauan Aru, Maluku! | `[dramatic]` | Skema peta: Indonesia utuh, cincin kuning berdenyut di tenggara, zoom ke Kepulauan Aru yang menyala, pin merah + "KEPULAUAN ARU", lalu "MALUKU" dan "PAPUA" kecil sebagai penunjuk arah; kilatan putih di "asli" | skema109 (skema_peta) | ASLI **KEPULAUAN ARU, MALUKU!** · label "kakatua koki subspesies Eleonora" · pojok "skema" |
+| 16 | 0:27,1–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | H4 utuh (Snowball angkat kaki, sayap terbuka), zoom keluar pelan | Higgsfield H4 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "ilustrasi" |
+
+Sampul: dibuat di Canva (desain "Titik Heran #109 sampul - Kakatua ini joget lagu Backstreet Boys", 1080x1920, link: https://www.canva.com/d/WvZ2fj-9XbVZ5ao; unduh JPG dari Canva, file ekspor tidak bisa diambil dari server kerja Claude karena host unduhan Canva diblokir jaringan). Latar 109-H4 (digeser turun, bagian atas diisi buram dinding dan digelapkan halus untuk judul; `videos/sampul/src/109-latar-sampul.jpg`), tag "SAMPAI DITELITI ILMUWAN", judul "KAKATUA INI JOGET" (putih) "LAGU BACKSTREET BOYS" (kuning), "@titikheran" tepat di bawah judul (di bawah ada pemutar CD perak, teks putih kurang terbaca di sana). Semua teks ada di dalam area tengah 3:4. Dibuat dengan menyalin tata letak sampul #104 lalu mengganti gambar dan teksnya.
+
+Perubahan dari storyboard:
+- **Satu kalimat VO dipotong** ("Gerakannya ada 14, nggak pernah dilatih."), alasannya di atas. Adegan 13 storyboard (montase penghitung 1 → 14) diganti label "14 gerakan berbeda, tanpa dilatih (Keehn dkk. 2019)" di atas potongan joget "bisa joget mengikuti irama!". Kalau Arif mau kalimat itu tetap diucapkan, perlu take baru dengan naskah yang lebih pendek (±577 kredit ElevenLabs).
+- **Foto metronom 812679 diganti skema buatan sendiri** (skema_tempo): foto diam tidak bisa menunjukkan tempo yang berubah. Angka "+20%" dan "-20%" bersumber: Patel memutar 11 versi lagu, 2,5% sampai 20% lebih cepat atau lebih lambat (National Geographic, 2009). Ayunan metronom hanya menggambarkan "lebih cepat" dan "lebih lambat", bukan tempo asli lagunya.
+- **109-H3 dibuat ulang**: versi pertama (Seedream) menggambar pemutar piringan hitam, padahal ceritanya CD. Versi ulang (Nano Banana) memakai pemutar CD perak, dan itu yang jadi acuan H1, H2, H4, H5. Tenggerannya dahan kayu, bukan tiang T.
+- **Label yang dibuang atau dipendekkan**: "Aniruddh Patel dkk." (adegan 9; namanya ada di caption), "lagu yang sama diputar di berbagai tempo" (diganti angka di skema), label peta jadi "kakatua koki subspesies Eleonora" (keterangan bahwa Snowball hidup di AS sudah ada di detik 2: "Indiana, Amerika Serikat, 2007"). Titik "Kepulauan Kei (diintroduksi)" tidak digambar supaya peta tetap terbaca dalam 2,2 detik.
+- **Kalimat CD jatuh di detik 3,3** (storyboard 3,0), karena "ke penampungan..." diberi jeda 0,4 detik.
+- **Tanpa emoji di judul layar**; emoji tetap ada di caption.
+- Kandang bawa di H1: kertas di atasnya kosong (tanpa tulisan), CD polos. Manusia hanya terlihat tangannya.
+- Aset yang diunduh tapi tidak dipakai: foto 812679; gambar Higgsfield 109-H3 versi pertama.
+
+Biaya produksi:
+- **Higgsfield (MCP, kredit berbayar):** 109-CS dan 109-H3 versi pertama Seedream 4.5 (2 × 1 kredit), 109-H3 versi ulang, 109-H1, 109-H2, 109-H4, 109-H5 Nano Banana 2 2K (5 × 2 kredit) = **12 kredit** untuk #109. Bersama #108 (10 kredit): **22 kredit** (estimasi awal ±20, batas 26; selisih 2 kredit: 109-H3 diulang). Saldo 5.908 → 5.886.
+- **ElevenLabs:** 1 take Akram v4, 577 kredit (±$0,11); cek pelafalan lewat transkrip 197 kredit (±$0,04). Bersama #108: 1.134 kredit untuk 2 take (sesuai estimasi ±1.134) + 379 kredit cek pelafalan = **±1.513 kredit (±$0,28)**. Saldo akun ElevenLabs tidak bisa dibaca dari sini (konektornya minta izin tambahan).
+- **Canva:** sampul dibuat dengan menyalin dan mengedit desain (tanpa biaya tambahan yang terlihat dari sini).
+- Pixabay gratis, vidIQ 0 kredit untuk video ini.
+
