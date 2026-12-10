@@ -236,13 +236,13 @@ Aturan pakai hasil:
 ```
 Fakta unik: warga Lampung pernah mengira badak Sumatra ini babi ngepet 🐗🦏
 
-Subuh, 20 September 2005, seekor badak betina muda keluyuran di desa-desa dekat Taman Nasional Way Kambas, Lampung Timur. Laporan tim penyelamat mencatat warga mengira hewan itu babi ngepet dan sempat menyiapkan senjata. Tim menjelaskan bahwa itu satwa dilindungi, lalu badak itu ditangkap dengan aman dan dibawa ke Suaka Rhino Sumatra. Namanya Ratu, dari nama desa Labuhan Ratu.
+Subuh, 20 September 2005, seekor badak betina muda keluyuran di desa-desa dekat Taman Nasional Way Kambas, Lampung Timur. Laporan tim penyelamat mencatat warga mengira hewan itu babi ngepet dan sempat menyiapkan senjata. Tim menjelaskan bahwa itu satwa dilindungi, lalu badak itu ditangkap dengan aman dan dibawa ke Suaka Rhino Sumatra. Namanya Ratu, dari nama daerah Labuhan Ratu.
 
 Badak Sumatra kini salah satu hewan paling langka di dunia: di alam diperkirakan tinggal sekitar 34–47 ekor. Jodoh Ratu, Andalas, lahir tahun 2001 di Kebun Binatang Cincinnati, Amerika, dan dibawa pulang ke Way Kambas tahun 2007. Ratu melahirkan Andatu (2012), Delilah (2016), dan seekor anak jantan (2023). November 2023 Delilah melahirkan, jadi Ratu resmi jadi nenek. Oktober 2026, Ratu dan Delilah dikabarkan hamil lagi 🤞
 
 Kirim ke teman yang dulu paling percaya babi ngepet 🐗😂
 
-Catatan: foto badak di awal adalah badak India (stok), bukan Ratu; babi hutan adalah video stok. Adegan desa, Ratu, dan Andalas adalah ilustrasi. Diagram adalah skema.
+Catatan: babi hutan adalah video stok. Adegan desa, Ratu, Andalas, dan keluarganya adalah ilustrasi (tidak memakai foto asli Ratu). Diagram adalah skema.
 Sumber: laporan penyelamatan van Strien, Adi & Agil (2005); Yayasan Badak Indonesia; International Rhino Foundation; Cincinnati Zoo; AP; IUCN SSC Asian Rhino Specialist Group.
 
 #titikheran #badaksumatra #babingepet #faktaunik #waykambas
@@ -265,3 +265,32 @@ Waktu kecil, kamu pernah ditakut-takuti babi ngepet juga? 🐗😂
 - Cek Indonesia (vidIQ, 10 Des 2026): YouTube regionCode ID untuk "badak dikira babi ngepet" dan "Ratu badak Way Kambas": tidak ada video dengan sudut ini.
 
 ---
+
+## 8. Shot list final
+
+Video selesai 10 Des 2026 siang (WIB): `videos/titik-heran-111-badak-dikira-babi-ngepet.mp4` (30,0 detik, 1080x1920), subtitle `videos/titik-heran-111-badak-dikira-babi-ngepet.srt`, sampul di Canva (lihat di bawah). VO: satu take Akram v4, 30,64 detik, 61 kata terucap, tidak ada kata yang dibuang. Ejaan TTS: "Wai Kambas", "Sinsinati". prep111.py vo memanjangkan jeda setelah "Sumatra..." (+0,15 detik) dan "nama..." (+0,2 detik) dengan room tone take itu sendiri (30,99 detik); 5 jeda biasa dirapatkan (→ 30,51 detik), jeda setelah "ngepet...", "Sumatra...", "nama..." dan "kini..." dibiarkan utuh; tempo 1,034, CTA 2,9 detik. Master -14,9 LUFS, true peak -2,1 dBFS, watermark tipis di tengah, subtitle karaoke (FIX: "Wai" → "Way", "Sinsinati" → "Cincinnati"). Gambar Higgsfield dibuat lewat MCP setelah Arif setuju (pilihan "Ya, kerjakan semua"), semua badak dari satu lembar referensi (badak Sumatra: abu-cokelat, dua cula, rumbai bulu di telinga), dirapikan dengan prep111.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:02,3 | Warga desa di Lampung mengira badak ini | `[curious]` | Badak berjalan di jalan tanah desa Lampung saat subuh, ayam di pinggir jalan, punch-in | Higgsfield H2 (crop) | WARGA LAMPUNG **MENGIRA BADAK INI...** · pojok "ilustrasi" |
+| 2 | 0:02,3–0:03,4 | babi ngepet... | `[curious]` | Babi hutan mengendus lumpur di tepi kolam (video asli, potongan persegi), kilatan putih | video 203472 | ...ADALAH **BABI NGEPET!** · pojok "video stok: babi hutan" |
+| 3 | 0:03,4–0:05,8 | sampai siap-siap bawa senjata! | `[dramatic]` | Warga bersarung dengan obor dan tongkat di jalan desa yang berkabut (tidak ada yang mengacungkan senjata) | Higgsfield H1 | SAMPAI SIAP **BAWA SENJATA!** · pojok "ilustrasi" |
+| 4 | 0:05,8–0:09,4 | Subuh-subuh, ia keluyuran dekat Taman Nasional Way Kambas. | `[curious]` | Jalan desa yang sama, lebih lebar: badak mendekat di antara rumah kayu | Higgsfield H2 | SUBUH-SUBUH **PUKUL 04.00** lalu KELUYURAN DEKAT **TN WAY KAMBAS** · label "20 Sep 2005 · dekat Desa Braja Asri, Lampung Timur" · pojok "ilustrasi" |
+| 5 | 0:09,4–0:11,8 | Padahal ia badak Sumatra... | `[dramatic]` | Potret badak Sumatra di antara pakis, cahaya matahari pagi, punch-in, kilatan putih di "Sumatra" | Higgsfield H3 | **PADAHAL...** lalu IA **BADAK SUMATRA** · pojok "ilustrasi" |
+| 6 | 0:11,8–0:14,2 | salah satu hewan paling langka di dunia! | `[dramatic]` | Skema "satu kelas": 40 ikon badak muncul baris demi baris, lalu meredup dan "±34–47 EKOR TERSISA DI ALAM" muncul, "kira-kira sebanyak murid satu kelas"; sumber di bawah | skema111 (skema_langka) | SALAH SATU HEWAN **PALING LANGKA DI DUNIA!** · pojok "skema" |
+| 7 | 0:14,2–0:15,5 | Ia diselamatkan, | `[curious]` | Petugas menuntun badak menuruni papan dari truk, warga menonton | Higgsfield H4 | IA **DISELAMATKAN** · label "dibawa ke Suaka Rhino Sumatra, Way Kambas" · pojok "ilustrasi" |
+| 8 | 0:15,5–0:18,1 | lalu diberi nama... Ratu. | `[curious]` | Potongan dekat ke kepala badak dari H3, punch-in, kilatan putih di "Ratu" | Higgsfield H3 (crop) | LALU DIBERI **NAMA...** lalu **"RATU"** · label "dari nama daerah Labuhan Ratu" · pojok "ilustrasi" |
+| 9 | 0:18,1–0:20,8 | Jodohnya didatangkan dari Amerika: | `[mischievously]` | Skema peta dunia (Pasifik di tengah): pin WAY KAMBAS, pin CINCINNATI, garis putus-putus berjalan dari Cincinnati ke Way Kambas, "AMERIKA SERIKAT" muncul | skema111 (skema_peta) | JODOHNYA **DARI AMERIKA** · catatan "jarak garis lurus ±16.000 km · rute digambar kasar" · pojok "skema" |
+| 10 | 0:20,8–0:23,5 | Andalas, badak kelahiran Cincinnati. | `[mischievously]` | Badak jantan keluar dari peti kayu di dekat pesawat kargo, petugas membawa daun | Higgsfield H5 | BADAK JANTAN **ANDALAS** · label "lahir 2001 di Kebun Binatang Cincinnati · tiba 2007" · pojok "ilustrasi" |
+| 11 | 0:23,5–0:24,7 | Dan kini... | `[dramatic]` | Potongan dekat ke badak dewasa di kubangan | Higgsfield H6 (crop) | DAN **KINI...** · pojok "ilustrasi" |
+| 12 | 0:24,7–0:27,1 | si "babi ngepet" itu sudah jadi nenek! | `[dramatic]` | Tiga generasi: dua badak dewasa dan satu anak di kubangan hutan, punch-in, kilatan putih di "nenek" | Higgsfield H6 | SI "BABI NGEPET" **SUDAH JADI NENEK!** · label "cucu pertama lahir Nov 2023" · pojok "ilustrasi" |
+| 13 | 0:27,1–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Potret badak (H3), zoom keluar pelan | Higgsfield H3 | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "ilustrasi" |
+
+Sampul: dibuat di Canva (desain "Titik Heran #111 sampul - Dikira babi ngepet", 1080x1920, link: https://www.canva.com/d/a6WyYhRkJSiPNMX; unduh JPG dari Canva, file ekspor tidak bisa diambil dari server kerja Claude karena host unduhan Canva diblokir jaringan). Latar 111-H2 (badak di jalan desa saat subuh, bagian atas digelapkan halus; `videos/sampul/src/111-latar-sampul.jpg`), tag "BADAK PALING LANGKA DI DUNIA INI...", judul "DIKIRA BABI" (putih) "NGEPET?!" (kuning), "@titikheran". Semua teks di dalam area tengah 3:4.
+
+Perubahan dari storyboard:
+- **Foto badak India (Pixabay 3335982) tidak dipakai.** Pembukanya diganti potongan H2 (badak di jalan desa), karena adegan "badak masuk kampung" langsung terbaca, dan badak India di dekat kata "badak Sumatra" bisa menyesatkan. Caption ikut diperbarui.
+- **Peta diganti jadi peta dunia dengan Pasifik di tengah** (Cincinnati dan Way Kambas sama-sama kelihatan), dengan catatan jarak garis lurus ±16.000 km.
+- **Label "Labuhan Ratu" ditulis "daerah"**, bukan "desa": Labuhan Ratu adalah nama kecamatan dan beberapa desa di Lampung Timur, laporan penyelamatan hanya menyebut namanya diambil dari Labuhan Ratu.
+- Warga di H1 membawa obor dan tongkat, tidak ada senjata yang diacungkan ke badak. Tidak ada tulisan terbaca di peti, truk, atau pesawat.
+- Semua aset lain yang diunduh terpakai (foto 2183637 senter ke langit malam tidak dipakai).

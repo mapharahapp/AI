@@ -3208,6 +3208,129 @@ elif EP == "109":
         ("follow", "end", "besok ada yang lebih aneh", LBL),
     ]
     FIX = {"si-di": "CD", "Békstrit": "Backstreet", "Bois!": "Boys!", "Snoubol": "Snowball"}  # TTS spelling
+elif EP == "110":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
+    AUDIO = "vo110pad.wav"  # one v4 take, 30,56 s (TTS "Wolter Arnold"); prep110.py vo grows the beat between "Dan..."
+    # and "ketangkep!" by 0,35 s (30,91 s); plain pauses tightened, the dramatic ones after "ngebut...",
+    # "kecepatannya?", "jam...", "Arnold?", "mengejarnya...", "sepeda.", "Dan..." and "ketangkep!" kept whole; TARGET speeds the rest up a little
+    TIGHT = {"ngebut": 1.0, "kecepatannya": 1.0, "jam#2": 1.0, "arnold#2": 1.0, "mengejarnya": 1.0, "sepeda": 1.0,
+             "dan": 1.0, "ketangkep": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    BENZ = "foto: mobil Benz 1886 (replika), bukan mobil Arnold"
+    # Real Pixabay footage opens the reel (a Benz 1886 replica cut-out, a speedometer needle slowed at about 13, feet
+    # walking, a British police helmet); the Higgsfield images of this batch (generated via MCP, 10 Dec 2026), framed by
+    # prep110.py: H1 (Arnold from behind in his car, a Kent village watching; H1c its cut on the villagers), H2 (a red-flag man walks ahead of a car),
+    # H3 (Arnold's car alone on an empty road: no escort), H4c (the constable on his bicycle, face on), H4b (the chase
+    # from behind; H4bc its cut on the car ahead), H5 (the constable writes him up). Arnold never shows a face.
+    # skema110.py: batas (three speed bars: the 1865 limit in towns, a walker, Arnold).
+    SHOTS = [
+        (0, "tilang", "img/2448349a.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": BENZ}),
+        ("tilang", "ngebutnya", "img/2448349b.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": BENZ}),
+        ("ngebutnya", "namanya", "clips/65202v.mp4", 0, "v", False, {"zoom": 0.05, "grade": "pop", "tag": "video stok"}),
+        ("namanya", "inggris", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("inggris", "batas", "img/H1c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("batas", "lebih", "clips/skema_batas.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("lebih", "mobil", "clips/157437v.mp4", 0, "v", False, {"zoom": 0.06, "grade": "pop", "tag": "video stok"}),
+        ("mobil", "arnold#2", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("arnold#2", "polisi", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("polisi", "naik", "img/1498339v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": "foto stok: helm polisi Inggris"}),
+        ("naik", "sepeda+0.45", "img/H4c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("sepeda+0.45", "dan", "img/H4b.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("dan", "ketangkep", "img/H4bc.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("ketangkep", "follow", "img/H5.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("follow", "end", "img/H4c.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "tilang", f"{{\\fs84}}{WT}ORANG PERTAMA\\N{{\\fs120}}{Y}KENA TILANG"),
+        ("tilang", "ngebutnya", f"{{\\fs84}}{WT}KENA TILANG\\N{{\\fs170}}{Y}NGEBUT..."),
+        ("tilang", "ngebutnya", "yang tercatat · versi Guinness World Records", LBL),
+        ("ngebutnya", "namanya", f"{{\\fs84}}{WT}NGEBUTNYA CUMA\\N{{\\fs150}}{Y}13 KM/JAM!"),
+        ("ngebutnya", "namanya", "8 mil per jam", LBL),
+        ("namanya", "inggris", f"{{\\fs84}}{WT}NAMANYA\\N{{\\fs130}}{Y}WALTER\\NARNOLD"),
+        ("inggris", "batas", f"{{\\fs84}}{WT}INGGRIS\\N{{\\fs170}}{Y}1896"),
+        ("namanya", "batas", "Kent, Inggris · Januari 1896", LBL),
+        ("batas", "cuma#2", f"{{\\fs84}}{WT}BATAS\\N{{\\fs120}}{Y}KECEPATANNYA?"),
+        ("cuma#2", "lebih", f"{{\\fs84}}{WT}CUMA\\N{{\\fs150}}{Y}3 KM/JAM..."),
+        ("lebih", "mobil", f"{{\\fs84}}{WT}LEBIH PELAN DARI\\N{{\\fs120}}{Y}ORANG JALAN\\NKAKI!"),
+        ("mobil", "arnold#2", f"{{\\fs84}}{WT}MOBIL WAJIB\\N{{\\fs120}}{Y}DIKAWAL\\NPEJALAN KAKI"),
+        ("mobil", "arnold#2", "UU Lokomotif 1865 (\"Red Flag Act\")", LBL),
+        ("arnold#2", "tanpa", f"{{\\fs170}}{Y}ARNOLD?"),
+        ("tanpa", "polisi", f"{{\\fs84}}{WT}TANPA\\N{{\\fs150}}{Y}PENGAWAL"),
+        ("polisi", "naik", f"{{\\fs84}}{WT}POLISI\\N{{\\fs130}}{Y}MENGEJAR..."),
+        ("naik", "dan", f"{{\\fs84}}{WT}...NAIK\\N{{\\fs170}}{Y}SEPEDA!"),
+        ("naik", "naik+0.2", FLASH, {"raw": True}),
+        ("naik", "dan", "±8 km, menurut Guinness World Records", LBL),
+        ("dan", "ketangkep", f"{{\\fs190}}{Y}DAN..."),
+        ("ketangkep", "follow", f"{{\\fs180}}{Y}KETANGKEP!"),
+        ("ketangkep", "ketangkep+0.2", FLASH, {"raw": True}),
+        ("ketangkep", "follow", "4 dakwaan, semua terbukti", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"Wolter": "Walter"}  # TTS spelling; the numbers are in NUMS
+elif EP == "111":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.5, 30.0  # PAD 0,5 keeps the CTA under 3 s
+    AUDIO = "vo111pad.wav"  # one v4 take, 30,64 s (TTS "Wai Kambas", "Sinsinati"); prep111.py vo grows the beats after
+    # "Sumatra..." and "nama..." (30,99 s); plain pauses tightened, the dramatic ones after "ngepet...", "Sumatra...",
+    # "nama..." and "kini..." kept whole; TARGET speeds the rest up a little
+    TIGHT = {"ngepet": 1.0, "sumatra": 1.0, "nama": 1.0, "kini": 1.0, "nenek": 0.42}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # The Higgsfield images of this batch (generated via MCP, 10 Dec 2026, one rhino reference sheet), framed by
+    # prep111.py: H2c (the rhino on a Lampung village road at dawn: the hook), H1 (villagers with torches and sticks),
+    # H2 (the same road, wide), H3 (her portrait among ferns; H3c its cut on the head), H4 (keepers walk her down a
+    # truck's ramp), H5 (Andalas by a cargo plane), H6 (three generations in a wallow; H6c its cut on Ratu). Real
+    # footage: a wild boar (Pixabay 203472). skema111.py: langka (a class roll of rhino icons, ±34-47 left) and peta
+    # (Cincinnati to Way Kambas).
+    SHOTS = [
+        (0, "babi", "img/H2c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("babi", "sampai", "clips/203472v.mp4", 0, "v", False, {"zoom": 0.06, "grade": "pop", "tag": "video stok: babi hutan"}),
+        ("sampai", "subuhsubuh", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("subuhsubuh", "padahal", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("padahal", "salah", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("salah", "ia#3", "clips/skema_langka.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("ia#3", "lalu", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("lalu", "jodohnya", "img/H3c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("jodohnya", "andalas", "clips/skema_peta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("andalas", "dan", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("dan", "si", "img/H6c.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("si", "follow", "img/H6.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("follow", "end", "img/H3.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "babi", f"{{\\fs84}}{WT}WARGA LAMPUNG\\N{{\\fs110}}{Y}MENGIRA\\NBADAK INI..."),
+        ("babi", "sampai", f"{{\\fs84}}{WT}...ADALAH\\N{{\\fs160}}{Y}BABI\\NNGEPET!"),
+        ("babi", "babi+0.2", FLASH, {"raw": True}),
+        ("sampai", "subuhsubuh", f"{{\\fs84}}{WT}SAMPAI SIAP\\N{{\\fs130}}{Y}BAWA\\NSENJATA!"),
+        ("subuhsubuh", "keluyuran", f"{{\\fs84}}{WT}SUBUH-SUBUH\\N{{\\fs150}}{Y}PUKUL 04.00"),
+        ("keluyuran", "padahal", f"{{\\fs84}}{WT}KELUYURAN DEKAT\\N{{\\fs120}}{Y}TN WAY\\NKAMBAS"),
+        ("subuhsubuh", "padahal", "20 Sep 2005 · dekat Desa Braja Asri, Lampung Timur", LBL),
+        ("padahal", "sumatra", f"{{\\fs120}}{Y}PADAHAL..."),
+        ("sumatra", "salah", f"{{\\fs84}}{WT}IA\\N{{\\fs150}}{Y}BADAK\\NSUMATRA"),
+        ("sumatra", "sumatra+0.2", FLASH, {"raw": True}),
+        ("salah", "ia#3", f"{{\\fs84}}{WT}SALAH SATU HEWAN\\N{{\\fs120}}{Y}PALING LANGKA\\NDI DUNIA!"),
+        ("ia#3", "lalu", f"{{\\fs84}}{WT}IA\\N{{\\fs130}}{Y}DISELAMATKAN"),
+        ("ia#3", "lalu", "dibawa ke Suaka Rhino Sumatra, Way Kambas", LBL),
+        ("lalu", "ratu", f"{{\\fs84}}{WT}LALU DIBERI\\N{{\\fs150}}{Y}NAMA..."),
+        ("ratu", "jodohnya", f"{{\\fs190}}{Y}\"RATU\""),
+        ("ratu", "ratu+0.2", FLASH, {"raw": True}),
+        ("ratu", "jodohnya", "dari nama daerah Labuhan Ratu", LBL),
+        ("jodohnya", "andalas", f"{{\\fs84}}{WT}JODOHNYA\\N{{\\fs130}}{Y}DARI\\NAMERIKA"),
+        ("andalas", "dan", f"{{\\fs84}}{WT}BADAK JANTAN\\N{{\\fs150}}{Y}ANDALAS"),
+        ("andalas", "dan", "lahir 2001 di Kebun Binatang Cincinnati · tiba 2007", LBL),
+        ("dan", "si", f"{{\\fs84}}{WT}DAN\\N{{\\fs190}}{Y}KINI..."),
+        ("si", "follow", f"{{\\fs84}}{WT}SI \"BABI NGEPET\"\\N{{\\fs120}}{Y}SUDAH JADI\\NNENEK!"),
+        ("nenek", "nenek+0.2", FLASH, {"raw": True}),
+        ("si", "follow", "cucu pertama lahir Nov 2023", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"Wai": "Way", "Sinsinati.": "Cincinnati."}  # TTS spelling
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -5179,6 +5302,9 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "107": [("delapan", "8"), ("dua puluh", "20")],
         "108": [("sembilan belas delapan puluh empat!", "1984!")],
         "109": [],
+        "110": [("tiga belas kilometer per jam!", "13 km/jam!"), ("delapan belas sembilan puluh enam.", "1896."),
+                ("tiga kilometer per jam...", "3 km/jam...")],
+        "111": [],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],

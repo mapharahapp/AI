@@ -246,7 +246,7 @@ Menurut Guinness World Records, polisi mengejarnya naik sepeda sekitar 8 km samp
 
 Kirim ke teman yang ngakunya nggak pernah ngebut 🏍️😂
 
-Catatan: angka 13 km/jam dan kisah polisi bersepeda tercatat di Guinness World Records dan Historic UK; Snopes belum menemukannya di laporan koran 1896. Foto mobil di awal adalah Benz 1886 (replika), bukan mobil Arnold. Adegan 1896 adalah ilustrasi; wajah Arnold sengaja tidak ditampilkan, polisinya tokoh rekaan. Diagram adalah skema.
+Catatan: angka 13 km/jam dan kisah polisi bersepeda tercatat di Guinness World Records dan Historic UK; Snopes belum menemukannya di laporan koran 1896. Foto mobil di awal adalah Benz 1886 (replika), bukan mobil Arnold; speedometer, kaki pejalan kaki, dan helm polisi adalah stok. Adegan 1896 adalah ilustrasi; wajah Arnold sengaja tidak ditampilkan, polisinya tokoh rekaan. Diagram adalah skema.
 Sumber: Guinness World Records; Snopes; Historic UK; Wikipedia "Arnold (automobile)".
 
 #titikheran #tilang #faktaunik #sejarahdunia #otomotif
@@ -266,3 +266,37 @@ Pernah kena tilang gara-gara apa? 😅 Yang paling absurd menang.
 - Bukti viral dan cek Indonesia (vidIQ, 10 Des 2026): owner data #108 (634 tayangan/5 jam, skip 22,6%); outlier "asal-usul hal sehari-hari" (1,1 jt, 390 rb, 231 rb, 119 rb); YouTube regionCode ID "orang pertama kena tilang ngebut di dunia": 2 Short (1,0 rb, 1,3 rb).
 
 ---
+
+## 8. Shot list final
+
+Video selesai 10 Des 2026 siang (WIB): `videos/titik-heran-110-tilang-ngebut-pertama-di-dunia.mp4` (30,0 detik, 1080x1920), subtitle `videos/titik-heran-110-tilang-ngebut-pertama-di-dunia.srt`, sampul di Canva (lihat di bawah). VO: satu take Akram v4, 30,56 detik, 62 kata terucap, tidak ada kata yang dibuang. Ejaan TTS: "Wolter Arnold", angka diucapkan dengan kata. Jeda "Dan..." → "ketangkep!" aslinya cuma 0,07 detik, jadi prep110.py vo memanjangkannya 0,35 detik dengan room tone take itu sendiri (30,91 detik); 6 jeda biasa dirapatkan (→ 30,49 detik), jeda setelah "ngebut...", "kecepatannya?", "jam...", "Arnold?", "mengejarnya...", "sepeda.", "Dan..." dan "ketangkep!" dibiarkan utuh; tempo 1,037. Master -14,9 LUFS, true peak -2,3 dBFS, watermark tipis di tengah, subtitle karaoke (FIX: "Wolter" → "Walter"; "13 km/jam!", "1896." dan "3 km/jam..." sebagai digit). Gambar Higgsfield dibuat lewat MCP setelah Arif setuju (pilihan "Ya, kerjakan semua"), dirapikan dengan prep110.py.
+
+| # | Waktu | VO | Arahan suara | Visual | Pixabay ID / Higgsfield | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:01,7 | Orang pertama di dunia yang kena | `[curious]` | Mobil Benz 1886 (replika, foto potong) di latar gelap, punch-in | foto 2448349 | ORANG PERTAMA **KENA TILANG** · pojok "foto: mobil Benz 1886 (replika), bukan mobil Arnold" |
+| 2 | 0:01,7–0:03,1 | tilang ngebut... | `[curious]` | Mobil yang sama, potongan dekat ke jok dan roda besar | foto 2448349 | KENA TILANG **NGEBUT...** · label "yang tercatat · versi Guinness World Records" |
+| 3 | 0:03,1–0:06,2 | ngebutnya cuma 13 kilometer per jam! | `[dramatic]` | Jarum speedometer naik pelan dari 0 lalu berhenti di sekitar 13 (diperlambat 4x lalu ditahan) | video 65202 | NGEBUTNYA CUMA **13 KM/JAM!** · label "8 mil per jam" · pojok "video stok" |
+| 4 | 0:06,2–0:08,1 | Namanya Walter Arnold, | `[curious]` | Arnold dari belakang di mobilnya, jalan desa Kent berlumpur, warga menonton | Higgsfield H1 | NAMANYA **WALTER ARNOLD** · label "Kent, Inggris · Januari 1896" · pojok "ilustrasi" |
+| 5 | 0:08,1–0:11,0 | Inggris, tahun 1896. | `[curious]` | Potongan dekat: punggung Arnold dan warga desa | Higgsfield H1 (crop) | INGGRIS **1896** · label sama · pojok "ilustrasi" |
+| 6 | 0:11,0–0:14,6 | Batas kecepatannya? Cuma 3 kilometer per jam... | `[mischievously]` | Skema batang kecepatan: ARNOLD 13 km/jam (kuning), "?" merah lalu BATAS DALAM KOTA (UU 1865) 3 km/jam, ORANG JALAN KAKI ±5 km/jam; catatan konversi mil | skema110 (skema_batas) | BATAS **KECEPATANNYA?** lalu CUMA **3 KM/JAM...** · pojok "skema" |
+| 7 | 0:14,6–0:16,7 | lebih pelan dari orang jalan kaki! | `[mischievously]` | Kaki orang berjalan di taman (video asli, potongan persegi) | video 157437 | LEBIH PELAN DARI **ORANG JALAN KAKI!** · pojok "video stok" |
+| 8 | 0:16,7–0:19,9 | Mobil juga wajib dikawal orang yang jalan kaki di depannya. | `[curious]` | Pria berbendera merah berjalan di depan mobil bersopir bertopi tinggi, warga menonton | Higgsfield H2 | MOBIL WAJIB **DIKAWAL PEJALAN KAKI** · label "UU Lokomotif 1865 ("Red Flag Act")" · pojok "ilustrasi" |
+| 9 | 0:19,9–0:22,1 | Arnold? Tanpa pengawal. | `[dramatic]` | Mobil Arnold sendirian di jalan desa yang kosong, punch-in | Higgsfield H3 | **ARNOLD?** lalu TANPA **PENGAWAL** · pojok "ilustrasi" |
+| 10 | 0:22,1–0:23,9 | Polisi langsung mengejarnya... | `[curious]` | Helm polisi Inggris (foto potong) di latar gelap, zoom pelan | foto 1498339 | POLISI **MENGEJAR...** · pojok "foto stok: helm polisi Inggris" |
+| 11 | 0:23,9–0:24,7 | naik sepeda. | `[dramatic]` | Polisi berkumis bersepeda ke arah kamera, punch-in, kilatan putih | Higgsfield H4 (crop) | ...NAIK **SEPEDA!** · label "±8 km, menurut Guinness World Records" · pojok "ilustrasi" |
+| 12 | 0:24,7–0:25,6 | (jeda) | — | Polisi dari belakang mengejar mobil di jalan desa | Higgsfield H4b | ...NAIK **SEPEDA!** · label sama · pojok "ilustrasi" |
+| 13 | 0:25,6–0:26,3 | Dan... | `[dramatic]` | Potongan lebih dekat ke mobil di depan polisi | Higgsfield H4b (crop) | **DAN...** · pojok "ilustrasi" |
+| 14 | 0:26,3–0:27,2 | ketangkep! | `[dramatic]` | Polisi menulis di buku catatan di samping mobil yang berhenti, Arnold dari belakang, punch-in, kilatan putih | Higgsfield H5 | **KETANGKEP!** · label "4 dakwaan, semua terbukti" · pojok "ilustrasi" |
+| 15 | 0:27,2–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Polisi bersepeda, zoom keluar pelan | Higgsfield H4 (crop) | **FOLLOW** @titikheran · label "besok ada yang lebih aneh" · pojok "ilustrasi" |
+
+Sampul: dibuat di Canva (desain "Titik Heran #110 sampul - Ngebutnya cuma 13 km/jam", 1080x1920, link: https://www.canva.com/d/vPAjz6bYFpYxo94; unduh JPG dari Canva, file ekspor tidak bisa diambil dari server kerja Claude karena host unduhan Canva diblokir jaringan). Latar 110-H4 crop (polisi bersepeda, bagian atas digelapkan halus; `videos/sampul/src/110-latar-sampul.jpg`), tag "ORANG PERTAMA KENA TILANG NGEBUT", judul "NGEBUTNYA CUMA" (putih) "13 KM/JAM?!" (kuning), "@titikheran". Semua teks di dalam area tengah 3:4.
+
+Perubahan dari storyboard:
+- **Foto Benz ternyata foto potong (latar transparan)**, jadi ditaruh di latar gelap dengan cahaya lembut, bukan di salinan buramnya.
+- **Speedometer**: klip aslinya terlalu cepat (jarum lewat 200 dalam 4 detik), jadi dipakai 0,5 detik saat jarum baru naik dari 0, diperlambat 4x lalu ditahan di sekitar angka 13.
+- **Adegan Arnold (H1) dipecah dua** (utuh lalu potongan dekat) supaya tidak ada gambar diam hampir 5 detik.
+- **Skema diganti jadi grafik batang** (tiga baris di satu skala) karena lebih cepat terbaca daripada tiga speedometer; ditambah catatan "8 mil/jam ≈ 13 km/jam · 2 mil/jam ≈ 3 km/jam".
+- **Adegan sepeda**: H4 (polisi menghadap kamera) hanya dipakai sebagai potongan ke polisinya, karena di gambar utuh ada mobil terparkir di belakangnya yang membingungkan; kejarannya pakai H4b (dibuat tambahan, 2 kredit).
+- **Label "Nov 1896 aturannya diubah" dipindah ke caption**: adegan "ketangkep!" cuma 0,9 detik, tidak cukup untuk dibaca.
+- Tidak ada wajah Arnold di gambar mana pun; polisinya tokoh rekaan. Tidak ada tulisan terbaca di mobil, helm (lencana tanpa huruf), atau buku catatan.
+- Semua aset Pixabay yang diunduh terpakai.
