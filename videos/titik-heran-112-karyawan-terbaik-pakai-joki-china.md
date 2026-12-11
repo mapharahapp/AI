@@ -222,6 +222,13 @@ Aturan pakai hasil:
 - Cek **monitor**: harus anak kucing atau kode kabur, tanpa tampilan situs. Cek **peta H4**: tanpa label negara dan tanpa bendera.
 - H1 dipakai di adegan 4, 6 (crop monitor), 11, dan CTA. H6 untuk **sampul** (judul di pita tengah); kalau H6 tidak dibuat, pakai H1.
 
+**Hasil generate 11 Des (lewat MCP, setelah Arif bilang "kamu yang kerjakan semua"):**
+- Dibuat 112-CS, H1, H2, H3, H4, H5. Untuk dua episode (#112 dan #113) totalnya 14 gambar: 3 di Seedream 4.5 dan 11 di Nano Banana 2 (2K), 25 kredit, saldo Higgsfield setelahnya 5.635.
+- Lembar karakter (CS) versi Seedream menulis label dan menggambar wajah, jadi yang dipakai sebagai referensi hanya potongan bersihnya (Bob dari belakang). Semua adegan Bob dari belakang lolos di take pertama.
+- **Peta H4** keluar dengan nama kota buatan model ("Beijing", "San Francisco", dan beberapa yang kacau). Semua nama dihapus dari gambar (`prep112.py`, `unlabel`) karena tidak ada sumber yang menyebut kota kantor Bob.
+- **Urutan adegan berubah dari storyboard:** H1 (kaki di meja, video kucing) baru muncul di "Padahal tiap hari:" supaya tidak membocorkan kejutan. Di "Sebut saja Bob" dipakai H2 dengan area bos dikaburkan (Bob tampak mengetik rajin).
+- H6 (sampul) tidak dibuat; sampul memakai H1 yang digelapkan di bagian judul.
+
 ---
 
 ## 7. Kata kunci (SEO) dan metadata unggah
@@ -251,7 +258,7 @@ Ketahuan karena kantornya melihat login VPN dari China dan mengira sedang dibobo
 
 Kirim ke teman yang tugasnya selalu pakai joki 😂
 
-Catatan: Bob bukan karyawan Verizon; Verizon tim penyelidiknya, nama perusahaan tidak diungkap. Video kantor dan globe di awal adalah video stok, bukan Bob. Adegan Bob, bos, tim di China, dan ruang keamanan adalah ilustrasi; wajah Bob sengaja tidak ditampilkan. Jadwal harian adalah skema.
+Catatan: Bob bukan karyawan Verizon; Verizon tim penyelidiknya, nama perusahaan tidak diungkap. Video orang bekerja, peta, dan layar kode adalah video stok, bukan Bob. Adegan Bob, bos, tim di China, dan ruang keamanan adalah ilustrasi; wajah Bob sengaja tidak ditampilkan. Jadwal harian dan diagram gaji adalah skema.
 Sumber: blog keamanan Verizon (Andrew Valentine, 14 Jan 2013) via Computerworld; NPR; The Next Web.
 
 #titikheran #joki #faktaunik #kisahnyata #duniakerja
@@ -273,4 +280,34 @@ Kalau kamu bosnya Bob: pecat, atau malah naikkan gajinya? 😅
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir ikut take Akram).
+Video final: `videos/titik-heran-112-karyawan-terbaik-pakai-joki-china.mp4` (30,00 detik, 1080x1920, master -14,9 LUFS, true peak -2,2 dBFS), dirender 11 Des 2026.
+
+**Take Akram v4:** 62 kata, satu take 31,84 detik (259 kredit). 9 jeda biasa dirapatkan (jadi 29,81 detik); 4 jeda dramatis dijaga utuh (setelah "joki...", "Rahasianya?", "China..." yang ketiga, dan "ternyata," yang kedua); tempo 1,011 (hampir kecepatan asli). Tidak ada kata yang dibuang. Cek pengucapan dengan transkrip ulang audio (175 kredit): lolos. Ejaan TTS: Cina, programer, onlain, Fesbuk, heker; subtitle dan teks layar dikembalikan ke China, programmer, online, Facebook, hacker.
+
+| Waktu | VO | Arahan suara | Visual | ID Pixabay | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–1,23 | Karyawan terbaik ini | `[curious]` | Video stok: pria dari belakang di depan monitor. Label "video stok, bukan Bob" | video 42305 | KARYAWAN / **TERBAIK** |
+| 1,23–3,13 | ternyata pakai joki... | `[curious]`, jeda dijaga | Video stok: tangan mengetik di laptop. Label "video stok, bukan Bob" | video 136268 | TERNYATA PAKAI / **JOKI...** |
+| 3,13–4,90 | joki dari China! | `[dramatic]` | Video stok: peta lama dengan tulisan CHINA, kilat putih di awal. Label "video stok" | video 30091 | JOKI DARI / **CHINA!** |
+| 4,90–7,00 | Sebut saja Bob, programmer di Amerika. | `[curious]` | Ilustrasi 112-H2 (Bob mengetik, dari belakang; area bos dikaburkan) | – | SEBUT SAJA / **"BOB"** + label "kasus nyata · diumumkan tim keamanan Verizon, Jan 2013" |
+| 7,00–8,23 | Bosnya memuji: | `[mischievously]` | Ilustrasi 112-H2 utuh (bos mengacungkan jempol di atas sekat) | – | BOSNYA / **MEMUJI** + label 'penilaian kinerja: "programmer terbaik di gedung"' (sampai 10,79) |
+| 8,23–9,50 | kodenya rapi, | `[mischievously]` | Ilustrasi 112-H2, crop monitor berisi kode | – | KODENYA / **RAPI** |
+| 9,50–10,77 | selalu tepat waktu. | `[mischievously]` | Ilustrasi 112-H2, crop bos tersenyum | – | SELALU / **TEPAT WAKTU** |
+| 10,77–12,47 | Padahal tiap hari: | `[curious]` | Ilustrasi 112-H1 (Bob kaki di meja, monitor video anak kucing), kilat putih | – | PADAHAL / **TIAP HARI...** |
+| 12,47–13,87 | nonton video kucing, | `[curious]` | Ilustrasi 112-H1, crop monitor anak kucing | – | NONTON / **VIDEO KUCING** |
+| 13,87–17,27 | belanja online, main Facebook... lalu kirim laporan ke bos. | `[curious]`, daftar berirama | Skema jadwal harian (6 baris menyala bergantian: 09.00 Reddit + video kucing, 11.30 makan siang, 13.00 belanja online (eBay), 14.00 Facebook & LinkedIn, 16.30 kirim laporan ke bos, 17.00 pulang). Label "skema" | – (skema112.py) | JADWAL HARIAN / **"BOB"** + label "jadwal menurut tim keamanan Verizon" |
+| 17,27–18,47 | Rahasianya? | `[dramatic]`, jeda dijaga | Ilustrasi 112-H5 (kardus kurir berisi token login) | – | **RAHASIANYA?** + label "token login dikirim lewat kurir ke China" |
+| 18,47–20,30 | Dia bayar perusahaan di China, | `[dramatic]` | Ilustrasi 112-H3 (tiga programmer bekerja malam hari) | – | BAYAR PERUSAHAAN / **DI CHINA** + label "perusahaan konsultan di Shenyang, China" |
+| 20,30–21,73 | cuma seperlima gajinya. | `[dramatic]` | Skema gaji: 5 kotak "$", satu kotak jatuh jadi "1/5 BUAT JOKINYA". Label "skema" | – (skema112.py) | CUMA / **1/5 GAJINYA** + label "kurang dari seperlima, menurut laporan Verizon" |
+| 21,73–23,03 | Kantornya sempat mengira | `[curious]` | Ilustrasi 112-H4 (ruang keamanan, peta dunia dengan garis merah; nama kota buatan model sudah dihapus) | – | KANTORNYA / **MENGIRA...** |
+| 23,03–23,77 | dibobol hacker | `[curious]` | Video stok: layar kode (digelapkan supaya judul terbaca). Label "video stok" | video 27706 | DIBOBOL / **HACKER / CHINA!** (sampai 24,63) + label "ada login VPN dari Shenyang, China" (sampai 25,76) |
+| 23,77–25,73 | China... ternyata, | `[dramatic]`, dua jeda dijaga | Ilustrasi 112-H4, crop garis merah di peta | – | **TERNYATA...** (24,63–25,76) |
+| 25,73–27,27 | itu jokinya Bob! | `[dramatic]` | Ilustrasi 112-H3 (tim di China), kilat putih | – | ITU / **JOKINYA / BOB!** + label "akhirnya Bob dipecat" |
+| 27,27–30,00 | Follow, besok ada yang lebih aneh. | `[curious]` | Ilustrasi 112-H1, crop Bob dari belakang-samping, kamera mundur | – | **FOLLOW** / @titikheran + label "besok ada yang lebih aneh" |
+
+Catatan hasil akhir:
+- CTA 2,73 detik. Gambar diam terpanjang 2,10 detik; adegan terpanjang adalah skema jadwal (3,40 detik, animasi).
+- Watermark "@titikheran" tipis di tengah layar sepanjang video. Subtitle karaoke kata per kata; file `.srt` 20 baris.
+- **Cek sebelum unggah (sudah lolos di render final):** wajah Bob tidak terlihat di gambar mana pun; label "video stok, bukan Bob" di detik 0 dan 1,2; "video stok" di peta (3,1) dan layar kode (23,0); "ilustrasi" di semua gambar Higgsfield; "skema" di jadwal harian dan diagram gaji; tidak ada logo atau bendera. Nama Reddit, eBay, Facebook, dan LinkedIn hanya muncul sebagai teks di skema jadwal, sesuai laporan Verizon.
+- Sampul: desain Canva "Titik Heran #112 sampul - Pakai joki dari China" (latar `videos/sampul/src/112-latar-sampul.jpg`), tautan ada di file caption.
+- Alat: `videos/tools/prep112.py` (images, clips, sampul), `videos/tools/skema112.py` (jadwal, gaji), blok `EP == "112"` di `videos/tools/render.py`.

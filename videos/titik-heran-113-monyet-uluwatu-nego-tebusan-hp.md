@@ -234,6 +234,12 @@ Aturan pakai hasil:
 - Cek **HP**: casing bening dengan sudut retak, tanpa logo. Cek **botol H2**: tanpa label.
 - H1 dipakai di adegan 4, CTA, dan sampul. H7 untuk **sampul** (judul di pita tengah); kalau H7 tidak dibuat, pakai H1.
 
+**Hasil generate 11 Des (lewat MCP, setelah Arif bilang "kamu yang kerjakan semua"):**
+- Dibuat 113-CS (dua versi), H1, H2, H3, H4, H5, H6. Untuk dua episode (#112 dan #113) totalnya 14 gambar: 3 di Seedream 4.5 dan 11 di Nano Banana 2 (2K), 25 kredit, saldo Higgsfield setelahnya 5.635.
+- Lembar karakter versi Seedream menggambar monyet berwajah merah muda dan menulis label, jadi diulang di Nano Banana 2; versi itu yang jadi referensi. Semua adegan (H1 sampai H6) lolos di take pertama: wajah pawang tidak terlihat, HP tanpa logo, botol tanpa label.
+- H7 (sampul) tidak dibuat; sampul memakai H1 yang digelapkan di bagian judul.
+- Pembuka memakai 3 foto stok Pixabay asli (monyet merogoh saku, monyet makan, tebing Uluwatu), jadi tidak ada gambar AI sebelum detik 5,5.
+
 ---
 
 ## 7. Kata kunci (SEO) dan metadata unggah
@@ -265,7 +271,7 @@ Tips kalau ke Uluwatu: simpan HP, kacamata, dan topi di dalam tas, jangan merebu
 
 Kirim ke teman yang kalau belanja selalu nawar sampai penjualnya nyerah 😂
 
-Catatan: foto pembuka adalah foto stok monyet ekor panjang di Bali (bukan dari penelitian ini). Adegan pawang dan tawar-menawar adalah ilustrasi; pawangnya tokoh rekaan. Penghitung dan rak harga adalah skema.
+Catatan: foto monyet di awal dan foto tebing Uluwatu adalah foto stok (bukan dari penelitian ini). Adegan monyet memegang HP, pawang, dan tawar-menawar adalah ilustrasi; pawangnya tokoh rekaan. Penghitung dan daftar barang adalah skema.
 Sumber: Leca, Gunst, Gardiner & Wandia, Philosophical Transactions of the Royal Society B (2021); The Bali Sun (26 Agu 2025) mengutip Wall Street Journal.
 
 #titikheran #monyetuluwatu #bali #faktaunik #faktahewan
@@ -289,4 +295,34 @@ Pernah ke Uluwatu? Barang apa yang hampir diambil monyet? 🐒
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir ikut take Akram).
+Video final: `videos/titik-heran-113-monyet-uluwatu-nego-tebusan-hp.mp4` (30,00 detik, 1080x1920, master -14,9 LUFS, true peak -2,0 dBFS), dirender 11 Des 2026.
+
+**Take Akram v4:** 61 kata tertulis (62 terucap), satu take 32,80 detik (281 kredit). Take ini hampir tanpa jeda kosong: hanya 5 jeda biasa yang bisa dirapatkan (jadi 32,38 detik); 4 jeda dramatis dijaga utuh (setelah "HP...", "dewasa?", "nggak mau...", dan "sehari..."). Supaya pas 30 detik tanpa membuang kata, tempo dinaikkan ke **1,098** (sekitar 10% lebih cepat, sedikit di atas kebiasaan ±8%). Kalau terdengar terburu-buru, pilihan cadangannya membuang "yang dipegang" (jadi "Kalau HP?"), tempo turun ke kira-kira 1,07. Cek pengucapan dengan transkrip ulang audio (180 kredit): lolos. Ejaan TTS: hape, lima ribu, lima sampai sepuluh; subtitle dan teks layar dikembalikan ke HP, 5.000, 5 sampai 10.
+
+| Waktu | VO | Arahan suara | Visual | ID Pixabay | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–2,20 | Monyet Bali ini mencuri HP... | `[curious]`, jeda dijaga | Foto stok: monyet ekor panjang merogoh saku celana jins pengunjung. Label "foto stok: monyet ekor panjang di Bali" | foto 4029536 | MONYET BALI / **MENCURI HP...** |
+| 2,20–4,27 | lalu nego tebusannya! | `[mischievously]` | Foto stok: monyet ekor panjang duduk memegang makanan, kilat putih di "nego". Label "foto stok: monyet ekor panjang" | foto 3541057 | LALU NEGO / **TEBUSANNYA!** |
+| 4,27–5,50 | Di Pura Uluwatu, | `[curious]` | Foto stok: tebing Uluwatu. Label "foto stok: tebing Uluwatu, Bali" | foto 1542569 | PURA / **ULUWATU** |
+| 5,50–7,33 | barang curian ditukar makanan. | `[curious]` | Ilustrasi 113-H1 (monyet memeluk HP di tembok pura) | – | BARANG CURIAN / **DITUKAR / MAKANAN** |
+| 7,33–10,67 | Peneliti mencatat 5.000 lebih percobaan pencurian. | `[curious]` | Skema penghitung 0 sampai 5.267, lalu "PERCOBAAN PENCURIAN" dan "dalam 273 hari pengamatan". Label "skema" | – (skema113.py) | PENELITI / **MENCATAT...** + label "Leca dkk., 2021 · Univ. Lethbridge & Univ. Udayana" |
+| 10,67–12,60 | Monyet muda asal comot. | `[mischievously]` | Ilustrasi 113-H2 (monyet muda menggigit jepit rambut, botol kosong di sampingnya) | – | MONYET MUDA / **ASAL COMOT** + label "jepit rambut, gantungan kunci, botol kosong" |
+| 12,60–13,77 | Monyet dewasa? | `[dramatic]`, jeda dijaga | Foto stok: monyet ekor panjang dewasa dengan anaknya (dibingkai utuh di atas latar buram). Label "foto stok: monyet ekor panjang" | foto 2713264 | MONYET / **DEWASA?** |
+| 13,77–16,37 | Incarannya HP, dompet, kacamata. | `[dramatic]` | Skema daftar barang "SEBERAPA SERING DITEBUS MANUSIA?": botol kosong 8%, jepit rambut 16%, topi 74% (abu-abu); HP & dompet 99%, kacamata 91% (kuning, menyala saat disebut). Label "skema" | – (skema113.py) | INCARANNYA / **BARANG MAHAL** + label '"mahal" = hampir selalu ditebus' |
+| 16,37–17,87 | Kalau yang dipegang HP? | `[curious]` | Ilustrasi 113-H3, crop monyet memeluk HP dan tangan pawang menyodorkan 1 biskuit | – | KALAU YANG DIPEGANG / **HP?** |
+| 17,87–19,77 | Dikasih sedikit, nggak mau... | `[curious]`, jeda dijaga | Ilustrasi 113-H3 utuh (pawang dari belakang, monyet membuang muka) | – | DIKASIH / **SEDIKIT?** lalu NGGAK / **MAU!** |
+| 19,77–21,47 | tunggu makanannya nambah! | `[dramatic]` | Ilustrasi 113-H4 (monyet menangkap telur, kantong buah, HP dilepas), kilat putih | – | TUNGGU MAKANANNYA / **NAMBAH!** + label "temuan peneliti: barang mahal ditahan sampai tawaran naik" |
+| 21,47–22,40 | Pawangnya menebus | `[curious]` | Ilustrasi 113-H5 (pawang dari belakang membawa keranjang berisi HP) | – | PAWANGNYA / **MENEBUS...** + label "kata pawang Pura Uluwatu (WSJ, 2025)" (sampai 24,54) |
+| 22,40–24,50 | 5 sampai 10 HP sehari... | `[curious]`, jeda dijaga | Ilustrasi 113-H5, crop keranjang (HP, kacamata, dompet) | – | **5–10 HP** / SEHARI |
+| 24,50–25,57 | HP jutaan, | `[dramatic]` | Ilustrasi 113-H6, crop tangan pawang mengambil HP di samping kantong buah | – | HP / **JUTAAN** |
+| 25,57–27,20 | ditebus telur dan buah! | `[dramatic]` | Ilustrasi 113-H6 utuh (monyet makan telur, kantong buah di tembok, tangan pawang mengambil HP), kilat putih | – | DITEBUS / **TELUR / DAN BUAH!** + label "tebusan yang dicatat peneliti: telur mentah, buah, biskuit" (di bawah judul, supaya kantong buah tidak tertutup) |
+| 27,20–30,00 | Follow, besok ada yang lebih aneh. | `[curious]` | Ilustrasi 113-H1, kamera mundur | – | **FOLLOW** / @titikheran + label "besok ada yang lebih aneh" |
+
+Catatan hasil akhir:
+- CTA 2,80 detik. Gambar diam terpanjang 2,20 detik (foto pembuka); adegan terpanjang adalah skema penghitung (3,33 detik, animasi).
+- Angka di daftar barang berasal dari makalah Leca dkk. 2021 (persentase barang yang ditukar kembali oleh manusia, per kategori): wadah kosong 8,4% (di layar "botol kosong"), aksesori seperti jepit rambut dan gantungan kunci 16,3% ("jepit rambut"), topi 74,3%, kacamata 90,6%, perangkat elektronik dan dompet 98,7% ("HP & dompet"). Dibulatkan di layar.
+- Render pertama diperbaiki sekali: di adegan "ditebus telur dan buah!" kantong buah tertutup subtitle dan label, jadi gambar digeser dan label dipindah ke bawah judul.
+- Watermark "@titikheran" tipis di tengah layar sepanjang video. Subtitle karaoke kata per kata; file `.srt` 19 baris.
+- **Cek sebelum unggah (sudah lolos di render final):** wajah pawang tidak terlihat; label "foto stok" di 4 foto Pixabay; "ilustrasi" di semua gambar Higgsfield; "skema" di penghitung dan daftar barang; HP tanpa logo, botol tanpa label.
+- Sampul: desain Canva "Titik Heran #113 sampul - Nego tebusan HP" (latar `videos/sampul/src/113-latar-sampul.jpg`), tautan ada di file caption.
+- Alat: `videos/tools/prep113.py` (images, sampul), `videos/tools/skema113.py` (hitung, rak), blok `EP == "113"` di `videos/tools/render.py`.

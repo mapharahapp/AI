@@ -3331,6 +3331,144 @@ elif EP == "111":
         ("follow", "end", "besok ada yang lebih aneh", LBL),
     ]
     FIX = {"Wai": "Way", "Sinsinati.": "Cincinnati."}  # TTS spelling
+elif EP == "112":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.5, 30.0  # PAD 0,5 keeps the CTA under 3 s
+    AUDIO = "vo112.mp3"  # one v4 take, 31,87 s (TTS "Cina", "programer", "onlain", "Fesbuk", "heker"); plain pauses
+    # tightened, the dramatic ones after "joki...", "Rahasianya?", the third "Cina..." and "ternyata," kept whole;
+    # TARGET speeds the rest up a little
+    TIGHT = {"joki": 1.0, "rahasianya": 1.0, "cina#3": 1.0, "ternyata#2": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    STOK = "video stok, bukan Bob"
+    # Real Pixabay footage opens the reel (a man at his desk from behind, hands typing on a laptop, an old map with the
+    # lettering CHINA); the Higgsfield images of this batch (generated via MCP, 11 Dec 2026), framed by prep112.py:
+    # H2b (Bob types at his desk, from behind), H2 (his boss gives a thumbs-up over the partition; H2m its cut on the
+    # code monitor, H2c on the boss), H1 (feet on the desk, a kitten video on the left monitor; H1c its cut on the
+    # kitten, H1f on the feet and the mug), H5 (the courier box with the login token), H3 (three engineers at night),
+    # H4 (the security room's wall map with an arc from China to the US, the city names painted out; H4c its cut on
+    # the arc). Bob never shows a face. skema112.py: jadwal (Bob's day as Verizon listed it) and gaji (five blocks of
+    # salary, one goes to the firm in China).
+    SHOTS = [
+        (0, "ternyata", "clips/42305v.mp4", 0, "v", False, {"zoom": 0.05, "grade": "pop", "tag": STOK}),
+        ("ternyata", "joki#2", "clips/136268v.mp4", 0, "v", False, {"zoom": 0.05, "grade": "pop", "tag": STOK}),
+        ("joki#2", "sebut", "clips/30091v.mp4", 0, "v", False, {"zoom": 0.06, "grade": "pop", "tag": "video stok"}),
+        ("sebut", "bosnya", "img/H2b.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("bosnya", "kodenya", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("kodenya", "selalu", "img/H2m.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("selalu", "padahal", "img/H2c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("padahal", "nonton", "img/H1.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("nonton", "belanja", "img/H1c.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("belanja", "rahasianya", "clips/skema_jadwal.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("rahasianya", "dia", "img/H5.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("dia", "cuma", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("cuma", "kantornya", "clips/skema_gaji.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("kantornya", "dibobol", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("dibobol", "cina#3", "clips/27706.mp4", 1.0, "v", False, {"zoom": 0.0, "grade": "dim", "tag": "video stok"}),
+        ("cina#3", "itu", "img/H4c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("itu", "follow", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("follow", "end", "img/H1f.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "ternyata", f"{{\\fs84}}{WT}KARYAWAN\\N{{\\fs150}}{Y}TERBAIK"),
+        ("ternyata", "joki#2", f"{{\\fs84}}{WT}TERNYATA PAKAI\\N{{\\fs190}}{Y}JOKI..."),
+        ("joki#2", "sebut", f"{{\\fs84}}{WT}JOKI DARI\\N{{\\fs190}}{Y}CHINA!"),
+        ("joki#2", "joki#2+0.2", FLASH, {"raw": True}),
+        ("sebut", "bosnya", f"{{\\fs84}}{WT}SEBUT SAJA\\N{{\\fs190}}{Y}\"BOB\""),
+        ("sebut", "bosnya", "kasus nyata · diumumkan tim keamanan Verizon, Jan 2013", LBL),
+        ("bosnya", "kodenya", f"{{\\fs84}}{WT}BOSNYA\\N{{\\fs150}}{Y}MEMUJI"),
+        ("kodenya", "selalu", f"{{\\fs84}}{WT}KODENYA\\N{{\\fs190}}{Y}RAPI"),
+        ("selalu", "padahal", f"{{\\fs84}}{WT}SELALU\\N{{\\fs120}}{Y}TEPAT WAKTU"),
+        ("bosnya", "padahal", "penilaian kinerja: \"programmer terbaik di gedung\"", LBL),
+        ("padahal", "nonton", f"{{\\fs84}}{WT}PADAHAL\\N{{\\fs130}}{Y}TIAP HARI..."),
+        ("padahal", "padahal+0.2", FLASH, {"raw": True}),
+        ("nonton", "belanja", f"{{\\fs84}}{WT}NONTON\\N{{\\fs120}}{Y}VIDEO KUCING"),
+        ("belanja", "rahasianya", f"{{\\fs84}}{WT}JADWAL HARIAN\\N{{\\fs150}}{Y}\"BOB\""),
+        ("belanja", "rahasianya", "jadwal menurut tim keamanan Verizon", LBL),
+        ("rahasianya", "dia", f"{{\\fs130}}{Y}RAHASIANYA?"),
+        ("rahasianya", "dia", "token login dikirim lewat kurir ke China", LBL),
+        ("dia", "cuma", f"{{\\fs84}}{WT}BAYAR PERUSAHAAN\\N{{\\fs150}}{Y}DI CHINA"),
+        ("dia", "cuma", "perusahaan konsultan di Shenyang, China", LBL),
+        ("cuma", "kantornya", f"{{\\fs84}}{WT}CUMA\\N{{\\fs130}}{Y}1/5 GAJINYA"),
+        ("cuma", "kantornya", "kurang dari seperlima, menurut laporan Verizon", LBL),
+        ("kantornya", "dibobol", f"{{\\fs84}}{WT}KANTORNYA\\N{{\\fs130}}{Y}MENGIRA..."),
+        ("dibobol", "ternyata#2", f"{{\\fs84}}{WT}DIBOBOL\\N{{\\fs130}}{Y}HACKER\\NCHINA!"),
+        ("dibobol", "itu", "ada login VPN dari Shenyang, China", LBL),
+        ("ternyata#2", "itu", f"{{\\fs130}}{Y}TERNYATA..."),
+        ("itu", "follow", f"{{\\fs84}}{WT}ITU\\N{{\\fs150}}{Y}JOKINYA\\NBOB!"),
+        ("itu", "itu+0.2", FLASH, {"raw": True}),
+        ("itu", "follow", "akhirnya Bob dipecat", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"Cina!": "China!", "Cina,": "China,", "Cina...": "China...", "programer": "programmer", "onlain,": "online,",
+           "Fesbuk...": "Facebook...", "heker": "hacker"}  # TTS spelling
+elif EP == "113":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.5, 30.0  # PAD 0,5 keeps the CTA under 3 s
+    AUDIO = "vo113.mp3"  # one v4 take, 32,84 s (TTS "hape", "lima ribu", "lima sampai sepuluh"); plain pauses
+    # tightened, the dramatic ones after the first "HP...", "dewasa?", "mau..." and "sehari..." kept whole; TARGET
+    # speeds the rest up a little
+    TIGHT = {"hape": 1.0, "dewasa": 1.0, "mau": 1.0, "sehari": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay photos open the reel (a macaque reaching into a visitor's pocket, a macaque eating from its hands,
+    # the Uluwatu cliff); the Higgsfield images of this batch (generated via MCP, 11 Dec 2026, one monkey reference
+    # sheet), framed by prep113.py: H1 (THE MONKEY hugs a phone on the temple wall), H2 (a young one chews a hair
+    # clip), H3 (the keeper, from behind, offers one cracker, the monkey looks away; H3c its cut on the monkey and the
+    # phone), H4 (an egg for the phone), H5 (the keeper walks off with a basket of phones; H5c its cut on the basket),
+    # H6 (the monkey eats the egg, a hand takes the phone back; H6c its cut on the hand). The keeper never shows a
+    # face. skema113.py: hitung (the counter runs to 5.267) and rak (the monkeys' price shelf).
+    SHOTS = [
+        (0, "lalu", "img/4029536v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok: monyet ekor panjang di Bali"}),
+        ("lalu", "di", "img/3541057v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": "foto stok: monyet ekor panjang"}),
+        ("di", "barang", "img/1542569v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok: tebing Uluwatu, Bali"}),
+        ("barang", "peneliti", "img/H1.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("peneliti", "monyet#2", "clips/skema_hitung.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("monyet#2", "monyet#3", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("monyet#3", "incarannya", "img/2713264f.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok: monyet ekor panjang"}),
+        ("incarannya", "kalau", "clips/skema_rak.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("kalau", "dikasih", "img/H3c.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("dikasih", "tunggu", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("tunggu", "pawangnya", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("pawangnya", "lima#2", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("lima#2", "hape#5", "img/H5c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("hape#5", "ditebus", "img/H6c.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("ditebus", "follow", "img/H6.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("follow", "end", "img/H1.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "lalu", f"{{\\fs84}}{WT}MONYET BALI\\N{{\\fs110}}{Y}MENCURI HP..."),
+        ("lalu", "di", f"{{\\fs84}}{WT}LALU NEGO\\N{{\\fs110}}{Y}TEBUSANNYA!"),
+        ("nego", "nego+0.2", FLASH, {"raw": True}),
+        ("di", "barang", f"{{\\fs84}}{WT}PURA\\N{{\\fs150}}{Y}ULUWATU"),
+        ("barang", "peneliti", f"{{\\fs84}}{WT}BARANG CURIAN\\N{{\\fs110}}{Y}DITUKAR\\NMAKANAN"),
+        ("peneliti", "monyet#2", f"{{\\fs84}}{WT}PENELITI\\N{{\\fs110}}{Y}MENCATAT..."),
+        ("peneliti", "monyet#2", "Leca dkk., 2021 · Univ. Lethbridge & Univ. Udayana", LBL),
+        ("monyet#2", "monyet#3", f"{{\\fs84}}{WT}MONYET MUDA\\N{{\\fs130}}{Y}ASAL COMOT"),
+        ("monyet#2", "monyet#3", "jepit rambut, gantungan kunci, botol kosong", LBL),
+        ("monyet#3", "incarannya", f"{{\\fs84}}{WT}MONYET\\N{{\\fs150}}{Y}DEWASA?"),
+        ("incarannya", "kalau", f"{{\\fs84}}{WT}INCARANNYA\\N{{\\fs110}}{Y}BARANG MAHAL"),
+        ("incarannya", "kalau", "\"mahal\" = hampir selalu ditebus", LBL),
+        ("kalau", "dikasih", f"{{\\fs84}}{WT}KALAU YANG DIPEGANG\\N{{\\fs190}}{Y}HP?"),
+        ("dikasih", "nggak", f"{{\\fs84}}{WT}DIKASIH\\N{{\\fs130}}{Y}SEDIKIT?"),
+        ("nggak", "tunggu", f"{{\\fs84}}{WT}NGGAK\\N{{\\fs190}}{Y}MAU!"),
+        ("tunggu", "pawangnya", f"{{\\fs84}}{WT}TUNGGU MAKANANNYA\\N{{\\fs150}}{Y}NAMBAH!"),
+        ("tunggu", "tunggu+0.2", FLASH, {"raw": True}),
+        ("tunggu", "pawangnya", "temuan peneliti: barang mahal ditahan sampai tawaran naik", LBL),
+        ("pawangnya", "lima#2", f"{{\\fs84}}{WT}PAWANGNYA\\N{{\\fs130}}{Y}MENEBUS..."),
+        ("lima#2", "hape#5", f"{{\\fs150}}{Y}5–10 HP\\N{{\\fs84}}{WT}SEHARI"),
+        ("pawangnya", "hape#5", "kata pawang Pura Uluwatu (WSJ, 2025)", LBL),
+        ("hape#5", "ditebus", f"{{\\fs84}}{WT}HP\\N{{\\fs190}}{Y}JUTAAN"),
+        ("ditebus", "follow", f"{{\\fs84}}{WT}DITEBUS\\N{{\\fs120}}{Y}TELUR\\NDAN BUAH!"),
+        ("ditebus", "ditebus+0.2", FLASH, {"raw": True}),
+        ("ditebus", "follow", "tebusan yang dicatat peneliti: telur mentah, buah, biskuit", LB),  # LB: the fruit stays in view under the captions
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"hape...": "HP...", "hape,": "HP,", "hape?": "HP?", "hape": "HP"}  # TTS spelling; the numbers are in NUMS
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -5305,6 +5443,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "110": [("tiga belas kilometer per jam!", "13 km/jam!"), ("delapan belas sembilan puluh enam.", "1896."),
                 ("tiga kilometer per jam...", "3 km/jam...")],
         "111": [],
+        "112": [],
+        "113": [("lima ribu", "5.000"), ("lima sampai sepuluh", "5 sampai 10")],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],
