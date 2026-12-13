@@ -245,4 +245,37 @@ Jujur: pernah kabur dikejar apa? Anjing, angsa, atau ayam jago? 😂
 ---
 
 ## Shot list final
-Diisi saat video dibuat (ID Pixabay, waktu tiap shot dari take Akram, model dan seed Higgsfield).
+Video final: `videos/titik-heran-116-pria-kabur-nyangkut-cerobong-bukan-sinterklas.mp4` (30,00 detik, 1080x1920, master -14,9 LUFS, true peak -2,0 dBFS), dirender 13 Des 2026.
+
+**Take Akram v4:** satu take 34,08 detik (282 kredit), tanpa kata dibuang. 14 jeda biasa dirapatkan (jadi 31,54 detik), jeda dramatis setelah "hewan..." dan "Natal..." dijaga; tempo **1,069**. Transkrip pengecekan (Scribe, 0 kredit) cocok dengan naskah. Ejaan TTS "jam dua pagi" dikembalikan ke "Jam 2 pagi" di subtitle.
+
+| Waktu | VO | Arahan suara | Visual | ID Pixabay | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–2,20 | Pria ini kabur dikejar hewan... | `[curious]` | Video stok: border collie berlari kencang ke arah kamera (detik 8–10 klip), punch-in. Label "video stok" | video 4727 | PRIA INI / **KABUR DIKEJAR...** + label "ilustrasi kejadian: hewannya tidak disebut" |
+| 2,20–4,33 | lalu nyangkut di cerobong orang! | `[dramatic]` | Video stok: cerobong bata berasap, punch-in, kilat putih di "nyangkut" | video 7544 | LALU NYANGKUT / **DI CEROBONG!** |
+| 4,33–6,83 | Jam 2 pagi, berjaket merah, | `[curious]` | Ilustrasi 116-H1 (pria berjaket merah dari belakang di atap rumah berlampu Natal) | – | JAM 2 PAGI / **JAKET MERAH** + label "Santa Clara County, California · 8 Des 2026" |
+| 6,83–8,00 | menjelang Natal. | `[curious]` | 116-H1, crop dekat pria dan cerobong | – | MENJELANG / **NATAL** |
+| 8,00–10,40 | Dia manjat pagar, naik atap... | `[mischievously]` | Ilustrasi 116-H2 (pria dari belakang memanjat gerbang kayu) | – | MANJAT PAGAR / **NAIK ATAP...** |
+| 10,40–11,97 | lalu masuk cerobong. | `[mischievously]` | Ilustrasi 116-H3 (kaki masuk ke lubang cerobong), punch-in | – | LALU MASUK / **CEROBONG** |
+| 11,97–14,87 | Nyangkut! Naik nggak bisa, turun nggak bisa. | `[dramatic]` | Ilustrasi 116-H4 (sepatu menggantung dari perapian, pohon Natal; nama di kaus kaki dihapus), kilat putih | – | **NYANGKUT!** lalu NAIK NGGAK BISA / **TURUN NGGAK BISA** |
+| 14,87–16,53 | Polisi menariknya pakai tali. | `[curious]` | Ilustrasi 116-H5 (petugas dan pemadam menarik tali di atap, lampu merah-biru) | – | DITARIK / **PAKAI TALI** + label "deputi sheriff + pemadam kebakaran" |
+| 16,53–19,60 | Ujungnya dia ditangkap, diduga mau mencuri. | `[mischievously]` | Ilustrasi 116-H6 (tangan berjaket merah diborgol), dua framing | – | DITANGKAP / **DIDUGA MAU MENCURI** + label "status: tersangka" |
+| 19,60–20,43 | Dikejar apa? | `[curious]` | Ilustrasi 116-H7 (hiasan rusa lampu di halaman) | – | DIKEJAR / **APA?** |
+| 20,43–22,37 | Polisi menebak: rusa Sinterklas. | `[curious]` | 116-H7, crop rusa (digeser turun supaya kepala tidak tertutup judul), punch-in | – | TEBAKAN POLISI: / **RUSA SINTERKLAS** + label "\"We'd guess Dancer or Prancer.\" · Kantor Sheriff" |
+| 22,37–25,37 | Pesan mereka: yang turun cerobong sebelum Malam Natal... | `[dramatic]` | 116-H1 lagi, zoom pelan | – | TURUN CEROBONG / **SEBELUM MALAM NATAL?** |
+| 25,37–27,47 | kemungkinan bukan Sinterklas! | `[dramatic]` | Ilustrasi 116-H8 (kaki menyembul dari cerobong, pita pola atas dipotong), kilat putih | – | KEMUNGKINAN / **BUKAN SINTERKLAS!** + label "\"...it's probably not Santa.\"" |
+| 27,47–30,00 | Follow, besok ada yang lebih aneh. | `[curious]` | 116-H1 crop, kamera mundur | – | **FOLLOW** / @titikheran + label "besok ada yang lebih aneh" |
+
+Catatan hasil akhir:
+- CTA 2,53 detik. Gambar diam terpanjang 3,00 detik (adegan "pesan mereka", dengan zoom).
+- Render pertama diperbaiki sekali: anjing di klip 4727 masih kecil di detik awal (offset dipindah ke detik 8), kepala rusa tertutup judul (crop H7c digeser turun), dan kaki di crop H8 tertutup judul (diganti H8 utuh dengan zoom pelan).
+- Watermark "@titikheran" tipis di tengah layar sepanjang video. Subtitle karaoke kata per kata; file `.srt` 22 baris.
+- **Cek sebelum unggah (lolos di render final):** wajah pria tidak pernah terlihat; tidak ada lencana, logo polisi, nomor rumah, atau tulisan terbaca; label "video stok" di 2 klip Pixabay; "ilustrasi" di semua gambar Higgsfield; detik 0–4 hanya video asli.
+- Higgsfield: **Nano Banana 2, 2K**, 9 gambar (116-CS, H1–H8), semua take pertama (tanpa ulang), 2 kredit per gambar. Seed tidak diatur (acak).
+- Sampul: desain Canva "Titik Heran #116 sampul - Nyangkut di cerobong" (latar `videos/sampul/src/116-latar-sampul.jpg` = 116-H8; judul di pita gelap bawah supaya kaki di cerobong terlihat), tautan ada di file caption.
+- Alat: `videos/tools/prep116.py` (images, sampul), blok `EP == "116"` di `videos/tools/render.py`.
+
+**Biaya produksi:**
+- ElevenLabs: VO 282 kredit (satu take), transkrip cek 0 kredit.
+- Higgsfield: 9 gambar × 2 kredit = 18 kredit.
+- Pixabay: gratis. Canva: termasuk langganan Pro.

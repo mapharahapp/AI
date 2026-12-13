@@ -36,3 +36,11 @@ Mudik tahun ini lewat tol layang mana? Coba lihat ke atas tiangnya 👀
 - https://www.goodnewsfromindonesia.id/2015/05/06/indonesia-untuk-dunia-teknik-sosrobahu
 - https://www.gridoto.com/read/222006318/belum-banyak-yang-tahu-latar-belakang-penemuan-teknik-sosrobahu-ada-hubungannya-dengan-mercedes-benz?page=all
 - https://www.merdeka.com/uang/read/7883461/tjokorda-raka-sukawati-penemu-teknik-sosrobahu-di-tol-cawang-tanjung-priok
+
+## Sampul (Canva)
+Desain "Titik Heran #117 sampul - Muter jalan tol" (1080x1920): latar ilustrasi Higgsfield 117-H7 (mobil tua di garasi di bawah tiang jalan layang), tag "BENERIN MOBIL...", judul "MALAH MUTER" (putih) "JALAN TOL!" (kuning), "@titikheran". Buka lalu unduh (JPG/PNG) dari Canva: https://www.canva.com/d/7zyFidpiJM93xoU (lihat saja: https://www.canva.com/d/AoHJQhfU2457iG5)
+
+## File video
+- Video: `videos/titik-heran-117-sosrobahu-dongkrak-mobil-putar-jalan-tol.mp4`
+- Subtitle: `videos/titik-heran-117-sosrobahu-dongkrak-mobil-putar-jalan-tol.srt` (salinan: `videos/captions/titik-heran-117-sosrobahu-dongkrak-mobil-putar-jalan-tol.srt`)
+- Catatan: VO memotong kata opsional "Dari situ" dan "dan berhasil!" (take 35 detik); BERHASIL! tetap tampil sebagai teks layar.

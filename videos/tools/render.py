@@ -3469,6 +3469,127 @@ elif EP == "113":
         ("follow", "end", "besok ada yang lebih aneh", LBL),
     ]
     FIX = {"hape...": "HP...", "hape,": "HP,", "hape?": "HP?", "hape": "HP"}  # TTS spelling; the numbers are in NUMS
+elif EP == "116":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.5, 30.0  # PAD 0,5 keeps the CTA under 3 s
+    AUDIO = "vo116.mp3"  # one v4 take, 34,08 s (TTS "jam dua pagi"); plain pauses tightened, the dramatic ones after
+    # "hewan..." (hook) and the second "Natal..." (before the reveal) kept; TARGET speeds the rest up a little
+    TIGHT = {"hewan": 0.4, "natal#2": 0.45}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay videos open the reel (4727: a dog running at the camera; 7544: a brick chimney on a roof); the
+    # Higgsfield images of this batch (generated via MCP, 13 Dec 2026, one back/legs/hands reference sheet), framed by
+    # prep116.py: H1 (THE MAN IN RED at the chimney of the house with the Christmas lights; H1c its cut on him), H2 (he
+    # climbs the side gate), H3 (he has slid into the chimney), H4 (his legs dangle in the fireplace, presents untouched),
+    # H5 (firefighters haul a rope over the chimney), H6 (handcuffed wrists in red sleeves), H7 (a wire reindeer on the
+    # lawn; H7c its cut), H8 (his legs stick out of the chimney under the moon). He never shows a face.
+    SHOTS = [
+        (0, "lalu", "clips/4727.mp4", 8.0, "v", False, {"zoom": "punch", "pos": 0.2, "grade": "pop", "tag": "video stok"}),
+        ("lalu", "jam", "clips/7544.mp4", 1.0, "v", False, {"zoom": "punch", "pos": 0.42, "grade": "pop", "tag": "video stok"}),
+        ("jam", "menjelang", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("menjelang", "dia", "img/H1c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("dia", "lalu#2", "img/H2.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("lalu#2", "nyangkut#2", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("nyangkut#2", "polisi", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("polisi", "ujungnya", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("ujungnya", "diduga", "img/H6.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("diduga", "dikejar#2", "img/H6.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("dikejar#2", "polisi#2", "img/H7.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("polisi#2", "pesan", "img/H7c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("pesan", "kemungkinan", "img/H1.jpg", 0, "f", False, {"zoom": 0.12, "grade": "base", "tag": "ilustrasi"}),
+        ("kemungkinan", "follow", "img/H8.jpg", 0, "f", False, {"zoom": 0.05, "grade": "base", "tag": "ilustrasi"}),
+        ("follow", "end", "img/H1c.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "lalu", f"{{\\fs84}}{WT}PRIA INI\\N{{\\fs120}}{Y}KABUR\\NDIKEJAR..."),
+        (0, "lalu", "ilustrasi kejadian: hewannya tidak disebut", LBL),
+        ("lalu", "jam", f"{{\\fs84}}{WT}LALU NYANGKUT\\N{{\\fs120}}{Y}DI CEROBONG!"),
+        ("nyangkut", "nyangkut+0.2", FLASH, {"raw": True}),
+        ("jam", "menjelang", f"{{\\fs84}}{WT}JAM 2 PAGI\\N{{\\fs120}}{Y}JAKET MERAH"),
+        ("jam", "dia", "Santa Clara County, California · 8 Des 2026", LBL),
+        ("menjelang", "dia", f"{{\\fs84}}{WT}MENJELANG\\N{{\\fs150}}{Y}NATAL"),
+        ("dia", "lalu#2", f"{{\\fs84}}{WT}MANJAT PAGAR\\N{{\\fs120}}{Y}NAIK ATAP..."),
+        ("lalu#2", "nyangkut#2", f"{{\\fs84}}{WT}LALU MASUK\\N{{\\fs130}}{Y}CEROBONG"),
+        ("nyangkut#2", "naik#2", f"{{\\fs170}}{Y}NYANGKUT!"),
+        ("nyangkut#2", "nyangkut#2+0.2", FLASH, {"raw": True}),
+        ("naik#2", "polisi", f"{{\\fs84}}{WT}NAIK NGGAK BISA\\N{{\\fs84}}{Y}TURUN NGGAK BISA"),
+        ("polisi", "ujungnya", f"{{\\fs84}}{WT}DITARIK\\N{{\\fs130}}{Y}PAKAI TALI"),
+        ("polisi", "ujungnya", "deputi sheriff + pemadam kebakaran", LBL),
+        ("ujungnya", "dikejar#2", f"{{\\fs84}}{WT}DITANGKAP\\N{{\\fs110}}{Y}DIDUGA MAU\\NMENCURI"),
+        ("ujungnya", "dikejar#2", "status: tersangka", LBL),
+        ("dikejar#2", "polisi#2", f"{{\\fs84}}{WT}DIKEJAR\\N{{\\fs170}}{Y}APA?"),
+        ("polisi#2", "pesan", f"{{\\fs84}}{WT}TEBAKAN POLISI:\\N{{\\fs120}}{Y}RUSA\\NSINTERKLAS"),
+        ("polisi#2", "pesan", "\"We'd guess Dancer or Prancer.\" · Kantor Sheriff", LBL),
+        ("pesan", "kemungkinan", f"{{\\fs84}}{WT}TURUN CEROBONG\\N{{\\fs84}}{Y}SEBELUM\\NMALAM NATAL?"),
+        ("kemungkinan", "follow", f"{{\\fs84}}{WT}KEMUNGKINAN\\N{{\\fs120}}{Y}BUKAN\\NSINTERKLAS!"),
+        ("bukan", "bukan+0.2", FLASH, {"raw": True}),
+        ("kemungkinan", "follow", "\"...it's probably not Santa.\"", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {}  # "jam dua pagi" is in NUMS
+elif EP == "117":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.5, 30.0  # PAD 0,5 keeps the CTA under 3 s
+    AUDIO = "vo117c.wav"  # one v4 take, 35,04 s (TTS "Sosro bahu", numbers in words), "Dari situ" and "dan berhasil!"
+    # cut by prep117.py vocut (33,5 s; BERHASIL! stays on screen); the pauses tightened, the sentence ends a little closer than usual, the dramatic ones after
+    # "mobil..." (hook), "pinggir...", "malam..." and "tiang..." kept short; TARGET speeds the rest up
+    TIGHT = {"mobil": 0.32, "pinggir": 0.32, "malam": 0.7, "tiang": 0.32, "tol": 0.26, "oli": 0.26, "dongkrak": 0.26,
+             "bahu": 0.26, "derajat": 0.26, "lancar": 0.26, "tumpah": 0.26}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay videos open the reel (177412: a mechanic under an open hood; 220487: drone shot of an elevated road);
+    # the Higgsfield images of this batch (generated via MCP, 13 Dec 2026, one engineer-and-car reference sheet),
+    # framed by prep117.py: H1 (THE ENGINEER from behind beside THE CAR on a red jack, oil under the wheels; H1c its cut
+    # on the jack and the oil), H2 (his hands push the fender, oil smears), H5 (two steel discs with oil between them),
+    # H3 (night site, the pier head PARALLEL to the avenue), H4 (the same pier head turned ACROSS; H4b the traffic
+    # under it), H6 (a modern elevated toll road in a tropical city), H7 (the car on its jack, a pier head behind).
+    # The engineer never shows a face.
+    SHOTS = [
+        (0, "lalu", "clips/177412.mp4", 0.5, "v", False, {"zoom": "punch", "grade": "pop", "tag": "video stok"}),
+        ("lalu", "mobilnya", "clips/220487.mp4", 1.0, "v", False, {"zoom": 0.06, "grade": "pop", "tag": "video stok"}),
+        ("mobilnya", "disenggol", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("disenggol", "mobilnya#2", "img/H1c.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("mobilnya#2", "lahir", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("lahir", "lengan", "img/H5.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("lengan", "lalu#2", "img/H3.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("lalu#2", "jalan#2", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("jalan#2", "uji", "img/H4b.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("uji", "malam+0.15", "img/H3.jpg", 0, "f", False, {"zoom": 0.12, "grade": "base", "tag": "ilustrasi"}),
+        ("malam+0.15", "manila", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("manila", "berawal", "img/H6.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("berawal", "follow", "img/H1c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("follow", "end", "img/H7.jpg", 0, "f", False, {"zoom": "pull", "grade": "base", "tag": "ilustrasi"}),
+    ]
+    TITLES = [
+        (0, "lalu", f"{{\\fs84}}{WT}INSINYUR INI\\N{{\\fs120}}{Y}BENERIN\\NMOBIL..."),
+        ("lalu", "mobilnya", f"{{\\fs84}}{WT}LALU MEMUTAR\\N{{\\fs130}}{Y}JALAN TOL?!"),
+        ("memutar", "memutar+0.2", FLASH, {"raw": True}),
+        ("mobilnya", "disenggol", f"{{\\fs84}}{WT}DIDONGKRAK...\\N{{\\fs110}}{Y}LANTAI LICIN\\NKENA OLI"),
+        ("mobilnya", "disenggol", "Tjokorda Raka Sukawati · 1974", LBL),
+        ("disenggol", "mobilnya#2", f"{{\\fs84}}{WT}DISENGGOL\\N{{\\fs130}}{Y}SEDIKIT..."),
+        ("mobilnya#2", "lahir", f"{{\\fs84}}{WT}MOBILNYA\\N{{\\fs170}}{Y}MUTER!"),
+        ("muter", "muter+0.2", FLASH, {"raw": True}),
+        ("lahir", "lengan", f"{{\\fs84}}{WT}LAHIR\\N{{\\fs140}}{Y}SOSROBAHU"),
+        ("lahir", "lengan", "2 piringan baja Ø 80 cm + oli bertekanan", LBL),
+        ("lengan", "lalu#2", f"{{\\fs84}}{WT}LENGAN BETON\\N{{\\fs170}}{Y}480 TON"),
+        ("lengan", "lalu#2", "dicetak sejajar jalan", LBL),
+        ("lalu#2", "jalan#2", f"{{\\fs84}}{WT}DIPUTAR\\N{{\\fs190}}{Y}90°"),
+        ("diputar", "diputar+0.2", FLASH, {"raw": True}),
+        ("jalan#2", "uji", f"{{\\fs84}}{WT}LALU LINTAS\\N{{\\fs130}}{Y}TETAP JALAN"),
+        ("uji", "malam+0.15", f"{{\\fs84}}{WT}UJI PERTAMA\\N{{\\fs130}}{Y}JAM 10 MALAM"),
+        ("uji", "manila", "27 Juli 1988 · tol Cawang–Tanjung Priok", LBL),
+        ("malam+0.15", "manila", f"{{\\fs170}}{Y}BERHASIL!"),
+        ("malam+0.15", "malam+0.35", FLASH, {"raw": True}),
+        ("manila", "berawal", f"{{\\fs84}}{WT}MANILA:\\N{{\\fs150}}{Y}298 TIANG"),
+        ("manila", "berawal", "juga Kuala Lumpur, Thailand, Singapura", LBL),
+        ("berawal", "follow", f"{{\\fs84}}{WT}BERAWAL DARI\\N{{\\fs140}}{Y}OLI TUMPAH!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"lahir": "Lahir"}  # starts the sentence once "Dari situ" is cut; "Sosro bahu" and the numbers are in NUMS
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -5445,6 +5566,10 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "111": [],
         "112": [],
         "113": [("lima ribu", "5.000"), ("lima sampai sepuluh", "5 sampai 10")],
+        "116": [("jam dua pagi,", "Jam 2 pagi,")],
+        "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
+                ("sembilan puluh derajat!", "90 derajat!"), ("jam sepuluh malam...", "jam 10 malam..."),
+                ("dua ratus sembilan puluh delapan tiang...", "298 tiang...")],
         "95": [],
         "92": [],
         "90": [("empat", "4"), ("dua belas", "12"), ("seribu", "1.000"), ("tiga ratus", "300")],

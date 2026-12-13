@@ -247,4 +247,37 @@ Mudik tahun ini lewat tol layang mana? Coba lihat ke atas tiangnya 👀
 ---
 
 ## Shot list final
-Diisi saat video dibuat (ID Pixabay, waktu tiap shot dari take Akram, model dan seed Higgsfield).
+Video final: `videos/titik-heran-117-sosrobahu-dongkrak-mobil-putar-jalan-tol.mp4` (30,00 detik, 1080x1920, master -14,9 LUFS, true peak -2,0 dBFS), dirender 13 Des 2026.
+
+**Take Akram v4:** satu take 35,04 detik (305 kredit), lebih dari 33 detik, jadi sesuai aturan naskah kata opsional dipotong dari take yang sama (tanpa generate ulang): **"Dari situ"** (jadi "Lahir Sosrobahu."), lalu **"dan berhasil!"** (BERHASIL! tetap muncul sebagai teks layar). Di sambungan kedua disisipkan 0,35 detik room tone dari take itu sendiri supaya teks BERHASIL! punya ketukan. Hasil potong 33,46 detik, 8 jeda dirapatkan (32,42 detik), tempo **1,099**. Transkrip pengecekan (Scribe, 0 kredit) cocok dengan naskah. Ejaan TTS "Sosro bahu" dan angka berhuruf dikembalikan ke Sosrobahu, 480, 90, 10, 298 di subtitle.
+
+| Waktu | VO | Arahan suara | Visual | ID Pixabay | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–2,00 | Insinyur ini benerin mobil... | `[curious]` | Video stok: mekanik di bawah kap mobil terbuka (vertikal), punch-in. Label "video stok" | video 177412 | INSINYUR INI / **BENERIN MOBIL...** |
+| 2,00–4,67 | lalu menemukan cara memutar jalan tol! | `[dramatic]` | Video stok: drone di atas jalan layang dan lalu lintas (vertikal), kilat putih di "memutar" | video 220487 | LALU MEMUTAR / **JALAN TOL?!** |
+| 4,67–7,63 | Mobilnya didongkrak, lantainya licin kena oli. | `[curious]` | Ilustrasi 117-H1 (insinyur dari belakang di samping mobil tua di dongkrak merah, oli di lantai) | – | DIDONGKRAK... / **LANTAI LICIN KENA OLI** + label "Tjokorda Raka Sukawati · 1974" |
+| 7,63–8,97 | Disenggol sedikit, | `[mischievously]` | 117-H1, crop dekat dongkrak dan kaki insinyur | – | DISENGGOL / **SEDIKIT...** |
+| 8,97–10,63 | mobilnya muter di dongkrak! | `[mischievously]` | Ilustrasi 117-H2 (tangan menyenggol bodi, mobil berputar di dongkrak), punch-in, kilat putih | – | MOBILNYA / **MUTER!** |
+| 10,63–12,20 | Lahir Sosrobahu. | `[curious]` | Ilustrasi 117-H5 (dua piringan baja dengan lapisan oli) | – | LAHIR / **SOSROBAHU** + label "2 piringan baja Ø 80 cm + oli bertekanan" |
+| 12,20–15,60 | Lengan beton 480 ton dibuat di pinggir... | `[dramatic]` | Ilustrasi 117-H3 (kepala tiang beton sejajar jalan, proyek malam) | – | LENGAN BETON / **480 TON** + label "dicetak sejajar jalan" |
+| 15,60–17,77 | lalu diputar 90 derajat! | `[dramatic]` | Ilustrasi 117-H4 (kepala tiang sudah melintang), punch-in, kilat putih | – | DIPUTAR / **90°** |
+| 17,77–19,60 | Jalan di bawahnya tetap lancar. | `[curious]` | 117-H4, crop lalu lintas di bawah tiang | – | LALU LINTAS / **TETAP JALAN** |
+| 19,60–21,33 | Uji pertamanya jam 10 malam... | `[mischievously]` | 117-H3 lagi, zoom pelan | – | UJI PERTAMA / **JAM 10 MALAM** + label "27 Juli 1988 · tol Cawang–Tanjung Priok" |
+| 21,33–22,23 | (jeda) | – | 117-H4, punch-in, kilat putih | – | **BERHASIL!** |
+| 22,23–25,60 | Manila memakainya di 298 tiang... | `[dramatic]` | Ilustrasi 117-H6 (jalan layang panjang di kota tropis saat senja) | – | MANILA: / **298 TIANG** + label "juga Kuala Lumpur, Thailand, Singapura" |
+| 25,60–27,27 | berawal dari oli tumpah! | `[dramatic]` | 117-H1 crop, punch-in | – | BERAWAL DARI / **OLI TUMPAH!** |
+| 27,27–30,00 | Follow, besok ada yang lebih aneh. | `[curious]` | Ilustrasi 117-H7 (mobil di garasi di bawah tiang jalan layang), kamera mundur | – | **FOLLOW** / @titikheran + label "besok ada yang lebih aneh" |
+
+Catatan hasil akhir:
+- CTA 2,73 detik. Gambar diam terpanjang 3,40 detik (H3 "lengan beton", dengan zoom pelan dan dua baris teks), sedikit di atas batas 3 detik.
+- Pixabay tidak punya video dongkrak mobil; adegan dongkrak memakai ilustrasi.
+- Watermark "@titikheran" tipis di tengah layar sepanjang video. Subtitle karaoke kata per kata; file `.srt` 15 baris.
+- **Cek sebelum unggah (lolos di render final):** wajah insinyur tidak terlihat (ilustrasi tokoh dari belakang); mobil tanpa logo; label "video stok" di 2 klip Pixabay; "ilustrasi" di semua gambar Higgsfield; detik 0–4 hanya video asli.
+- Higgsfield: **Nano Banana 2, 2K**, 8 gambar (117-CS, H1–H7), semua diterima tanpa ulang, 2 kredit per gambar. Gambar lokasi pertama (kepala tiang melintang) dipakai sebagai H4, lalu H3 (sejajar jalan) dibuat dari gambar itu. Seed tidak diatur (acak).
+- Sampul: desain Canva "Titik Heran #117 sampul - Muter jalan tol" (latar `videos/sampul/src/117-latar-sampul.jpg` = 117-H7), tautan ada di file caption.
+- Alat: `videos/tools/prep117.py` (vocut, images, sampul), blok `EP == "117"` di `videos/tools/render.py`.
+
+**Biaya produksi:**
+- ElevenLabs: VO 305 kredit (satu take; potongan dilakukan lokal, tanpa biaya), transkrip cek 0 kredit.
+- Higgsfield: 8 gambar × 2 kredit = 16 kredit.
+- Pixabay: gratis. Canva: termasuk langganan Pro.

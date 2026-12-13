@@ -34,3 +34,10 @@ Jujur: pernah kabur dikejar apa? Anjing, angsa, atau ayam jago? 😂
 - ABC News (10 Des 2026): https://abcnews.com/US/bad-santa-man-red-rescued-after-stuck-chimney/story?id=138789907
 - KTVU Fox 2 (10 Des 2026): https://www.ktvu.com/news/bad-santa-california-chimney
 - Fox News: https://www.foxnews.com/us/deputies-haul-red-coated-bad-santa-from-california-chimney-after-pre-dawn-burglary-attempt-goes-sideways
+
+## Sampul (Canva)
+Desain "Titik Heran #116 sampul - Nyangkut di cerobong" (1080x1920): latar ilustrasi Higgsfield 116-H8 (kaki menyembul dari cerobong rumah berlampu Natal), tag "KABUR DIKEJAR HEWAN...", judul "NYANGKUT DI" (putih) "CEROBONG!" (kuning) di pita gelap bawah, "@titikheran". Buka lalu unduh (JPG/PNG) dari Canva: https://www.canva.com/d/eRhy2x9VR5g1Enu (lihat saja: https://www.canva.com/d/wfjYiJEVsycSRe2)
+
+## File video
+- Video: `videos/titik-heran-116-pria-kabur-nyangkut-cerobong-bukan-sinterklas.mp4`
+- Subtitle: `videos/titik-heran-116-pria-kabur-nyangkut-cerobong-bukan-sinterklas.srt` (salinan: `videos/captions/titik-heran-116-pria-kabur-nyangkut-cerobong-bukan-sinterklas.srt`)
