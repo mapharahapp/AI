@@ -17,7 +17,7 @@ Kirim ke teman yang pinjam barang nggak pernah balikin 😂
 
 Kamu pernah telat balikin barang pinjaman paling lama berapa tahun? 👇
 
-Catatan: foto tangan, lubang pengembalian buku, perpustakaan, Cambridge, dan rak buku adalah foto stok. Si peminjam, bungkusan, dan pustakawan adalah ilustrasi (tokoh rekaan). Kartu pinjam dan garis waktu adalah skema.
+Catatan: foto tangan, lubang pengembalian buku, lorong perpustakaan, Cambridge, rak buku, dan cabai di cobek adalah foto/video stok. Si peminjam, bungkusan, dan pustakawan adalah ilustrasi (tokoh rekaan). Kartu pinjam dan garis waktu adalah skema.
 Sumber: Scripps News (4 Des 2026); WCAX/Gray TV (6 Des 2026); Guinness World Records "Most overdue library book"; Sidney Sussex College, Cambridge.
 
 #titikheran #perpustakaan #bukutelat #rekordunia #faktaunik
@@ -30,7 +30,7 @@ Bonus: buku rekor 288 tahun itu dipinjam Kolonel Robert Walpole, ayah Perdana Me
 
 **Judul cadangan:** BUKU PERPUSTAKAAN TELAT 43 TAHUN, DENDANYA NOL?!
 
-**Sampul (Canva):** dibuat setelah video dirender (latar ilustrasi 118-H1 atau 118-H5).
+**Sampul (Canva):** https://www.canva.com/d/yrv5DCy5fdt1OlC (latar 118-H1 digelapkan; teks: PERPUSTAKAAN AS · BALIKIN BUKU · TELAT 43 TAHUN! · ALASANNYA: "SAYA PEMBACA LAMBAT"). Unduh JPG dari Canva, lalu pilih sebagai sampul Reels.
 
 **Nama audio (opsional):** Telat Balikin Buku 43 Tahun · Titik Heran
 

@@ -17,7 +17,7 @@ Kirim ke teman yang nggak bisa makan tanpa sambal 🌶️
 
 Sambal favoritmu apa? 👇
 
-Catatan: foto patung Columbus (Madeira), video cabai di cobek, relief Borobudur, merica, dan peta antik adalah foto stok. Columbus (digambar dari belakang), sambal kuno, pelabuhan abad 16, dan cabe jawa adalah ilustrasi. Peta dan perbandingan cabai-merica adalah skema.
+Catatan: foto patung Columbus (Madeira), video cabai di cobek, relief Borobudur, merica, dan peta antik di bola dunia adalah foto/video stok. Columbus (digambar dari belakang), sambal kuno, pelabuhan abad 16, dan cabe jawa adalah ilustrasi. Perbandingan cabai-merica dan cabe jawa-merica adalah skema.
 Sumber: Smithsonian (Biomuseo, pameran PICANTE); Atlas Obscura (2018); catatan Columbus 15 Jan 1493; Fadly Rahman, Jalur Rempah Kemdikbud; Tirto (2018); The Jakarta Post (2019); GNFI (2019); Journal Arta/IKAPPI (15 Nov 2026).
 
 #titikheran #sejarahcabai #sambal #faktaunik #faktasejarah
@@ -32,7 +32,7 @@ Bonus: sekitar 100 tahun setelah Columbus, cabai sudah dijual di pasar Banten. L
 
 **Judul cadangan:** DULU SAMBAL KITA NGGAK PAKAI CABAI!
 
-**Sampul (Canva):** dibuat setelah video dirender (latar ilustrasi 119-H2 atau 119-H5).
+**Sampul (Canva):** https://www.canva.com/d/FYLkcxBTqa7bwwT (latar 119-H2 digelapkan; teks: SEJARAH CABAI · COLUMBUS NYEBUT · CABAI "MERICA" · ...KITA JUGA?!). Unduh JPG dari Canva, lalu pilih sebagai sampul Reels.
 
 **Nama audio (opsional):** Columbus Namain Cabai Merica · Titik Heran
 

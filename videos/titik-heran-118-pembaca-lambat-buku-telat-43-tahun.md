@@ -296,4 +296,25 @@ Bonus: buku rekor 288 tahun itu dipinjam Kolonel Robert Walpole, ayah Perdana Me
 
 ## 8. Shot list final
 
-(Diisi saat video dibuat, setelah take Akram.)
+Dirender 14 Des 2026 dari satu take Akram v4 (32,96 dtk). 8 jeda biasa dirapatkan (32,23 dtk), lalu tempo 1,093 jadi **30,0 dtk**. Master -15,0 LUFS, puncak -2,2 dBFS, 1080x1920, 30 fps. Branch `claude/project-thread-iwsy98`, alat: `prep118.py`, `skema118.py`, blok `118` di `render.py`.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber / Pixabay ID | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,2 | Orang ini balikin buku | `[curious]` | Tangan memegang buku tua, punch-in | foto 791884 · pojok "foto stok" | ORANG INI / **BALIKIN BUKU** |
+| 2 | 0:01,2–0:04,0 | perpustakaan telat 43 tahun... | `[curious]` | Lubang pengembalian buku "RETURNS", zoom pelan | foto 735075 · "foto stok" | TELAT / **43 TAHUN** (kilat putih di "tahun") |
+| 3 | 0:04,0–0:06,7 | alasannya: "Saya pembaca lambat!" | `[mischievously]` | Si peminjam dari belakang membaca buku merah polos di kursi, lampu baca | Higgsfield 118-H1 · "ilustrasi" | ALASANNYA: / **"SAYA PEMBACA LAMBAT!"** (kilat di "lambat") |
+| 4 | 0:06,7–0:09,8 | Dia minta maaf... sudah bikin polisi repot! | `[dramatic]` | Si peminjam berjalan di trotoar basah malam hari, cahaya biru-merah buram jauh di belakang (papan toko diburamkan) | Higgsfield 118-H2 · "ilustrasi" | MINTA MAAF... / **BIKIN POLISI REPOT!** · kecil "isi suratnya, diterjemahkan" |
+| 5 | 0:09,8–0:13,3 | Bukunya harusnya kembali Mei 1983. | `[curious]` | Skema kartu pinjam: cap merah MEI 1983 jatuh di "Mei", tahun berjalan 1983 → 2026, pil TELAT 43 TAHUN | skema118 `kartu` · "skema" | HARUSNYA KEMBALI / **MEI 1983** · kecil "Burlington Public Library, Massachusetts, AS (Scripps News, 4 Des 2026)" |
+| 6 | 0:13,3–0:16,4 | Tahun 2019, perpustakaannya menyerah. | `[dramatic]` | Lorong rak perpustakaan, kamera maju, warna dingin | video 1310 · "video stok" | 2019: PERPUSTAKAAN / **MENYERAH** · kecil "pencarian bukunya dihentikan" |
+| 7 | 0:16,4–0:18,7 | Bukunya muncul di kotak pengembalian... | `[curious]` | Bungkusan kertas cokelat di troli pengembalian | Higgsfield 118-H3 · "ilustrasi" | TIBA-TIBA MUNCUL / **DIBUNGKUS KERTAS** · kecil "di kotak pengembalian buku" |
+| 8 | 0:18,7–0:20,0 | dibungkus kertas. | `[curious]` | Punch-in ke bungkusan dan catatan kecil | 118-H3 (crop) · "ilustrasi" | (sama) |
+| 9 | 0:20,0–0:21,6 | Dendanya? Nol. | `[mischievously]` | Tangan pustakawan membuka bungkusan: buku merah, catatan (tulisan buram) | Higgsfield 118-H4 · "ilustrasi" | DENDANYA? / **NOL** (kilat di "nol") · kecil "perpustakaannya sudah bebas denda" |
+| 10 | 0:21,6–0:22,7 | Rekor dunianya? | `[dramatic]` | Foto udara college Cambridge | foto 5757815 · "foto stok: Cambridge, Inggris" | REKOR / **DUNIA?** |
+| 11 | 0:22,7–0:25,2 | Telat 288 tahun... | `[dramatic]` | Skema garis waktu 1667 → 1956, penghitung 0 → 288 TAHUN | skema118 `rekor` · "skema" | TELAT / **288 TAHUN** (kilat di "tahun") · kecil "dipinjam 1667-68, kembali 1956 · Guinness World Records" |
+| 12 | 0:25,2–0:26,4 | juga tanpa denda! | `[dramatic]` | Rak buku antik bersampul kulit | foto 419254 · "foto stok" | JUGA / **TANPA DENDA!** · kecil "Sidney Sussex College, Cambridge" |
+| 13 | 0:26,4–0:30,0 | Nanti sore: Columbus versus cabai. Follow! | `[curious]` | Cabai merah di cobek batu (teaser #119) | video 371110 · "video stok" | NANTI SORE 17.00 / **COLUMBUS VS CABAI**, lalu **FOLLOW** / @titikheran mulai 0:29,0 (1 dtk) |
+
+Beda dari storyboard: waktu ikut take Akram; adegan 7 dipecah jadi dua zoom (H3 dan crop-nya) supaya tidak ada gambar diam lebih dari 3 dtk; cap hijau "TANPA DENDA" di adegan 12 diganti judul saja (shot hanya 1,3 dtk); nama Sidney Sussex dipindah dari skema ke label adegan 12. Angka 288 pertama muncul di 0:22,7 (sesudah "Rekor dunianya?").
+
+Cek kualitas: wajah si peminjam tidak terlihat (H1 dari belakang, H2 wajah tertutup topi); tulisan di catatan H3/H4 buram; papan toko di H2 diburamkan; tidak ada watermark Pixabay. **Pengucapan:** cek transkrip (ElevenLabs Scribe) mendengar "Kolunggus" untuk "Kolumbus" di CTA (0:27,3); suara yang sama di #119 terbaca benar, jadi kemungkinan salah dengar Scribe, tapi dengarkan sekali sebelum unggah.
+

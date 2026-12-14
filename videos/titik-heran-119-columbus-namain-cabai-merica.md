@@ -311,4 +311,28 @@ Bonus: sekitar 100 tahun setelah Columbus, cabai sudah dijual di pasar Banten. L
 
 ## 8. Shot list final
 
-(Diisi saat video dibuat, setelah take Akram.)
+Dirender 14 Des 2026 dari satu take Akram v4 (33,92 dtk). Sesuai rencana naskah, **"Dia nulis:" dipotong dari VO** (`prep119.py vocut`, 1,09 dtk, sambungan di titik hening) dan tetap tampil sebagai teks layar; "malah" tetap. 9 jeda biasa dirapatkan (32,82 → 32,05 dtk), lalu tempo 1,086 jadi **30,0 dtk**. Master -14,9 LUFS, puncak -2,2 dBFS, 1080x1920, 30 fps. Branch `claude/project-thread-iwsy98`, alat: `prep119.py`, `skema119.py`, blok `119` di `render.py`.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber / Pixabay ID | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,5 | Columbus nyicip cabai, | `[curious]` | Patung perunggu Columbus di Funchal, alas bertulisan CRISTOVÃO COLOMBO, punch-in | foto 3381359 · "foto stok: patung Columbus, Madeira" | COLUMBUS NYICIP / **CABAI** |
+| 2 | 0:01,5–0:03,3 | terus dia namain merica. | `[curious]` | Cabai merah asli di cobek batu (video ponsel vertikal) | video 371110 · "video stok" | TERUS DINAMAI / **"MERICA"?!** (kilat di "merica") |
+| 3 | 0:03,3–0:05,0 | Nenek moyang kita juga! | `[mischievously]` | Relief Borobudur | foto 1305712 · "foto stok: relief Borobudur" | NENEK MOYANG / **KITA JUGA!** |
+| 4 | 0:05,0–0:06,9 | Dulu, sambal kita... | `[dramatic]` | Sambal kuno diulek di cobek, tanpa satu cabai pun (cabe jawa, bawang merah, dan jeruk nipis di sekitarnya) | Higgsfield 119-H1 · "ilustrasi" | SAMBAL ZAMAN DULU / **TANPA CABAI** · kecil "sebelum abad 16, cabai belum ada di Nusantara" |
+| 5 | 0:06,9–0:08,4 | nggak pakai cabai! | `[dramatic]` | Punch-in ke cobek | 119-H1 (crop) · "ilustrasi" | (sama, kilat di "cabai") |
+| 6 | 0:08,4–0:10,4 | Columbus memburu merica Asia... | `[curious]` | Merica hitam di sendok | video 21198 · "video stok" | 1492: BURU / **MERICA ASIA** |
+| 7 | 0:10,4–0:12,3 | malah nyasar ke Karibia. | `[dramatic]` | Peta antik di bola dunia, Laut Karibia | video 30090 · "video stok: bola dunia" | MALAH NYASAR / **KE KARIBIA** |
+| 8 | 0:12,3–0:13,6 | ini merica mereka, | `[curious]` | "The Admiral" dari belakang menulis catatan di kabin, lilin, cabai dan merica di meja | Higgsfield 119-H2 · "ilustrasi" | DIA NULIS: / **"INI MERICA MEREKA, LEBIH BERHARGA DARI MERICA!"** · kecil "catatan Columbus, 15 Jan 1493 (diterjemahkan)" |
+| 9 | 0:13,6–0:15,3 | lebih berharga dari merica! | `[curious]` | Punch-in ke meja: cabai, merica, pena bulu | 119-H2 (crop) · "ilustrasi" | (sama) |
+| 10 | 0:15,3–0:18,7 | Salah. Tapi namanya nempel: chili pepper. | `[dramatic]` → `[curious]` | Skema dua kartu: CABAI (Capsicum) ≠ MERICA (Piper nigrum); cap kuning CHILI PEPPER jatuh di kartu cabai pada "chili", kartu merica menyala pada "pepper" | skema119 `beda` (foto 2779828 + still video 21198) · "skema" | **SALAH!** (kilat), lalu NAMANYA NEMPEL: / **CHILI PEPPER** · kecil "cabai: Capsicum · merica: Piper nigrum" |
+| 11 | 0:18,7–0:21,1 | Abad 16, pelaut Portugis dan Spanyol | `[curious]` | Pelabuhan Jawa abad 16, kapal layar, keranjang cabai di dermaga, orang kecil dan dari belakang | Higgsfield 119-H3 · "ilustrasi" | ABAD 16: CABAI / **MASUK NUSANTARA** · kecil "dibawa pelaut Portugis & Spanyol (Fadly Rahman, Jalur Rempah)" |
+| 12 | 0:21,1–0:22,7 | membawanya ke Nusantara. | `[curious]` | Punch-in ke keranjang cabai | 119-H3 (crop) · "ilustrasi" | (sama) |
+| 13 | 0:22,7–0:24,1 | Namanya? Diambil dari | `[curious]` | Cabe jawa merah-hijau di papan kayu, merica di sebelahnya | Higgsfield 119-H4 · "ilustrasi" | NAMANYA DARI / **"CABYA"** · kecil "cabya = cabe jawa · prasasti Jawa Kuno, abad 10" |
+| 14 | 0:24,1–0:25,8 | cabya, cabe jawa... | `[curious]` | Punch-in ke cabe jawa | 119-H4 (crop) · "ilustrasi" | (sama) |
+| 15 | 0:25,8–0:27,3 | sepupunya merica! | `[dramatic]` | Skema: kartu CABE JAWA (Piper retrofractum) dan MERICA (Piper nigrum) disatukan kurung kuning, pil MARGA: PIPER pada "merica" | skema119 `marga` (crop 119-H4 + still video 21198) · "skema" | SEPUPUNYA / **MERICA!** (kilat) · kecil "cabe jawa & merica: satu marga, Piper" |
+| 16 | 0:27,3–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Cabai di cobek batu, kamera mundur | video 371110 (mulai detik 6) · "video stok" | **FOLLOW** / @titikheran (2,7 dtk) · kecil "besok ada yang lebih aneh" |
+
+Beda dari storyboard: waktu ikut take Akram; "Dia nulis:" hanya di layar; peta Karibia memakai video stok bola dunia 30090 (bukan skema peta); kartu merica memakai still merica hitam dari video 21198 (foto 3061211 dibuang karena campuran merica merah muda, bukan Piper nigrum); H1, H2, H3, H4 masing-masing dipecah jadi dua zoom supaya tidak ada gambar diam lebih dari 3 dtk; H3 dibuat ulang sekali karena take pertama menampilkan wajah pedagang dengan jelas.
+
+Cek kualitas: wajah Columbus/"The Admiral" tidak terlihat (selalu dari belakang); orang di H3 kecil dan membelakangi kamera; tidak ada cabai di H1 dan H4; tidak ada watermark Pixabay. **Pengucapan:** cek transkrip (ElevenLabs Scribe) mendengar "cabe"/"pake" untuk "cabai"/"pakai" (ucapan santai, wajar); "cabya" dan "chili pepper" terdengar benar; subtitle tetap menulis "cabai".
+
