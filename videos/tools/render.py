@@ -3590,6 +3590,128 @@ elif EP == "117":
         ("follow", "end", "besok ada yang lebih aneh", LBL),
     ]
     FIX = {"lahir": "Lahir"}  # starts the sentence once "Dari situ" is cut; "Sosro bahu" and the numbers are in NUMS
+elif EP == "118":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.5, 30.0  # PAD 0,5 keeps the CTA under 3 s
+    AUDIO = "vo118.mp3"  # one v4 take, 32,96 s (TTS "Kolumbus", numbers in words); plain pauses tightened, the
+    # dramatic ones after the first "tahun..." (hook), "maaf...", "Dendanya?", "dunianya?" and the third "tahun..."
+    # kept short; TARGET speeds the rest up a little
+    TIGHT = {"tahun": 0.45, "maaf": 0.4, "dendanya": 0.42, "dunianya": 0.4, "tahun#3": 0.4}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay photos open the reel (791884: hands holding an old closed book; 735075: a library RETURNS slot);
+    # the Higgsfield images of this batch (generated via MCP, 14 Dec 2026, one borrower/book/parcel/librarian reference
+    # sheet), framed by prep118.py: H1 (THE BORROWER from behind in his armchair, the book open at page three), H2 (he
+    # walks away down a wet street, a blue-red glow far off), H3 (THE PARCEL in the return bin; H3c its cut on the
+    # parcel), H4 (the librarian's hands unwrap it). The borrower never shows a face. skema118.py: kartu (the loan card
+    # stamped MEI 1983, the years run on to 2026) and rekor (1667 -> 1956, 288 years).
+    SHOTS = [
+        (0, "perpustakaan", "img/791884v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("perpustakaan", "alasannya", "img/735075v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": "foto stok"}),
+        ("alasannya", "dia", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("dia", "bukunya", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("bukunya", "tahun#2", "clips/skema_kartu.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("tahun#2", "bukunya#2", "clips/1310.mp4", 1.0, "v", False, {"zoom": 0.04, "grade": "cold", "tag": "video stok"}),
+        ("bukunya#2", "dibungkus", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("dibungkus", "dendanya", "img/H3c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("dendanya", "rekor", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("rekor", "telat#2", "img/5757815v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "foto stok: Cambridge, Inggris"}),
+        ("telat#2", "juga", "clips/skema_rekor.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("juga", "nanti", "img/419254v.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "foto stok"}),
+        ("nanti", "end", "clips/371110.mp4", 0.3, "v", False, {"zoom": 0.04, "grade": "pop", "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "perpustakaan", f"{{\\fs84}}{WT}ORANG INI\\N{{\\fs120}}{Y}BALIKIN BUKU"),
+        ("perpustakaan", "alasannya", f"{{\\fs84}}{WT}TELAT\\N{{\\fs170}}{Y}43 TAHUN"),
+        ("tahun", "tahun+0.2", FLASH, {"raw": True}),
+        ("alasannya", "dia", f"{{\\fs84}}{WT}ALASANNYA:\\N{{\\fs110}}{Y}\"SAYA PEMBACA\\NLAMBAT!\""),
+        ("lambat", "lambat+0.2", FLASH, {"raw": True}),
+        ("dia", "bukunya", f"{{\\fs84}}{WT}MINTA MAAF...\\N{{\\fs110}}{Y}BIKIN POLISI\\NREPOT!"),
+        ("dia", "bukunya", "isi suratnya, diterjemahkan", LBL),
+        ("bukunya", "tahun#2", f"{{\\fs84}}{WT}HARUSNYA KEMBALI\\N{{\\fs150}}{Y}MEI 1983"),
+        ("bukunya", "tahun#2", "Burlington Public Library, Massachusetts, AS (Scripps News, 4 Des 2026)", LBL),
+        ("tahun#2", "bukunya#2", f"{{\\fs84}}{WT}2019: PERPUSTAKAAN\\N{{\\fs150}}{Y}MENYERAH"),
+        ("tahun#2", "bukunya#2", "pencarian bukunya dihentikan", LBL),
+        ("bukunya#2", "dendanya", f"{{\\fs84}}{WT}TIBA-TIBA MUNCUL\\N{{\\fs110}}{Y}DIBUNGKUS\\NKERTAS"),
+        ("bukunya#2", "dendanya", "di kotak pengembalian buku", LBL),
+        ("dendanya", "rekor", f"{{\\fs84}}{WT}DENDANYA?\\N{{\\fs220}}{Y}NOL"),
+        ("nol", "nol+0.2", FLASH, {"raw": True}),
+        ("dendanya", "rekor", "perpustakaannya sudah bebas denda", LBL),
+        ("rekor", "telat#2", f"{{\\fs84}}{WT}REKOR\\N{{\\fs170}}{Y}DUNIA?"),
+        ("telat#2", "juga", f"{{\\fs84}}{WT}TELAT\\N{{\\fs170}}{Y}288 TAHUN"),
+        ("tahun#3", "tahun#3+0.2", FLASH, {"raw": True}),
+        ("telat#2", "juga", "dipinjam 1667-68, kembali 1956 · Guinness World Records", LBL),
+        ("juga", "nanti", f"{{\\fs84}}{WT}JUGA\\N{{\\fs120}}{Y}TANPA DENDA!"),
+        ("juga", "nanti", "Sidney Sussex College, Cambridge", LBL),
+        ("nanti", "follow", f"{{\\fs84}}{WT}NANTI SORE 17.00\\N{{\\fs120}}{Y}COLUMBUS\\NVS CABAI"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+    ]
+    FIX = {"Kolumbus": "Columbus"}  # TTS spelling; the numbers are in NUMS
+elif EP == "119":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.5, 30.0  # PAD 0,5 keeps the CTA under 3 s
+    AUDIO = "vo119c.wav"  # one v4 take, 33,92 s (TTS "Kolumbus", "enam belas"); "Dia nulis:" cut by prep119.py vocut (32,82 s,
+    # DIA NULIS: stays on screen); plain pauses tightened, the dramatic
+    # ones after "sambal kita...", "Asia...", "Salah." and "cabe jawa..." kept short; TARGET speeds the rest up
+    TIGHT = {"kita#2": 0.42, "asia": 0.36, "salah": 0.36, "jawa": 0.4}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (3381359: the bronze Columbus statue in Funchal, Madeira, its base inscribed
+    # CRISTOVAO COLOMBO; 371110: real red chillies in a stone cobek, a vertical phone video); then 1305712 (a Borobudur
+    # relief), 21198 (black peppercorns in a spoon) and 30090 (an old globe's Caribbean). The Higgsfield images of this
+    # batch (generated via MCP, 14 Dec 2026, one admiral/logbook/chilli/cabya/cobek reference sheet), framed by
+    # prep119.py: H1 (an ancient sambal ground without a single chilli), H2 (THE ADMIRAL from behind writing his log by
+    # a candle, chillies and peppercorns on the table; H2c its cut on the table), H3 (a 16th-century Javanese jetty with
+    # baskets of chillies, everyone seen from behind; H3c its cut on the baskets), H4 (cabe jawa spikes beside black
+    # pepper). The admiral never shows a face. skema119.py: beda (cabai vs merica, CHILI PEPPER) and marga (cabe jawa and
+    # merica in one genus, Piper).
+    SHOTS = [
+        (0, "terus", "img/3381359v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok: patung Columbus, Madeira"}),
+        ("terus", "nenek", "clips/371110.mp4", 0.0, "v", False, {"zoom": 0.05, "grade": "pop", "tag": "video stok"}),
+        ("nenek", "dulu", "img/1305712v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "foto stok: relief Borobudur"}),
+        ("dulu", "nggak", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("nggak", "kolumbus#2", "img/H1c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("kolumbus#2", "malah", "clips/21198v.mp4", 0, "v", False, {"zoom": 0.05, "grade": "base", "tag": "video stok"}),
+        ("malah", "ini", "clips/30090v.mp4", 0, "v", False, {"zoom": 0.05, "grade": "base", "tag": "video stok: bola dunia"}),
+        ("ini", "lebih", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("lebih", "salah", "img/H2c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("salah", "abad", "clips/skema_beda.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("abad", "membawanya", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("membawanya", "namanya#2", "img/H3c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("namanya#2", "cabya", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("cabya", "sepupunya", "img/H4c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("sepupunya", "follow", "clips/skema_marga.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "clips/371110.mp4", 6.0, "v", False, {"zoom": "pull", "grade": "pop", "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "terus", f"{{\\fs84}}{WT}COLUMBUS NYICIP\\N{{\\fs170}}{Y}CABAI"),
+        ("terus", "nenek", f"{{\\fs84}}{WT}TERUS DINAMAI\\N{{\\fs150}}{Y}\"MERICA\"?!"),
+        ("merica", "merica+0.2", FLASH, {"raw": True}),
+        ("nenek", "dulu", f"{{\\fs84}}{WT}NENEK MOYANG\\N{{\\fs150}}{Y}KITA JUGA!"),
+        ("dulu", "kolumbus#2", f"{{\\fs84}}{WT}SAMBAL ZAMAN DULU\\N{{\\fs130}}{Y}TANPA CABAI"),
+        ("cabai#2", "cabai#2+0.2", FLASH, {"raw": True}),
+        ("dulu", "kolumbus#2", "sebelum abad 16, cabai belum ada di Nusantara", LBL),
+        ("kolumbus#2", "malah", f"{{\\fs84}}{WT}1492: BURU\\N{{\\fs130}}{Y}MERICA ASIA"),
+        ("malah", "ini", f"{{\\fs84}}{WT}MALAH NYASAR\\N{{\\fs150}}{Y}KE KARIBIA"),
+        ("ini", "salah", f"{{\\fs70}}{WT}DIA NULIS:\\N{{\\fs84}}{Y}\"INI MERICA MEREKA,\\NLEBIH BERHARGA\\NDARI MERICA!\""),
+        ("ini", "salah", "catatan Columbus, 15 Jan 1493 (diterjemahkan)", LBL),
+        ("salah", "tapi", f"{{\\fs190}}{Y}SALAH!"),
+        ("salah", "salah+0.2", FLASH, {"raw": True}),
+        ("tapi", "abad", f"{{\\fs84}}{WT}NAMANYA NEMPEL:\\N{{\\fs130}}{Y}CHILI PEPPER"),
+        ("salah", "abad", "cabai: Capsicum · merica: Piper nigrum", LBL),
+        ("abad", "namanya#2", f"{{\\fs84}}{WT}ABAD 16: CABAI\\N{{\\fs130}}{Y}MASUK\\NNUSANTARA"),
+        ("abad", "namanya#2", "dibawa pelaut Portugis & Spanyol (Fadly Rahman, Jalur Rempah)", LBL),
+        ("namanya#2", "sepupunya", f"{{\\fs84}}{WT}NAMANYA DARI\\N{{\\fs150}}{Y}\"CABYA\""),
+        ("namanya#2", "sepupunya", "cabya = cabe jawa · prasasti Jawa Kuno, abad 10", LBL),
+        ("sepupunya", "follow", f"{{\\fs84}}{WT}SEPUPUNYA\\N{{\\fs170}}{Y}MERICA!"),
+        ("sepupunya", "sepupunya+0.2", FLASH, {"raw": True}),
+        ("sepupunya", "follow", "cabe jawa & merica: satu marga, Piper", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"Kolumbus": "Columbus"}  # TTS spelling; "enam belas" is in NUMS
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -5567,6 +5689,9 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "112": [],
         "113": [("lima ribu", "5.000"), ("lima sampai sepuluh", "5 sampai 10")],
         "116": [("jam dua pagi,", "Jam 2 pagi,")],
+        "118": [("empat puluh tiga tahun...", "43 tahun..."), ("sembilan belas delapan puluh tiga.", "1983."),
+                ("dua ribu sembilan belas,", "2019,"), ("dua ratus delapan puluh delapan tahun...", "288 tahun...")],
+        "119": [("abad enam belas,", "Abad 16,")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
                 ("sembilan puluh derajat!", "90 derajat!"), ("jam sepuluh malam...", "jam 10 malam..."),
                 ("dua ratus sembilan puluh delapan tiang...", "298 tiang...")],
