@@ -45,8 +45,8 @@ def images():
 
 def sampul():
     """Background of the Canva cover: H4 (the doctor scraping his own arm), top darkened for the headline."""
-    im = cover(src("H4"))
-    dark(im, [(0, 0.72), (560, 0.55), (780, 0.0), (1500, 0.0), (1700, 0.4), (1919, 0.6)]).save(
+    im = shift(cover(src("H4")), -160)  # arm and white coat lower, below the headline
+    dark(im, [(0, 0.75), (600, 0.6), (760, 0.0), (1500, 0.0), (1700, 0.4), (1919, 0.6)]).save(
         "121-latar-sampul.jpg", quality=93)
     print("121-latar-sampul.jpg (copy to videos/sampul/src/)")
 

@@ -76,7 +76,7 @@ def sampul():
     """Background of the Canva cover: the framed report in the empty office (H5, frame at y 640-1200), the wall
     above it darkened for the headline."""
     im = Image.open("img/H5.jpg").convert("RGB")
-    dark(im, [(0, 0.82), (560, 0.7), (660, 0.0), (1500, 0.0), (1700, 0.45), (1919, 0.65)]).save(
+    dark(im, [(0, 0.82), (580, 0.72), (700, 0.25), (760, 0.0), (1500, 0.0), (1700, 0.45), (1919, 0.65)]).save(
         "120-latar-sampul.jpg", quality=93)
     print("120-latar-sampul.jpg (copy to videos/sampul/src/)")
 
