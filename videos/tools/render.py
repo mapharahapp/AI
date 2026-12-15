@@ -3712,6 +3712,136 @@ elif EP == "119":
         ("follow", "end", "besok ada yang lebih aneh", LBL),
     ]
     FIX = {"Kolumbus": "Columbus"}  # TTS spelling; "enam belas" is in NUMS
+elif EP == "120":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0  # PAD 0,4 keeps the CTA near 3 s
+    AUDIO = "vo120.mp3"  # one v4 take, 30,24 s (TTS "dua ratus lima puluh", "Jon Gurden"; Scribe heard "John Gurdon")
+    TIGHT = None  # the take is kept whole; TARGET speeds it up about 2 %
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (683553: a 1961 English school exam paper with red BAD marks, names blurred;
+    # 215471: a schoolboy writing in class; 1356450: a Nobel medal); later 35103 (real tadpoles), 5757815 (Cambridge
+    # from the air) and 144021 (gloved hands on a forearm: the 0-s clip of #121, teased by the CTA). The Higgsfield
+    # images of this batch (generated via MCP, 15 Dec 2026, one schoolboy/report reference sheet), framed by
+    # prep120.py: H1 (the exam hall from behind), H2/H2c (science taken away, a Latin grammar pushed in), H3 (a young
+    # scientist from behind at the Oxford microscope), H3b (a pipette on a frog egg), H4 (the report under a lamp),
+    # H5/H5c (the report framed in an empty Cambridge office). No face of Gurdon ever shows. skema120.py: peringkat
+    # (250 dots over the darkened exam hall, the last one red) and tukar (a gut-cell nucleus moved into an egg).
+    SHOTS = [
+        (0, "jadi", "img/683553v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok: kertas ujian Inggris, 1961"}),
+        ("jadi", "dia", "clips/215471.mp4", 1.0, "v", False, {"zoom": 0.05, "grade": "pop", "pos": 0.66, "tag": "video stok"}),
+        ("dia", "nilai", "img/1356450v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": "foto stok: medali Nobel"}),
+        ("nilai", "dari", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dari", "sains", "clips/skema_peringkat.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("sains", "dia#2", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dia#2", "tapi", "img/H2c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("tapi", "dia#3", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dia#3", "pakai", "img/H3b.jpg", 0, "f", False, {"zoom": 0.1, "grade": "base", "tag": "ilustrasi"}),
+        ("pakai", "dan", "clips/skema_tukar.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("dan", "rapor#2", "clips/35103.mp4", 2.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.35, "tag": "video stok: kecebong"}),
+        ("rapor#2", "dia#4", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("dia#4", "di#2", "img/H5.jpg", 0, "f", False, {"zoom": 0.06, "grade": "base", "tag": "ilustrasi"}),
+        ("di#2", "di#3", "img/H5c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("di#3", "follow", "img/5757815v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok: Cambridge, Inggris"}),
+        ("follow", "end", "clips/144021.mp4", 0.5, "v", False, {"zoom": "pull", "grade": "pop", "pos": 0.33, "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "jadi", f"{{\\fs84}}{WT}GURUNYA NULIS\\N{{\\fs150}}{Y}DI RAPOR:"),
+        ("jadi", "dia", f"{{\\fs84}}{WT}\"JADI ILMUWAN?\\N{{\\fs170}}{Y}KONYOL!\""),
+        ("jadi", "dia", "rapor 1949: \"...this is quite ridiculous\"", LBL),
+        ("konyol", "konyol+0.2", FLASH, {"raw": True}),
+        ("dia", "nilai", f"{{\\fs84}}{WT}DIA MALAH\\N{{\\fs130}}{Y}MENANG\\NNOBEL"),
+        ("nilai", "dari", f"{{\\fs84}}{WT}NILAI BIOLOGINYA\\N{{\\fs150}}{Y}PALING\\NBUNCIT..."),
+        ("nilai", "dari", "Eton, Inggris, 1949", LBL),
+        ("dari", "sains", f"{{\\fs84}}{WT}DARI\\N{{\\fs190}}{Y}250\\N{{\\fs84}}{WT}ANAK!"),
+        ("dari", "sains", "1 ujiannya: nilai 2 dari 50", LBL),
+        ("sains", "dia#2", f"{{\\fs84}}{WT}SAINS\\N{{\\fs170}}{Y}DICABUT"),
+        ("dia#2", "tapi", f"{{\\fs84}}{WT}DISURUH BELAJAR\\N{{\\fs170}}{Y}LATIN"),
+        ("sains", "tapi", "rapor: \"...sheer waste of time\"", LBL),
+        ("tapi", "dia#3", f"{{\\fs84}}{WT}TAPI\\N{{\\fs130}}{Y}JOHN GURDON\\N{{\\fs84}}{WT}NEKAT"),
+        ("tapi", "dia#3", "Oxford: pindah ke zoologi", LBL),
+        ("dia#3", "pakai", f"{{\\fs84}}{WT}GANTI INTI\\N{{\\fs130}}{Y}TELUR\\NKATAK"),
+        ("pakai", "dan", f"{{\\fs84}}{WT}PAKAI INTI\\N{{\\fs130}}{Y}SEL USUS..."),
+        ("dia#3", "dan", "Oxford, 1962 · katak Xenopus", LBL),
+        ("dan", "rapor#2", f"{{\\fs84}}{WT}TETAP JADI\\N{{\\fs160}}{Y}KECEBONG!"),
+        ("kecebong", "kecebong+0.2", FLASH, {"raw": True}),
+        ("dan", "rapor#2", "sel dewasa bisa di-\"reset\" → Nobel 2012", LBL),
+        ("rapor#2", "dia#4", f"{{\\fs84}}{WT}RAPOR\\N{{\\fs190}}{Y}ITU?"),
+        ("dia#4", "di#3", f"{{\\fs84}}{WT}DIA BINGKAI\\N{{\\fs120}}{Y}DI ATAS\\NMEJANYA"),
+        ("dia#4", "di#3", "katanya: \"for my amusement\"", LBL),
+        ("di#3", "follow", f"{{\\fs84}}{WT}DI INSTITUT\\N{{\\fs120}}{Y}YANG PAKAI\\NNAMANYA!"),
+        ("namanya", "namanya+0.2", FLASH, {"raw": True}),
+        ("di#3", "follow", "Gurdon Institute, Cambridge (sejak 2004)", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: dokter ngerok lengannya sendiri", LBL),
+    ]
+    FIX = {"Jon": "John", "Gurden": "Gurdon"}  # TTS spelling; "dua ratus lima puluh" is in NUMS
+elif EP == "121":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.5, 30.0
+    AUDIO = "vo121.mp3"  # one v4 take, 33,52 s (TTS "U-En-Es", "beta endorfin"; Scribe heard "UNS", "Vietnam" right);
+    # plain pauses tightened, the dramatic ones after "sendiri...", "diadili!", "kita?" and "merembes..." kept short;
+    # TARGET speeds the rest up
+    TIGHT = {"sendiri": 0.3, "diteliti": 0.26, "diadili": 0.3, "kita": 0.3, "angin": 0.26, "merembes": 0.3,
+             "lainnya": 0.22, "naik": 0.26, "enak": 0.28}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (144021: gloved hands on a forearm; 262188: a petri dish under a microscope);
+    # later 28236 (rain on a window), 2090575 (coconut oil), 275984 (microscope objectives); the CTA returns to 144021
+    # so the end runs into the start. The Higgsfield images of this batch (generated via MCP, 15 Dec 2026, one
+    # doctor's-arm/coin/saucer/sarong reference sheet), framed by prep121.py: H1/H1c (a 1970s American exam room, a
+    # child's T-shirt, a coin and oil on the couch; no child), H2 (the courtroom, a couple from behind), H3 (kerokan on a
+    # rainy night, from behind), H4 (the doctor scraping his own upper arm), H6 (resting after kerokan). No face shows.
+    # skema121.py: kulit (skin cross-section: capillaries widen, red cells seep out), stempel (KULIT TIDAK RUSAK on
+    # H4c), endorfin (beta-endorphin with a rising arrow on the darkened H6).
+    SHOTS = [
+        (0, "lalu", "clips/144021.mp4", 0.3, "v", False, {"zoom": "punch", "grade": "pop", "pos": 0.33, "tag": "video stok"}),
+        ("lalu", "di", "clips/262188.mp4", 2.0, "v", False, {"zoom": 0.06, "grade": "base", "pos": 0.5, "tag": "video stok"}),
+        ("di", "dikira", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dikira", "orang", "img/H1c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("orang", "buat#2", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("buat#2", "obat", "clips/28236.mp4", 2.0, "v", False, {"zoom": 0.05, "grade": "base", "tag": "video stok"}),
+        ("obat", "dokter#2", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("dokter#2", "minyak", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("minyak", "bukan", "img/2090575v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok: minyak kelapa"}),
+        ("bukan", "pembuluh", "img/275984v.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "foto stok: mikroskop"}),
+        ("pembuluh", "tapi", "clips/skema_kulit.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("tapi", "riset", "clips/skema_stempel.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("riset", "pantesan", "clips/skema_endorfin.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("pantesan", "follow", "img/H6.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("follow", "end", "clips/144021.mp4", 0.0, "v", False, {"zoom": "pull", "grade": "pop", "pos": 0.33, "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "lalu", f"{{\\fs84}}{WT}DOKTER INI\\N{{\\fs130}}{Y}NGEROKIN\\N{{\\fs76}}{WT}LENGANNYA SENDIRI"),
+        ("lalu", "di", f"{{\\fs84}}{WT}LALU KULITNYA\\N{{\\fs130}}{Y}DIBOLONGIN\\N{{\\fs76}}{WT}BUAT DITELITI!"),
+        ("dibolongin", "dibolongin+0.2", FLASH, {"raw": True}),
+        ("di", "orang", f"{{\\fs76}}{WT}DI AMERIKA, KEROKAN\\N{{\\fs110}}{Y}DIKIRA\\NPENYIKSAAN ANAK"),
+        ("di", "orang", "kerokan ala Vietnam (cạo gió) · Pediatrics 1976", LBL),
+        ("orang", "buat#2", f"{{\\fs84}}{WT}ORANG TUANYA\\N{{\\fs170}}{Y}DIADILI!"),
+        ("diadili", "diadili+0.2", FLASH, {"raw": True}),
+        ("orang", "buat#2", "dilaporkan majalah TIME, 29 Des 1980", LBL),
+        ("buat#2", "obat", f"{{\\fs170}}{Y}BUAT KITA?"),
+        ("obat", "dokter#2", f"{{\\fs84}}{WT}OBAT\\N{{\\fs150}}{Y}MASUK ANGIN"),
+        ("dokter#2", "minyak", f"{{\\fs84}}{WT}DR. DIDIK\\N{{\\fs110}}{Y}GUNAWAN\\NTAMTOMO"),
+        ("dokter#2", "minyak", "FK UNS Solo · lengan atasnya sendiri, 2004", LBL),
+        ("minyak", "bukan", f"{{\\fs84}}{WT}KOIN +\\N{{\\fs130}}{Y}MINYAK\\NKELAPA"),
+        ("bukan", "pembuluh", f"{{\\fs190}}{Y}BUKAN\\NANGIN!"),
+        ("bukan", "pembuluh", "1 jam setelah dikerok: biopsi kulit 8 mm", LBL),
+        ("pembuluh", "darah", f"{{\\fs84}}{WT}PEMBULUH KAPILER\\N{{\\fs150}}{Y}MELEBAR"),
+        ("darah", "tapi", f"{{\\fs84}}{WT}DARAH\\N{{\\fs150}}{Y}MEREMBES..."),
+        ("pembuluh", "tapi", "plus radang ringan", LBL),
+        ("tapi", "riset", f"{{\\fs84}}{WT}TAPI KULIT\\N{{\\fs150}}{Y}NGGAK\\NRUSAK"),
+        ("tapi", "riset", "Tamtomo, Cermin Dunia Kedokteran 160 (2008)", LBL),
+        ("riset", "pantesan", f"{{\\fs84}}{WT}RISET LAIN:\\N{{\\fs110}}{Y}BETA-ENDORFIN\\N{{\\fs84}}{WT}NAIK"),
+        ("riset", "pantesan", "pereda nyeri alami tubuh · 38 perempuan, 2005", LBL),
+        ("pantesan", "follow", f"{{\\fs84}}{WT}PANTESAN HABIS\\N{{\\fs130}}{Y}DIKEROK\\NENAK!"),
+        ("enak", "enak+0.2", FLASH, {"raw": True}),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok ada yang lebih aneh", LBL),
+    ]
+    FIX = {"U-En-Es": "UNS"}  # TTS spelling
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -5692,6 +5822,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "118": [("empat puluh tiga tahun...", "43 tahun..."), ("sembilan belas delapan puluh tiga.", "1983."),
                 ("dua ribu sembilan belas,", "2019,"), ("dua ratus delapan puluh delapan tahun...", "288 tahun...")],
         "119": [("abad enam belas,", "Abad 16,")],
+        "120": [("dua ratus lima puluh", "250")],
+        "121": [],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
                 ("sembilan puluh derajat!", "90 derajat!"), ("jam sepuluh malam...", "jam 10 malam..."),
                 ("dua ratus sembilan puluh delapan tiang...", "298 tiang...")],
