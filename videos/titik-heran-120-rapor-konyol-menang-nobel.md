@@ -280,7 +280,7 @@ Kirim ke teman yang rapornya lagi bikin deg-degan 📄
 
 Kamu pernah diremehin guru soal cita-cita? Cerita di komentar 👇
 
-Catatan: kertas ujian bertinta merah, siswa menulis, medali Nobel, katak, kecebong, dan kampus Cambridge adalah foto stok (bukan rapor atau foto Gurdon). Gurdon muda di sekolah dan di laboratorium, rapor, dan kantor berbingkai adalah ilustrasi; wajahnya tidak digambar. Peringkat 250 anak dan percobaan inti sel adalah skema.
+Catatan: kertas ujian bertinta merah, pelajar menulis, medali Nobel, kecebong, kampus Cambridge, dan tangan bersarung tangan di akhir video adalah foto/video stok (bukan rapor atau foto Gurdon). Gurdon muda di sekolah dan di laboratorium, rapor, dan kantor berbingkai adalah ilustrasi; wajahnya tidak digambar. Peringkat 250 anak dan percobaan inti sel adalah skema.
 Sumber: John Gurdon, "From 'no hope' to Nobel" (Times Higher Education, 2013); Quartz (9 Okt 2012); Universitas Oxford; Universitas Cambridge; NobelPrize.org; Katadata (1 Des 2026).
 
 #titikheran #rapor #faktaunik #hadiahnobel #faktasains
@@ -305,3 +305,30 @@ Bonus: pemenang Nobel 2012 satunya, Shinya Yamanaka, juga pernah dianggap kurang
 - Bukti dan cek Indonesia (vidIQ, 15 Des 2026): YouTube Indonesia "John Gurdon nobel rapor jelek" 0 video, "dibilang bodoh oleh guru ternyata menang nobel ranking terakhir" 0 video; outlier TikTok kisah murid Dantzig 94 rb (7 Des 2026); akun sendiri #100 1.839 tayangan.
 
 ---
+
+## 8. Shot list final
+
+Dirender 15 Des 2026 dari satu take Akram v4 (30,24 dtk), tanpa merapatkan jeda, tempo 1,023 jadi **30,0 dtk**. Master -14,9 LUFS, puncak -1,8 dBFS, 1080x1920, 30 fps. Branch `claude/project-thread-uf0a5m`, alat: `prep120.py`, `skema120.py`, blok `120` di `render.py`.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber / Pixabay ID | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,7 | Gurunya nulis di rapor: | `[curious]` | Kertas ujian sekolah Inggris bertinta merah "BAD", punch-in; nama siswa di pojok diburamkan | foto 683553 · "foto stok: kertas ujian Inggris, 1961" | GURUNYA NULIS / **DI RAPOR:** |
+| 2 | 0:01,7–0:04,2 | "Jadi ilmuwan? Konyol!" | `[curious]` | Pelajar menulis di kelas, close-up buku dan pensil (bukan Gurdon) | video 215471 · "video stok" | "JADI ILMUWAN? / **KONYOL!"** (kilat putih di "Konyol") · kecil `rapor 1949: "...this is quite ridiculous"` |
+| 3 | 0:04,2–0:06,1 | Dia malah menang Nobel. | `[mischievously]` | Medali Nobel di latar hitam, zoom pelan | foto 1356450 · "foto stok: medali Nobel" | DIA MALAH / **MENANG NOBEL** |
+| 4 | 0:06,1–0:08,3 | Nilai biologinya paling buncit... | `[dramatic]` | Aula ujian 1949, deretan anak berjas dari belakang | Higgsfield 120-H1 · "ilustrasi" | NILAI BIOLOGINYA / **PALING BUNCIT...** · kecil "Eton, Inggris, 1949" |
+| 5 | 0:08,3–0:10,2 | dari 250 anak! | `[dramatic]` | Skema 250 titik di atas H1 yang digelapkan; titik terakhir menyala merah, chip "JOHN GURDON · peringkat 250 dari 250" | skema120 `peringkat` · "ilustrasi · skema" | DARI / **250** / ANAK! · kecil "1 ujiannya: nilai 2 dari 50" |
+| 6 | 0:10,2–0:11,6 | Sains dicabut. | `[curious]` | Tangan guru berjas di samping mikroskop dan kotak kaca preparat, rapor di meja (tulisan buram) | Higgsfield 120-H2 · "ilustrasi" | SAINS / **DICABUT** · kecil `rapor: "...sheer waste of time"` |
+| 7 | 0:11,6–0:13,4 | Dia disuruh belajar Latin. | `[curious]` | Crop H2: buku tata bahasa terbuka | 120-H2 (crop) · "ilustrasi" | DISURUH BELAJAR / **LATIN** |
+| 8 | 0:13,4–0:15,3 | Tapi John Gurdon nekat. | `[curious]` | Lab zoologi Oxford, ilmuwan muda dari belakang di mikroskop | Higgsfield 120-H3 · "ilustrasi" | TAPI / **JOHN GURDON** / NEKAT · kecil "Oxford: pindah ke zoologi" |
+| 9 | 0:15,3–0:16,9 | Dia ganti inti telur katak | `[dramatic]` | Makro pipet kaca menyentuh telur katak (setengah gelap, setengah krem) | Higgsfield 120-H3b · "ilustrasi" | GANTI INTI / **TELUR KATAK** · kecil "Oxford, 1962 · katak Xenopus" |
+| 10 | 0:16,9–0:18,5 | pakai inti sel usus... | `[dramatic]` | Skema: inti asli telur dicoret merah ("inti aslinya dibuang"), inti ungu dari sel usus kecebong pindah lewat panah putus-putus | skema120 `tukar` · "skema" | PAKAI INTI / **SEL USUS...** |
+| 11 | 0:18,5–0:20,9 | dan telurnya tetap jadi kecebong! | `[dramatic]` | Kecebong asli berenang | video 35103 · "video stok: kecebong" | TETAP JADI / **KECEBONG!** (kilat di "kecebong") · kecil `sel dewasa bisa di-"reset" → Nobel 2012` |
+| 12 | 0:20,9–0:21,9 | Rapor itu? | `[curious]` | Rapor 1949 di meja kayu, lampu meja hangat (tulisan buram) | Higgsfield 120-H4 · "ilustrasi" | RAPOR / **ITU?** |
+| 13 | 0:21,9–0:23,1 | Dia bingkai... | `[mischievously]` | Kantor kosong di Cambridge: rapor berbingkai di dinding putih di atas meja | Higgsfield 120-H5 · "ilustrasi" | DIA BINGKAI / **DI ATAS MEJANYA** · kecil `katanya: "for my amusement"` |
+| 14 | 0:23,1–0:24,2 | di atas mejanya, | `[mischievously]` | Punch-in ke bingkai | 120-H5 (crop) · "ilustrasi" | (sama) |
+| 15 | 0:24,2–0:26,3 | di institut yang pakai namanya! | `[mischievously]` | Kampus Cambridge dari udara dalam bingkai | foto 5757815 · "foto stok: Cambridge, Inggris" | DI INSTITUT / **YANG PAKAI NAMANYA!** (kilat di "namanya") · kecil "Gurdon Institute, Cambridge (sejak 2004)" |
+| 16 | 0:26,3–0:30,0 | Follow, nanti sore: dokter ngerok lengannya sendiri. | `[curious]` | Tangan bersarung tangan biru di lengan, zoom mundur (pembuka #121) | video 144021 · "video stok" | **FOLLOW** / @titikheran · kecil "nanti sore: dokter ngerok lengannya sendiri" |
+
+Beda dari storyboard: waktu ikut take Akram; foto katak cakar 6673414 tidak dipakai (kecebong asli 2,4 dtk sudah cukup), jadi skema tukar inti berdiri sendiri dan "Nobel 2012" pindah ke label kecil adegan 11; H2 dan H5 masing-masing dipecah jadi dua zoom, jadi tidak ada gambar diam lebih dari 2,5 dtk; teks adegan 4-5 jadi "NILAI BIOLOGINYA PALING BUNCIT... DARI 250 ANAK!"; nama Gurdon Institute pindah ke label kecil adegan 15. Video 215471 ternyata memperlihatkan pelajar perempuan, bukan anak laki-laki seperti catatan storyboard; tetap berlabel "video stok" dan caption menyebutnya bukan foto Gurdon.
+
+Cek kualitas: wajah Gurdon tidak pernah tampak (H1 dan H3 dari belakang, H2 hanya bahu, H5 kursi kosong); tulisan di rapor H2/H4/H5 berupa coretan tak terbaca; nama siswa di kertas ujian 683553 diburamkan; tidak ada watermark Pixabay; tanpa bisikan. **Pengucapan:** teks TTS "Jon Gurden"; cek transkrip ElevenLabs Scribe mendengar "John Gurdon", subtitle "John Gurdon".

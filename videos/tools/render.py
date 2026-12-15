@@ -3797,7 +3797,7 @@ elif EP == "121":
     # skema121.py: kulit (skin cross-section: capillaries widen, red cells seep out), stempel (KULIT TIDAK RUSAK on
     # H4c), endorfin (beta-endorphin with a rising arrow on the darkened H6).
     SHOTS = [
-        (0, "lalu", "clips/144021.mp4", 0.3, "v", False, {"zoom": "punch", "grade": "pop", "pos": 0.33, "tag": "video stok"}),
+        (0, "lalu", "clips/144021.mp4", 0.3, "v", False, {"zoom": "punch", "grade": "pop", "pos": 0.33, "tag": "video stok, bukan dr. Didik"}),
         ("lalu", "di", "clips/262188.mp4", 2.0, "v", False, {"zoom": 0.06, "grade": "base", "pos": 0.5, "tag": "video stok"}),
         ("di", "dikira", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
         ("dikira", "orang", "img/H1c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),

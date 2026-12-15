@@ -287,7 +287,7 @@ Kirim ke teman yang dikit-dikit minta dikerokin 🪙
 
 Biasanya kamu dikerokin siapa: ibu, bapak, atau pasangan? 👇
 
-Catatan: video tangan dokter, mikroskop, minyak kelapa, dan hujan adalah foto stok (bukan dr. Didik). Klinik Amerika, ruang sidang, kerokan di rumah, lengan dokter, dan pria sehabis kerokan adalah ilustrasi; tidak ada wajah yang digambar. Lapisan kulit dan grafik beta-endorfin adalah skema.
+Catatan: video tangan dokter, mikroskop, minyak kelapa, dan hujan adalah foto/video stok (bukan dr. Didik). Klinik Amerika, ruang sidang, kerokan di rumah, lengan dokter, dan pria sehabis kerokan adalah ilustrasi; tidak ada wajah yang digambar. Lapisan kulit dan grafik beta-endorfin adalah skema.
 Sumber: Tamtomo DG, Cermin Dunia Kedokteran 160 (2008); detikHealth (7 Sep 2015); Rappler; Yeatman dkk., Pediatrics 58(4), 1976; TIME (29 Des 1980); DermNet.
 
 #titikheran #kerokan #masukangin #faktaunik #faktakesehatan
@@ -309,3 +309,29 @@ Bonus: kerokan ada di banyak negara Asia. Di Vietnam namanya cạo gió, artinya
 - Bukti dan cek Indonesia (vidIQ YouTube, 15 Des 2026): "kerokan dikira kekerasan anak di luar negeri" 0 video; sudut biopsi 1 Short 1,3 rb (Sekilas Tahu, 7 Des 2026).
 
 ---
+
+## 8. Shot list final
+
+Dirender 15 Des 2026 dari satu take Akram v4 (33,52 dtk). 11 jeda biasa dirapatkan (31,87 dtk; jeda setelah "diadili!", "Bukan angin!" dan "merembes..." dijaga, "Solo" tidak dibuang), lalu tempo 1,08 jadi **30,0 dtk**. Master -14,9 LUFS, puncak -2,3 dBFS, 1080x1920, 30 fps. Branch `claude/project-thread-uf0a5m`, alat: `prep121.py`, `skema121.py`, blok `121` di `render.py`.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber / Pixabay ID | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:02,6 | Dokter ini ngerokin lengannya sendiri... | `[curious]` | Tangan bersarung tangan biru memegang lengan, punch-in | video 144021 · "video stok, bukan dr. Didik" | DOKTER INI / **NGEROKIN** / LENGANNYA SENDIRI |
+| 2 | 0:02,6–0:05,2 | lalu kulitnya dibolongin buat diteliti! | `[dramatic]` | Cawan sampel di bawah lensa mikroskop | video 262188 · "video stok" | LALU KULITNYA / **DIBOLONGIN** / BUAT DITELITI! (kilat di "dibolongin") |
+| 3 | 0:05,2–0:07,5 | Di Amerika, kerokan ala Vietnam pernah | `[dramatic]` | Ruang periksa klinik Amerika: kaus kecil bergaris di ranjang periksa, koin dan botol minyak, tangan menulis di papan klip (tulisan buram); tidak ada anak | Higgsfield 121-H1 · "ilustrasi" | DI AMERIKA, KEROKAN / **DIKIRA PENYIKSAAN ANAK** · kecil "kerokan ala Vietnam (cạo gió) · Pediatrics 1976" |
+| 4 | 0:07,5–0:09,0 | dikira penyiksaan anak. | `[dramatic]` | Punch-in ke kaus, koin dan minyak | 121-H1 (crop) · "ilustrasi" | (sama) |
+| 5 | 0:09,0–0:10,5 | Orang tuanya diadili! | `[dramatic]` | Ruang sidang kayu, pasangan dari belakang, hakim kecil dan buram | Higgsfield 121-H2 · "ilustrasi" | ORANG TUANYA / **DIADILI!** (kilat) · kecil "dilaporkan majalah TIME, 29 Des 1980" |
+| 6 | 0:10,5–0:11,5 | Buat kita? | `[curious]` | Hujan di kaca jendela | video 28236 · "video stok" | **BUAT KITA?** |
+| 7 | 0:11,5–0:12,9 | Obat masuk angin. | `[mischievously]` | Pria bersarung dari belakang dikerok pakai koin di rumah, lampu hangat, hujan di jendela | Higgsfield 121-H3 · "ilustrasi" | OBAT / **MASUK ANGIN** |
+| 8 | 0:12,9–0:15,6 | Dokter Didik dari UNS Solo pakai koin dan | `[curious]` | Lengan dokter berjas putih mengerok lengan atasnya sendiri dengan koin, mikroskop di belakang; kepala tidak masuk frame | Higgsfield 121-H4 · "ilustrasi" | DR. DIDIK / **GUNAWAN TAMTOMO** · kecil "FK UNS Solo · lengan atasnya sendiri, 2004" |
+| 9 | 0:15,6–0:16,6 | minyak kelapa. | `[curious]` | Minyak kelapa dalam toples kaca dengan sendok kayu | foto 2090575 · "foto stok: minyak kelapa" | KOIN + / **MINYAK KELAPA** |
+| 10 | 0:16,6–0:17,6 | Bukan angin! | `[dramatic]` | Lensa objektif mikroskop, zoom cepat | foto 275984 · "foto stok: mikroskop" | **BUKAN ANGIN!** · kecil "1 jam setelah dikerok: biopsi kulit 8 mm" |
+| 11 | 0:17,6–0:20,5 | Pembuluh kapiler melebar, darah merembes... | `[dramatic]` | Skema penampang kulit: tiga kapiler melebar, lalu sel darah merah keluar dan sel radang pucat | skema121 `kulit` · "skema" | PEMBULUH KAPILER / **MELEBAR** → DARAH / **MEREMBES...** · kecil "plus radang ringan" |
+| 12 | 0:20,5–0:22,1 | tapi kulit nggak rusak. | `[curious]` | Lengan H4 digelapkan, cap hijau "KULIT TIDAK RUSAK" jatuh | skema121 `stempel` di atas 121-H4 · "ilustrasi · skema" | TAPI KULIT / **NGGAK RUSAK** · kecil "Tamtomo, Cermin Dunia Kedokteran 160 (2008)" |
+| 13 | 0:22,1–0:25,4 | Riset lainnya: beta-endorfin, pereda nyeri, naik. | `[curious]` | Pria sehabis kerokan berbaring (dari belakang), rantai peptida β-endorfin muncul, panah hijau naik | skema121 `endorfin` di atas 121-H6 · "ilustrasi · skema" | RISET LAIN: / **BETA-ENDORFIN** / NAIK · kecil "pereda nyeri alami tubuh · 38 perempuan, 2005" |
+| 14 | 0:25,4–0:27,3 | Pantesan habis dikerok enak! | `[mischievously]` | Pria yang sama berbaring di kasur tipis, teh hangat, hujan di jendela | Higgsfield 121-H6 · "ilustrasi" | PANTESAN HABIS / **DIKEROK ENAK!** (kilat di "enak") |
+| 15 | 0:27,3–0:30,0 | Follow, besok ada yang lebih aneh. | `[curious]` | Kembali ke tangan bersarung tangan di lengan (frame akhir menyambung ke detik 0), zoom mundur | video 144021 · "video stok" | **FOLLOW** / @titikheran · kecil "besok ada yang lebih aneh" |
+
+Beda dari storyboard: waktu ikut take Akram; CTA memakai lagi video 144021 (bukan hujan) supaya akhir video menyambung ke awal (loop), dan hujan 28236 pindah ke "Buat kita?"; H1 dipecah jadi dua zoom; minyak kelapa dan mikroskop masing-masing 1 dtk; label "1 jam setelah dikerok: biopsi kulit 8 mm" pindah dari judul ke teks kecil adegan 10; nama lengkap dr. Didik Gunawan Tamtomo jadi judul adegan 8.
+
+Cek kualitas: **tidak ada anak** di gambar mana pun (H1 hanya kaus terlipat); tidak ada wajah (dokter hanya lengan, pria kerokan dan pasangan di sidang dari belakang, hakim buram); bekas kerokan berupa garis titik-titik merah tanpa luka terbuka; tulisan di papan klip H1 diburamkan; tidak ada watermark Pixabay; tanpa bisikan. **Pengucapan:** teks TTS "U-En-Es" dan "beta endorfin"; cek transkrip ElevenLabs Scribe mendengar "UNS", "Vietnam" dan semua kata benar.

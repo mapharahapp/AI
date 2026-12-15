@@ -17,7 +17,7 @@ Kirim ke teman yang rapornya lagi bikin deg-degan 📄
 
 Kamu pernah diremehin guru soal cita-cita? Cerita di komentar 👇
 
-Catatan: kertas ujian bertinta merah, siswa menulis, medali Nobel, katak, kecebong, dan kampus Cambridge adalah foto stok (bukan rapor atau foto Gurdon). Gurdon muda di sekolah dan di laboratorium, rapor, dan kantor berbingkai adalah ilustrasi; wajahnya tidak digambar. Peringkat 250 anak dan percobaan inti sel adalah skema.
+Catatan: kertas ujian bertinta merah, pelajar menulis, medali Nobel, kecebong, kampus Cambridge, dan tangan bersarung tangan di akhir video adalah foto/video stok (bukan rapor atau foto Gurdon). Gurdon muda di sekolah dan di laboratorium, rapor, dan kantor berbingkai adalah ilustrasi; wajahnya tidak digambar. Peringkat 250 anak dan percobaan inti sel adalah skema.
 Sumber: John Gurdon, "From 'no hope' to Nobel" (Times Higher Education, 2013); Quartz (9 Okt 2012); Universitas Oxford; Universitas Cambridge; NobelPrize.org; Katadata (1 Des 2026).
 
 #titikheran #rapor #faktaunik #hadiahnobel #faktasains
@@ -32,7 +32,7 @@ Bonus: pemenang Nobel 2012 satunya, Shinya Yamanaka, juga pernah dianggap kurang
 
 **Judul cadangan:** RANKING TERAKHIR DI BIOLOGI → MENANG NOBEL
 
-**Sampul (Canva):** dibuat setelah video dirender (latar dari ilustrasi Higgsfield).
+**Sampul (Canva):** https://www.canva.com/d/2T37voBCCof96iU (latar 120-H5, kantor dengan rapor berbingkai, bagian atas digelapkan; teks: RAPOR SEKOLAH, 1949 · KATA GURU: KONYOL! · MALAH MENANG NOBEL · @titikheran). Unduh JPG dari Canva, lalu pilih sebagai sampul Reels.
 
 **Nama audio (opsional):** Rapor Konyol Menang Nobel · Titik Heran
 

@@ -17,7 +17,7 @@ Kirim ke teman yang dikit-dikit minta dikerokin 🪙
 
 Biasanya kamu dikerokin siapa: ibu, bapak, atau pasangan? 👇
 
-Catatan: video tangan dokter, mikroskop, minyak kelapa, dan hujan adalah foto stok (bukan dr. Didik). Klinik Amerika, ruang sidang, kerokan di rumah, lengan dokter, dan pria sehabis kerokan adalah ilustrasi; tidak ada wajah yang digambar. Lapisan kulit dan grafik beta-endorfin adalah skema.
+Catatan: video tangan dokter, mikroskop, minyak kelapa, dan hujan adalah foto/video stok (bukan dr. Didik). Klinik Amerika, ruang sidang, kerokan di rumah, lengan dokter, dan pria sehabis kerokan adalah ilustrasi; tidak ada wajah yang digambar. Lapisan kulit dan grafik beta-endorfin adalah skema.
 Sumber: Tamtomo DG, Cermin Dunia Kedokteran 160 (2008); detikHealth (7 Sep 2015); Rappler; Yeatman dkk., Pediatrics 58(4), 1976; TIME (29 Des 1980); DermNet.
 
 #titikheran #kerokan #masukangin #faktaunik #faktakesehatan
@@ -32,7 +32,7 @@ Bonus: kerokan ada di banyak negara Asia. Di Vietnam namanya cạo gió, artinya
 
 **Judul cadangan:** BEKAS KEROKAN DIKIRA PENYIKSAAN?!
 
-**Sampul (Canva):** dibuat setelah video dirender (latar dari ilustrasi Higgsfield).
+**Sampul (Canva):** https://www.canva.com/d/qkx9wpJxFa40Lrt (latar 121-H4, lengan dokter dengan bekas kerokan, bagian atas digelapkan; teks: FK UNS SOLO · DOKTER NGEROKIN · LENGANNYA SENDIRI · @titikheran). Unduh JPG dari Canva, lalu pilih sebagai sampul Reels.
 
 **Nama audio (opsional):** Dokter Ngerok Lengannya Sendiri · Titik Heran
 
