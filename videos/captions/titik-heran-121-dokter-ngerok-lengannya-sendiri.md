@@ -32,7 +32,7 @@ Bonus: kerokan ada di banyak negara Asia. Di Vietnam namanya cạo gió, artinya
 
 **Judul cadangan:** BEKAS KEROKAN DIKIRA PENYIKSAAN?!
 
-**Sampul (Canva):** https://www.canva.com/d/qkx9wpJxFa40Lrt (latar 121-H4, lengan dokter dengan bekas kerokan, bagian atas digelapkan; teks: FK UNS SOLO · DOKTER NGEROKIN · LENGANNYA SENDIRI · @titikheran). Unduh JPG dari Canva, lalu pilih sebagai sampul Reels.
+**Sampul (PNG, gaya B pilihan Arif):** https://github.com/mapharahapp/AI/blob/claude/project-thread-uf0a5m/videos/sampul/flyer-carousel/png/04-121B-dokter-ngerok-label-biopsi.png (file juga di /mnt/project-files/sampul/flyer-carousel/04-121B-dokter-ngerok-label-biopsi.png; label SPESIMEN BIOPSI · DOKTER NGEROKIN LENGANNYA SENDIRI · @titikheran). Unggah PNG ini sebagai sampul Reels. Cadangan gaya A di folder yang sama; versi Canva lama: https://www.canva.com/d/qkx9wpJxFa40Lrt
 
 **Nama audio (opsional):** Dokter Ngerok Lengannya Sendiri · Titik Heran
 

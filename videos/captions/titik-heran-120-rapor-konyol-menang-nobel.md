@@ -32,7 +32,7 @@ Bonus: pemenang Nobel 2012 satunya, Shinya Yamanaka, juga pernah dianggap kurang
 
 **Judul cadangan:** RANKING TERAKHIR DI BIOLOGI → MENANG NOBEL
 
-**Sampul (Canva):** https://www.canva.com/d/2T37voBCCof96iU (latar 120-H5, kantor dengan rapor berbingkai, bagian atas digelapkan; teks: RAPOR SEKOLAH, 1949 · KATA GURU: KONYOL! · MALAH MENANG NOBEL · @titikheran). Unduh JPG dari Canva, lalu pilih sebagai sampul Reels.
+**Sampul (PNG, gaya B pilihan Arif):** https://github.com/mapharahapp/AI/blob/claude/project-thread-uf0a5m/videos/sampul/flyer-carousel/png/02-120B-rapor-konyol-tinta-merah.png (file juga di /mnt/project-files/sampul/flyer-carousel/02-120B-rapor-konyol-tinta-merah.png; sobekan kertas bertinta merah "Jadi ilmuwan? Konyol!" · MALAH MENANG NOBEL · @titikheran). Unggah PNG ini sebagai sampul Reels. Cadangan gaya A di folder yang sama; versi Canva lama: https://www.canva.com/d/2T37voBCCof96iU
 
 **Nama audio (opsional):** Rapor Konyol Menang Nobel · Titik Heran
 
