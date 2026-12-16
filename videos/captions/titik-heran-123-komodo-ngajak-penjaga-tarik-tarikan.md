@@ -19,7 +19,7 @@ Kirim ke teman yang anjingnya hobi tarik-tarikan 🐶
 
 Menurut kamu, hewan apa lagi yang diam-diam suka main? 👇
 
-Catatan: komodo di awal, akhir, dan yang sedang makan adalah video stok (bukan Kraken). Sapu tangan di saku dan anjing tarik-tarikan adalah foto stok. Kraken bermain, penjaga, kamera, dan bayi komodo menetas adalah ilustrasi; wajah penjaga tidak digambar. Peta adalah skema.
+Catatan: komodo di awal, di akhir, dan yang berjalan atau rebahan di tengah video adalah video stok (bukan Kraken). Sapu tangan di saku dan anjing tarik-tarikan adalah foto stok. Kraken bermain, penjaga, kamera, dan bayi komodo menetas adalah ilustrasi; wajah penjaga tidak digambar. Peta adalah skema.
 Sumber: Science News (1 Agu 2002); Smithsonian Institution Archives; George Mason University; Smithsonian's National Zoo.
 
 #titikheran #komodo #faktaunik #faktahewan #kebunbinatang
@@ -32,7 +32,7 @@ Bonus: komodo masih terus "lahir" di luar negeri. Tanggal 8 Desember kemarin, Zo
 
 **Judul cadangan:** ORANG TUANYA HADIAH DARI INDONESIA
 
-**Sampul:** dibuat lewat skill flyer-carousel (PNG 1080x1920, gaya A dan B) saat video dibuat.
+**Sampul (PNG 1080x1920, skill flyer-carousel; saran: gaya B):** https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/04-123B-komodo-tarik-tarikan-papan-kandang.png (papan nama kandang "KRAKEN": menetas 13 Sep 1992 di Washington DC, orang tua Friendty & Sobat hadiah dari Indonesia 1988, hobi nyolong sapu tangan penjaga + KOMODO NGAJAK TARIK-TARIKAN!). Gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/03-123A-komodo-tarik-tarikan-gaya-judul.png (KOMODO NGAJAK TARIK-TARIKAN! di atas ilustrasi Kraken merebut sapu tangan). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG pilihan sebagai sampul Reels.
 
 **Nama audio (opsional):** Komodo Ngajak Tarik-tarikan · Titik Heran
 

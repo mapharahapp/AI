@@ -321,4 +321,26 @@ Bonus: tiketnya ludes dalam hitungan menit sejak Juni, dan hampir 1.000 orang ma
 
 ## 8. Shot list final
 
-*(Diisi saat video dirender, setelah naskah disetujui Arif.)*
+Dirender 16 Des 2026 dari satu take Akram v4 (32,48 dtk). Jeda dirapatkan di 13 titik (30,17 dtk), tempo 1,019, jadi **30,0 dtk**. Master -15,0 LUFS, puncak -2,2 dBFS, 1080x1920, 30 fps. Branch `claude/project-thread-opais0`, alat: `prep122.py`, `skema122.py`, blok `122` di `render.py`. TTS memakai ejaan "Seratus dua puluh", "Empat puluh dua", "tiga puluh empat" dan "Ikea" (Akram membacanya "i-KÉ-a"; Scribe mendengar "IKEA"); subtitle ditulis "120", "42", "34", "IKEA".
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber / Pixabay ID | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:02,7 | 120 orang lari maraton... | `[curious]` | Kerumunan pelari maraton dari belakang di jalan, punch-in | video 15741 (dtk 2–) · "video stok: lomba maraton lain" | **120 ORANG** / LARI MARATON... |
+| 2 | 0:02,7–0:04,1 | di dalam toko IKEA! | `[mischievously]` | Foto showroom sofa selebar layar; peta kecil Inggris, **titik merah jatuh di Croydon** dengan riak; kilat putih di "IKEA" | foto 4864033 + skema122 `toko` · "foto stok: showroom, bukan IKEA Croydon · skema" | DI DALAM / **TOKO IKEA!** · kecil "IKEA Croydon, London · 13 Des 2026" |
+| 3 | 0:04,1–0:07,6 | 42 kilometer, 34 putaran: | `[dramatic]` | Denah toko (KASUR, SOFA, DAPUR, GUDANG, KASIR), jalur oranye tergambar, titik pelari berputar makin cepat, penghitung 1 → 34 (di bawah watermark) | skema122 `putaran` di atas 4864033 gelap · "skema" | 42 KILOMETER / **34 PUTARAN** · kecil "toko 25.000 m² · total 42,2 km" |
+| 4 | 0:07,6–0:08,6 | lewat kasur, | `[dramatic]` | Pelari dari belakang lewat kamar pajangan, panah di lantai | Higgsfield H1 · "ilustrasi" | LEWAT / **KASUR** |
+| 5 | 0:08,6–0:09,4 | dapur, | `[dramatic]` | Lorong dapur dan rak piring (crop atas H2) | Higgsfield H2 (crop) · "ilustrasi" | **DAPUR** |
+| 6 | 0:09,4–0:11,2 | gudang, sampai kasir! | `[dramatic]` | Video asli gudang furnitur: rak tinggi penuh kardus datar | video 197209 (dtk 3–) · "video stok: gudang furnitur" | **GUDANG** → SAMPAI / **KASIR!** |
+| 7 | 0:11,2–0:12,5 | Aturannya aneh. | `[curious]` | Lorong pecah belah, pelari antre satu baris | Higgsfield H2 · "ilustrasi" | ATURANNYA / **ANEH** |
+| 8 | 0:12,5–0:14,1 | Dilarang nyalip di area piring. | `[curious]` | Crop dekat pelari di antara rak piring | Higgsfield H2 (crop bawah) · "ilustrasi" | DILARANG / **NYALIP** / DI AREA PIRING · kecil "di bagian dapur & pecah belah" |
+| 9 | 0:14,1–0:16,2 | Barang pecah? Wajib ganti! | `[mischievously]` | Tumpukan piring melayang jatuh dari rak, pelari lewat; poster dinding diburamkan; kilat putih di "ganti" | Higgsfield H3 · "ilustrasi" | BARANG PECAH? / **WAJIB GANTI!** · kecil "peserta tanda tangan formulir" |
+| 10 | 0:16,2–0:17,1 | Capek? | `[curious]` | Foto asli kamar pajangan (kasur, lemari, karpet merah); papan di dinding diburamkan | foto 2269591 · "foto stok: kamar pajangan" | **CAPEK?** |
+| 11 | 0:17,1–0:18,9 | Boleh rebahan di kasur pajangan. | `[mischievously]` | Pelari telungkup di kasur pajangan, wajah di bantal, sepatu masih dipakai | Higgsfield H4 · "ilustrasi" | BOLEH REBAHAN / **DI KASUR PAJANGAN** · kecil "sofa, kursi & kasur pajangan boleh dipakai istirahat" |
+| 12 | 0:18,9–0:21,8 | Juaranya? Mantan karyawan IKEA sendiri. | `[curious]` → `[dramatic]` | Pemenang dari belakang memutus pita finis dekat kasir, tangan terangkat; wajah penonton diburamkan | Higgsfield H5 · "ilustrasi, bukan Marcus Forsman" | **JUARANYA?** → MANTAN / **KARYAWAN IKEA** · kecil "Marcus Forsman (Swedia) · 3 jam 17 menit 40 detik" |
+| 13 | 0:21,8–0:22,4 | Medalinya? | `[curious]` | Foto asli medali maraton di pita; logo pita diburamkan | foto 3684076 · "foto stok: medali maraton lain" | **MEDALINYA?** |
+| 14 | 0:22,4–0:23,7 | Kursi mini... | `[mischievously]` | Telapak tangan pelari memegang kursi kayu mini di pita biru + kunci L | Higgsfield H6 · "ilustrasi" | KURSI / **MINI...** |
+| 15 | 0:23,7–0:24,7 | yang harus dirakit | `[mischievously]` | Potongan kursi mini belum dirakit, tata letak flat-pack (panel dari character sheet; H6 Seedream sudah merakit kursinya) | Higgsfield CS (panel kit) · "ilustrasi" | YANG HARUS / **DIRAKIT / SENDIRI!** · kecil "+ semua yang finis ditraktir bakso khas IKEA" |
+| 16 | 0:24,7–0:25,4 | sendiri! | `[mischievously]` | Tangan memasang kursi mini dengan kunci L, pita biru, latar kuning; kilat putih | Higgsfield H6b (dipotong di bawah kepala) · "ilustrasi" | (sama) |
+| 17 | 0:25,4–0:30,0 | Follow, nanti sore: komodo yang ngajak penjaganya tarik-tarikan. | `[curious]` | Komodo close-up menjulurkan lidah, pull-out (pembuka #123) | video 110536 · "video stok" | **FOLLOW** / @titikheran · kecil "nanti sore: komodo ngajak tarik-tarikan" |
+
+Catatan hasil: wajah pelari dan pemenang tidak terlihat; tidak ada logo atau huruf merek di ilustrasi (sepatu di character sheet sempat bergaris mirip logo, tidak dipakai); semua aset berlabel. Loop: frame terakhir (komodo) menyambung ke pembuka episode sore #123.

@@ -3842,6 +3842,141 @@ elif EP == "121":
         ("follow", "end", "besok ada yang lebih aneh", LBL),
     ]
     FIX = {"U-En-Es": "UNS"}  # TTS spelling
+elif EP == "122":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo122.mp3"  # one v4 take, 32,48 s (TTS "Seratus dua puluh", "Ikea"; Scribe heard "120", "IKEA" right);
+    # plain pauses tightened, the beats after "maraton...", "Medalinya?" and "mini..." kept; TARGET speeds the rest up
+    TIGHT = {"maraton": 0.3, "ikea": 0.3, "putaran": 0.2, "kasir": 0.3, "aneh": 0.22, "piring": 0.26, "pecah": 0.2,
+             "ganti": 0.3, "capek": 0.24, "pajangan": 0.3, "juaranya": 0.24, "sendiri": 0.3, "medalinya": 0.3,
+             "mini": 0.3, "sendiri#2": 0.3}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (15741: a city marathon from behind; 4864033: a furniture showroom, under the
+    # red dot that falls on Croydon in skema_toko); later 197209 (a real warehouse aisle of flat-pack boxes), 2269591 (a
+    # bedroom display, wall text blurred), 3684076 (a marathon medal) and 110536 (a Komodo close-up: the 0-s clip of
+    # #123, teased by the CTA). The Higgsfield images of this batch (generated via MCP, 16 Dec 2026, one runner/winner/
+    # medal reference sheet), framed by prep122.py: H1 (runners from behind past bedroom displays), H2/H2c/H2b (the
+    # tableware aisle, single file), H3 (plates wobbling, orange shoes rushing past), H4 (face down on a display bed),
+    # H5 (the winner from behind breaks the tape at the tills), H6 (the mini chair in a palm), kit (the flat-pack
+    # medal kit from the reference sheet), H6b (the assembled chair on the yellow vest). No runner's face shows.
+    # skema122.py: toko (showroom + UK inset, red dot on Croydon) and putaran (store plan, route, lap counter 1 -> 34).
+    SHOTS = [
+        (0, "di", "clips/15741.mp4", 2.0, "v", False, {"zoom": "punch", "grade": "pop", "pos": 0.5, "tag": "video stok: lomba maraton lain"}),
+        ("di", "empat", "clips/skema_toko.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok: showroom, bukan IKEA Croydon · skema"}),
+        ("empat", "lewat", "clips/skema_putaran.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("lewat", "dapur", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("dapur", "gudang", "img/H2c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("gudang", "aturannya", "clips/197209.mp4", 3.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.5, "tag": "video stok: gudang furnitur"}),
+        ("aturannya", "dilarang", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dilarang", "barang", "img/H2b.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("barang", "capek", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("capek", "boleh", "img/2269591v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "foto stok: kamar pajangan"}),
+        ("boleh", "juaranya", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("juaranya", "medalinya", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi, bukan Marcus Forsman"}),
+        ("medalinya", "kursi", "img/3684076v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok: medali maraton lain"}),
+        ("kursi", "yang", "img/H6.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("yang", "sendiri#2", "img/kit.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("sendiri#2", "follow", "img/H6b.jpg", 0, "f", False, {"zoom": 0.06, "grade": "warm", "tag": "ilustrasi"}),
+        ("follow", "end", "clips/110536.mp4", 0.0, "v", False, {"zoom": "pull", "grade": "pop", "pos": 0.55, "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "di", f"{{\\fs150}}{Y}120 ORANG\\N{{\\fs84}}{WT}LARI MARATON..."),
+        ("di", "empat", f"{{\\fs84}}{WT}DI DALAM\\N{{\\fs150}}{Y}TOKO IKEA!"),
+        ("ikea", "ikea+0.2", FLASH, {"raw": True}),
+        ("di", "empat", "IKEA Croydon, London · 13 Des 2026", LBL),
+        ("empat", "lewat", f"{{\\fs84}}{WT}42 KILOMETER\\N{{\\fs150}}{Y}34 PUTARAN"),
+        ("empat", "lewat", "toko 25.000 m² · total 42,2 km", LBL),
+        ("lewat", "dapur", f"{{\\fs84}}{WT}LEWAT\\N{{\\fs170}}{Y}KASUR"),
+        ("dapur", "gudang", f"{{\\fs170}}{Y}DAPUR"),
+        ("gudang", "kasir", f"{{\\fs170}}{Y}GUDANG"),
+        ("kasir", "aturannya", f"{{\\fs84}}{WT}SAMPAI\\N{{\\fs170}}{Y}KASIR!"),
+        ("aturannya", "dilarang", f"{{\\fs84}}{WT}ATURANNYA\\N{{\\fs170}}{Y}ANEH"),
+        ("dilarang", "barang", f"{{\\fs84}}{WT}DILARANG\\N{{\\fs150}}{Y}NYALIP\\N{{\\fs76}}{WT}DI AREA PIRING"),
+        ("dilarang", "barang", "di bagian dapur & pecah belah", LBL),
+        ("barang", "capek", f"{{\\fs84}}{WT}BARANG PECAH?\\N{{\\fs150}}{Y}WAJIB\\NGANTI!"),
+        ("ganti", "ganti+0.2", FLASH, {"raw": True}),
+        ("barang", "capek", "peserta tanda tangan formulir", LBL),
+        ("capek", "boleh", f"{{\\fs170}}{Y}CAPEK?"),
+        ("boleh", "juaranya", f"{{\\fs84}}{WT}BOLEH REBAHAN\\N{{\\fs120}}{Y}DI KASUR\\NPAJANGAN"),
+        ("boleh", "juaranya", "sofa, kursi & kasur pajangan boleh dipakai istirahat", LBL),
+        ("juaranya", "mantan", f"{{\\fs170}}{Y}JUARANYA?"),
+        ("mantan", "medalinya", f"{{\\fs84}}{WT}MANTAN\\N{{\\fs130}}{Y}KARYAWAN\\NIKEA"),
+        ("mantan", "medalinya", "Marcus Forsman (Swedia) · 3 jam 17 menit 40 detik", LBL),
+        ("medalinya", "kursi", f"{{\\fs160}}{Y}MEDALINYA?"),
+        ("kursi", "yang", f"{{\\fs84}}{WT}KURSI\\N{{\\fs170}}{Y}MINI..."),
+        ("yang", "follow", f"{{\\fs84}}{WT}YANG HARUS\\N{{\\fs150}}{Y}DIRAKIT\\NSENDIRI!"),
+        ("sendiri#2", "sendiri#2+0.2", FLASH, {"raw": True}),
+        ("yang", "follow", "+ semua yang finis ditraktir bakso khas IKEA", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: komodo ngajak tarik-tarikan", LBL),
+    ]
+    FIX = {"Ikea!": "IKEA!", "Ikea": "IKEA"}  # TTS spelling (captions are upper case anyway); the numbers are in NUMS
+elif EP == "123":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.3  # 30,3 s keeps the tempo under 1,08
+    AUDIO = "vo123.mp3"  # one v4 take, 34,88 s (TTS "Frisbi", "Dua tahun"; Scribe heard "Frisbee", "Kraken", "Sobat" right);
+    # plain pauses tightened, the beats after "penjaganya...", "direkam..." and "tuanya?" kept short; TARGET speeds the rest up
+    TIGHT = {"penjaganya": 0.3, "tarik-tarikan": 0.22, "anjing": 0.24, "frisbi": 0.12, "sepatu": 0.12, "ember": 0.2,
+             "mainin": 0.24, "kerbau": 0.26, "kira": 0.12, "berburu": 0.26, "direkam": 0.26, "kesimpulannya": 0.16,
+             "main": 0.26, "kraken": 0.16, "indonesia": 0.26, "tuanya": 0.26, "indonesia#2": 0.22, "sobat": 0.26}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (110536: a Komodo close-up, tongue out; 2324160: a handkerchief in a back
+    # pocket); later 2556820 (two retrievers in a tug-of-war), 167283 (a Komodo at a carcass), 167290 (a Komodo resting),
+    # 167285 (a Komodo in a zoo); the CTA returns to 110536 so the end runs into the start. The Higgsfield images of this
+    # batch (generated via MCP, 16 Dec 2026, one dragon/keeper/toys/hatchling reference sheet), framed by prep123.py:
+    # H1 (tug-of-war with the keeper's handkerchief), H2/H2c (the dragon carries a red Frisbee), H3 (a 1990s camcorder
+    # films the dragon nudging a bucket), H4 (the dragon pulls the handkerchief from the keeper's back pocket), H5 (a
+    # hatchling on its egg). No keeper's face shows. skema123.py: dc (world map, red dot falls on Washington DC, 1992)
+    # and hadiah (red dot falls on Indonesia, a dashed arc to Washington DC, cards FRIENDTY and SOBAT; SOBAT lights up).
+    SHOTS = [
+        (0, "sapu", "clips/110536.mp4", 0.0, "v", False, {"zoom": "punch", "grade": "pop", "pos": 0.55, "tag": "video stok, bukan Kraken"}),
+        ("sapu", "lalu", "img/2324160v.jpg", 0, "f", False, {"zoom": 0.1, "grade": "pop", "tag": "foto stok"}),
+        ("lalu", "kayak", "img/H1.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("kayak", "frisbi", "img/2556820v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok"}),
+        ("frisbi", "semua", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("semua", "padahal", "img/H2c.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("padahal", "ilmuwan", "clips/167283.mp4", 1.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.55, "tag": "video stok: komodo liar"}),
+        ("ilmuwan", "dua", "clips/167290.mp4", 2.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.45, "tag": "video stok"}),
+        ("dua", "kesimpulannya", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("kesimpulannya", "namanya", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("namanya", "yang", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("yang", "orang", "clips/skema_dc.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("orang", "hadiah", "clips/167285.mp4", 3.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.45, "tag": "video stok: komodo di kebun binatang"}),
+        ("hadiah", "follow", "clips/skema_hadiah.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "clips/110536.mp4", 0.0, "v", False, {"zoom": "pull", "grade": "pop", "pos": 0.55, "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "sapu", f"{{\\fs84}}{WT}KOMODO INI\\N{{\\fs170}}{Y}NYOLONG..."),
+        ("sapu", "lalu", f"{{\\fs84}}{WT}SAPU TANGAN DARI\\N{{\\fs120}}{Y}SAKU\\NPENJAGANYA"),
+        ("lalu", "kayak", f"{{\\fs84}}{WT}LALU NGAJAK\\N{{\\fs130}}{Y}TARIK-\\NTARIKAN!"),
+        ("tarik-tarikan", "tarik-tarikan+0.2", FLASH, {"raw": True}),
+        ("lalu", "kayak", "Kebun Binatang Nasional Smithsonian, Washington DC", LBL),
+        ("kayak", "frisbi", f"{{\\fs84}}{WT}KAYAK\\N{{\\fs150}}{Y}ANAK\\NANJING!"),
+        ("frisbi", "semua", f"{{\\fs110}}{Y}FRISBEE,\\NSEPATU,\\NEMBER..."),
+        ("semua", "padahal", f"{{\\fs84}}{WT}SEMUA\\N{{\\fs150}}{Y}DIA\\NMAININ"),
+        ("padahal", "ilmuwan", f"{{\\fs84}}{WT}PADAHAL BISA\\N{{\\fs120}}{Y}MEMANGSA\\NKERBAU"),
+        ("padahal", "ilmuwan", "Smithsonian: mangsanya bisa sebesar kuda & kerbau", LBL),
+        ("ilmuwan", "dua", f"{{\\fs84}}{WT}ILMUWAN KIRA REPTIL\\N{{\\fs110}}{Y}CUMA MIKIR\\NBERBURU"),
+        ("dua", "kesimpulannya", f"{{\\fs150}}{Y}2 TAHUN\\N{{\\fs84}}{WT}DIREKAM..."),
+        ("dua", "namanya", "Burghardt dkk., 2002 · 31 sesi", LBL),
+        ("kesimpulannya", "namanya", f"{{\\fs76}}{WT}KESIMPULANNYA: KOMODO\\N{{\\fs130}}{Y}JUGA BISA\\NMAIN!"),
+        ("main", "main+0.2", FLASH, {"raw": True}),
+        ("namanya", "yang", f"{{\\fs84}}{WT}NAMANYA\\N{{\\fs170}}{Y}KRAKEN"),
+        ("yang", "orang", f"{{\\fs76}}{WT}KOMODO PERTAMA YANG MENETAS\\N{{\\fs120}}{Y}DI LUAR\\NINDONESIA"),
+        ("namanya", "orang", "13 Sep 1992, Amerika Serikat", LBL),
+        ("orang", "hadiah", f"{{\\fs84}}{WT}ORANG\\N{{\\fs170}}{Y}TUANYA?"),
+        ("hadiah", "salah", f"{{\\fs84}}{WT}HADIAH DARI\\N{{\\fs140}}{Y}INDONESIA"),
+        ("salah", "follow", f"{{\\fs76}}{WT}SALAH SATUNYA BERNAMA\\N{{\\fs170}}{Y}SOBAT!"),
+        ("sobat", "sobat+0.2", FLASH, {"raw": True}),
+        ("hadiah", "follow", "1988: Friendty & Sobat", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "besok pagi: fakta unik baru", LBL),
+    ]
+    FIX = {"Frisbi,": "Frisbee,"}  # TTS spelling; "dua tahun" is in NUMS
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -5824,6 +5959,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "119": [("abad enam belas,", "Abad 16,")],
         "120": [("dua ratus lima puluh", "250")],
         "121": [],
+        "122": [("seratus dua puluh", "120"), ("empat puluh dua", "42"), ("tiga puluh empat", "34")],
+        "123": [("dua tahun", "2 tahun")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
                 ("sembilan puluh derajat!", "90 derajat!"), ("jam sepuluh malam...", "jam 10 malam..."),
                 ("dua ratus sembilan puluh delapan tiang...", "298 tiang...")],

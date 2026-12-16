@@ -318,4 +318,24 @@ Bonus: komodo masih terus "lahir" di luar negeri. Tanggal 8 Desember kemarin, Zo
 
 ## 8. Shot list final
 
-*(Diisi saat video dirender, setelah naskah disetujui Arif.)*
+Dirender 16 Des 2026 dari satu take Akram v4 (34,88 dtk). Jeda dirapatkan di 13 titik (32,22 dtk), tempo 1,078, jadi **30,3 dtk**. Master -14,9 LUFS, puncak -2,3 dBFS, 1080x1920, 30 fps. Branch `claude/project-thread-opais0`, alat: `prep123.py`, `skema123.py`, blok `123` di `render.py`. TTS memakai "Dua tahun" dan "Frisbi" (Scribe mendengar "Frisbee", "Kraken", "Sobat" dengan benar); subtitle ditulis "2 tahun" dan "Frisbee".
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber / Pixabay ID | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,1 | Komodo ini nyolong... | `[curious]` | Komodo asli close-up menjulurkan lidah, punch-in | video 110536 · "video stok, bukan Kraken" | KOMODO INI / **NYOLONG...** |
+| 2 | 0:01,1–0:03,2 | sapu tangan dari saku penjaganya... | `[curious]` | Foto asli sapu tangan di saku belakang jeans, dibingkai di atas latar buram | foto 2324160 · "foto stok" | SAPU TANGAN DARI / **SAKU / PENJAGANYA** |
+| 3 | 0:03,2–0:05,0 | lalu ngajak tarik-tarikan! | `[mischievously]` | Kraken menggigit sapu tangan putih dari tangan penjaga (wajah tak terlihat), punch-in; kilat putih di "tarik-tarikan" | Higgsfield H1 · "ilustrasi" | LALU NGAJAK / **TARIK- / TARIKAN!** · kecil "Kebun Binatang Nasional Smithsonian, Washington DC" |
+| 4 | 0:05,0–0:06,3 | Kayak anak anjing! | `[mischievously]` | Foto asli dua anjing tarik-tarikan mainan tali | foto 2556820 · "foto stok" | KAYAK / **ANAK / ANJING!** |
+| 5 | 0:06,3–0:08,9 | Frisbee, sepatu, ember... | `[curious]` | Kraken menggigit frisbee merah; ember biru, sepatu kanvas, kaleng di pasir | Higgsfield H2 · "ilustrasi" | **FRISBEE, / SEPATU, / EMBER...** |
+| 6 | 0:08,9–0:10,2 | semua dia mainin. | `[curious]` | Crop dekat Kraken dengan frisbee | Higgsfield H2 (crop) · "ilustrasi" | SEMUA / **DIA / MAININ** |
+| 7 | 0:10,2–0:13,1 | Padahal komodo bisa memangsa kerbau. | `[dramatic]` | Komodo liar berjalan ke kamera, lidah terjulur | video 167283 (dtk 1–) · "video stok: komodo liar" | PADAHAL BISA / **MEMANGSA / KERBAU** · kecil "Smithsonian: mangsanya bisa sebesar kuda & kerbau" |
+| 8 | 0:13,1–0:15,5 | Ilmuwan kira, reptil cuma mikir berburu. | `[curious]` | Komodo asli rebahan di tanah berbatu, dekat | video 167290 (dtk 2–) · "video stok" | ILMUWAN KIRA REPTIL / **CUMA MIKIR / BERBURU** |
+| 9 | 0:15,5–0:17,2 | 2 tahun dia direkam... | `[curious]` | Kamera video lama di tripod merekam Kraken dengan ember dan frisbee; papan catatan diburamkan | Higgsfield H3 · "ilustrasi" | **2 TAHUN** / DIREKAM... · kecil "Burghardt dkk., 2002 · 31 sesi" |
+| 10 | 0:17,2–0:19,8 | kesimpulannya: komodo juga bisa main! | `[dramatic]` | Kraken mengendus sapu tangan di saku belakang penjaga (hanya celana dan punggung); kilat putih di "main" | Higgsfield H4 · "ilustrasi" | KESIMPULANNYA: KOMODO / **JUGA BISA / MAIN!** |
+| 11 | 0:19,8–0:21,9 | Namanya Kraken, komodo pertama | `[curious]` | Bayi komodo keluar dari telur di inkubator | Higgsfield H5 · "ilustrasi" | NAMANYA / **KRAKEN** · kecil "13 Sep 1992, Amerika Serikat" |
+| 12 | 0:21,9–0:23,8 | yang menetas di luar Indonesia. | `[curious]` | Peta Pasifik: **titik merah jatuh di Washington DC** dengan riak; kartu "1992 · KRAKEN / menetas di sini" | skema123 `dc` · "skema" | KOMODO PERTAMA YANG MENETAS / **DI LUAR / INDONESIA** |
+| 13 | 0:23,8–0:24,6 | Orang tuanya? | `[curious]` | Komodo asli di kebun binatang, wajah dekat | video 167285 (dtk 3–) · "video stok: komodo di kebun binatang" | ORANG / **TUANYA?** |
+| 14 | 0:24,6–0:28,0 | Hadiah dari Indonesia... salah satunya bernama Sobat! | `[mischievously]` | Peta: titik merah jatuh di Pulau Komodo, garis putus-putus melengkung ke Washington DC, kartu "1988 · HADIAH", lalu kartu FRIENDTY dan SOBAT; SOBAT membesar dan menyala di "Sobat!" (kilat putih) | skema123 `hadiah` · "skema" | HADIAH DARI / **INDONESIA** → SALAH SATUNYA BERNAMA / **SOBAT!** · kecil "1988: Friendty & Sobat" |
+| 15 | 0:28,0–0:30,3 | Follow buat fakta unik besok pagi. | `[curious]` | Komodo close-up yang sama dengan detik 0, pull-out (loop ke pembuka) | video 110536 · "video stok" | **FOLLOW** / @titikheran · kecil "besok pagi: fakta unik baru" |
+
+Catatan hasil: wajah penjaga tidak pernah terlihat; komodo di ilustrasi bermain, tidak menyerang; tulisan di papan catatan diburamkan; label peta INDONESIA, kartu 1992 dan kartu nama dijauhkan dari watermark. Loop: frame terakhir dan pertama memakai klip komodo yang sama.
