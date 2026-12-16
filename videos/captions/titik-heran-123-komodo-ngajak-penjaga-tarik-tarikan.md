@@ -32,7 +32,7 @@ Bonus: komodo masih terus "lahir" di luar negeri. Tanggal 8 Desember kemarin, Zo
 
 **Judul cadangan:** ORANG TUANYA HADIAH DARI INDONESIA
 
-**Sampul (PNG 1080x1920, skill flyer-carousel; saran: gaya B):** https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/04-123B-komodo-tarik-tarikan-papan-kandang.png (papan nama kandang "KRAKEN": menetas 13 Sep 1992 di Washington DC, orang tua Friendty & Sobat hadiah dari Indonesia 1988, hobi nyolong sapu tangan penjaga + KOMODO NGAJAK TARIK-TARIKAN!). Gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/03-123A-komodo-tarik-tarikan-gaya-judul.png (KOMODO NGAJAK TARIK-TARIKAN! di atas ilustrasi Kraken merebut sapu tangan). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG pilihan sebagai sampul Reels.
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya B pilihan Arif, 16 Des):** https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/04-123B-komodo-tarik-tarikan-papan-kandang.png (papan nama kandang "KRAKEN": menetas 13 Sep 1992 di Washington DC, orang tua Friendty & Sobat hadiah dari Indonesia 1988, hobi nyolong sapu tangan penjaga + KOMODO NGAJAK TARIK-TARIKAN!). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/03-123A-komodo-tarik-tarikan-gaya-judul.png (KOMODO NGAJAK TARIK-TARIKAN! di atas ilustrasi Kraken merebut sapu tangan). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya B ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Komodo Ngajak Tarik-tarikan · Titik Heran
 

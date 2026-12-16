@@ -30,7 +30,7 @@ Bonus: tiketnya ludes dalam hitungan menit sejak Juni, dan hampir 1.000 orang ma
 
 **Judul cadangan:** MEDALINYA HARUS DIRAKIT SENDIRI
 
-**Sampul (PNG 1080x1920, skill flyer-carousel; saran: gaya B):** https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/02-122B-maraton-ikea-nomor-dada.png (nomor dada pelari "MARATON DALAM TOKO · 42 KM · 34 PUTARAN KELILING TOKO" + 120 ORANG LARI DI DALAM IKEA! di atas ilustrasi pelari rebahan di kasur pajangan). Gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/01-122A-maraton-ikea-gaya-judul.png (LARI MARATON 42 KM DI DALAM TOKO IKEA! di atas ilustrasi pelari di showroom). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG pilihan sebagai sampul Reels.
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya B pilihan Arif, 16 Des):** https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/02-122B-maraton-ikea-nomor-dada.png (nomor dada pelari "MARATON DALAM TOKO · 42 KM · 34 PUTARAN KELILING TOKO" + 120 ORANG LARI DI DALAM IKEA! di atas ilustrasi pelari rebahan di kasur pajangan). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-opais0/videos/sampul/flyer-carousel/png/01-122A-maraton-ikea-gaya-judul.png (LARI MARATON 42 KM DI DALAM TOKO IKEA! di atas ilustrasi pelari di showroom). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya B ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Maraton di Dalam IKEA · Titik Heran
 
