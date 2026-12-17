@@ -273,7 +273,7 @@ Aturan pakai hasil:
 
 Sampul dibuat saat video dibuat, lewat skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4): **gaya A** (seperti Canva: foto kasir/pemindai + judul besar) dan **gaya B** (benda dari cerita: **struk belanja 1974** dari kertas termal panjang bertuliskan "MARSH SUPERMARKET · TROY, OHIO · 26-06-1974 · 08:01 · JUICY FRUIT 10 PK ... 0.67" dengan barcode di atas pasir, judul "BARANG PERTAMA YANG DI-SCAN: PERMEN KARET"). Tulisan di struk dibuat oleh kita di flyer-carousel (bukan AI) dan diberi tanda kecil "rekonstruksi".
 
-**Sampul jadi (17 Des, saran gaya B):** gaya B https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/02-124B-scan-pertama-permen-karet-struk-1974.png · gaya A https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/01-124A-scan-pertama-permen-karet-gaya-judul.png (juga di /mnt/project-files/sampul/flyer-carousel/).
+**Sampul jadi (17 Des; Arif memilih gaya B):** gaya B https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/02-124B-scan-pertama-permen-karet-struk-1974.png · gaya A https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/01-124A-scan-pertama-permen-karet-gaya-judul.png (juga di /mnt/project-files/sampul/flyer-carousel/).
 
 ### Caption Instagram, salin dari sini
 ```

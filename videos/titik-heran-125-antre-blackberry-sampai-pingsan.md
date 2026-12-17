@@ -282,7 +282,7 @@ Aturan pakai hasil:
 
 Sampul dibuat saat video dibuat, lewat skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4): **gaya A** (seperti Canva: foto/ilustrasi kerumunan di pintu mal + judul besar) dan **gaya B** (benda dari cerita: **kertas nomor antrean "1001"** yang lecek dan robek sedikit, dengan stiker kuning "DISKON 50%" dan cap merah "HABIS", di samping BlackBerry putih ilustrasi; nomor 1001 = orang pertama yang tidak kebagian kuota 1.000; judul "ANTRE BLACKBERRY SAMPAI 90 ORANG PINGSAN"). Tulisan di kertas dibuat oleh kita di flyer-carousel (bukan AI) dan diberi tanda kecil "rekonstruksi".
 
-**Sampul jadi (17 Des, saran gaya B):** gaya B https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/04-125B-antre-blackberry-nomor-antrean-1001.png · gaya A https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/03-125A-antre-blackberry-gaya-judul.png (juga di /mnt/project-files/sampul/flyer-carousel/).
+**Sampul jadi (17 Des; Arif memilih gaya B):** gaya B https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/04-125B-antre-blackberry-nomor-antrean-1001.png · gaya A https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/03-125A-antre-blackberry-gaya-judul.png (juga di /mnt/project-files/sampul/flyer-carousel/).
 
 ### Caption Instagram, salin dari sini
 ```

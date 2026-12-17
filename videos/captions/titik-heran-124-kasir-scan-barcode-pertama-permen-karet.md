@@ -32,7 +32,7 @@ Bonus: barcode pertama Woodland justru bulat, mirip papan panah (patennya terbit
 
 **Judul cadangan:** BARCODE LAHIR DARI JARI DI PASIR PANTAI
 
-**Sampul (PNG 1080x1920, skill flyer-carousel; saran: gaya B):** https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/02-124B-scan-pertama-permen-karet-struk-1974.png (struk belanja Marsh Supermarket, Troy, Ohio, 26-06-1974 08:01, satu barang "JUICY FRUIT 10 PK 0.67", ditandai "rekonstruksi", + BARANG PERTAMA YANG DI-SCAN: PERMEN KARET! di atas ilustrasi bungkus permen di meja kasir 1974). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/01-124A-scan-pertama-permen-karet-gaya-judul.png (judul yang sama di atas laser kasir dan bungkus permen). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/.
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya B pilihan Arif, 17 Des):** https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/02-124B-scan-pertama-permen-karet-struk-1974.png (struk belanja Marsh Supermarket, Troy, Ohio, 26-06-1974 08:01, satu barang "JUICY FRUIT 10 PK 0.67", ditandai "rekonstruksi", + BARANG PERTAMA YANG DI-SCAN: PERMEN KARET! di atas ilustrasi bungkus permen di meja kasir 1974). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/01-124A-scan-pertama-permen-karet-gaya-judul.png (judul yang sama di atas laser kasir dan bungkus permen). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya B ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Barcode Pertama Cuma Permen Karet · Titik Heran
 

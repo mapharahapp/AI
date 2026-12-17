@@ -30,7 +30,7 @@ Bonus: di antara yang antre ada penjual HP. Salah satunya rela antre sejak Kamis
 
 **Judul cadangan:** PROMO HP INI BIKIN BOSNYA JADI TERSANGKA
 
-**Sampul (PNG 1080x1920, skill flyer-carousel; saran: gaya B):** https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/04-125B-antre-blackberry-nomor-antrean-1001.png (kertas nomor antrean "1001" dengan cap merah HABIS, stiker DISKON 50%, "kuota: 1.000 pembeli pertama", ditandai "rekonstruksi", + ANTRE BLACKBERRY SAMPAI 90 ORANG PINGSAN! di atas ilustrasi antre malam di kursi lipat). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/03-125A-antre-blackberry-gaya-judul.png (judul yang sama di atas ilustrasi kerumunan di pintu mal). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/.
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya B pilihan Arif, 17 Des):** https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/04-125B-antre-blackberry-nomor-antrean-1001.png (kertas nomor antrean "1001" dengan cap merah HABIS, stiker DISKON 50%, "kuota: 1.000 pembeli pertama", ditandai "rekonstruksi", + ANTRE BLACKBERRY SAMPAI 90 ORANG PINGSAN! di atas ilustrasi antre malam di kursi lipat). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/03-125A-antre-blackberry-gaya-judul.png (judul yang sama di atas ilustrasi kerumunan di pintu mal). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya B ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Antre BlackBerry Sampai Pingsan · Titik Heran
 
