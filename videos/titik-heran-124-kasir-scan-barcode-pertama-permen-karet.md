@@ -273,6 +273,8 @@ Aturan pakai hasil:
 
 Sampul dibuat saat video dibuat, lewat skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4): **gaya A** (seperti Canva: foto kasir/pemindai + judul besar) dan **gaya B** (benda dari cerita: **struk belanja 1974** dari kertas termal panjang bertuliskan "MARSH SUPERMARKET · TROY, OHIO · 26-06-1974 · 08:01 · JUICY FRUIT 10 PK ... 0.67" dengan barcode di atas pasir, judul "BARANG PERTAMA YANG DI-SCAN: PERMEN KARET"). Tulisan di struk dibuat oleh kita di flyer-carousel (bukan AI) dan diberi tanda kecil "rekonstruksi".
 
+**Sampul jadi (17 Des, saran gaya B):** gaya B https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/02-124B-scan-pertama-permen-karet-struk-1974.png · gaya A https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/01-124A-scan-pertama-permen-karet-gaya-judul.png (juga di /mnt/project-files/sampul/flyer-carousel/).
+
 ### Caption Instagram, salin dari sini
 ```
 Barang pertama yang di-scan pakai barcode modern... cuma permen karet 🛒🍬
@@ -289,7 +291,7 @@ Kirim ke temanmu yang kerja jadi kasir 🧾
 
 Kalau semua barcode hilang besok, antrean kasir bakal sepanjang apa? 👇
 
-Catatan: kasir, pemindai, permen karet, orang menggambar di pasir, dan uang di video adalah foto/video stok (bukan rekaman 1974). Adegan 1949 dan 1974 adalah ilustrasi; wajah tidak digambar. Peta, hitungan tahun, dan angka 6 miliar adalah skema.
+Catatan: kasir, pemindai, permen karet, orang menggambar di pasir, uang, HP, dan antrean di video adalah foto/video stok (bukan rekaman 1974). Adegan 1949 dan 1974 adalah ilustrasi; wajah tidak digambar. Peta, hitungan tahun, angka 6 miliar, dan cap TERJUAL adalah skema.
 Sumber: Smithsonian Magazine (2015), IBM, GS1, History.com, NPR (2012).
 
 #titikheran #barcode #kasir #sejarah #faktaunik
@@ -317,4 +319,25 @@ Bonus: barcode pertama Woodland justru bulat, mirip papan panah (patennya terbit
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir mengikuti take Akram).
+Dirender 17 Des 2026 dari satu take Akram v4 (30,04 dtk). Jeda asli take dipertahankan (tanpa dirapatkan), tempo 1,015, jadi **30,0 dtk**. Master -14,9 LUFS, puncak -2,1 dBFS, 1080x1920, 30 fps. Branch `claude/project-thread-j66hu2`, alat: `prep124.py`, `skema124.py`, blok `124` di `render.py`. TTS memakai ejaan "nge-sken", "barkod", "di-sken", "hape", "Dua puluh lima", "enam miliar", "lima belas ribu dolar" (Scribe mendengar "nge-scan", "barcode", "di-scan", "hp" dengan benar); subtitle ditulis "nge-scan", "barcode", "di-scan", "HP", "25", "6 miliar", "15.000 dolar".
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber / Pixabay ID | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,0 | Kasir ini nge-scan | `[excited]` | Video asli kasir supermarket berbaju toska melayani pembeli, punch-in; papan toko di atas diblur | video 21117 (dtk 0,6–) · "video stok, bukan Ohio 1974" | KASIR INI / **NGE-SCAN...** |
+| 2 | 0:01,0–0:03,0 | barcode modern pertama... | `[excited]` | Foto tangan bersarung memegang pemindai genggam selebar layar; peta kecil AS (Ohio lebih terang), **titik merah jatuh di Troy, Ohio** dengan riak | foto 5983140 + skema124 `troy` · "foto stok · skema" | BARCODE MODERN / **PERTAMA...** · kecil "barcode UPC · Troy, Ohio · 26 Juni 1974" |
+| 3 | 0:03,0–0:05,0 | barangnya cuma permen karet! | `[mischievously]` | Foto butiran permen karet tumpah dari bungkus perak, punch-in; kilat putih di "karet" | foto 3671507 · "foto stok" | BARANGNYA CUMA / **PERMEN KARET!** |
+| 4 | 0:05,0–0:07,5 | Padahal barcode lahir dari jari... | `[curious]` | Video asli tangan menggambar garis di pasir | video 35591 (dtk 2–) · "video stok: orang lain menggambar di pasir" | LAHIR DARI / **JARI...** |
+| 5 | 0:07,5–0:09,3 | di pasir pantai. | `[dramatic]` | Empat alur jari sejajar di pasir pantai Miami, kursi pantai, titik-garis Morse di atasnya; tangan dari samping | Higgsfield H1 · "ilustrasi" | DI / **PASIR PANTAI** · kecil "Joseph Woodland · Miami, 1949 · terinspirasi kode Morse" |
+| 6 | 0:09,3–0:11,5 | Tapi mesin pembacanya belum ada. | `[curious]` | Meja kerja 1950-an: kode bulat dan kode garis di kertas milimeter, mesin tabung di belakang | Higgsfield H2 · "ilustrasi" | MESIN PEMBACANYA / **BELUM ADA** · kecil "laser baru ditemukan tahun 1960" |
+| 7 | 0:11,5–0:13,4 | 25 tahun menunggu... | `[dramatic]` | Penghitung tahun 1949 → 1974 di atas meja kerja yang digelapkan, garis waktu 1949 pasir Miami · 1960 laser · 1974 kasir Ohio (titik 1974 jadi merah) | skema124 `tahun` di atas H2 gelap · "skema" | **25 TAHUN** / MENUNGGU... |
+| 8 | 0:13,4–0:15,4 | sampai kasir ini memakainya. | `[dramatic]` | Lajur kasir 1974: kasir berambut merah dari belakang di mesin kasir krom, pembeli menaruh bungkus permen kuning | Higgsfield H3 · "ilustrasi" | SAMPAI / **KASIR INI MEMAKAINYA** · kecil "26 Juni 1974, 08.01 · Marsh Supermarket, Troy, Ohio" |
+| 9 | 0:15,4–0:16,5 | Kenapa permen? | `[curious]` | Bungkus permen kuning polos di meja kasir kayu, ujungnya bergaris barcode | Higgsfield H4 · "ilustrasi" | KENAPA / **PERMEN?** · kecil "10 bungkus Juicy Fruit · 67 sen" |
+| 10 | 0:16,5–0:18,5 | Tak ada yang yakin barcode muat di barang | `[dramatic]` | Tangan kasir menggeser bungkus permen di atas jendela pemindai, garis laser merah; kaleng di belakang diburamkan | Higgsfield H5 · "ilustrasi" | TAK ADA YANG YAKIN / **BARCODE MUAT...** · kecil "menurut pembelinya, Clyde Dawson" |
+| 11 | 0:18,5–0:19,6 | sekecil itu. | `[dramatic]` | Crop dekat barcode kecil di ujung bungkus di atas laser | Higgsfield H5 (crop) · "ilustrasi" | DI BARANG / **SEKECIL ITU** · kecil (sama) |
+| 12 | 0:19,6–0:20,9 | Kini barcode di-scan | `[excited]` | Video asli deretan kasir supermarket ramai | video 159164 (dtk 1–) · "video stok" | KINI BARCODE / **DI-SCAN...** |
+| 13 | 0:20,9–0:22,7 | 6 miliar kali sehari... | `[excited]` | Penghitung 0 → 6.000.000.000 di atas video kasir yang digelapkan, chip "scan barcode / HARI" | skema124 `miliar` di atas 159164 (dtk 2,33–) · "video stok · skema" | **6 MILIAR** / KALI SEHARI · kecil "lebih dari 6 miliar scan per hari (GS1)" |
+| 14 | 0:22,7–0:25,4 | patennya cuma laku 15.000 dolar! | `[dramatic]` | Video asli tangan menghitung uang dolar di meja kayu; cap merah **TERJUAL** dihentak di "laku"; kilat putih di "dolar" | video 50628 (dtk 1,5–) + skema124 `paten` · "video stok · skema" | PATENNYA CUMA LAKU / **$15.000!** · kecil "paten 1952, dijual ke perusahaan Philco" |
+| 15 | 0:25,4–0:26,9 | Follow, nanti sore: | `[curious]` | Foto asli BlackBerry Bold putih (layar diburamkan, HP kedua dicrop habis) | foto 365058 (crop) · "foto stok" | **FOLLOW** / @titikheran · kecil "nanti sore: ribuan orang antre HP sampai pingsan" |
+| 16 | 0:26,9–0:30,0 | ribuan orang antre HP sampai pingsan. | `[curious]` | Video asli antrean panjang di balik pagar besi, pull-out; papan toko diblur; berakhir tepat di frame pembuka #125 | video 31701 (dtk 0,87–4,0) · "video stok" | (sama) |
+
+Catatan hasil: wajah kasir, pembeli, dan penemu tidak terlihat; tidak ada logo atau huruf merek di ilustrasi (label kaleng di H5 diburamkan); papan "ТАБАК" di video 21117 dan wallpaper berwajah di layar BlackBerry 365058 diburamkan; semua aset berlabel. Loop: frame terakhir (antrean 31701 detik 4,0) sama dengan frame pertama #125 sore ini.

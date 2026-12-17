@@ -282,6 +282,8 @@ Aturan pakai hasil:
 
 Sampul dibuat saat video dibuat, lewat skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4): **gaya A** (seperti Canva: foto/ilustrasi kerumunan di pintu mal + judul besar) dan **gaya B** (benda dari cerita: **kertas nomor antrean "1001"** yang lecek dan robek sedikit, dengan stiker kuning "DISKON 50%" dan cap merah "HABIS", di samping BlackBerry putih ilustrasi; nomor 1001 = orang pertama yang tidak kebagian kuota 1.000; judul "ANTRE BLACKBERRY SAMPAI 90 ORANG PINGSAN"). Tulisan di kertas dibuat oleh kita di flyer-carousel (bukan AI) dan diberi tanda kecil "rekonstruksi".
 
+**Sampul jadi (17 Des, saran gaya B):** gaya B https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/04-125B-antre-blackberry-nomor-antrean-1001.png · gaya A https://github.com/mapharahapp/AI/blob/claude/project-thread-j66hu2/videos/sampul/flyer-carousel/png/03-125A-antre-blackberry-gaya-judul.png (juga di /mnt/project-files/sampul/flyer-carousel/).
+
 ### Caption Instagram, salin dari sini
 ```
 Ribuan orang antre BlackBerry setengah harga... sampai 90 orang pingsan 📱😵
@@ -296,7 +298,7 @@ Kirim ke temanmu yang dulu pamer PIN BB 📲
 
 Dulu kamu pakai BlackBerry tipe apa? 👇
 
-Catatan: antrean, mal, uang, kerumunan, dan foto BlackBerry di video adalah foto/video stok (bukan rekaman kejadian 2011). Antre malam, kerumunan di pintu mal, polisi menutup acara, kursi kosong, dan HP di laci adalah ilustrasi; wajah tidak digambar. Peta, label harga, dan layar layanan 2022 adalah skema.
+Catatan: antrean, mal, uang, kaki berdesakan, dan foto BlackBerry di video adalah foto/video stok (bukan rekaman kejadian 2011). Antre malam, kerumunan di pintu mal, polisi menutup acara, kursi kosong, dan HP di laci adalah ilustrasi; wajah tidak digambar. Peta, label harga, dan layar layanan 2022 adalah skema.
 Sumber: The Jakarta Post (5 Des 2011), AFP via Phys.org, Reuters via Dawn, detikInet, NBC News (2022).
 
 #titikheran #blackberry #nostalgia #jakarta #faktaunik
@@ -325,4 +327,25 @@ Bonus: di antara yang antre ada penjual HP. Salah satunya rela antre sejak Kamis
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir mengikuti take Akram).
+Dirender 17 Des 2026 dari satu take Akram v4 (31,95 dtk). Jeda polos dirapatkan di 7 titik (31,11 dtk); jeda dramatis sesudah "harga...", "dibayar...", "dorong...", "dihentikan...", "Ironisnya?" dan "begini..." dipertahankan; tempo 1,051, jadi **30,0 dtk**. Master -14,9 LUFS, puncak -2,2 dBFS, 1080x1920, 30 fps. Branch `claude/project-thread-j66hu2`, alat: `prep125.py`, `skema125.py` (memakai fungsi peta dari `skema124.py`), blok `125` di `render.py`. TTS memakai ejaan "Blekberi", "ngantre", "sembilan puluh", "dua ribu sebelas", "seribu", "lima ribu", "dua ribu dua puluh dua" (Scribe mendengar "BlackBerry" dengan benar); subtitle ditulis "BlackBerry", "90", "2011", "1.000", "5.000", "2022".
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber / Pixabay ID | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:01,2 | Ribuan orang antre | `[excited]` | Video asli antrean panjang di balik pagar besi, push pelan; papan toko diblur (frame sama dengan akhir #124 dan akhir video ini) | video 31701 (dtk 4,0–) · "video stok, bukan Jakarta 2011" | RIBUAN ORANG / **ANTRE...** |
+| 2 | 0:01,2–0:03,0 | BlackBerry setengah harga... | `[excited]` | Foto asli BlackBerry Bold putih di atas kantong kain, punch-in; layar (wallpaper berwajah) diburamkan, HP kedua dicrop habis | foto 365058 · "foto stok" | BLACKBERRY / **SETENGAH HARGA** |
+| 3 | 0:03,0–0:05,6 | sampai 90 orang pingsan! | `[dramatic]` | Video asli atrium mal penuh sesak dari atas; peta kecil Indonesia, **titik merah jatuh di Jakarta** dengan riak, riak lagi di "pingsan"; kilat putih | video 30745 (dtk 1–) + skema125 `jakarta` · "video stok: mal lain · skema" | SAMPAI / **90 ORANG PINGSAN!** · kecil "Pacific Place, Jakarta · 25 Nov 2011 · menurut The Jakarta Post" |
+| 4 | 0:05,6–0:06,9 | Ada yang dibayar... | `[curious]` | Foto asli tangan memegang lembaran uang rupiah, selebar layar | foto 7304261 · "foto stok" | ADA YANG / **DIBAYAR...** |
+| 5 | 0:06,9–0:08,7 | cuma buat ngantre! | `[mischievously]` | Antre malam di trotoar mal: pengantre di kursi lipat dari belakang, tangan lain menyodorkan lipatan uang; wajah pengantre lain diburamkan | Higgsfield H1 · "ilustrasi" | CUMA BUAT / **NGANTRE!** · kecil "joki antre ditawarkan Rp 250–600 ribu (detikInet)" |
+| 6 | 0:08,7–0:13,0 | Jakarta, 2011. Promonya cuma buat 1.000 pembeli pertama. | `[curious]` | Foto asli BlackBerry Bold hitam digelapkan; label "HARGA NORMAL Rp 4,6 jt" dicoret merah di "Promonya", label kuning "PROMO SETENGAH HARGA Rp 2,3 jt" muncul | foto 2202189 (tulisan operator diburamkan) + skema125 `harga` · "foto stok · skema" | JAKARTA / **2011** → PROMONYA CUMA BUAT / **1.000** / PEMBELI PERTAMA · kecil "BlackBerry Bold 9790 'Bellagio'" |
+| 7 | 0:13,0–0:15,2 | Yang datang sekitar 5.000. | `[dramatic]` | Video asli mal ramai digelapkan; lima ikon orang: 1 hijau "KUOTA", 4 merah, "1 ikon = ±1.000 orang" | video 57128 (dtk 2–) + skema125 `kuota` · "video stok: mal lain · skema" | YANG DATANG / **±5.000** · kecil "perkiraan media saat itu" |
+| 8 | 0:15,2–0:16,3 | Saling dorong... | `[dramatic]` | Kerumunan dari belakang menekan pagar besi di pintu mal, polisi di samping; koran yang dipegang diburamkan | Higgsfield H2 · "ilustrasi" | SALING / **DORONG...** |
+| 9 | 0:16,3–0:17,0 | ada yang patah | `[dramatic]` | Video asli kaki-kaki berdesakan | video 3627 (dtk 3–) · "video stok" | ADA YANG / **PATAH TULANG** |
+| 10 | 0:17,0–0:17,8 | tulang. | `[dramatic]` | Sandal jepit tertinggal di lantai mal di antara kaki | Higgsfield H3 · "ilustrasi" | (sama) |
+| 11 | 0:17,8–0:19,1 | Acara dihentikan... | `[dramatic]` | Dua petugas dari belakang menutup pintu kaca, meja penjualan kosong | Higgsfield H4 · "ilustrasi" | ACARA / **DIHENTIKAN** |
+| 12 | 0:19,1–0:21,8 | bos BlackBerry Indonesia jadi tersangka! | `[dramatic]` | Kursi eksekutif kosong menghadap jendela malam, amplop bersegel merah dan HP QWERTY putih di meja; kilat putih di "tersangka" | Higgsfield H5b · "ilustrasi, bukan kantor aslinya" | BOS BLACKBERRY INDONESIA / **JADI TERSANGKA!** · kecil "Presiden Direktur RIM Indonesia · Pasal 360 KUHP (kelalaian)" |
+| 13 | 0:21,8–0:22,7 | Ironisnya? | `[curious]` | Crop dekat BlackBerry Bold putih asli (layar diburamkan), punch-in | foto 365058 (crop) · "foto stok" | **IRONISNYA?** |
+| 14 | 0:22,7–0:24,3 | BlackBerry jadul begini... | `[dramatic]` | HP QWERTY putih di laci kayu berdebu, kabel dan koin; struk diburamkan | Higgsfield H6 · "ilustrasi" | BLACKBERRY / **JADUL BEGINI...** |
+| 15 | 0:24,3–0:27,7 | sejak 2022 tak bisa diandalkan buat nelpon. | `[dramatic]` | Gambar garis HP QWERTY di atas laci yang digelapkan: layar padam, "4 JAN 2022", ikon sinyal, SMS, telepon dicoret satu per satu (telepon di "nelpon") | skema125 `2022` di atas H6 gelap · "skema" | SEJAK 2022 TAK BISA / **DIANDALKAN BUAT NELPON** · kecil "4 Jan 2022: layanan BlackBerry OS 7.1 ke bawah dimatikan" |
+| 16 | 0:27,7–0:30,0 | Follow buat fakta unik besok pagi. | `[curious]` | Kembali ke video antrean, pull-out, berakhir tepat di frame pembuka video | video 31701 (dtk 1,67–4,0) · "video stok" | **FOLLOW** / @titikheran · kecil "kirim ke temanmu yang dulu pamer PIN BB" |
+
+Catatan hasil: wajah pengantre, petugas, dan pejabat tidak terlihat jelas (wajah kecil di H1 diburamkan); tidak ada adegan luka; tidak ada logo atau huruf merek di ilustrasi (tombol logo di character sheet dihapus, ambilan pertama H5 yang mirip gedung Kuala Lumpur dan ada iPhone tidak dipakai); semua aset berlabel. Loop: frame terakhir sama dengan frame pertama (31701 detik 4,0), jadi video menyambung mulus saat diputar ulang.

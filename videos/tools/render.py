@@ -3977,6 +3977,138 @@ elif EP == "123":
         ("follow", "end", "besok pagi: fakta unik baru", LBL),
     ]
     FIX = {"Frisbi,": "Frisbee,"}  # TTS spelling; "dua tahun" is in NUMS
+elif EP == "124":
+    STYLE, LUFS, PAD, TIGHT, TARGET = 2, -15, 0.4, None, 30.0
+    AUDIO = "vo124.mp3"  # one v4 take, 30,04 s (TTS "nge-sken", "barkod", "di-sken", "hape"; Scribe heard "nge-scan",
+    # "barcode", "di-scan", "hp" right); the take's own pauses stay (TIGHT None), TARGET speeds it up about 1,5 %
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (21117: a supermarket checkout, the shop signs blurred; 5983140: a gloved hand
+    # with a handheld scanner, under the red dot that falls on Troy, Ohio in skema_troy; 3671507: gum pellets from a foil
+    # bag); later 35591 (a person drawing lines in sand), 159164 (busy checkouts) and 50628 (hands counting dollars,
+    # under skema_paten); the CTA ends on 31701 (a long queue behind railings), the 0-s clip of #125, at the frame #125
+    # opens on. The Higgsfield images of this batch (generated via MCP, 17 Dec 2026, one cashier/gum/sand reference
+    # sheet), framed by prep124.py: H1 (four finger grooves in Miami sand), H2 (a 1950s workbench, codes on graph paper,
+    # a dead reader), H3 (the 1974 checkout from behind), H4 (the gum pack, barcode end to camera), H5/H5c (the pack
+    # over the red laser window). No face shows. skema124.py: troy (US map card, red dot on Troy), tahun (1949 -> 1974),
+    # miliar (counter 0 -> 6.000.000.000) and paten (a "TERJUAL · Philco 1952" stamp over the dollars).
+    SHOTS = [
+        (0, "barkod", "clips/21117v.mp4", 0.6, "v", False, {"zoom": "punch", "grade": "pop", "tag": "video stok, bukan Ohio 1974"}),
+        ("barkod", "barangnya", "clips/skema_troy.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("barangnya", "padahal", "img/3671507v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("padahal", "di", "clips/35591.mp4", 2.0, "v", False, {"zoom": 0.06, "grade": "warm", "pos": 0.38, "tag": "video stok: orang lain menggambar di pasir"}),
+        ("di", "tapi", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("tapi", "dua", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("dua", "sampai", "clips/skema_tahun.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("sampai", "kenapa", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("kenapa", "tak", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("tak", "sekecil", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("sekecil", "kini", "img/H5c.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("kini", "enam", "clips/159164.mp4", 1.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.5, "tag": "video stok"}),
+        ("enam", "patennya", "clips/skema_miliar.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("patennya", "follow", "clips/skema_paten.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("follow", "ribuan", "img/365058c.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok"}),
+        ("ribuan", "end", "clips/31701v.mp4", 0.87, "v", False, {"zoom": "pull", "grade": "pop", "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "barkod", f"{{\\fs84}}{WT}KASIR INI\\N{{\\fs150}}{Y}NGE-SCAN..."),
+        ("barkod", "barangnya", f"{{\\fs84}}{WT}BARCODE MODERN\\N{{\\fs150}}{Y}PERTAMA..."),
+        ("barkod", "barangnya", "barcode UPC · Troy, Ohio · 26 Juni 1974", LBL),
+        ("barangnya", "padahal", f"{{\\fs84}}{WT}BARANGNYA CUMA\\N{{\\fs150}}{Y}PERMEN\\NKARET!"),
+        ("karet", "karet+0.2", FLASH, {"raw": True}),
+        ("padahal", "di", f"{{\\fs84}}{WT}LAHIR DARI\\N{{\\fs170}}{Y}JARI..."),
+        ("di", "tapi", f"{{\\fs84}}{WT}DI\\N{{\\fs150}}{Y}PASIR\\NPANTAI"),
+        ("di", "tapi", "Joseph Woodland · Miami, 1949 · terinspirasi kode Morse", LBL),
+        ("tapi", "dua", f"{{\\fs84}}{WT}MESIN PEMBACANYA\\N{{\\fs150}}{Y}BELUM\\NADA"),
+        ("tapi", "dua", "laser baru ditemukan tahun 1960", LBL),
+        ("dua", "sampai", f"{{\\fs150}}{Y}25 TAHUN\\N{{\\fs84}}{WT}MENUNGGU..."),
+        ("sampai", "kenapa", f"{{\\fs84}}{WT}SAMPAI\\N{{\\fs130}}{Y}KASIR INI\\NMEMAKAINYA"),
+        ("sampai", "kenapa", "26 Juni 1974, 08.01 · Marsh Supermarket, Troy, Ohio", LBL),
+        ("kenapa", "tak", f"{{\\fs84}}{WT}KENAPA\\N{{\\fs170}}{Y}PERMEN?"),
+        ("kenapa", "tak", "10 bungkus Juicy Fruit · 67 sen", LBL),
+        ("tak", "sekecil", f"{{\\fs84}}{WT}TAK ADA YANG YAKIN\\N{{\\fs150}}{Y}BARCODE\\NMUAT..."),
+        ("sekecil", "kini", f"{{\\fs84}}{WT}DI BARANG\\N{{\\fs150}}{Y}SEKECIL\\NITU"),
+        ("tak", "kini", "menurut pembelinya, Clyde Dawson", LBL),
+        ("kini", "enam", f"{{\\fs84}}{WT}KINI BARCODE\\N{{\\fs150}}{Y}DI-SCAN..."),
+        ("enam", "patennya", f"{{\\fs150}}{Y}6 MILIAR\\N{{\\fs84}}{WT}KALI SEHARI"),
+        ("enam", "patennya", "lebih dari 6 miliar scan per hari (GS1)", LBL),
+        ("patennya", "follow", f"{{\\fs84}}{WT}PATENNYA CUMA LAKU\\N{{\\fs170}}{Y}$15.000!"),
+        ("dolar", "dolar+0.2", FLASH, {"raw": True}),
+        ("patennya", "follow", "paten 1952, dijual ke perusahaan Philco", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: ribuan orang antre HP sampai pingsan", LBL),
+    ]
+    FIX = {"nge-sken": "nge-scan", "barkod": "barcode", "di-sken": "di-scan", "hape": "HP"}  # TTS spellings; numbers in NUMS
+elif EP == "125":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo125.mp3"  # one v4 take, 31,95 s (TTS "Blekberi", "ngantre", "hape"; Scribe heard "BlackBerry" right);
+    # plain pauses tightened, the beats after "harga...", "dibayar...", "dorong...", "dihentikan...", "Ironisnya?" and
+    # "begini..." kept; TARGET speeds the rest up a little
+    TIGHT = {"harga": 0.45, "dibayar": 1.0, "dorong": 1.0, "dihentikan": 1.0, "ironisnya": 1.0, "begini": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (31701: a long queue behind railings, not Jakarta; 365058: a real white
+    # BlackBerry Bold, the second phone cropped out; 30745: a packed mall atrium seen from above, under the red dot that
+    # falls on Jakarta in skema_jakarta; 7304261: a hand holding rupiah notes); later 2202189 (a real black BlackBerry
+    # Bold, "verizon" blurred, under skema_harga), 57128 (a busy mall, under skema_kuota) and 3627 (crowded feet); the
+    # CTA returns to 31701 and ends on the frame the reel opens on, so the end runs into the start. The Higgsfield
+    # images of this batch (generated via MCP, 17 Dec 2026, one queue/phone/guard reference sheet with the logo key
+    # painted out), framed by prep125.py: H1 (the night queue on folding stools, cash held out; faces softened), H2 (the
+    # crowd pressing on the railings at the doors; the newspapers' pseudo-text softened), H3 (a sandal left on the
+    # floor), H4 (two guards from behind close the glass doors), H5b (an empty executive chair, a sealed envelope and
+    # the white phone), H6 (the white phone in a dusty drawer; the receipts softened). No face shows clearly.
+    # skema125.py: jakarta (Indonesia map card, red dot on Jakarta), harga (Rp 4,6 jt struck out -> Rp 2,3 jt), kuota
+    # (5 person icons, 1 = 1.000 orang) and 2022 (the phone, its call/SMS/signal icons struck out, "4 JAN 2022").
+    SHOTS = [
+        (0, "blekberi", "clips/31701v.mp4", 4.0, "v", False, {"zoom": 0.06, "grade": "pop", "tag": "video stok, bukan Jakarta 2011"}),
+        ("blekberi", "sampai", "img/365058v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("sampai", "ada", "clips/skema_jakarta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok: mal lain · skema"}),
+        ("ada", "cuma", "img/7304261v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok"}),
+        ("cuma", "jakarta", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("jakarta", "yang#2", "clips/skema_harga.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("yang#2", "saling", "clips/skema_kuota.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok: mal lain · skema"}),
+        ("saling", "ada#2", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("ada#2", "tulang", "clips/3627.mp4", 3.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.5, "tag": "video stok"}),
+        ("tulang", "acara", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("acara", "bos", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("bos", "ironisnya", "img/H5b.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi, bukan kantor aslinya"}),
+        ("ironisnya", "blekberi#3", "img/365058c.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("blekberi#3", "sejak", "img/H6.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("sejak", "follow", "clips/skema_2022.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "clips/31701v.mp4", 1.67, "v", False, {"zoom": "pull", "grade": "pop", "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "blekberi", f"{{\\fs84}}{WT}RIBUAN ORANG\\N{{\\fs170}}{Y}ANTRE..."),
+        ("blekberi", "sampai", f"{{\\fs84}}{WT}BLACKBERRY\\N{{\\fs150}}{Y}SETENGAH\\NHARGA"),
+        ("sampai", "ada", f"{{\\fs84}}{WT}SAMPAI\\N{{\\fs150}}{Y}90 ORANG\\NPINGSAN!"),
+        ("pingsan", "pingsan+0.2", FLASH, {"raw": True}),
+        ("sampai", "ada", "Pacific Place, Jakarta · 25 Nov 2011 · menurut The Jakarta Post", LBL),
+        ("ada", "cuma", f"{{\\fs84}}{WT}ADA YANG\\N{{\\fs170}}{Y}DIBAYAR..."),
+        ("cuma", "jakarta", f"{{\\fs84}}{WT}CUMA BUAT\\N{{\\fs160}}{Y}NGANTRE!"),
+        ("cuma", "jakarta", "joki antre ditawarkan Rp 250–600 ribu (detikInet)", LBL),
+        ("jakarta", "promonya", f"{{\\fs84}}{WT}JAKARTA\\N{{\\fs170}}{Y}2011"),
+        ("promonya", "yang#2", f"{{\\fs84}}{WT}PROMONYA CUMA BUAT\\N{{\\fs150}}{Y}1.000\\N{{\\fs84}}{WT}PEMBELI PERTAMA"),
+        ("jakarta", "yang#2", "BlackBerry Bold 9790 'Bellagio'", LBL),
+        ("yang#2", "saling", f"{{\\fs84}}{WT}YANG DATANG\\N{{\\fs170}}{Y}±5.000"),
+        ("yang#2", "saling", "perkiraan media saat itu", LBL),
+        ("saling", "ada#2", f"{{\\fs84}}{WT}SALING\\N{{\\fs170}}{Y}DORONG..."),
+        ("ada#2", "acara", f"{{\\fs84}}{WT}ADA YANG\\N{{\\fs150}}{Y}PATAH\\NTULANG"),
+        ("acara", "bos", f"{{\\fs84}}{WT}ACARA\\N{{\\fs150}}{Y}DIHENTIKAN"),
+        ("bos", "ironisnya", f"{{\\fs76}}{WT}BOS BLACKBERRY INDONESIA\\N{{\\fs130}}{Y}JADI\\NTERSANGKA!"),
+        ("tersangka", "tersangka+0.2", FLASH, {"raw": True}),
+        ("bos", "ironisnya", "Presiden Direktur RIM Indonesia · Pasal 360 KUHP (kelalaian)", LBL),
+        ("ironisnya", "blekberi#3", f"{{\\fs170}}{Y}IRONISNYA?"),
+        ("blekberi#3", "sejak", f"{{\\fs84}}{WT}BLACKBERRY\\N{{\\fs150}}{Y}JADUL\\NBEGINI..."),
+        ("sejak", "follow", f"{{\\fs84}}{WT}SEJAK 2022 TAK BISA\\N{{\\fs110}}{Y}DIANDALKAN\\NBUAT NELPON"),
+        ("sejak", "follow", "4 Jan 2022: layanan BlackBerry OS 7.1 ke bawah dimatikan", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "kirim ke temanmu yang dulu pamer PIN BB", LBL),
+    ]
+    FIX = {"Blekberi": "BlackBerry"}  # TTS spelling; the numbers are in NUMS
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -5961,6 +6093,9 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "121": [],
         "122": [("seratus dua puluh", "120"), ("empat puluh dua", "42"), ("tiga puluh empat", "34")],
         "123": [("dua tahun", "2 tahun")],
+        "124": [("dua puluh lima", "25"), ("enam miliar", "6 miliar"), ("lima belas ribu dolar!", "15.000 dolar!")],
+        "125": [("sembilan puluh", "90"), ("dua ribu sebelas.", "2011."), ("seribu", "1.000"), ("lima ribu.", "5.000."),
+                ("dua ribu dua puluh dua", "2022")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
                 ("sembilan puluh derajat!", "90 derajat!"), ("jam sepuluh malam...", "jam 10 malam..."),
                 ("dua ratus sembilan puluh delapan tiang...", "298 tiang...")],
