@@ -30,7 +30,7 @@ Bonus: menurut analisis DINAMIC yang dikutip Expansión, 43% obrolan soal kasus 
 
 **Judul cadangan:** KARDUS COKELAT BEKAS INI BIKIN DIA DIPECAT
 
-**Sampul (PNG 1080x1920, skill flyer-carousel; saran: gaya B):** https://github.com/mapharahapp/AI/blob/claude/project-thread-32dccx/videos/sampul/flyer-carousel/png/02-126B-kardus-kucing-dipecat-label-500-peso.png (label harga kertas tulisan tangan "dijual: 500 peso" dengan cap merah DIPECAT, ditandai "rekonstruksi", + DIPECAT GARA-GARA KARDUS BEKAS BUAT KUCING! di bawah dua kucing di rak emas). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-32dccx/videos/sampul/flyer-carousel/png/01-126A-kardus-kucing-dipecat-gaya-judul.png (judul yang sama di atas foto kucing oranye dalam kardus). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/.
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya B pilihan Arif, 18 Des):** https://github.com/mapharahapp/AI/blob/claude/project-thread-32dccx/videos/sampul/flyer-carousel/png/02-126B-kardus-kucing-dipecat-label-500-peso.png (label harga kertas tulisan tangan "dijual: 500 peso" dengan cap merah DIPECAT, ditandai "rekonstruksi", + DIPECAT GARA-GARA KARDUS BEKAS BUAT KUCING! di bawah dua kucing di rak emas). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-32dccx/videos/sampul/flyer-carousel/png/01-126A-kardus-kucing-dipecat-gaya-judul.png (judul yang sama di atas foto kucing oranye dalam kardus). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya B ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Kardus Bekas Buat Kucing Berujung Dipecat · Titik Heran
 
