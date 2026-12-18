@@ -30,7 +30,7 @@ Bonus: Senin, 14 Desember 2026, di Beijing, Badan Karantina Indonesia dan Bea Cu
 
 **Judul cadangan:** 2 TON DURIAN DI BAGASI, PESAWAT TELAT SEJAM
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** dibuat saat video dibuat, gaya A dan gaya B (lihat bagian 7 naskah).
+**Sampul (PNG 1080x1920, skill flyer-carousel; saran: gaya B):** https://github.com/mapharahapp/AI/blob/claude/project-thread-32dccx/videos/sampul/flyer-carousel/png/04-127B-durian-2-ton-mogok-terbang-label-bagasi.png (label bagasi "BKS → JKT", "ISI: DURIAN", "LEBIH DARI 2 TON" dengan stiker oranye PENUMPANG MENOLAK!, tanpa nama maskapai, ditandai "rekonstruksi", + PENUMPANG MOGOK TERBANG GARA-GARA 2 TON DURIAN! di atas karung durian yang diturunkan). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-32dccx/videos/sampul/flyer-carousel/png/03-127A-durian-2-ton-mogok-terbang-gaya-judul.png (judul yang sama di atas ilustrasi penumpang ribut di lorong kabin). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/.
 
 **Nama audio (opsional):** Penumpang Mogok Terbang Gara-Gara Durian · Titik Heran
 

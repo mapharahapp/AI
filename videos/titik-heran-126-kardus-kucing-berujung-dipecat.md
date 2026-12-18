@@ -322,4 +322,27 @@ Bonus: menurut analisis DINAMIC yang dikutip Expansión, 43% obrolan soal kasus 
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (setelah naskah disetujui Arif): waktu akhir mengikuti take Akram, ID Pixabay dan kode Higgsfield yang benar-benar dipakai, tempo, LUFS.
+Video final: `videos/titik-heran-126-kardus-kucing-berujung-dipecat.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (31,24 dtk, 288 kredit ElevenLabs; cek Scribe 172 kredit: "Ferrero", "TikTok", "Endingnya" terdengar benar), 3 jeda biasa dirapatkan (31,2 -> 30,65 dtk), tempo 1,035. Master -15,1 LUFS, true peak -2,4 dBFS. Watermark @titikheran samar di tengah. Gambar Higgsfield via MCP 18 Des 2026 (Nano Banana 2, H5 Seedream 4.5; H1 diulang jadi H1b karena profil wajah terlihat). Skema dari `videos/tools/skema126.py`, bingkai dari `prep126.py`.
+
+**Perubahan dari storyboard:** video 210140 (tong daur ulang Barcelona) tidak dipakai: di bagian yang bebas tulisan, kardusnya membawa label alamat pengiriman yang setengah terbaca. Adegan "dari tempat sampah" memakai H1b (karyawati dari belakang mengambil rak di samping tong sampah apotek). Cap DIPECAT di detik 2,5 memakai meja HRD (H4), bukan video HP. Label "sekitar Rp 400 ribu" dibuang (kurs Desember 2026 belum dicek); yang tampil hanya "cuma bercanda". Video ini berakhir di kabin pesawat (penggoda #127), jadi loop-nya menyambung ke awal #127, bukan ke awal video ini sendiri.
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–0,97 | Kucing ini main di | `[excited]` | Anak kucing rebahan di dalam kardus | Pixabay v:213870 ("video stok, bukan kucingnya") | KUCING INI / MAIN... |
+| 0,97–2,47 | kardus cokelat bekas... | `[excited]` | Kucing belang duduk di kardus cokelat terbuka | Pixabay i:7688476 ("foto stok") | DI KARDUS / COKELAT BEKAS... |
+| 2,47–4,50 | majikannya malah dipecat! | `[dramatic]` | Meja HRD dari atas, surat digeser; cap merah DIPECAT! jatuh di "dipecat" + kilat putih | Higgsfield 126-H4 + skema_dipecat ("ilustrasi · skema") | MAJIKANNYA / MALAH DIPECAT! |
+| 4,50–6,90 | Padahal kardusnya dari tempat sampah! | `[curious]` | Karyawati dari belakang mengambil rak emas di samping tong sampah apotek | Higgsfield 126-H1b ("ilustrasi") | PADAHAL DARI / TEMPAT SAMPAH! |
+| 6,90–9,33 | Karyawati apotek ini bercanda di TikTok: | `[curious]` | Tangan memegang HP (redup) + kartu peta Meksiko, titik merah jatuh di Nuevo León | Pixabay v:174003 + skema_titik ("video stok · skema") | KARYAWATI APOTEK / BERCANDA DI TIKTOK · kecil "Nuevo León, Meksiko · Desember 2026" |
+| 9,33–10,63 | rak Ferrero bekas, | `[mischievously]` | Dua kucing di rak kardus emas, ia merekam dengan HP (dari belakang) | Higgsfield 126-H2 ("ilustrasi") | RAK / FERRERO BEKAS... |
+| 10,63–12,50 | dijual 500 peso! | `[mischievously]` | Uang kertas Meksiko (tanpa angka 50), label harga kuning "500 PESO" berayun masuk | Pixabay i:1292162 + skema_peso ("foto stok · skema") | DIJUAL / 500 PESO! · kecil "cuma bercanda" |
+| 12,50–15,13 | Pemasok cokelatnya minta kardus itu balik... | `[dramatic]` | Laki-laki dari belakang membawa rak keluar pintu, dua kucing menonton | Higgsfield 126-H3 ("ilustrasi") | KARDUSNYA / DIMINTA BALIK... · kecil "diambil pemasok dari rumahnya" |
+| 15,13–16,37 | lalu dia dipecat. | `[dramatic]` | Tangannya di meja HRD (dekat), chip "4 DES 2026", cap DIPECAT! + kilat | Higgsfield 126-H4c + skema_hrd ("ilustrasi · skema") | LALU / DIPECAT · kecil "4 Des · alasan: aturan internal · Ferrero: tidak ikut memutuskan" |
+| 16,37–17,20 | Kasusnya muncul | `[excited]` | Jempol menggulir HP | Pixabay v:202987 ("video stok") | KASUSNYA / MUNCUL... |
+| 17,20–19,70 | 150 juta kali di medsos! | `[excited]` | HP yang sama (gelap), penghitung 0 -> 150.000.000, chip "impresi di medsos · 4 HARI" | Pixabay v:202987 + skema_juta ("video stok · skema") | 150 JUTA / KALI DI MEDSOS! · kecil "150,6 juta impresi, 4–7 Des (DINAMIC via Expansión)" |
+| 19,70–20,57 | Endingnya? | `[curious]` | Kucing oranye duduk di kardus paket (label kardus diburamkan) | Pixabay i:5543222 ("foto stok") | ENDINGNYA? |
+| 20,57–22,50 | Merek lain kirim kardus baru plus | `[excited]` | Rak baru polos, karung makanan, mainan, kado di depan pintu, dua kucing | Higgsfield 126-H5 ("ilustrasi") | MEREK LAIN KIRIM / KARDUS BARU · kecil "dikirim Scrub Daddy, Dulces Kalú, dll." |
+| 22,50–23,57 | makanan kucing... | `[excited]` | Anak-anak kucing makan dari mangkuk | Pixabay v:133587 ("video stok") | PLUS / MAKANAN KUCING |
+| 23,57–25,53 | dan dia dapat pesangon! | `[dramatic]` | Tangan menandatangani berkas (palu dan timbangan dipotong, wajah di luar bingkai), cap hijau DAMAI + kilat | Pixabay v:198890 + skema_damai ("video stok · skema") | DAN DIA DAPAT / PESANGON! · kecil "12 Des · damai: pesangon + surat rekomendasi" |
+| 25,53–27,03 | Follow, nanti sore: | `[curious]` | Dua kucing di rak, HP merekam (dekat) | Higgsfield 126-H2c ("ilustrasi") | FOLLOW / @titikheran · kecil "nanti sore: penumpang mogok terbang gara-gara durian" |
+| 27,03–30,00 | penumpang mogok terbang gara-gara durian. | `[curious]` | Kabin pesawat dari belakang, zoom pelan ke 1,0 (frame yang sama dengan detik 0 #127) | Pixabay i:2570438 ("foto stok") | FOLLOW / @titikheran (lanjut) |
+

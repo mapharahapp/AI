@@ -320,4 +320,25 @@ Bonus: Senin, 14 Desember 2026, di Beijing, Badan Karantina Indonesia dan Bea Cu
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (setelah naskah disetujui Arif): waktu akhir mengikuti take Akram, ID Pixabay dan kode Higgsfield yang benar-benar dipakai, tempo, LUFS.
+Video final: `videos/titik-heran-127-durian-2-ton-penumpang-mogok-terbang.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (32,37 dtk, 302 kredit ElevenLabs; cek Scribe 178 kredit: "Bengkulu", "2018", "jotos" terdengar benar), 8 jeda biasa dirapatkan (32,3 -> 31,4 dtk), tempo 1,061. Master -14,9 LUFS, true peak -2,3 dBFS. Watermark @titikheran samar di tengah. Nama maskapai tidak muncul di VO, layar, maupun caption. Gambar Higgsfield via MCP 18 Des 2026 (Nano Banana 2; H2 diulang jadi H2b karena terbaca seperti naik pesawat, H4 Seedream diulang jadi H4b karena wajah terlihat). Wajah yang sedikit tampak di H1 diburamkan. Skema dari `videos/tools/skema127.py`, bingkai dari `prep127.py`.
+
+Loop: detik 0 dan detik terakhir memakai frame kabin 2570438 yang sama (zoom 1,0 di kedua ujung); frame terakhir #126 juga frame ini (beda rata-rata piksel 2,3 dari 255).
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–2,23 | Penumpang pesawat ini mogok terbang... | `[excited]` | Kabin pesawat dari belakang, penumpang dari belakang, dorong pelan | Pixabay i:2570438 ("foto stok, bukan pesawat itu") | PENUMPANG PESAWAT INI / MOGOK TERBANG... |
+| 2,23–4,90 | gara-gara 2 ton durian di bagasi! | `[dramatic]` | Tumpukan durian, penghitung 0 -> 2.000 kg ("lebih dari"), chip "di BAGASI pesawat", kilat di "bagasi" | Pixabay i:314915 + skema_ton ("foto stok · skema") | GARA-GARA / 2 TON DURIAN! |
+| 4,90–6,80 | Baunya nembus sampai ke kabin! | `[curious]` | Kabin dari lorong, asap bau hijau naik dari lantai | Pixabay i:519008 + skema_bau ("foto stok · efek: skema") | BAUNYA NEMBUS / SAMPAI KE KABIN! |
+| 6,80–8,70 | Bengkulu, 2018. | `[curious]` | Kartu peta Sumatra–Jawa, titik merah jatuh di Bengkulu, garis putus-putus ke Jakarta | skema_peta, Natural Earth ("skema") | BENGKULU / 2018 · kecil "Bengkulu → Jakarta · Senin, 5 Nov 2018" |
+| 8,70–10,80 | Penumpang ribut dengan awak pesawat... | `[dramatic]` | Lorong kabin: penumpang berdiri, pramugari dari belakang mengangkat tangan (wajah diburamkan) | Higgsfield 127-H1 ("ilustrasi") | PENUMPANG RIBUT / DENGAN AWAK... |
+| 10,80–12,27 | hampir adu jotos. | `[dramatic]` | Potongan dekat kelompok yang berdiri | Higgsfield 127-H1c ("ilustrasi") | HAMPIR / ADU JOTOS! · kecil "kata wartawan Antara yang ikut di pesawat" |
+| 12,27–15,63 | Kata maskapai, baunya bakal hilang begitu terbang. | `[mischievously]` | Jendela pesawat, awan lewat | Pixabay v:10834 ("video stok") | KATA MASKAPAI, BAUNYA / HILANG SAAT TERBANG · kecil "kata maskapainya (Al Jazeera)" |
+| 15,63–17,27 | Bau diredam pakai daun pandan | `[curious]` | Daun pandan | Pixabay i:262735 ("foto stok") | DIREDAM PAKAI / DAUN PANDAN |
+| 17,27–18,47 | dan bubuk kopi... | `[curious]` | Cangkir berisi bubuk kopi | Pixabay i:6487114 ("foto stok") | DAN / BUBUK KOPI... |
+| 18,47–20,17 | penumpang tetap menolak! | `[dramatic]` | Dari pintu pesawat: penumpang berbatik turun tangga (dari belakang), kilat di "menolak" | Higgsfield 127-H2b ("ilustrasi") | PENUMPANG / TETAP MENOLAK! |
+| 20,17–22,07 | Durian akhirnya diturunkan... | `[excited]` | Petugas darat dari belakang menurunkan karung durian ke kereta bagasi | Higgsfield 127-H3 ("ilustrasi") | DURIAN AKHIRNYA / DITURUNKAN |
+| 22,07–24,10 | pesawat telat sekitar 1 jam. | `[excited]` | Pesawat di landasan saat senja (tanpa logo), jam berputar satu putaran, chip "±1 JAM" | Pixabay v:176930 + skema_jam ("video stok · skema") | PESAWAT / TELAT ±1 JAM · kecil "terbang tanpa durian" |
+| 24,10–26,37 | Padahal durian boleh masuk bagasi... | `[curious]` | Tangan dari atas menutup kardus berisi durian terbungkus, cap hijau BOLEH | Higgsfield 127-H4 (dari H4b) + skema_boleh ("ilustrasi · skema") | PADAHAL DURIAN / BOLEH / MASUK BAGASI |
+| 26,37–27,83 | asal dibungkus rapat! | `[excited]` | Potongan dekat kardus dan tangan | Higgsfield 127-H4c ("ilustrasi") | ASAL / DIBUNGKUS RAPAT! · kecil "kata maskapainya (2018) · aturan tiap maskapai beda, cek dulu" |
+| 27,83–30,00 | Follow buat fakta unik besok pagi. | `[curious]` | Kabin 2570438 lagi, zoom pelan ke 1,0 (sama dengan detik 0) | Pixabay i:2570438 ("foto stok") | FOLLOW / @titikheran · kecil "fakta unik lagi besok pagi" |
+

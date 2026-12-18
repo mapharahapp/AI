@@ -4109,6 +4109,145 @@ elif EP == "125":
         ("follow", "end", "kirim ke temanmu yang dulu pamer PIN BB", LBL),
     ]
     FIX = {"Blekberi": "BlackBerry"}  # TTS spelling; the numbers are in NUMS
+elif EP == "126":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo126.mp3"  # one v4 take, 31,24 s (TTS spelling as written: "Ferrero", "TikTok", "Endingnya"; Scribe heard
+    # all three right); plain pauses tightened, the beats after the first "bekas...", "balik...", "Endingnya?" and
+    # "kucing..." kept; TARGET speeds the rest up a little
+    TIGHT = {"bekas": 1.0, "balik": 1.0, "endingnya": 0.45, "kucing#2": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (213870: a kitten in a cardboard box, not her cat; 7688476: a tabby in an open
+    # kraft box); later 174003 (hands on a phone, the face out of frame, under the Mexico map of skema_titik), 1292162
+    # (a Mexican banknote cut without its "50", under skema_peso), 202987 (a thumb scrolling a phone, then under the
+    # counter of skema_juta), 5543222 (an orange cat in a parcel box, its printed labels softened), 133587 (kittens
+    # eating) and 198890 (a hand signing papers, the gavel and scales cut out, under the green DAMAI stamp of
+    # skema_damai); the CTA ends on 2570438 (a plane cabin seen from behind), the frame #127 opens on. The Higgsfield
+    # images of this batch (generated via MCP, 18 Dec 2026, one owner/cats/display reference sheet with its text labels
+    # painted out), framed by prep126.py: H1b (the pharmacy's back door, she takes the empty gold display from beside
+    # the bins, from behind), H2 (the cats on the display at home, she films them from behind), H3 (a man from behind
+    # carries the display out of her door; the cats watch), H4 (the HR desk from above: a letter slid toward her, her
+    # hands with the red bracelet; the letter's pseudo-text softened; H4c its close cut), H5 (a new plain display, cat
+    # food sacks, toys and gifts at the door), H2c (H2's close cut). No face shows.
+    # skema126.py: dipecat (H4 with the red DIPECAT stamp on "dipecat"), titik (174003 with a Mexico map card, the red
+    # dot falls on Nuevo León), peso (a "500 PESO" price tag swings onto the note), hrd (H4c, a "4 DES" chip and the
+    # DIPECAT stamp again), juta (counter 0 -> 150.000.000) and damai (green "DAMAI" stamp on "pesangon").
+    SHOTS = [
+        (0, "kardus", "clips/213870.mp4", 1.0, "v", False, {"zoom": "punch", "grade": "pop", "pos": 0.2, "tag": "video stok, bukan kucingnya"}),
+        ("kardus", "majikannya", "img/7688476v.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "foto stok"}),
+        ("majikannya", "padahal", "clips/skema_dipecat.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("padahal", "karyawati", "img/H1b.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("karyawati", "rak", "clips/skema_titik.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("rak", "dijual", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("dijual", "pemasok", "clips/skema_peso.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("pemasok", "lalu", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("lalu", "kasusnya", "clips/skema_hrd.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("kasusnya", "seratus", "clips/202987.mp4", 1.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.5, "tag": "video stok"}),
+        ("seratus", "endingnya", "clips/skema_juta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("endingnya", "merek", "img/5543222v.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "foto stok"}),
+        ("merek", "makanan", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("makanan", "dan", "clips/133587.mp4", 2.0, "v", False, {"zoom": 0.06, "grade": "warm", "pos": 0.5, "tag": "video stok"}),
+        ("dan", "follow", "clips/skema_damai.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("follow", "penumpang", "img/H2c.jpg", 0, "f", False, {"zoom": "pull", "grade": "warm", "tag": "ilustrasi"}),
+        ("penumpang", "end", "img/2570438v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "kardus", f"{{\\fs84}}{WT}KUCING INI\\N{{\\fs170}}{Y}MAIN..."),
+        ("kardus", "majikannya", f"{{\\fs84}}{WT}DI KARDUS\\N{{\\fs140}}{Y}COKELAT\\NBEKAS..."),
+        ("majikannya", "padahal", f"{{\\fs84}}{WT}MAJIKANNYA\\N{{\\fs150}}{Y}MALAH\\NDIPECAT!"),
+        ("dipecat", "dipecat+0.2", FLASH, {"raw": True}),
+        ("padahal", "karyawati", f"{{\\fs84}}{WT}PADAHAL DARI\\N{{\\fs150}}{Y}TEMPAT\\NSAMPAH!"),
+        ("karyawati", "rak", f"{{\\fs84}}{WT}KARYAWATI APOTEK\\N{{\\fs130}}{Y}BERCANDA\\NDI TIKTOK"),
+        ("karyawati", "rak", "Nuevo León, Meksiko · Desember 2026", LBL),
+        ("rak", "dijual", f"{{\\fs84}}{WT}RAK\\N{{\\fs150}}{Y}FERRERO\\NBEKAS..."),
+        ("dijual", "pemasok", f"{{\\fs84}}{WT}DIJUAL\\N{{\\fs170}}{Y}500 PESO!"),
+        ("dijual", "pemasok", "cuma bercanda", LBL),
+        ("pemasok", "lalu", f"{{\\fs84}}{WT}KARDUSNYA\\N{{\\fs150}}{Y}DIMINTA\\NBALIK..."),
+        ("pemasok", "lalu", "diambil pemasok dari rumahnya", LBL),
+        ("lalu", "kasusnya", f"{{\\fs84}}{WT}LALU\\N{{\\fs170}}{Y}DIPECAT"),
+        ("dipecat#2", "dipecat#2+0.2", FLASH, {"raw": True}),
+        ("lalu", "kasusnya", "4 Des · alasan: aturan internal · Ferrero: tidak ikut memutuskan", LBL),
+        ("kasusnya", "seratus", f"{{\\fs84}}{WT}KASUSNYA\\N{{\\fs160}}{Y}MUNCUL..."),
+        ("seratus", "endingnya", f"{{\\fs150}}{Y}150 JUTA\\N{{\\fs84}}{WT}KALI DI MEDSOS!"),
+        ("seratus", "endingnya", "150,6 juta impresi, 4–7 Des (DINAMIC via Expansión)", LBL),
+        ("endingnya", "merek", f"{{\\fs160}}{Y}ENDINGNYA?"),
+        ("merek", "makanan", f"{{\\fs84}}{WT}MEREK LAIN KIRIM\\N{{\\fs150}}{Y}KARDUS\\NBARU"),
+        ("merek", "dan", "dikirim Scrub Daddy, Dulces Kalú, dll.", LBL),
+        ("makanan", "dan", f"{{\\fs84}}{WT}PLUS\\N{{\\fs150}}{Y}MAKANAN\\NKUCING"),
+        ("dan", "follow", f"{{\\fs84}}{WT}DAN DIA DAPAT\\N{{\\fs150}}{Y}PESANGON!"),
+        ("pesangon", "pesangon+0.2", FLASH, {"raw": True}),
+        ("dan", "follow", "12 Des · damai: pesangon + surat rekomendasi", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: penumpang mogok terbang gara-gara durian", LBL),
+    ]
+    FIX = {}  # the take was read as written; numbers in NUMS
+elif EP == "127":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo127.mp3"  # one v4 take, 32,37 s ("Bengkulu", "jotos", "pandan" read right, Scribe heard every word);
+    # plain pauses tightened, the beats after the first "terbang...", the second "pesawat...", "kopi...",
+    # "diturunkan..." and the second "bagasi..." kept; TARGET speeds the rest up
+    TIGHT = {"terbang": 1.0, "pesawat#2": 1.0, "kopi": 1.0, "diturunkan": 1.0, "bagasi#2": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (2570438: a full plane cabin seen from behind, not that flight; 314915: a pile
+    # of durians, under the "LEBIH DARI 2 TON" weight tag of skema_ton; 519008: passengers in blue seats from behind,
+    # under the green smell wisps of skema_bau), then the Bengkulu map of skema_peta; later 10834 (a plane window over
+    # clouds), 262735 (pandan leaves), 6487114 (ground coffee) and 176930 (a plane on a runway at dusk, no logo readable,
+    # under the clock of skema_jam); the CTA returns to 2570438 and ends on the frame the reel opens on. The airline is
+    # never named. The Higgsfield images of this batch (generated via MCP, 18 Dec 2026, one passenger/attendant/sack/
+    # plane reference sheet), framed by prep127.py: H1/H1c (the cabin row, the attendant from behind with raised palms,
+    # passengers pinching noses; faces softened), H2b (the batik passenger walks down the stairs from the door), H3
+    # (ground crew unload the white durian sacks, pandan on top), H4b/H4c (hands tape a box of film-wrapped durians).
+    # skema127.py: ton (weight tag on the durian pile), bau (smell wisps rise between the seats), peta (Sumatra map card,
+    # the red dot falls on Bengkulu, a dashed route to Jakarta), jam (a clock face sweeps one hour) and boleh (a green
+    # tick box "BOLEH" over the wrapped durians).
+    SHOTS = [
+        (0, "gara-gara", "img/2570438v.jpg", 0, "f", False, {"zoom": 0.06, "grade": "pop", "tag": "foto stok, bukan pesawat itu"}),
+        ("gara-gara", "baunya", "clips/skema_ton.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("baunya", "bengkulu", "clips/skema_bau.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · efek: skema"}),
+        ("bengkulu", "penumpang#2", "clips/skema_peta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("penumpang#2", "hampir", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("hampir", "kata", "img/H1c.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("kata", "bau", "clips/10834.mp4", 1.5, "v", False, {"zoom": 0.06, "grade": "cold", "pos": 0.28, "tag": "video stok"}),
+        ("bau", "dan", "img/262735v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok"}),
+        ("dan", "penumpang#3", "img/6487114v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "foto stok"}),
+        ("penumpang#3", "durian#2", "img/H2b.jpg", 0, "f", False, {"zoom": 0.08, "grade": "bright", "tag": "ilustrasi"}),
+        ("durian#2", "pesawat#3", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "bright", "tag": "ilustrasi"}),
+        ("pesawat#3", "padahal", "clips/skema_jam.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("padahal", "asal", "clips/skema_boleh.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("asal", "follow", "img/H4c.jpg", 0, "f", False, {"zoom": "punch", "grade": "bright", "tag": "ilustrasi"}),
+        ("follow", "end", "img/2570438v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "gara-gara", f"{{\\fs76}}{WT}PENUMPANG PESAWAT INI\\N{{\\fs150}}{Y}MOGOK\\NTERBANG..."),
+        ("gara-gara", "baunya", f"{{\\fs84}}{WT}GARA-GARA\\N{{\\fs150}}{Y}2 TON\\NDURIAN!"),
+        ("bagasi", "bagasi+0.2", FLASH, {"raw": True}),
+        ("baunya", "bengkulu", f"{{\\fs84}}{WT}BAUNYA NEMBUS\\N{{\\fs150}}{Y}SAMPAI\\NKE KABIN!"),
+        ("bengkulu", "penumpang#2", f"{{\\fs150}}{Y}BENGKULU\\N{{\\fs110}}{WT}2018"),
+        ("bengkulu", "penumpang#2", "Bengkulu → Jakarta · Senin, 5 Nov 2018", LBL),
+        ("penumpang#2", "hampir", f"{{\\fs84}}{WT}PENUMPANG RIBUT\\N{{\\fs150}}{Y}DENGAN\\NAWAK..."),
+        ("hampir", "kata", f"{{\\fs84}}{WT}HAMPIR\\N{{\\fs150}}{Y}ADU\\NJOTOS!"),
+        ("hampir", "kata", "kata wartawan Antara yang ikut di pesawat", LBL),
+        ("kata", "bau", f"{{\\fs84}}{WT}KATA MASKAPAI, BAUNYA\\N{{\\fs130}}{Y}HILANG\\NSAAT TERBANG"),
+        ("bau", "dan", f"{{\\fs84}}{WT}DIREDAM PAKAI\\N{{\\fs150}}{Y}DAUN\\NPANDAN"),
+        ("dan", "penumpang#3", f"{{\\fs84}}{WT}DAN\\N{{\\fs150}}{Y}BUBUK\\NKOPI..."),
+        ("kata", "penumpang#3", "kata maskapainya (Al Jazeera)", LBL),
+        ("penumpang#3", "durian#2", f"{{\\fs84}}{WT}PENUMPANG\\N{{\\fs150}}{Y}TETAP\\NMENOLAK!"),
+        ("menolak", "menolak+0.2", FLASH, {"raw": True}),
+        ("durian#2", "pesawat#3", f"{{\\fs84}}{WT}DURIAN AKHIRNYA\\N{{\\fs140}}{Y}DITURUN-\\NKAN"),
+        ("pesawat#3", "padahal", f"{{\\fs84}}{WT}PESAWAT\\N{{\\fs150}}{Y}TELAT\\N±1 JAM"),
+        ("pesawat#3", "padahal", "terbang tanpa durian", LBL),
+        ("padahal", "asal", f"{{\\fs84}}{WT}PADAHAL DURIAN\\N{{\\fs150}}{Y}BOLEH\\N{{\\fs84}}{WT}MASUK BAGASI"),
+        ("asal", "follow", f"{{\\fs84}}{WT}ASAL\\N{{\\fs140}}{Y}DIBUNGKUS\\NRAPAT!"),
+        ("padahal", "follow", "kata maskapainya (2018) · aturan tiap maskapai beda, cek dulu", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "fakta unik lagi besok pagi", LBL),
+    ]
+    FIX = {}  # the take was read as written; numbers in NUMS
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -6096,6 +6235,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "124": [("dua puluh lima", "25"), ("enam miliar", "6 miliar"), ("lima belas ribu dolar!", "15.000 dolar!")],
         "125": [("sembilan puluh", "90"), ("dua ribu sebelas.", "2011."), ("seribu", "1.000"), ("lima ribu.", "5.000."),
                 ("dua ribu dua puluh dua", "2022")],
+        "126": [("lima ratus peso!", "500 peso!"), ("seratus lima puluh juta", "150 juta")],
+        "127": [("dua ton", "2 ton"), ("dua ribu delapan belas.", "2018."), ("satu jam.", "1 jam.")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
                 ("sembilan puluh derajat!", "90 derajat!"), ("jam sepuluh malam...", "jam 10 malam..."),
                 ("dua ratus sembilan puluh delapan tiang...", "298 tiang...")],
