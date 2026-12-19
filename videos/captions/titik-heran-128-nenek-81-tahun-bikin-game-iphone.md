@@ -30,7 +30,7 @@ Bonus: sebelum bikin game, Masako Wakamiya sudah terkenal dengan "Excel art": di
 
 **Judul cadangan:** DEVELOPER APLIKASI TERTUA DI DUNIA: SEORANG NENEK
 
-**Sampul:** Dibuat saat video dibuat, lewat skill flyer-carousel (PNG 1080x1920): gaya A (foto tangan nenek memegang iPhone + judul besar) dan gaya B (kacamata baca merah di atas buku catatan bersketsa panggung boneka + lencana emas DEVELOPER TERTUA DI DUNIA).
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya B disarankan):** https://github.com/mapharahapp/AI/blob/claude/project-thread-hj4htg/videos/sampul/flyer-carousel/png/02-128B-nenek-81-tahun-game-hp-kartu-developer.png (kartu peserta konferensi bertali merah "DEVELOPER · UMUR: 81 TAHUN · GAME: HINADAN (2017)", ditandai "rekonstruksi", stiker emas DEVELOPER TERTUA DI DUNIA, + judul NENEK 81 TAHUN BIKIN GAME HP NGALAHIN ANAK MUDA!). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-hj4htg/videos/sampul/flyer-carousel/png/01-128A-nenek-81-tahun-game-hp-gaya-judul.png (judul yang sama di atas ilustrasi nenek dari belakang menghadap aula konferensi penuh penonton, label "Tokyo, Jepang · 2017"). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya B ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Nenek 81 Tahun Bikin Game iPhone · Titik Heran
 

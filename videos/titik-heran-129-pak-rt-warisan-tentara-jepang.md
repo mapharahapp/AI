@@ -302,3 +302,30 @@ Bonus: 28 Agustus 1945, 11 hari setelah proklamasi, koran Soeara Asia masih memu
 - Bukti selera: vidIQ outlier @hexstory.id "Kenapa plat Jogja AB" 784,7 rb (14 Des 2026).
 
 ---
+
+## 8. Shot list final
+
+Video final: `videos/titik-heran-129-pak-rt-warisan-tentara-jepang.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (31,84 dtk, 292 kredit ElevenLabs; cek Scribe 175 kredit: "Pak RT", "Tonarigumi", "1944", "35 hari", "1947", "grup WA RT" terdengar benar dari ejaan TTS Erte/we-a erte), 6 jeda biasa dirapatkan (31,84 -> 31,05 dtk), tempo 1,049. Master -14,9 LUFS, true peak -2,2 dBFS. Watermark @titikheran samar di tengah. Gambar Higgsfield via MCP 19 Des 2026 (Nano Banana 2 dengan character sheet 129-CS, H5 Seedream 4.5; H3 diulang jadi H3b karena profil wajah ketua kelompok terlihat). Skema dari `videos/tools/skema129.py`, bingkai dari `prep129.py`.
+
+**Perubahan dari storyboard:** video 187690 (gang dengan anak-anak berlari) **tidak dipakai**: setelah dilihat per frame ternyata gang itu bukan di Indonesia. Gantinya video **211414** (atap permukiman Jakarta, vertikal) dengan papan hijau "RT 05 / RW 03" yang muncul di "Rukun", menggantikan cap 隣組. H5 dari Seedream keluar sebagai dua panel, jadi dipakai terpisah: H5a (jalan permukiman kayu Tokyo 1947) dan H5b (papan lingkungan yang dicopot, dengan cap 隣組 pudar dan cap merah DILARANG). Peta Jepang di bagian "dilarang" dibuang (adegannya pendek); keterangan "perintah pendudukan Sekutu" tampil sebagai teks kecil. Judul "DILARANG 1947" baru muncul di kata "dilarang"; sebelumnya "DI JEPANG SENDIRI?". Wajah warga 1944 yang sempat terlihat di H1 dan H2 dilembutkan. Loop: frame terakhir = foto 7106312 yang sama dengan detik 0.
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–1,03 | Pak RT nagih | `[curious]` | Pria berpeci dan baju koko tersenyum memegang HP | Pixabay i:7106312 ("foto stok, ilustrasi Pak RT") | PAK RT / NAGIH IURAN... |
+| 1,03–2,10 | iuran... | `[curious]` | Uang rupiah bertumpuk, punch-in | Pixabay i:3431772 ("foto stok") | (lanjut) |
+| 2,10–5,00 | padahal jabatannya warisan tentara Jepang! | `[dramatic]` | Kertas tua "1944" di atas buku catatan tua; cap merah bundar 隣組 dihantamkan di "Jepang" + kilat, "隣組 = tonarigumi" | Pixabay i:2553104 (latar) + skema_cap ("skema") | PADAHAL JABATANNYA / WARISAN TENTARA JEPANG! |
+| 5,00–6,14 | Tugas awalnya? | `[curious]` | Mata mengintip dari celah papan kayu (hitam-putih) | Pixabay i:1283234 ("foto stok") | TUGAS / AWALNYA? |
+| 6,14–7,63 | Mengawasi tetangga! | `[dramatic]` | Foto yang sama, zoom ke mata | Pixabay i:1283234 ("foto stok") | MENGAWASI / TETANGGA! |
+| 7,63–10,43 | Tahun 1944, Jepang membentuk | `[curious]` | Kampung Jawa 1944 senja: ketua kelompok (dari belakang) menempel kertas kosong di papan pengumuman, warga dari belakang | Higgsfield 129-H1 (potongan dekat H1c, "ilustrasi") | JAWA, 1944: / TONARIGUMI · kecil "10–20 keluarga per kelompok · Jawa Hokokai" |
+| 10,43–11,80 | tonarigumi di Jawa. | `[curious]` | Adegan H1 diburamkan; kartu peta Jawa, titik merah jatuh di Jawa, "JAWA · 1944" | Higgsfield 129-H1 + skema_jawa ("ilustrasi · skema") | (lanjut) |
+| 11,80–13,77 | Kumpul tiap 35 hari: | `[dramatic]` | Rapat malam di teras (gelap); kalender 35 kotak terisi satu per satu, kotak 35 kuning bercincin merah di "lima" | Higgsfield 129-H2 + skema_hari ("ilustrasi · skema") | KUMPUL TIAP / 35 HARI |
+| 13,77–14,93 | bagi kupon jatah... | `[dramatic]` | Rapat malam di teras bertikar, lampu minyak, kertas kupon kosong | Higgsfield 129-H2 ("ilustrasi") | BAGI / KUPON JATAH... |
+| 14,93–15,67 | dan melapor | `[dramatic]` | Dari atas: tangan ketua menulis di buku catatan di bawah lampu minyak (tulisan dilembutkan) | Higgsfield 129-H3b ("ilustrasi") | DAN / MELAPOR SOAL WARGA |
+| 15,67–16,60 | soal warga. | `[dramatic]` | Buku catatan tua asli bertulisan tangan | Pixabay i:2553104 ("foto stok") | (lanjut) |
+| 16,60–19,17 | Jepang kalah, sistemnya jalan terus... | `[excited]` | Lorong kampung yang sama akhir 1945, bendera merah putih kecil di tiang bambu, ketua dari belakang | Higgsfield 129-H4 ("ilustrasi") | JEPANG KALAH, / SISTEMNYA JALAN TERUS · kecil "28 Agu 1945: penjagaan tonarigumi diminta tetap jalan" |
+| 19,17–20,53 | jadi Rukun Tetangga. | `[excited]` | Atap permukiman Jakarta hari ini; cap 隣組 mengecil, papan hijau "RT 05 / RW 03" muncul di "Rukun" | Pixabay v:211414 + skema_rt ("video stok · skema") | JADI / RUKUN TETANGGA |
+| 20,53–22,53 | Di Jepang sendiri, sistem ini sempat | `[curious]` | Jalan permukiman kayu Tokyo 1947, tiang listrik | Higgsfield 129-H5a ("ilustrasi") | DI JEPANG / SENDIRI? |
+| 22,53–25,13 | dilarang tahun 1947... | `[curious]` | Papan lingkungan dicopot dan disandarkan ke pagar bambu, cap 隣組 pudar; cap merah DILARANG dihantamkan + kilat | Higgsfield 129-H5b + skema_larang ("ilustrasi · skema") | DI JEPANG? / DILARANG 1947 · kecil "perintah pendudukan Sekutu · hidup lagi setelah 1951" |
+| 25,13–26,30 | di sini awet | `[mischievously]` | Jalan kampung Yogyakarta bermural (grafiti di kiri dipotong) | Pixabay v:130706 ("video stok") | DI SINI AWET SAMPAI / GRUP WA RT! |
+| 26,30–27,80 | sampai grup WA RT! | `[mischievously]` | Jempol di HP (gelap); kartu chat polos "Grup RT 05: Bapak/Ibu, iuran bulan ini ya" muncul di "grup", lencana "99+" berdenyut di "RT" (tanpa logo WhatsApp) | Pixabay v:9490 + skema_grup ("video stok · skema") | (lanjut) |
+| 27,80–30,00 | Follow buat fakta unik besok pagi. | `[curious]` | Kembali ke pria berpeci memegang HP, zoom pelan ke 1,0 (frame detik 0) | Pixabay i:7106312 ("foto stok") | FOLLOW / @titikheran · kecil "fakta unik lagi besok pagi" |

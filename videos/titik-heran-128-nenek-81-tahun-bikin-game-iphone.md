@@ -301,3 +301,28 @@ Bonus: sebelum bikin game, Masako Wakamiya sudah terkenal dengan "Excel art": di
 - Cek Indonesia (vidIQ YouTube, wilayah ID, dicek 19 Des 2026): "nenek 82 tahun bikin aplikasi iPhone Masako Wakamiya" = 0 hasil; video terbesar di dunia Great Big Story 459.991 (Inggris, 2020).
 
 ---
+
+## 8. Shot list final
+
+Video final: `videos/titik-heran-128-nenek-81-tahun-bikin-game-iphone.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (32,24 dtk, 286 kredit ElevenLabs; cek Scribe 177 kredit: "HP", "coding", "iPhone", "Hinadan", "Apple", "Tim Cook", "Pak RT" terdengar benar dari ejaan TTS hape/koding/aifon/Epel/Kuk/Erte), 8 jeda biasa dirapatkan (32,24 -> 30,77 dtk), tempo 1,04. Master -14,9 LUFS, true peak -2,4 dBFS. Watermark @titikheran samar di tengah. Gambar Higgsfield via MCP 19 Des 2026 (Nano Banana 2 dengan character sheet 128-CS, H4 Seedream 4.5; H2 diulang jadi H2b karena rambut nenek jadi biru dan kacamata merahnya hilang). Skema dari `videos/tools/skema128.py`, bingkai dari `prep128.py`.
+
+**Perubahan dari storyboard:** video 34685 (penonton konferensi) tidak dipakai karena banyak wajah orang asli; "Bos Apple, Tim Cook" memakai pelukan H5 (lebar) lalu H5c (dekat), kepala pria tertutup kepala nenek dan ujung telinganya dilembutkan. Label "kerja di bank 43 tahun" tampil sebagai teks kecil di bawah, bukan di dalam skema. Video ini berakhir di foto pria berpeci (penggoda #129), jadi loop-nya menyambung ke awal #129; bagian "Follow, nanti sore" kembali ke foto tangan nenek dari detik 0.
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–3,13 | Nenek 81 tahun ini bikin game HP... | `[excited]` | Tangan keriput memegang iPhone, ikon di layar dilembutkan | Pixabay i:4130253 ("foto stok, bukan Masako Wakamiya") | NENEK 81 TAHUN / BIKIN GAME HP |
+| 3,13–5,40 | biar bisa ngalahin anak muda! | `[dramatic]` | Jari memainkan game puzzle balok warna-warni | Pixabay v:11317 ("video stok") | BIAR BISA / NGALAHIN ANAK MUDA! |
+| 5,40–7,27 | Padahal dia baru kenal komputer | `[curious]` | Jari mengetik di keyboard putih | Pixabay v:3188 ("video stok") | BARU KENAL KOMPUTER / HAMPIR UMUR 60! |
+| 7,27–8,63 | hampir umur 60! | `[curious]` | Keyboard yang sama (gelap), penghitung umur 18 -> 60 mendarat di "puluh", ikon monitor tabung muncul | Pixabay v:3188 + skema_umur ("video stok · skema") | (lanjut) · kecil "kerja di bank 43 tahun, mulai umur 18" |
+| 8,63–11,33 | Masako Wakamiya, pensiunan bank di Jepang, | `[curious]` | Nenek dari belakang di depan komputer tabung 1990-an, futon terlipat di sudut; kartu peta Jepang, titik merah jatuh di Tokyo | Higgsfield 128-H1 + skema_tokyo ("ilustrasi · skema") | MASAKO WAKAMIYA / PENSIUNAN BANK · kecil "81 tahun (2017) · Tokyo, Jepang" |
+| 11,33–14,16 | minta developer bikin aplikasi buat lansia... | `[curious]` | Dari belakang: nenek menunggu di depan laptop larut malam, tiga amplop terbang ke kanan | Higgsfield 128-H2b + skema_surat ("ilustrasi · skema") | MINTA DEVELOPER BIKIN / APLIKASI LANSIA... |
+| 14,16–15,40 | nggak digubris. | `[dramatic]` | Adegan yang sama, chip "0 balasan" muncul | Higgsfield 128-H2b + skema_surat ("ilustrasi · skema") | NGGAK / DIGUBRIS · kecil "berulang kali tak ditanggapi (AFP)" |
+| 15,40–16,37 | Jadi dia belajar | `[excited]` | Layar kode bergulir | Pixabay v:4733 ("video stok") | JADI DIA / BELAJAR CODING |
+| 16,37–17,03 | coding. | `[excited]` | Tangan nenek mengetik di laptop, kacamata merah dan sketsa panggung boneka di meja | Higgsfield 128-H3 ("ilustrasi") | (lanjut) |
+| 17,03–18,90 | Umur 81, game iPhone-nya | `[excited]` | Boneka hina asli berkimono | Pixabay i:6135627 ("foto stok") | UMUR 81, GAME / IPHONE-NYA RILIS |
+| 18,90–19,97 | rilis: Hinadan! | `[excited]` | Tangan nenek memegang HP berisi game boneka di panggung merah bertingkat + kilat putih | Higgsfield 128-H4 ("ilustrasi") | HINADAN! · kecil "Feb 2017 · susun 12 boneka festival Hinamatsuri" |
+| 19,97–21,50 | Bos Apple, Tim Cook, | `[dramatic]` | Pelukan di aula konferensi, nenek dari belakang, kepala pria tertutup | Higgsfield 128-H5 ("ilustrasi") | BOS APPLE, TIM COOK / SAMPAI MEMELUKNYA · kecil "WWDC 2017 · San Jose, AS" |
+| 21,50–22,93 | sampai memeluknya... | `[dramatic]` | Pelukan yang sama (dekat), lengan merangkul bahunya | Higgsfield 128-H5c ("ilustrasi") | (lanjut) |
+| 22,93–26,00 | dan menyebutnya developer aplikasi tertua di dunia! | `[excited]` | Nenek dari belakang di depan panggung keemasan; lencana emas "DEVELOPER / TERTUA / DI DUNIA" berputar masuk dan mendarat di "tertua" + kilat | Higgsfield 128-H6 + skema_lencana ("ilustrasi · skema") | DAN MENYEBUTNYA / TERTUA DI DUNIA! · kecil "kata Tim Cook · WWDC 2017" |
+| 26,00–27,17 | Follow, nanti sore: | `[curious]` | Tangan keriput + iPhone (frame detik 0), zoom pelan | Pixabay i:4130253 ("foto stok") | FOLLOW / @titikheran · kecil "nanti sore: Pak RT warisan tentara Jepang?" |
+| 27,17–30,00 | Pak RT ternyata warisan tentara Jepang. | `[curious]` | Pria berpeci memegang HP, zoom pelan ke 1,0 (frame yang sama dengan detik 0 #129) | Pixabay i:7106312 ("foto stok") | FOLLOW / @titikheran (lanjut) |

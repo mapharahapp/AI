@@ -30,7 +30,7 @@ Bonus: 28 Agustus 1945, 11 hari setelah proklamasi, koran Soeara Asia masih memu
 
 **Judul cadangan:** TUGAS AWAL PAK RT: MENGAWASI TETANGGA
 
-**Sampul:** Dibuat saat video dibuat, lewat skill flyer-carousel (PNG 1080x1920): gaya A (foto pria berpeci memegang HP + judul besar) dan gaya B (kupon kertas tua bercap merah 隣組 1944 di samping HP dengan gelembung chat Grup RT 05).
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya B disarankan):** https://github.com/mapharahapp/AI/blob/claude/project-thread-hj4htg/videos/sampul/flyer-carousel/png/04-129B-pak-rt-warisan-tentara-jepang-kupon-tonarigumi.png (kupon jatah kertas tua "TONARIGUMI · JAWA 1944 · Kelompok No. 05" bercap merah 隣組, ditandai "rekonstruksi", + kartu chat "Grup RT 05" 99+, judul PAK RT TERNYATA WARISAN TENTARA JEPANG!). Cadangan gaya A: https://github.com/mapharahapp/AI/blob/claude/project-thread-hj4htg/videos/sampul/flyer-carousel/png/03-129A-pak-rt-warisan-tentara-jepang-gaya-judul.png (judul yang sama di atas ilustrasi warga kampung Jawa membaca pengumuman di papan, label "Jawa · 1944"). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya B ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Pak RT Warisan Tentara Jepang · Titik Heran
 

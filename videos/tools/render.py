@@ -4248,6 +4248,134 @@ elif EP == "127":
         ("follow", "end", "fakta unik lagi besok pagi", LBL),
     ]
     FIX = {}  # the take was read as written; numbers in NUMS
+elif EP == "128":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo128.mp3"  # one v4 take, 32,24 s; Scribe heard "HP", "coding", "iPhone", "Apple", "Tim Cook", "Pak RT"
+    # right (TTS spellings hape, koding, aifon, Epel, Kuk, Erte); plain pauses tightened, the beats after "hape...",
+    # "lansia..." and "memeluknya..." kept; TARGET speeds the rest up
+    TIGHT = {"hape": 1.0, "lansia": 1.0, "memeluknya": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (4130253: an old woman's hands holding an iPhone, the app icons softened, not
+    # Masako Wakamiya; 11317: fingers playing a block puzzle on a phone; 3188: fingers on a white keyboard, then the age
+    # counter of skema_umur over it). The Higgsfield images of this batch (generated via MCP, 19 Dec 2026, one
+    # grandmother/home reference sheet; THE GRANNY is invented and never shows her face), framed by prep128.py:
+    # H1 (1990s CRT at night, a folded futon), H2b (waiting at a blank laptop at a quarter to midnight), H3 (hands
+    # coding, a pencil sketch of the doll stand), H4 (hands holding a phone with a hina doll game), H5/H5c (a hug from
+    # behind, the man's head hidden; an ear tip softened), H6 (her back to a golden stage). 4733 (scrolling code) and
+    # 6135627 (a real hina doll) are Pixabay; the CTA returns to 4130253 and ends on 7106312, the frame #129 opens on, so
+    # the two reels run into each other. skema128.py: umur (a counter 18 -> 60 and a CRT icon), tokyo (a map card of Japan, the red dot falls
+    # on Tokyo), surat (envelopes fly off unanswered, a "0 balasan" chip), lencana (a gold badge spins in).
+    SHOTS = [
+        (0, "biar", "img/4130253v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "foto stok, bukan Masako Wakamiya"}),
+        ("biar", "padahal", "clips/11317.mp4", 2.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.45, "tag": "video stok"}),
+        ("padahal", "hampir", "clips/3188.mp4", 1.0, "v", False, {"zoom": 0.06, "grade": "bright", "pos": 0.38, "tag": "video stok"}),
+        ("hampir", "masako", "clips/skema_umur.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("masako", "minta", "clips/skema_tokyo.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("minta", "jadi", "clips/skema_surat.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("jadi", "koding", "clips/4733.mp4", 3.0, "v", False, {"zoom": 0.08, "grade": "cold", "pos": 0.3, "tag": "video stok"}),
+        ("koding", "umur#2", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "bright", "tag": "ilustrasi"}),
+        ("umur#2", "rilis", "img/6135627v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "foto stok"}),
+        ("rilis", "bos", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("bos", "sampai", "img/H5.jpg", 0, "f", False, {"zoom": 0.07, "grade": "warm", "tag": "ilustrasi"}),
+        ("sampai", "dan", "img/H5c.jpg", 0, "f", False, {"zoom": 0.07, "grade": "warm", "tag": "ilustrasi"}),
+        ("dan", "follow", "clips/skema_lencana.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("follow", "pak", "img/4130253v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+        ("pak", "end", "img/7106312v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "biar", f"{{\\fs84}}{WT}NENEK 81 TAHUN\\N{{\\fs150}}{Y}BIKIN\\NGAME HP"),
+        ("biar", "padahal", f"{{\\fs84}}{WT}BIAR BISA\\N{{\\fs140}}{Y}NGALAHIN\\NANAK MUDA!"),
+        ("padahal", "masako", f"{{\\fs84}}{WT}BARU KENAL KOMPUTER\\N{{\\fs150}}{Y}HAMPIR\\NUMUR 60!"),
+        ("hampir", "masako", "kerja di bank 43 tahun, mulai umur 18", LBL),
+        ("masako", "minta", f"{{\\fs120}}{Y}MASAKO\\NWAKAMIYA\\N{{\\fs76}}{WT}PENSIUNAN BANK"),
+        ("masako", "minta", "81 tahun (2017) · Tokyo, Jepang", LBL),
+        ("minta", "nggak", f"{{\\fs76}}{WT}MINTA DEVELOPER BIKIN\\N{{\\fs130}}{Y}APLIKASI\\NLANSIA..."),
+        ("nggak", "jadi", f"{{\\fs170}}{Y}NGGAK\\N{{\\fs120}}DIGUBRIS"),
+        ("nggak", "jadi", "berulang kali tak ditanggapi (AFP)", LBL),
+        ("jadi", "umur#2", f"{{\\fs84}}{WT}JADI DIA\\N{{\\fs150}}{Y}BELAJAR\\NCODING"),
+        ("umur#2", "rilis", f"{{\\fs84}}{WT}UMUR 81, GAME\\N{{\\fs130}}{Y}IPHONE-NYA\\NRILIS"),
+        ("rilis", "bos", f"{{\\fs170}}{Y}HINADAN!"),
+        ("hinadan", "hinadan+0.2", FLASH, {"raw": True}),
+        ("rilis", "bos", "Feb 2017 · susun 12 boneka festival Hinamatsuri", LBL),
+        ("bos", "dan", f"{{\\fs76}}{WT}BOS APPLE, TIM COOK\\N{{\\fs130}}{Y}SAMPAI\\NMEMELUKNYA"),
+        ("bos", "dan", "WWDC 2017 · San Jose, AS", LBL),
+        ("dan", "follow", f"{{\\fs84}}{WT}DAN MENYEBUTNYA\\N{{\\fs150}}{Y}TERTUA\\NDI DUNIA!"),
+        ("tertua", "tertua+0.2", FLASH, {"raw": True}),
+        ("dan", "follow", "kata Tim Cook · WWDC 2017", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: Pak RT warisan tentara Jepang?", LBL),
+    ]
+    FIX = {"hape...": "HP...", "koding.": "coding.", "aifon-nya": "iPhone-nya", "Epel,": "Apple,", "Kuk,": "Cook,",
+           "Erte": "RT"}  # TTS spellings; the numbers are in NUMS
+elif EP == "129":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo129.mp3"  # one v4 take, 31,84 s; Scribe heard "Pak RT", "Tonarigumi", "1944", "1947", "grup WA RT" right
+    # (TTS spellings Erte, we-a erte); plain pauses tightened, the beats after "iuran...", "awalnya?", "jatah...",
+    # "terus..." and "tujuh..." kept; TARGET speeds the rest up
+    TIGHT = {"iuran": 1.0, "awalnya": 1.0, "jatah": 1.0, "terus": 1.0, "tujuh": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (7106312: a smiling man in a peci holding a phone, a stock model standing in
+    # for "Pak RT", the frame #128 ends on; 3431772: rupiah notes; then skema_cap: a red 隣組 seal slams onto old paper;
+    # 1283234: an eye peeking through wooden planks). The Higgsfield images of this batch (generated via MCP, 19 Dec
+    # 2026, one group-head/kampung reference sheet; THE GROUP HEAD is invented and never shows his face), framed by
+    # prep129.py: H1/H1c (1944 dusk, he pins a sheet on the notice board, villagers from behind; two cheeks softened),
+    # H2 (night porch meeting, blank coupons by an oil lamp), H3b (top-down: his hands write in a ledger, the scribbles
+    # softened), H4 (late 1945, the same lane with a small red-and-white flag), H5a/H5b (Tokyo 1947: a lane, the
+    # neighbourhood board taken down). 2553104 (an old handwritten ledger), 211414 (Jakarta rooftops today, vertical;
+    # it replaced 187690, an alley that turned out not to be in Indonesia), 130706 (a painted Yogyakarta lane) and 9490
+    # (thumbs on a phone) are Pixabay; the CTA returns to 7106312 and ends on the
+    # frame the reel opens on. skema129.py: cap (the 隣組 seal and "1944"), jawa (map card of Java, the red dot falls),
+    # hari (a calendar of 35 days, day 35 ringed), rt (the seal gives way to an "RT 05 / RW 03" sign over the rooftops),
+    # larang (a red "DILARANG" stamp over the faded seal on the Tokyo board), grup (a plain chat card "Grup RT 05" and a
+    # "99+" badge).
+    SHOTS = [
+        (0, "iuran", "img/7106312v.jpg", 0, "f", False, {"zoom": 0.06, "grade": "pop", "tag": "foto stok, ilustrasi Pak RT"}),
+        ("iuran", "padahal", "img/3431772v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("padahal", "tugas", "clips/skema_cap.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("tugas", "tahun", "img/1283234v.jpg", 0, "f", False, {"zoom": "punch", "grade": "bw", "tag": "foto stok"}),
+        ("tahun", "tonarigumi", "img/H1c.jpg", 0, "f", False, {"zoom": 0.08, "grade": "aged", "tag": "ilustrasi"}),
+        ("tonarigumi", "kumpul", "clips/skema_jawa.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("kumpul", "bagi", "clips/skema_hari.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("bagi", "dan", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "aged", "tag": "ilustrasi"}),
+        ("dan", "soal", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "aged", "tag": "ilustrasi"}),
+        ("soal", "jepang#3", "img/2553104v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "sepia", "tag": "foto stok"}),
+        ("jepang#3", "jadi", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "aged", "tag": "ilustrasi"}),
+        ("jadi", "di#2", "clips/skema_rt.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("di#2", "dilarang", "img/H5a.jpg", 0, "f", False, {"zoom": 0.08, "grade": "cold", "tag": "ilustrasi"}),
+        ("dilarang", "di#3", "clips/skema_larang.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("di#3", "sampai", "clips/130706.mp4", 4.0, "v", False, {"zoom": 0.06, "grade": "pop", "pos": 0.75, "tag": "video stok"}),
+        ("sampai", "follow", "clips/skema_grup.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("follow", "end", "img/7106312v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "padahal", f"{{\\fs84}}{WT}PAK RT\\N{{\\fs116}}{Y}NAGIH IURAN..."),
+        ("padahal", "tugas", f"{{\\fs76}}{WT}PADAHAL JABATANNYA\\N{{\\fs120}}{Y}WARISAN\\N{{\\fs110}}TENTARA JEPANG!"),
+        ("jepang", "jepang+0.2", FLASH, {"raw": True}),
+        ("tugas", "mengawasi", f"{{\\fs84}}{WT}TUGAS\\N{{\\fs150}}{Y}AWALNYA?"),
+        ("mengawasi", "tahun", f"{{\\fs150}}{Y}MENGAWASI\\N{{\\fs110}}TETANGGA!"),
+        ("tahun", "kumpul", f"{{\\fs84}}{WT}JAWA, 1944:\\N{{\\fs140}}{Y}TONARIGUMI"),
+        ("tahun", "kumpul", "10–20 keluarga per kelompok · Jawa Hokokai", LBL),
+        ("kumpul", "bagi", f"{{\\fs84}}{WT}KUMPUL TIAP\\N{{\\fs170}}{Y}35 HARI"),
+        ("bagi", "dan", f"{{\\fs84}}{WT}BAGI\\N{{\\fs150}}{Y}KUPON\\NJATAH..."),
+        ("dan", "jepang#3", f"{{\\fs84}}{WT}DAN\\N{{\\fs130}}{Y}MELAPOR\\NSOAL WARGA"),
+        ("jepang#3", "jadi", f"{{\\fs84}}{WT}JEPANG KALAH,\\N{{\\fs130}}{Y}SISTEMNYA\\NJALAN TERUS"),
+        ("jepang#3", "jadi", "28 Agu 1945: penjagaan tonarigumi diminta tetap jalan", LBL),
+        ("jadi", "di#2", f"{{\\fs84}}{WT}JADI\\N{{\\fs130}}{Y}RUKUN\\NTETANGGA"),
+        ("di#2", "dilarang", f"{{\\fs84}}{WT}DI JEPANG\\N{{\\fs150}}{Y}SENDIRI?"),
+        ("dilarang", "di#3", f"{{\\fs84}}{WT}DI JEPANG?\\N{{\\fs150}}{Y}DILARANG\\N1947"),
+        ("dilarang", "dilarang+0.2", FLASH, {"raw": True}),
+        ("dilarang", "di#3", "perintah pendudukan Sekutu · hidup lagi setelah 1951", LBL),
+        ("di#3", "follow", f"{{\\fs84}}{WT}DI SINI AWET SAMPAI\\N{{\\fs150}}{Y}GRUP\\NWA RT!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "fakta unik lagi besok pagi", LBL),
+    ]
+    FIX = {"Erte": "RT", "we-a": "WA", "erte!": "RT!"}  # TTS spellings; the numbers are in NUMS
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -6237,6 +6365,9 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
                 ("dua ribu dua puluh dua", "2022")],
         "126": [("lima ratus peso!", "500 peso!"), ("seratus lima puluh juta", "150 juta")],
         "127": [("dua ton", "2 ton"), ("dua ribu delapan belas.", "2018."), ("satu jam.", "1 jam.")],
+        "128": [("delapan puluh satu", "81"), ("enam puluh!", "60!"), ("delapan puluh satu,", "81,")],
+        "129": [("sembilan belas empat puluh empat,", "1944,"), ("tiga puluh lima", "35"),
+                ("sembilan belas empat puluh tujuh...", "1947...")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
                 ("sembilan puluh derajat!", "90 derajat!"), ("jam sepuluh malam...", "jam 10 malam..."),
                 ("dua ratus sembilan puluh delapan tiang...", "298 tiang...")],
