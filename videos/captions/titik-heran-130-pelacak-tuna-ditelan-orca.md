@@ -30,7 +30,7 @@ Bonus: pelacak tuna lain dari tim yang sama pernah terdampar di Whitsand Bay, Co
 
 **Judul cadangan:** 77 KALI MAKAN DALAM 11 HARI: KETAHUAN DARI PELACAK TUNA
 
-**Sampul:** dibuat saat video dibuat (skill flyer-carousel, gaya A dan B; ide gaya B: pelacak hitam seukuran cerutu di pasir basah + label suhu 18 → 32 °C + penanda 77x makan).
+**Sampul:** dua pilihan dari skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4 grid profil), file di `videos/sampul/flyer-carousel/png/`: **01-130A** (gaya A: judul di atas sirip orca di laut malam) dan **02-130B** (gaya B: kartu data pelacak "18,4 → 32,4 °C · 20 detik · 11 hari · 77 kali makan" + cap merah DIDUGA ORCA di atas pelacak di pantai, rekonstruksi). Rekomendasi: **B**.
 
 **Nama audio (opsional):** Pelacak Tuna di Perut Orca · Titik Heran
 

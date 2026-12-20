@@ -32,7 +32,7 @@ Bonus: dari ratusan laron yang muter-muter di lampu, yang berhasil jadi raja ata
 
 **Judul cadangan:** LARON BUKAN SUKA CAHAYA... DIA SALAH KIRA
 
-**Sampul:** dibuat saat video dibuat (skill flyer-carousel, gaya A dan B; ide gaya B: lantai keramik putih penuh sayap laron rontok di bawah bohlam + ikon panah melingkar TERJEBAK).
+**Sampul:** dua pilihan dari skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4 grid profil), file di `videos/sampul/flyer-carousel/png/`: **03-131A** (gaya A: judul di atas lampu teras yang dikerubungi laron) dan **04-131B** (gaya B: papan kuning AWAS! JEBAKAN LARON + catatan "lampu dikira langit" di atas lantai penuh sayap laron). Rekomendasi: **B**.
 
 **Nama audio (opsional):** Laron Terjebak Lampu · Titik Heran
 

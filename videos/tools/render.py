@@ -4376,6 +4376,124 @@ elif EP == "129":
         ("follow", "end", "fakta unik lagi besok pagi", LBL),
     ]
     FIX = {"Erte": "RT", "we-a": "WA", "erte!": "RT!"}  # TTS spellings; the numbers are in NUMS
+elif EP == "130":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo130.mp3"  # one v4 take, 32,72 s; Scribe heard "orca", "Prancis", "seratus tujuh puluh lima" right (TTS
+    # spelling orka, so v4 does not read the c as "ch"); plain pauses tightened, the beats after "ini...", "merekam...",
+    # "panas..." and "makan..." kept; TARGET speeds the rest up
+    TIGHT = {"ini": 1.0, "merekam": 1.0, "panas": 1.0, "makan": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (1469753: a caught yellowfin tuna held up on a boat, the angler's face and the
+    # outboard logo cut away, not the tuna of the study; 9125058: a wild orca pod; 110314: an orca opening its mouth and
+    # 110312: an orca's white belly, both in an aquarium). The Higgsfield images of this batch (generated via MCP, 20 Dec
+    # 2026, one tuna/tag reference sheet; the tuna, the tag and the orca are invented), framed by prep130.py: H1 (gloved
+    # hands hold the tag over the tuna in a sling, no face), H2 (the tuna races up to the full moon), H3 (an orca's fin in
+    # the moonlit sea, the tuna fading below; no blood), H4 (the tag on a sunrise beach), H5 (a hand picks it up; the
+    # engraved line cannot be read). 2434070 (two orcas in a marine park) is Pixabay; the CTA ends on 34672 (real laron on
+    # a stump), the frame #131 opens on, so the pagi reel runs into the sore one. skema130.py: cornwall (2683 Cornwall
+    # cliffs, a map card of western Europe, the red dot falls on Cornwall), suhu (a temperature line 18,4 -> 32,4 °C in 20
+    # seconds over the darkened H2), makan (a counter 0 -> 77 over the darkened orca belly), prancis (H5 with a map card,
+    # a red dot falls on the French Atlantic coast).
+    SHOTS = [
+        (0, "yang", "img/1469753v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "foto stok, bukan tuna di kisah ini"}),
+        ("yang", "perut", "img/9125058v.jpg", 0, "f", False, {"zoom": "punch", "grade": "cold", "tag": "foto stok"}),
+        ("perut", "pelacaknya", "clips/110314.mp4", 4.0, "v", False, {"zoom": 0.06, "grade": "cold", "pos": 0.42, "tag": "video stok, orca akuarium"}),
+        ("pelacaknya", "tuna#2", "clips/110312.mp4", 3.0, "v", False, {"zoom": 0.07, "grade": "cold", "pos": 0.35, "tag": "video stok, orca akuarium"}),
+        ("tuna#2", "dipasangi", "clips/skema_cornwall.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("dipasangi", "suatu", "img/H1.jpg", 0, "f", False, {"zoom": "punch", "grade": "cold", "tag": "ilustrasi"}),
+        ("suatu", "melonjak", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "night", "tag": "ilustrasi"}),
+        ("melonjak", "artinya", "clips/skema_suhu.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("artinya", "diduga", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "cold", "tag": "ilustrasi"}),
+        ("diduga", "sebelas", "img/2434070v.jpg", 0, "f", False, {"zoom": "punch", "grade": "cold", "tag": "foto stok"}),
+        ("sebelas", "lalu", "clips/skema_makan.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("lalu", "hanyut", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("hanyut", "follow", "clips/skema_prancis.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("follow", "end", "img/34672v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "yang", f"{{\\fs84}}{WT}ILMUWAN MELACAK\\N{{\\fs150}}{Y}IKAN\\NTUNA..."),
+        (0, "pelacaknya", "diduga kuat orca · Scientific Reports 2024", LBL),
+        ("yang", "pelacaknya", f"{{\\fs76}}{WT}YANG TEREKAM MALAH\\N{{\\fs150}}{Y}PERUT\\NORCA!"),
+        ("perut", "perut+0.2", FLASH, {"raw": True}),
+        ("pelacaknya", "dari", f"{{\\fs84}}{WT}PELACAKNYA\\N{{\\fs130}}{Y}TERUS\\NMEREKAM..."),
+        ("dari", "tuna#2", f"{{\\fs84}}{WT}DARI\\N{{\\fs170}}{Y}DALAM!"),
+        ("tuna#2", "suatu", f"{{\\fs84}}{WT}TUNA {Y}175 CM{WT}\\N{{\\fs130}}{Y}DIPASANGI\\NPELACAK"),
+        ("tuna#2", "suatu", "Cornwall, Inggris · 2 Nov 2018", LBL),
+        ("suatu", "melonjak", f"{{\\fs84}}{WT}SUATU\\N{{\\fs150}}{Y}MALAM..."),
+        ("suatu", "artinya", "Teluk Biskaya · 7 Agu 2019", LBL),
+        ("melonjak", "artinya", f"{{\\fs84}}{WT}SUHU PELACAK\\N{{\\fs150}}{Y}MELONJAK!"),
+        ("artinya", "diduga", f"{{\\fs84}}{WT}DITELAN HEWAN\\N{{\\fs130}}{Y}BERDARAH\\NPANAS..."),
+        ("diduga", "sebelas", f"{{\\fs84}}{WT}DIDUGA KUAT\\N{{\\fs170}}{Y}ORCA"),
+        ("orka#2", "orka#2+0.2", FLASH, {"raw": True}),
+        ("diduga", "sebelas", "hiu putih tidak sehangat itu (35,9 °C)", LBL),
+        ("sebelas", "lalu", f"{{\\fs84}}{WT}11 HARI\\N{{\\fs130}}{Y}77 KALI\\NMAKAN"),
+        ("sebelas", "lalu", "±7 kali sehari · tercatat dari dalam perut", LBL),
+        ("lalu", "hanyut", f"{{\\fs84}}{WT}LALU\\N{{\\fs130}}{Y}DIMUNTAH-\\NKAN..."),
+        ("hanyut", "follow", f"{{\\fs84}}{WT}HANYUT KE\\N{{\\fs130}}{Y}PANTAI\\NPRANCIS!"),
+        ("hanyut", "follow", "dikembalikan warga yang menemukannya", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: rahasia laron di lampu rumahmu", LBL),
+    ]
+    FIX = {"orka!": "orca!", "orka.": "orca."}  # TTS spelling; the numbers are in NUMS
+elif EP == "131":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo131.mp3"  # one v4 take, 32,00 s; Scribe heard "ngerubungin", "matiin", "Titik Heran" right; plain pauses
+    # tightened, the beats after "hujan...", "terbalik...", "terang..." and "mendekat..." kept; TARGET speeds the rest up
+    TIGHT = {"hujan": 1.0, "terbalik": 1.0, "terang": 1.0, "mendekat": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay footage opens the reel (34672: real laron on a stump, the frame #130 ends on; 102: a glowing bulb;
+    # 3418630: a heap of shed termite wings; 27452: a red dragonfly taking off in slow motion, not footage of the study).
+    # The Higgsfield images of this batch (generated via MCP, 20 Dec 2026, one laron/terrace reference sheet; no people),
+    # framed by prep131.py: H1 (the terrace bulb after rain, a swarm of laron, the blue basin), H2 (laron flying over wet
+    # rice fields at dusk, backs to the sky), H3b (the retake of H3: a laron flying upside down just above the bulb), H4
+    # (the next morning: shed wings on the tiles, a palm-fibre broom), H5 (long-exposure trails circling the bulb).
+    # The CTA ends on 34672, the frame the reel opens on. skema131.py: kosta (27452 with a map card of Central America,
+    # the red dot falls on Monteverde, Costa Rica), balik (a laron icon flies over a bulb icon, flips belly-up and
+    # tumbles), punggung (a laron in side view with its back arrow to the moon, then tilting to a bulb beside it),
+    # gerak (three traces round a bulb: BERPUTAR, MOGOK, TERBALIK).
+    SHOTS = [
+        (0, "tiap", "img/34672v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "foto stok"}),
+        ("tiap", "padahal", "clips/102.mp4", 3.0, "v", False, {"zoom": 0.06, "grade": "warm", "pos": 0.5, "tag": "video stok"}),
+        ("padahal", "kamera", "img/3418630v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("kamera", "terbalik", "clips/skema_kosta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok, bukan rekaman studi · skema"}),
+        ("terbalik", "ternyata", "clips/skema_balik.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("ternyata", "serangga#2", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("serangga#2", "di", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "dusk", "tag": "ilustrasi"}),
+        ("di", "lampu#2", "clips/skema_punggung.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("lampu#2", "atau", "clips/skema_gerak.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("atau", "jadi", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("jadi", "kirim", "img/H5.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("kirim", "follow", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "bright", "tag": "ilustrasi"}),
+        ("follow", "end", "img/34672v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "tiap", f"{{\\fs150}}{Y}LARON\\N{{\\fs84}}{WT}NGERUBUNGIN LAMPU"),
+        ("tiap", "padahal", f"{{\\fs84}}{WT}TIAP\\N{{\\fs130}}{Y}HABIS\\NHUJAN..."),
+        ("padahal", "kamera", f"{{\\fs84}}{WT}PADAHAL ITU\\N{{\\fs150}}{Y}JEBAKAN!"),
+        ("jebakan", "jebakan+0.2", FLASH, {"raw": True}),
+        ("kamera", "terbalik", f"{{\\fs76}}{WT}KAMERA SUPER CEPAT\\N{{\\fs120}}{Y}MENANGKAP..."),
+        ("kamera", "terbalik", "Imperial College London · Kosta Rika · Nature Communications 2024", LBL),
+        ("terbalik", "ternyata", f"{{\\fs120}}{Y}TERBANG\\NTERBALIK...\\N{{\\fs84}}{WT}LALU JATUH!"),
+        ("ternyata", "serangga#2", f"{{\\fs84}}{WT}TERNYATA\\N{{\\fs170}}{Y}BUKAN\\N{{\\fs84}}{WT}TERTARIK CAHAYA"),
+        ("serangga#2", "di", f"{{\\fs76}}{WT}PUNGGUNGNYA SELALU KE\\N{{\\fs130}}{Y}ARAH\\NPALING TERANG"),
+        ("serangga#2", "di", "studi pada ngengat, capung & serangga malam lain", LBL),
+        ("di", "lampu#2", f"{{\\fs84}}{WT}DI ALAM, ITU\\N{{\\fs170}}{Y}LANGIT"),
+        ("lampu#2", "atau", f"{{\\fs84}}{WT}LAMPU DIKIRA\\N{{\\fs150}}{Y}LANGIT!"),
+        ("atau", "jadi", f"{{\\fs84}}{WT}ATAU\\N{{\\fs150}}{Y}TERBALIK!"),
+        ("jadi", "mereka#4", f"{{\\fs84}}{WT}JADI MEREKA\\N{{\\fs130}}{Y}BUKAN\\NMENDEKAT..."),
+        ("mereka#4", "kirim", f"{{\\fs84}}{WT}MEREKA\\N{{\\fs150}}{Y}TERJEBAK!"),
+        ("terjebak", "terjebak+0.2", FLASH, {"raw": True}),
+        ("kirim", "follow", f"{{\\fs76}}{WT}KIRIM KE TEMAN YANG\\N{{\\fs120}}{Y}LANGSUNG\\NMATIIN LAMPU"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "fakta unik lagi besok pagi", LBL),
+    ]
+    FIX = {}  # the TTS input says "Titik Heran"; prep131.py vo merges the two words into "@titikheran!" in w131.json
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -6366,6 +6484,9 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "126": [("lima ratus peso!", "500 peso!"), ("seratus lima puluh juta", "150 juta")],
         "127": [("dua ton", "2 ton"), ("dua ribu delapan belas.", "2018."), ("satu jam.", "1 jam.")],
         "128": [("delapan puluh satu", "81"), ("enam puluh!", "60!"), ("delapan puluh satu,", "81,")],
+        "130": [("seratus tujuh puluh lima", "175"), ("delapan belas", "18"), ("tiga puluh dua", "32"),
+                ("tujuh puluh tujuh", "77"), ("sebelas", "11")],
+        "131": [],
         "129": [("sembilan belas empat puluh empat,", "1944,"), ("tiga puluh lima", "35"),
                 ("sembilan belas empat puluh tujuh...", "1947...")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
