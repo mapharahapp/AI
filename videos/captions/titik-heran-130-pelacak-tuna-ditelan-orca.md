@@ -30,7 +30,7 @@ Bonus: pelacak tuna lain dari tim yang sama pernah terdampar di Whitsand Bay, Co
 
 **Judul cadangan:** 77 KALI MAKAN DALAM 11 HARI: KETAHUAN DARI PELACAK TUNA
 
-**Sampul:** dua pilihan dari skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4 grid profil), file di `videos/sampul/flyer-carousel/png/`: **01-130A** (gaya A: judul di atas sirip orca di laut malam) dan **02-130B** (gaya B: kartu data pelacak "18,4 → 32,4 °C · 20 detik · 11 hari · 77 kali makan" + cap merah DIDUGA ORCA di atas pelacak di pantai, rekonstruksi). Rekomendasi: **B**.
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya A pilihan Arif, 20 Des):** https://github.com/mapharahapp/AI/blob/claude/project-thread-52n7gg/videos/sampul/flyer-carousel/png/01-130A-pelacak-tuna-perut-orca-gaya-judul.png (judul PELACAK TUNA INI MALAH MEREKAM PERUT ORCA di atas ilustrasi sirip orca dan tuna di laut malam). Cadangan gaya B: https://github.com/mapharahapp/AI/blob/claude/project-thread-52n7gg/videos/sampul/flyer-carousel/png/02-130B-pelacak-tuna-perut-orca-kartu-data.png (kartu data pelacak "18,4 → 32,4 °C · 20 detik · 11 hari · 77 kali makan" + cap merah DIDUGA ORCA, rekonstruksi). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya A ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Pelacak Tuna di Perut Orca · Titik Heran
 

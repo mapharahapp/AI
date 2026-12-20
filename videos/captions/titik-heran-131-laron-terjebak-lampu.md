@@ -32,7 +32,7 @@ Bonus: dari ratusan laron yang muter-muter di lampu, yang berhasil jadi raja ata
 
 **Judul cadangan:** LARON BUKAN SUKA CAHAYA... DIA SALAH KIRA
 
-**Sampul:** dua pilihan dari skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4 grid profil), file di `videos/sampul/flyer-carousel/png/`: **03-131A** (gaya A: judul di atas lampu teras yang dikerubungi laron) dan **04-131B** (gaya B: papan kuning AWAS! JEBAKAN LARON + catatan "lampu dikira langit" di atas lantai penuh sayap laron). Rekomendasi: **B**.
+**Sampul (PNG 1080x1920, skill flyer-carousel; gaya A pilihan Arif, 20 Des):** https://github.com/mapharahapp/AI/blob/claude/project-thread-52n7gg/videos/sampul/flyer-carousel/png/03-131A-laron-di-lampu-terjebak-gaya-judul.png (judul LARON DI LAMPUMU SEBENARNYA TERJEBAK di atas ilustrasi lampu teras yang dikerubungi laron). Cadangan gaya B: https://github.com/mapharahapp/AI/blob/claude/project-thread-52n7gg/videos/sampul/flyer-carousel/png/04-131B-laron-di-lampu-terjebak-papan-awas.png (papan kuning AWAS! JEBAKAN LARON + catatan "lampu dikira langit"). Keduanya juga di /mnt/project-files/sampul/flyer-carousel/. Unggah PNG gaya A ini sebagai sampul Reels.
 
 **Nama audio (opsional):** Laron Terjebak Lampu · Titik Heran
 
