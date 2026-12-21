@@ -309,4 +309,25 @@ Cara memasukkan tanpa merusak cerita: jangan di dalam video (video tetap fakta m
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir ikut take Akram).
+Video final: `videos/titik-heran-132-ibu-monyet-benang-gigi-rambut-turis.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (30,88 dtk, 268 kredit ElevenLabs; cek Scribe 170 kredit: "Lopburi", "Thailand", "lebay" terdengar benar, 64 kata cocok), 2 jeda biasa dirapatkan (30,88 -> 30,68 dtk; jeda setelah "gigi...", "nonton..." dan "dulu..." tetap), tempo 1,036. Master -14,9 LUFS, true peak -2,4 dBFS. Watermark @titikheran samar di tengah. Label seri merah "SATWA KAYAK KITA · SPESIAL HARI IBU" di pojok kiri atas sepanjang video. Gambar Higgsfield via MCP 21 Des 2026 (Nano Banana 2 dengan character sheet 132-CS; H3 diulang). Skema dari `videos/tools/skema132.py`, bingkai dari `prep132.py`.
+
+**Perubahan dari storyboard:** **H3 diulang**: take pertama menaruh rambut melintang di dahi; take kedua (referensi 132-CS + H2) menaruh rambut tepat di antara gigi depan. Foto 4550160 dipakai tiga kali di 0–5,1 dtk (lebar, lalu crop rapat ke mulut, lalu punch-in di "manusia"), jadi detik 0 adalah foto asli monyet ekor panjang dengan benang di gigi (diberi label "di Bali" karena memang difoto di Ubud). Foto arca 3219514 jadi latar pembuka skema peta. Label kecil "jumlah helai sama" tidak dipasang (jedanya hanya 0,6 dtk); faktanya ada di naskah bagian sumber. H5 (opsional sampul) tidak dibuat: sampul memakai H3 dan H2. Frame terakhir = foto rangkong 5606205 = frame pertama #133 (sambungan ke episode sore).
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–0,93 | Ibu monyet ini | `[excited]` | Monyet ekor panjang memegang benang di depan gigi, zoom pelan | Pixabay i:4550160 ("foto stok: monyet ekor panjang di Bali") | IBU MONYET INI |
+| 0,93–1,73 | ngajarin anaknya | `[excited]` | Induk dan bayi monyet di dinding laterit Lopburi | Pixabay i:2811047 ("foto stok: Lopburi, Thailand") | NGAJARIN / ANAKNYA |
+| 1,73–3,10 | bersihin gigi... | `[excited]` | Foto yang sama dengan detik 0, crop rapat ke mulut dan benang | Pixabay i:4550160 (crop) | BERSIHIN / GIGI... |
+| 3,10–5,10 | pakai rambut manusia! | `[dramatic]` | Crop yang sama, punch-in; kilat putih di "manusia" | Pixabay i:4550160 (crop) | PAKAI RAMBUT / MANUSIA! |
+| 5,10–7,33 | Rambutnya dicabut dari kepala turis! | `[curious]` | Induk monyet duduk di kepala turis (dari belakang, wajah tak terlihat) menarik sehelai rambut | Higgsfield 132-H1 ("ilustrasi") | DICABUT DARI / KEPALA / TURIS! · kecil "tercatat sejak 2004 di Lopburi" |
+| 7,33–9,07 | Dan kalau anaknya nonton... | `[excited]` | Induk flossing di batu laterit, anaknya menatap | Higgsfield 132-H2 ("ilustrasi") | KALAU ANAKNYA / NONTON... |
+| 9,07–10,83 | gayanya jadi lebay! | `[excited]` | Pose berlebihan, rambut di antara gigi, anak di depan, punch-in; kilat putih di "lebay" | Higgsfield 132-H3 ("ilustrasi") | GAYANYA JADI / LEBAY! |
+| 10,83–13,43 | Ini monyet ekor panjang di Lopburi, Thailand. | `[curious]` | Arca Buddha Prang Sam Yot dengan monyet di pangkuannya, lalu kartu peta Asia Tenggara: titik merah jatuh di Lopburi, Thailand menyala, titik kecil "Bali" | Pixabay i:3219514 + skema_lopburi ("foto stok · skema") | MONYET DI / LOPBURI, / THAILAND · kecil "monyet ekor panjang, sejenis monyet Uluwatu" |
+| 13,43–14,90 | Tujuh induk diamati: | `[dramatic]` | Keluarga monyet berpelukan di dinding laterit | Pixabay i:1710828 ("foto stok") | 7 INDUK / DIAMATI · kecil "PLoS ONE 2009 · Lopburi, Feb 2008" |
+| 14,90–19,67 | di depan anaknya, gerakannya lebih lama, diulang-ulang, banyak jeda. | `[dramatic]` | Dua kolom TANPA ANAK / ANAKNYA NONTON di atas H2 yang digelapkan; tiga baris muncul ikut kata: batang pendek vs panjang, satu garis vs bolak-balik, batang utuh vs putus-putus (tanpa angka) | skema_banding ("skema") | DI DEPAN / ANAKNYA: |
+| 19,67–22,60 | Peneliti menduga, mereka sedang mengajari. | `[curious]` | Induk monyet dan bayinya di dahan pohon | Pixabay v:145303 dtk 2 ("video stok") | PENELITI MENDUGA / MEREKA / MENGAJARI |
+| 22,60–24,20 | Persis ibu kita dulu... | `[excited]` | Induk memeluk anaknya di dahan, daun hijau | Pixabay v:180674 ("video stok") | PERSIS / IBU KITA / DULU... |
+| 24,20–26,17 | yang tiap malam nyuruh sikat gigi! | `[excited]` | Tangan ibu menuang pasta gigi ke sikat anak (tangan saja, tanpa merek) | Higgsfield 132-H4 ("ilustrasi") | TIAP MALAM NYURUH / SIKAT / GIGI! · kecil "kirim ke ibumu yang dulu tiap malam nyuruh kamu sikat gigi" |
+| 26,17–30,00 | Follow, nanti sore: burung antar makanan ke tembok! | `[curious]` | Rangkong papan jantan melempar buah di ujung paruh, zoom keluar (frame pertama #133) | Pixabay i:5606205 ("foto stok") | FOLLOW / @titikheran · kecil "nanti sore: burung antar makanan ke tembok" |
+
+Sampul (flyer-carousel, `videos/sampul/flyer-carousel/png/`): **01-132A** (gaya A: judul "Ibu monyet ngajarin anaknya bersihin gigi pakai rambut turis!" di atas induk monyet yang menggigit sehelai rambut, ilustrasi H3) dan **02-132B** (gaya B: kemasan buatan kita "BENANG GIGI · RAMBUT TURIS · 100% ASLI" dengan sehelai rambut keluar dari kemasan + catatan "dicabut langsung!", di atas induk yang flossing di depan anaknya, ilustrasi H2). Keduanya memakai label seri. Rekomendasi: **A**.

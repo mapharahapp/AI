@@ -4494,6 +4494,129 @@ elif EP == "131":
         ("follow", "end", "fakta unik lagi besok pagi", LBL),
     ]
     FIX = {}  # the TTS input says "Titik Heran"; prep131.py vo merges the two words into "@titikheran!" in w131.json
+elif EP == "132":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo132.mp3"  # one v4 take, 30,93 s; Scribe heard "Lopburi", "Thailand", "lebay" right; plain pauses
+    # tightened, the beats after "gigi...", "nonton..." and "dulu..." kept
+    TIGHT = {"gigi": 1.0, "nonton": 1.0, "dulu": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # the series pill (Arif, 21 Dec 2026: every animal-acting-like-us reel is "Satwa Kayak Kita"), top left, under the
+    # shot tags (y 60) and above the titles (y 300)
+    PILL = "{\\fs30\\bord10\\shad0\\3c&H2D32EB&\\3a&H00&\\1c&HFFFFFF&}SATWA KAYAK KITA\\N{\\fs22}SPESIAL HARI IBU"
+    # Real Pixabay photos open the reel (4550160: a long-tailed macaque in Ubud, Bali, holding a thread at its teeth,
+    # not a Lopburi monkey; 2811047: a mother and baby at a laterite wall in Lopburi). The Higgsfield images of this
+    # batch (generated via MCP, 21 Dec 2026, one mother/infant reference sheet; the monkeys and the tourist are
+    # invented), framed by prep132.py: H1 (the mother on a tourist's head pulling one hair up, the tourist from behind),
+    # H2 (flossing on a laterite block, the infant staring), H3 (the exaggerated pose, the hair between her teeth),
+    # H4 (a mother's hand puts toothpaste on a child's brush; hands only). 1710828 (a family hugging at a laterite
+    # wall), 145303 and 180674 (mothers with babies in trees) are Pixabay; the CTA ends on 5606205 (a male great
+    # hornbill tossing fruit), the frame #133 opens on. skema132.py: lopburi (3219514, the Buddha at Prang Sam Yot with
+    # monkeys, then a map card of Southeast Asia: Thailand lit, the red dot falls on Lopburi, a small dot on Bali) and
+    # banding (two columns TANPA ANAK / ANAKNYA NONTON, three rows lebih lama, diulang-ulang, banyak jeda; no numbers).
+    SHOTS = [
+        (0, "ngajarin", "img/4550160v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "foto stok: monyet ekor panjang di Bali"}),
+        ("ngajarin", "bersihin", "img/2811047v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "warm", "tag": "foto stok: Lopburi, Thailand"}),
+        ("bersihin", "pakai", "img/4550160t.jpg", 0, "f", False, {"zoom": 0.06, "grade": "pop", "tag": "foto stok: monyet ekor panjang di Bali"}),
+        ("pakai", "rambutnya", "img/4550160t.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok: monyet ekor panjang di Bali"}),
+        ("rambutnya", "dan", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("dan", "gayanya", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("gayanya", "ini#2", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("ini#2", "tujuh", "clips/skema_lopburi.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("tujuh", "di#2", "img/1710828v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "foto stok"}),
+        ("di#2", "peneliti", "clips/skema_banding.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("peneliti", "persis", "clips/145303.mp4", 2.0, "v", False, {"zoom": 0.05, "grade": "base", "pos": 0.5, "tag": "video stok"}),
+        ("persis", "yang", "clips/180674v.mp4", 0, "v", False, {"zoom": 0.05, "grade": "base", "tag": "video stok"}),
+        ("yang", "follow", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "warm", "tag": "ilustrasi"}),
+        ("follow", "end", "img/5606205v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "end", PILL, {"style": "Label", "pos": (7, 40, 112)}),
+        (0, "ngajarin", f"{{\\fs84}}{WT}IBU MONYET INI"),
+        ("ngajarin", "bersihin", f"{{\\fs84}}{WT}NGAJARIN\\N{{\\fs150}}{Y}ANAKNYA"),
+        ("bersihin", "pakai", f"{{\\fs84}}{WT}BERSIHIN\\N{{\\fs150}}{Y}GIGI..."),
+        ("pakai", "rambutnya", f"{{\\fs84}}{WT}PAKAI RAMBUT\\N{{\\fs150}}{Y}MANUSIA!"),
+        ("manusia", "manusia+0.2", FLASH, {"raw": True}),
+        ("rambutnya", "dan", f"{{\\fs76}}{WT}DICABUT DARI\\N{{\\fs130}}{Y}KEPALA\\NTURIS!"),
+        ("rambutnya", "dan", "tercatat sejak 2004 di Lopburi", LBL),
+        ("dan", "gayanya", f"{{\\fs84}}{WT}KALAU ANAKNYA\\N{{\\fs130}}{Y}NONTON..."),
+        ("gayanya", "ini#2", f"{{\\fs84}}{WT}GAYANYA JADI\\N{{\\fs170}}{Y}LEBAY!"),
+        ("lebay", "lebay+0.2", FLASH, {"raw": True}),
+        ("ini#2", "tujuh", f"{{\\fs84}}{WT}MONYET DI\\N{{\\fs130}}{Y}LOPBURI,\\NTHAILAND"),
+        ("ini#2", "tujuh", "monyet ekor panjang, sejenis monyet Uluwatu", LBL),
+        ("tujuh", "di#2", f"{{\\fs170}}{Y}7 INDUK\\N{{\\fs84}}{WT}DIAMATI"),
+        ("tujuh", "di#2", "PLoS ONE 2009 · Lopburi, Feb 2008", LBL),
+        ("di#2", "peneliti", f"{{\\fs84}}{WT}DI DEPAN\\N{{\\fs150}}{Y}ANAKNYA:"),
+        ("peneliti", "persis", f"{{\\fs76}}{WT}PENELITI MENDUGA\\N{{\\fs130}}{Y}MEREKA\\NMENGAJARI"),
+        ("persis", "yang", f"{{\\fs84}}{WT}PERSIS\\N{{\\fs150}}{Y}IBU KITA\\NDULU..."),
+        ("yang", "follow", f"{{\\fs72}}{WT}TIAP MALAM NYURUH\\N{{\\fs130}}{Y}SIKAT\\NGIGI!"),
+        ("tiap", "follow", "kirim ke ibumu yang dulu\\Ntiap malam nyuruh kamu sikat gigi", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: burung antar makanan ke tembok", LBL),
+    ]
+    FIX = {}
+elif EP == "133":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo133.mp3"  # one v4 take, 29,73 s; Scribe heard "rangkong papan", "Sumatera", "menembok" right; the beats
+    # after "istrinya...", "dari...", "rontok..." and "keluar..." kept, plain pauses tightened only a little
+    TIGHT = {"istrinya": 1.0, "dari": 1.0, "rontok": 1.0, "keluar": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    PILL = "{\\fs30\\bord10\\shad0\\3c&H2D32EB&\\3a&H00&\\1c&HFFFFFF&}SATWA KAYAK KITA\\N{\\fs22}SPESIAL HARI IBU"
+    # Real Pixabay photos open the reel (5606205: a male great hornbill tossing a piece of fruit, the frame #132 ends on;
+    # 7996382: an Indian grey hornbill beside its open nest hole, another species, labelled so). The Higgsfield images of
+    # this batch (generated via MCP, 21 Dec 2026, one reference sheet of the female, the male and the sealed nest),
+    # framed by prep133.py: H1/H1t (the sealed entrance, her bill tip in the slit; cut close to the dry plaster), H2/H2t
+    # (inside the hollow among shed feathers, one egg), H3 (the male passes a fruit into the slit), H4 (the opened nest,
+    # the female stretching a new wing), H5 (the half-grown chick at the opening with a lump of plaster). 214669 (a great
+    # hornbill on a canopy) is Pixabay. The reel ends on 5606205, the frame it opens on. skema133.py: sumatra (214669
+    # with a map card of Indonesia, the red dot falls on Sumatra), sarang (a cross-section of the trunk: the hollow, the
+    # female on her eggs, the wall and the slit), bulan (weeks 1 -> 10 counted while fruit drops through the slit).
+    SHOTS = [
+        (0, "yang", "img/5606205v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "foto stok"}),
+        ("yang", "pohon", "img/7996382v.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "foto stok: rangkong kelabu India di lubang sarangnya"}),
+        ("pohon", "kotoran", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("kotoran", "di#2", "img/H1t.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("di#2", "dia", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("dia", "ini#2", "img/H2t.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("ini#2", "betinanya", "clips/skema_sumatra.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("betinanya", "lebih", "clips/skema_sarang.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("lebih", "diantar", "clips/skema_bulan.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("diantar", "begitu", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "warm", "tag": "ilustrasi"}),
+        ("begitu", "anaknya", "img/H4.jpg", 0, "f", False, {"zoom": 0.08, "grade": "morning", "tag": "ilustrasi"}),
+        ("anaknya", "follow", "img/H5.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("follow", "end", "img/5606205v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "end", PILL, {"style": "Label", "pos": (7, 40, 112)}),
+        (0, "yang", f"{{\\fs76}}{WT}BURUNG INI ANTAR\\N{{\\fs130}}{Y}MAKANAN\\N{{\\fs76}}{WT}BUAT ISTRINYA..."),
+        ("yang", "temboknya", f"{{\\fs84}}{WT}YANG MENEMBOK\\N{{\\fs150}}{Y}DIRI DI\\NPOHON!"),
+        ("temboknya", "kotoran", f"{{\\fs84}}{WT}TEMBOKNYA\\N{{\\fs150}}{Y}DARI..."),
+        ("kotoran", "di#2", f"{{\\fs84}}{WT}TEMBOKNYA DARI\\N{{\\fs150}}{Y}KOTORAN!"),
+        ("kotoran", "kotoran+0.2", FLASH, {"raw": True}),
+        ("kotoran", "di#2", "kotoran si betina + kotoran pasangannya", LBL),
+        ("di#2", "dia", f"{{\\fs84}}{WT}DI DALAM,\\N{{\\fs130}}{Y}BULUNYA\\NRONTOK..."),
+        ("dia", "ini#2", f"{{\\fs84}}{WT}DIA NGGAK BISA\\N{{\\fs150}}{Y}TERBANG!"),
+        ("dia", "ini#2", "ganti bulu total selama di sarang", LBL),
+        ("ini#2", "betinanya", f"{{\\fs84}}{WT}INI\\N{{\\fs130}}{Y}RANGKONG\\NPAPAN"),
+        ("ini#2", "betinanya", "Buceros bicornis · di Indonesia hanya di Sumatra", LBL),
+        ("betinanya", "pintunya", f"{{\\fs84}}{WT}MENGERAM DI\\N{{\\fs130}}{Y}LUBANG\\NPOHON"),
+        ("pintunya", "lebih", f"{{\\fs76}}{WT}PINTUNYA TINGGAL\\N{{\\fs130}}{Y}CELAH\\NSEMPIT"),
+        ("betinanya", "lebih", "1–2 telur · mengeram 38–40 hari", LBL),
+        ("lebih", "diantar", f"{{\\fs84}}{WT}LEBIH DARI\\N{{\\fs170}}{Y}2 BULAN"),
+        ("diantar", "begitu", f"{{\\fs76}}{WT}SEMUA MAKANAN\\N{{\\fs150}}{Y}LEWAT\\NCELAH!"),
+        ("begitu", "anaknya", f"{{\\fs84}}{WT}BEGITU\\N{{\\fs130}}{Y}IBUNYA\\NKELUAR..."),
+        ("anaknya", "follow", f"{{\\fs76}}{WT}ANAKNYA MENEMBOK\\N{{\\fs130}}{Y}LAGI\\NSENDIRI!"),
+        ("sendiri", "sendiri+0.2", FLASH, {"raw": True}),
+        ("anaknya", "follow", "kirim ke suami (atau ayahmu)\\Nyang hari ini lupa Hari Ibu", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "Satwa Kayak Kita: masih ada lagi minggu ini", LBL),
+    ]
+    FIX = {}
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -6487,6 +6610,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "130": [("seratus tujuh puluh lima", "175"), ("delapan belas", "18"), ("tiga puluh dua", "32"),
                 ("tujuh puluh tujuh", "77"), ("sebelas", "11")],
         "131": [],
+        "132": [("tujuh", "7")],
+        "133": [("dua bulan,", "2 bulan,")],
         "129": [("sembilan belas empat puluh empat,", "1944,"), ("tiga puluh lima", "35"),
                 ("sembilan belas empat puluh tujuh...", "1947...")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
