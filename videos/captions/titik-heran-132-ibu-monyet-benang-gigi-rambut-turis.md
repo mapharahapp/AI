@@ -31,7 +31,7 @@ Bonus: supaya bisa merekam induk-induk ini, para peneliti sampai menebar helai r
 
 **Judul cadangan:** MONYET INI FLOSSING PAKAI RAMBUT MANUSIA
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** dua opsi dengan label seri "SATWA KAYAK KITA · SPESIAL HARI IBU": gaya A `videos/sampul/flyer-carousel/png/01-132A-ibu-monyet-benang-gigi-rambut-turis-gaya-judul.png` (rekomendasi) dan gaya B `videos/sampul/flyer-carousel/png/02-132B-ibu-monyet-benang-gigi-rambut-turis-kemasan.png`. Juga di /mnt/project-files/sampul/flyer-carousel/.
+**Sampul (PNG 1080x1920, skill flyer-carousel):** **dipilih Arif (21 Des, 12.19 WIB): gaya A** `videos/sampul/flyer-carousel/png/01-132A-ibu-monyet-benang-gigi-rambut-turis-gaya-judul.png` (dengan label seri "SATWA KAYAK KITA · SPESIAL HARI IBU"). Juga di /mnt/project-files/sampul/flyer-carousel/.
 
 **Nama audio (opsional):** Ibu Monyet Ngajarin Sikat Gigi · Titik Heran
 

@@ -31,7 +31,7 @@ Bonus: rangkong papan termasuk burung yang setia pada satu pasangan seumur hidup
 
 **Judul cadangan:** IBU RANGKONG MENEMBOK DIRI 2 BULAN LEBIH DEMI ANAKNYA
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** dua opsi dengan label seri "SATWA KAYAK KITA · SPESIAL HARI IBU": gaya A `videos/sampul/flyer-carousel/png/03-133A-rangkong-menembok-diri-gaya-judul.png` (rekomendasi) dan gaya B `videos/sampul/flyer-carousel/png/04-133B-rangkong-menembok-diri-kartu-pesanan.png`. Juga di /mnt/project-files/sampul/flyer-carousel/.
+**Sampul (PNG 1080x1920, skill flyer-carousel):** **dipilih Arif (21 Des, 12.19 WIB): gaya A** `videos/sampul/flyer-carousel/png/03-133A-rangkong-menembok-diri-gaya-judul.png` (dengan label seri "SATWA KAYAK KITA · SPESIAL HARI IBU"). Juga di /mnt/project-files/sampul/flyer-carousel/.
 
 **Nama audio (opsional):** Rangkong Menembok Diri · Titik Heran
 
