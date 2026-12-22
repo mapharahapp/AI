@@ -38,7 +38,7 @@ Bonus: Koshik ulang tahun ke-36 pada 10 Agustus 2026 🎂 Media Korea menulis ia
 
 **Judul cadangan:** GAJAH INI BILANG ANNYEONG PAKAI BELALAI
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** pilih salah satu: gaya A `videos/sampul/flyer-carousel/png/01-134A-gajah-belajar-bahasa-korea-gaya-judul.png` atau gaya B `videos/sampul/flyer-carousel/png/02-134B-gajah-belajar-bahasa-korea-kartu-kosakata.png`. Rekomendasi: A. Label seri "SATWA KAYAK KITA" di keduanya. Juga di /mnt/project-files/sampul/flyer-carousel/.
+**Sampul (PNG 1080x1920, skill flyer-carousel):** **dipilih Arif (22 Des, 20.17 WIB): gaya A** `videos/sampul/flyer-carousel/png/01-134A-gajah-belajar-bahasa-korea-gaya-judul.png` (dengan label seri "SATWA KAYAK KITA"). Juga di /mnt/project-files/sampul/flyer-carousel/.
 
 **Nama audio (opsional):** Gajah Belajar Bahasa Korea · Titik Heran
 

@@ -31,7 +31,7 @@ Bonus: nama Nonja artinya "gadis kecil" dalam bahasa Melayu 🥹 Sebelum jadi "f
 
 **Judul cadangan:** FOTOGRAFER INI DIGAJI 1 KISMIS PER FOTO
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** pilih salah satu: gaya A `videos/sampul/flyer-carousel/png/03-135A-orangutan-upload-foto-dibayar-kismis-gaya-judul.png` atau gaya B `videos/sampul/flyer-carousel/png/04-135B-orangutan-upload-foto-dibayar-kismis-slip-gaji.png`. Rekomendasi: B. Label seri "SATWA KAYAK KITA" di keduanya. Juga di /mnt/project-files/sampul/flyer-carousel/.
+**Sampul (PNG 1080x1920, skill flyer-carousel):** **dipilih Arif (22 Des, 20.17 WIB): gaya A** `videos/sampul/flyer-carousel/png/03-135A-orangutan-upload-foto-dibayar-kismis-gaya-judul.png` (dengan label seri "SATWA KAYAK KITA"). Juga di /mnt/project-files/sampul/flyer-carousel/.
 
 **Nama audio (opsional):** Orangutan Dibayar Kismis · Titik Heran
 
