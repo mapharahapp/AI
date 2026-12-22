@@ -4617,6 +4617,127 @@ elif EP == "133":
         ("follow", "end", "Satwa Kayak Kita: masih ada lagi minggu ini", LBL),
     ]
     FIX = {}
+elif EP == "134":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo134.mp3"  # one v4 take, 33,96 s (TTS "annyong"); Scribe heard "annyeong", "Koshik", "Everland" right; the
+    # take runs long, so every pause is shortened to about 0,2 s and the dramatic ones to 0,3-0,42 s, which keeps TEMPO low
+    TIGHT = {"korea": 0.42, "nyesek": 0.24, "caranya": 0.24, "mulut": 0.2, "dites": 0.2, "jelas": 0.22, "annyeong": 0.24,
+             "koshik": 0.14, "selatan": 0.22, "lain": 0.3, "manusia": 0.24, "menduga": 0.18, "penjaganya": 0.22,
+             "akrab": 0.24, "drakor": 0.26, "teman": 0.22, "gajah#3": 0.2, "udara": 0.24, "follow": 0.14, "sore": 0.14}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    PILL = "{\\fs30\\bord10\\shad0\\3c&H2D32EB&\\3a&H00&\\1c&HFFFFFF&}SATWA KAYAK KITA"
+    # Real Pixabay photos open the reel (stock Asian elephants, not Koshik: 4292973 the trunk curled into its mouth, 4738276
+    # facing the camera, mouth open, our own "annyeong" balloon beside it). The Higgsfield images of this batch
+    # (generated via MCP, 22 Dec 2026, one reference sheet CS of the elephant, the same elephant young and the keeper),
+    # framed by prep134.py: H1/H1t (the trunk tip inside his mouth), H2 (the young elephant alone at dusk, the keeper
+    # walking off), H3/H3t (the elephant and the keeper, seen from behind), H4 (hands writing in bed next to a phone).
+    # 5810995 (hands writing Hangul, turned upright) and 4658095 (two Asian elephants) are Pixabay. The CTA ends on 3509788
+    # (an orangutan under a sheet of paper), the frame #135 opens on. skema134.py: kartu (the five words as a flashcard), everland
+    # (photo of the park, map card of the Korean peninsula, the red dot falls on Yongin), tahun (one elephant per year,
+    # 1995-2002, over clip 128477: a single elephant; 147029 from the storyboard shows a second one behind it).
+    SHOTS = [
+        (0, "bahasa", "img/4292973v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "foto stok: gajah Asia"}),
+        ("bahasa", "alasannya", "img/4738276v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok: gajah Asia"}),
+        ("alasannya", "caranya", "img/4292973t.jpg", 0, "f", False, {"zoom": 0.08, "grade": "muted", "tag": "foto stok: gajah Asia"}),
+        ("caranya", "dimasukin", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("dimasukin", "enam", "img/H1t.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("enam", "yang", "img/5810995v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "foto stok"}),
+        ("yang", "namanya", "clips/skema_kartu.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("namanya", "tujuh", "clips/skema_everland.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("tujuh", "temannya", "clips/skema_tahun.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("temannya", "peneliti", "img/H2.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("peneliti", "biar", "img/H3.jpg", 0, "f", False, {"zoom": 0.07, "grade": "warm", "tag": "ilustrasi"}),
+        ("biar", "temanmu", "img/H3t.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "ilustrasi"}),
+        ("temanmu", "koshik#2", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "warm", "tag": "ilustrasi"}),
+        ("koshik#2", "kini", "img/H1.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("kini", "follow", "img/4658095v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok: gajah Asia"}),
+        ("follow", "end", "img/3509788v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "end", PILL, {"style": "Label", "pos": (7, 40, 112)}),
+        (0, "bahasa", f"{{\\fs84}}{WT}GAJAH INI BELAJAR\\N{{\\fs150}}{Y}NGOMONG..."),
+        ("bahasa", "alasannya", f"{{\\fs150}}{Y}BAHASA\\NKOREA!"),
+        ("alasannya", "caranya", f"{{\\fs84}}{WT}ALASANNYA BIKIN\\N{{\\fs170}}{Y}NYESEK!"),
+        ("nyesek", "nyesek+0.2", FLASH, {"raw": True}),
+        ("caranya", "enam", f"{{\\fs84}}{WT}BELALAINYA MASUK\\N{{\\fs150}}{Y}KE MULUT!"),
+        ("enam", "yang", f"{{\\fs150}}{Y}16 ORANG\\N{{\\fs84}}{WT}KOREA DITES"),
+        ("enam", "yang", "disuruh menulis apa yang mereka dengar", LBL),
+        ("yang", "namanya", f"{{\\fs76}}{WT}YANG PALING JELAS:\\N{{\\fs130}}{Y}ANNYEONG!"),
+        ("namanya", "tujuh", f"{{\\fs84}}{WT}NAMANYA\\N{{\\fs150}}{Y}KOSHIK"),
+        ("everland", "tujuh", "Everland, Korea Selatan", LBL),
+        ("tujuh", "temannya", f"{{\\fs170}}{Y}7 TAHUN\\N{{\\fs84}}{WT}TANPA GAJAH LAIN"),
+        ("temannya", "peneliti", f"{{\\fs84}}{WT}TEMANNYA CUMA\\N{{\\fs150}}{Y}MANUSIA"),
+        ("peneliti", "biar", f"{{\\fs76}}{WT}PENELITI MENDUGA:\\N{{\\fs130}}{Y}IA NIRU\\NPENJAGANYA"),
+        ("biar", "temanmu", f"{{\\fs84}}{WT}BIAR\\N{{\\fs170}}{Y}AKRAB"),
+        ("temanmu", "koshik#2", f"{{\\fs84}}{WT}TEMANMU:\\N{{\\fs130}}{Y}DEMI DRAKOR"),
+        ("koshik#2", "kini", f"{{\\fs84}}{WT}KOSHIK:\\N{{\\fs130}}{Y}DEMI TEMAN!"),
+        ("belajar#2", "kini", "kirim ke temanmu yang belajar Korea\\Ngara-gara drakor", LBL),
+        ("kini", "follow", f"{{\\fs84}}{WT}KINI BARENG\\N{{\\fs130}}{Y}HATI & UDARA"),
+        ("hati", "follow", "iya, itu nama asli kedua gajahnya", LBL),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: orangutan yang upload foto", LBL),
+    ]
+    FIX = {}
+elif EP == "135":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo135.mp3"  # one v4 take, 29,81 s (TTS "Fesbuk", "Nonya"); Scribe heard "Facebook", "Wina, Austria" right and
+    # wrote "Nona" for Nonja; the pauses fit, so none is cut
+    TIGHT = {"facebook": 1.0, "fans-nya": 1.0, "tahu": 1.0, "temanmu": 1.0, "dilelang": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LB = {"style": "Label", "pos": (5, 540, 1120)}
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    PILL = "{\\fs30\\bord10\\shad0\\3c&H2D32EB&\\3a&H00&\\1c&HFFFFFF&}SATWA KAYAK KITA"
+    # Real Pixabay photos open the reel (3509788: a zoo orangutan under a sheet of brown paper, a stock photo,
+    # not Nonja; 5612149 raisins; 4473134 an orangutan, finger at its lip). The Higgsfield images of this batch
+    # (generated via MCP, 22 Dec 2026, one reference sheet CS of the orangutan and the camera box), framed by
+    # prep135.py: H1/H1t (she presses the button, one raisin falls), H2 (she holds the camera, puzzled), H3 (the canvases;
+    # the thumbprint is ours, drawn over the AI's handprint), H4 (hands framing a plate of fried rice). The reel ends on 3509788, the frame it
+    # opens on. skema135.py: post (the photo shrinks into a plain post card, KIRIM), fans (a counter to 75.000+), wina
+    # (Schönbrunn 7205048 and a map card, the red dot falls on Vienna), kirim (three blurry snapshots fly off), bantu
+    # (dashed line Vienna -> East Kalimantan over the forest clip 233197).
+    SHOTS = [
+        (0, "upload", "img/3509788v.jpg", 0, "f", False, {"zoom": 0.05, "grade": "pop", "tag": "foto stok"}),
+        ("upload", "dibayar", "clips/skema_post.mp4", 0, "v", False, {"zoom": 0.0, "grade": "pop", "tag": "foto stok · reka ulang"}),
+        ("dibayar", "fans-nya", "img/5612149v.jpg", 0, "f", False, {"zoom": "punch", "grade": "warm", "tag": "foto stok"}),
+        ("fans-nya", "padahal", "clips/skema_fans.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("padahal", "kalau", "img/4473134v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "foto stok"}),
+        ("kalau", "namanya", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("namanya", "tiap", "clips/skema_wina.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("tiap", "keluar", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("keluar", "fotonya", "img/H1t.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("fotonya", "persis", "clips/skema_kirim.mp4", 0, "v", False, {"zoom": 0.0, "tag": "reka ulang"}),
+        ("persis", "tapi", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "warm", "tag": "ilustrasi"}),
+        ("tapi", "buat", "img/H3.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("buat", "follow", "clips/skema_bantu.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("follow", "end", "img/3509788v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "end", PILL, {"style": "Label", "pos": (7, 40, 112)}),
+        (0, "upload", f"{{\\fs130}}{Y}ORANGUTAN\\N{{\\fs84}}{WT}KALIMANTAN INI..."),
+        ("upload", "dibayar", f"{{\\fs84}}{WT}UPLOAD FOTO\\N{{\\fs130}}{Y}KE FACEBOOK"),
+        ("dibayar", "fans-nya", f"{{\\fs84}}{WT}DIBAYAR\\N{{\\fs170}}{Y}KISMIS!"),
+        ("kismis", "kismis+0.2", FLASH, {"raw": True}),
+        ("fans-nya", "padahal", f"{{\\fs84}}{WT}FANS-NYA\\N{{\\fs150}}{Y}TEMBUS..."),
+        ("fans-nya", "padahal", "halaman Facebook, 2009–2011", LBL),
+        ("padahal", "kalau", f"{{\\fs84}}{WT}PADAHAL IA\\N{{\\fs130}}{Y}NGGAK TAHU..."),
+        ("kalau", "namanya", f"{{\\fs84}}{WT}KALAU LAGI\\N{{\\fs150}}{Y}MOTRET!"),
+        ("namanya", "tiap", f"{{\\fs150}}{Y}NONJA\\N{{\\fs84}}{WT}DARI WINA, AUSTRIA"),
+        ("kebun", "tiap", "jenis: orangutan Kalimantan · lahir di Wina, 1976", LBL),
+        ("tiap", "fotonya", f"{{\\fs130}}{Y}1 TOMBOL\\N{{\\fs84}}{WT}= 1 KISMIS"),
+        ("fotonya", "persis", f"{{\\fs84}}{WT}FOTONYA?\\N{{\\fs130}}{Y}TERKIRIM\\NSENDIRI!"),
+        ("persis", "tapi", f"{{\\fs84}}{WT}PERSIS\\N{{\\fs150}}{Y}TEMANMU"),
+        ("yang", "tapi", "kirim ke temanmu\\Nyang posting cuma demi like", LBL),
+        ("tapi", "buat", f"{{\\fs150}}{Y}20 FOTO\\N{{\\fs84}}{WT}TERBAIK DILELANG"),
+        ("dua", "buat", "eBay, Januari 2010 · 155 foto diunggah", LBL),
+        ("buat", "follow", f"{{\\fs76}}{WT}BUAT BANTU SAUDARANYA\\N{{\\fs120}}{Y}DI KALIMANTAN!"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("masih", "end", "masih ada satwa yang kelakuannya kayak kita", LBL),
+    ]
+    FIX = {}
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -6612,6 +6733,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "131": [],
         "132": [("tujuh", "7")],
         "133": [("dua bulan,", "2 bulan,")],
+        "134": [("enam belas", "16"), ("tujuh tahun", "7 tahun"), ("dua gajah:", "2 gajah:")],
+        "135": [("tujuh puluh lima ribu!", "75 ribu!"), ("satu kismis.", "1 kismis."), ("dua puluh", "20")],
         "129": [("sembilan belas empat puluh empat,", "1944,"), ("tiga puluh lima", "35"),
                 ("sembilan belas empat puluh tujuh...", "1947...")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),

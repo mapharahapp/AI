@@ -310,4 +310,25 @@ Cara memasukkan tanpa merusak cerita: jangan di dalam video (video tetap fakta m
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu asli ikut take Akram, ID aset yang benar-benar dipakai, dan teks layar final).
+Video final: `videos/titik-heran-135-orangutan-upload-foto-dibayar-kismis.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (29,81 dtk, 275 kredit ElevenLabs; cek Scribe 164 kredit: "Facebook", "Wina, Austria" terdengar benar, 64 kata cocok; "Nonja" dibaca "Nonya" dan ditulis Scribe "Nona"), 1 jeda dirapatkan (29,76 -> 29,67 dtk), tempo 1,002. Master -14,9 LUFS, true peak -2,3 dBFS. Watermark @titikheran samar di tengah. Label seri merah "SATWA KAYAK KITA" di pojok kiri atas sepanjang video. Gambar Higgsfield via MCP 22 Des 2026 (character sheet 135-CS). Skema dari `videos/tools/skema135.py`, bingkai dari `prep135.py`.
+
+**Perubahan dari storyboard:** di H1 ada dua kismis (satu masih di corong), yang di corong dihapus supaya cocok dengan "satu kismis". Di H3 AI menggambar cap satu telapak tangan, diganti cap jempol buatan sendiri (`prep135.thumbprint`) sesuai sumber. Penghitung penggemar memakai tiga angka bertanggal (3 Des 2009, 7 Des 2009, 2011). Peta Wina–Kalimantan dan video hutan digabung jadi satu adegan. Teks kecil "tali, makanan, bulu temannya" tidak dipasang; isinya terlihat di tiga foto buram. Foto orangutan 3509788 dipakai sesuai persetujuan Arif (22 Des, 12.07 WIB), dengan label "foto stok". Frame terakhir = foto frame pertama (loop).
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–1,43 | Orangutan Kalimantan ini | `[excited]` | Orangutan dengan sobekan kertas di kepala, zoom pelan | Pixabay i:3509788 ("foto stok") | ORANGUTAN / KALIMANTAN INI... |
+| 1,43–3,17 | upload foto ke Facebook... | `[excited]` | Foto yang sama mengecil masuk ke kartu unggahan polos "Nonja · 1 Des 2009", tombol KIRIM ditekan jadi TERKIRIM | skema_post ("foto stok · reka ulang") | UPLOAD FOTO / KE FACEBOOK |
+| 3,17–5,10 | dibayar kismis! | `[dramatic]` | Kismis dari dekat; kilat putih di "kismis" | Pixabay i:5612149 ("foto stok") | DIBAYAR / KISMIS! |
+| 5,10–7,70 | Fans-nya? Tembus tujuh puluh lima ribu! | `[curious]` | Penghitung naik 3.000 -> 51.700 -> 75.000+ dengan tanggalnya, hati kecil melayang | Pixabay i:4473134 (diburamkan) + skema_fans ("foto stok · skema") | FANS-NYA / TEMBUS... · kecil "halaman Facebook, 2009–2011" |
+| 7,70–9,17 | Padahal ia nggak tahu... | `[excited]` | Orangutan menatap kamera, tangan di mulut | Pixabay i:4473134 ("foto stok") | PADAHAL IA / NGGAK TAHU... |
+| 9,17–10,53 | kalau lagi motret! | `[excited]` | Orangutan memegang kotak kamera, kismis di bibir | Higgsfield 135-H2 ("ilustrasi") | KALAU LAGI / MOTRET! |
+| 10,53–13,80 | Namanya Nonja, di kebun binatang Wina, Austria. | `[curious]` | Istana Schönbrunn (kebun binatangnya ada di tamannya), lalu kartu peta Eropa: titik merah jatuh di Wina | Pixabay i:7205048 + skema_wina ("foto stok · skema") | NONJA / DARI WINA, AUSTRIA · kecil "jenis: orangutan Kalimantan · lahir di Wina, 1976" |
+| 13,80–15,23 | Tiap tombolnya dipencet, | `[dramatic]` | Jari menekan tombol merah kotak kamera, satu kismis jatuh | Higgsfield 135-H1 ("ilustrasi") | 1 TOMBOL / = 1 KISMIS |
+| 15,23–16,77 | keluar satu kismis. | `[dramatic]` | Gambar yang sama, crop ke kismis dan telapak tangan | Higgsfield 135-H1 (crop, "ilustrasi") | (judul lanjut) |
+| 16,77–18,83 | Fotonya? Terkirim sendiri! | `[dramatic]` | Tiga foto buram (tali, buah, bulu) muncul lalu dicentang satu per satu, ikon Wi-Fi | skema_kirim ("reka ulang") | FOTONYA? / TERKIRIM / SENDIRI! |
+| 18,83–21,77 | Persis temanmu... yang posting cuma demi like! | `[excited]` | Dua tangan memotret makanan dengan HP di kafe | Higgsfield 135-H4 ("ilustrasi") | PERSIS / TEMANMU · kecil "kirim ke temanmu yang posting cuma demi like" |
+| 21,77–24,40 | Tapi dua puluh foto terbaiknya dilelang... | `[curious]` | Deretan kanvas foto buram di galeri, cap jempol di kanvas terdepan | Higgsfield 135-H3 + cap jempol buatan sendiri ("ilustrasi") | 20 FOTO / TERBAIK DILELANG · kecil "eBay, Januari 2010 · 155 foto diunggah" |
+| 24,40–26,73 | buat bantu saudaranya di Kalimantan! | `[dramatic]` | Hutan Kalimantan dari udara, kartu peta: garis putus-putus dari Wina ke Kalimantan Timur | Pixabay v:233197 + skema_bantu ("video stok · skema") | BUAT BANTU SAUDARANYA / DI KALIMANTAN! |
+| 26,73–30,00 | Follow, masih ada satwa yang kelakuannya kayak kita! | `[curious]` | Kembali ke foto detik 0 (loop) | Pixabay i:3509788 ("foto stok") | FOLLOW / @titikheran · kecil "masih ada satwa yang kelakuannya kayak kita" |
+
+Sampul (flyer-carousel, `videos/sampul/flyer-carousel/png/`): **03-135A** (gaya A: judul "Orangutan ini upload foto ke Facebook, dibayar kismis!" di atas orangutan yang memencet kotak kamera + catatan "upah: 1 kismis!", ilustrasi H1) dan **04-135B** (gaya B: slip gaji buatan kita "Nama: Nonja · Jabatan: fotografer · Upah: 1 kismis per foto" dengan cap jempol dan tulisan "rekonstruksi", di samping orangutan yang memegang kamera, ilustrasi H2). Keduanya memakai label seri. Rekomendasi: B.

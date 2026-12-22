@@ -208,7 +208,7 @@ Catatan visual:
 - Waktu masih perkiraan; waktu akhir ikut take Akram dan dicatat di "Shot list final" saat video dibuat.
 
 Aset Pixabay (dicari lewat API dan dicek di contact sheet, 22 Des 2026):
-- Utama: foto **4292973** (gajah Asia, belalai ke mulut, 2019), foto **4738276** (gajah Asia menghadap kamera, mulut terbuka, 2020), foto **5810995** (tangan menulis Hangul, 2020), foto **3845590** (Everland, 2018), video **147029** (seekor gajah di kandang kebun binatang), foto **4658095** (dua gajah Asia berdekatan, 2019), foto **3509788** (orangutan, 2018; juga frame pertama #135).
+- Utama: foto **4292973** (gajah Asia, belalai ke mulut, 2019), foto **4738276** (gajah Asia menghadap kamera, mulut terbuka, 2020), foto **5810995** (tangan menulis Hangul, 2020), foto **3845590** (Everland, 2018), video **128477** (seekor gajah di kandang kebun binatang; pengganti 147029 yang ternyata berisi dua gajah), foto **4658095** (dua gajah Asia berdekatan, 2019), foto **3509788** (orangutan, 2018; juga frame pertama #135).
 - Cadangan: video **128477**, **128476**, **128561** (gajah Asia di kebun binatang, 2022), foto **7537682** (gajah duduk di air, belalai terangkat), video **138306** (penjaga dan gajah di kolam; wajah penjaga wajib dicrop).
 - **Jangan dipakai:** video 16122, 131517, 119596 (kemungkinan gajah Afrika), foto 1822636, 1822525, 1822492 (hasil gabungan digital).
 
@@ -329,4 +329,27 @@ Cara memasukkan tanpa merusak cerita: jangan di dalam video (video tetap fakta m
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu asli ikut take Akram, ID aset yang benar-benar dipakai, dan teks layar final).
+Video final: `videos/titik-heran-134-gajah-belajar-bahasa-korea.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (33,96 dtk, 282 kredit ElevenLabs; cek Scribe 187 kredit: "annyeong", "Koshik", "Everland", "Hati dan Udara" terdengar benar, 67 kata cocok), 12 jeda dirapatkan (33,92 -> 32,31 dtk), tempo 1,092. Master -14,9 LUFS, true peak -2,1 dBFS. Watermark @titikheran samar di tengah. Label seri merah "SATWA KAYAK KITA" di pojok kiri atas sepanjang video. Gambar Higgsfield via MCP 22 Des 2026 (character sheet 134-CS). Skema dari `videos/tools/skema134.py`, bingkai dari `prep134.py`.
+
+**Perubahan dari storyboard:** video **147029 diganti 128477**, karena di 147029 ternyata ada gajah kedua di belakang, padahal VO-nya "tanpa gajah lain"; 128477 memperlihatkan satu gajah saja. "Koshik demi teman!" memakai H1 (bukan crop H3) supaya wajah gajahnya besar. Label nama satu per satu untuk Hati dan Udara tidak dipasang karena bisa dikira nama dua gajah di foto stok; namanya ada di judul layar. Frame terakhir = foto orangutan 3509788 = frame pertama #135 (sambungan ke episode sore). Tempo sedikit lebih cepat dari biasanya (1,092) karena naskahnya 67 kata.
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–1,30 | Gajah ini belajar ngomong | `[excited]` | Gajah Asia dengan belalai menekuk masuk ke mulut, zoom pelan | Pixabay i:4292973 ("foto stok: gajah Asia") | GAJAH INI BELAJAR / NGOMONG... |
+| 1,30–2,67 | bahasa Korea... | `[excited]` | Gajah menghadap kamera, mulut terbuka, balon "안녕!" | Pixabay i:4738276 + balon buatan sendiri ("foto stok: gajah Asia") | BAHASA / KOREA! · balon "안녕!" |
+| 2,67–4,73 | alasannya bikin nyesek! | `[dramatic]` | Foto detik 0, crop rapat ke mata; kilat putih di "nyesek" | Pixabay i:4292973 (crop, "foto stok: gajah Asia") | ALASANNYA BIKIN / NYESEK! |
+| 4,73–6,00 | Caranya? Belalainya | `[curious]` | Close-up samping: ujung belalai di dalam mulut | Higgsfield 134-H1 ("ilustrasi") | BELALAINYA MASUK / KE MULUT! |
+| 6,00–7,07 | dimasukin ke mulut! | `[curious]` | Gambar yang sama, crop rapat ke mulut | Higgsfield 134-H1 (crop, "ilustrasi") | (judul lanjut) |
+| 7,07–8,73 | Enam belas orang Korea dites... | `[excited]` | Tangan menulis Hangul di kertas | Pixabay i:5810995 ("foto stok") | 16 ORANG / KOREA DITES · kecil "disuruh menulis apa yang mereka dengar" |
+| 8,73–10,47 | yang paling jelas: annyeong! | `[excited]` | Kartu "5 KATA KOREA VERSI KOSHIK", lima baris muncul cepat, baris 안녕 distabilo dan diberi "56% tepat" | skema_kartu ("skema") | YANG PALING JELAS: / ANNYEONG! |
+| 10,47–13,13 | Namanya Koshik, di Everland, Korea Selatan. | `[curious]` | Taman Everland, lalu kartu peta Korea: titik merah jatuh di Yongin, Korea Selatan menyala | Pixabay i:3845590 + skema_everland ("foto stok · skema") | NAMANYA / KOSHIK · kecil "Everland, Korea Selatan" |
+| 13,13–15,23 | Tujuh tahun tanpa gajah lain... | `[dramatic]` | Seekor gajah sendirian di kandang; garis waktu 1995–2002 terisi tujuh gajah kecil satu per satu | Pixabay v:128477 dtk 1,6 + skema_tahun ("video stok · skema") | 7 TAHUN / TANPA GAJAH LAIN |
+| 15,23–16,87 | temannya cuma manusia. | `[dramatic]` | Koshik muda sendirian di kandang senja, penjaga dari belakang membawa ember | Higgsfield 134-H2 ("ilustrasi") | TEMANNYA CUMA / MANUSIA |
+| 16,87–19,77 | Peneliti menduga, ia niru suara penjaganya... | `[curious]` | Koshik dewasa, belalai di mulut, di depan penjaga yang mengangkat tangan (dari belakang) | Higgsfield 134-H3 ("ilustrasi") | PENELITI MENDUGA: / IA NIRU / PENJAGANYA |
+| 19,77–20,53 | biar akrab. | `[curious]` | Gambar yang sama, crop ke wajah gajah | Higgsfield 134-H3 (crop, "ilustrasi") | BIAR / AKRAB |
+| 20,53–22,40 | Temanmu belajar demi drakor... | `[excited]` | Dari atas: tangan menulis di buku catatan, HP menyala, camilan, selimut | Higgsfield 134-H4 ("ilustrasi") | TEMANMU: / DEMI DRAKOR · kecil "kirim ke temanmu yang belajar Korea gara-gara drakor" |
+| 22,40–23,77 | Koshik demi teman! | `[excited]` | Kembali ke close-up Koshik | Higgsfield 134-H1 ("ilustrasi") | KOSHIK: / DEMI TEMAN! · kecil (lanjut) |
+| 23,77–26,73 | Kini ia bareng dua gajah: Hati dan Udara! | `[curious]` | Dua gajah Asia berdekatan | Pixabay i:4658095 ("foto stok: gajah Asia") | KINI BARENG / HATI & UDARA · kecil "iya, itu nama asli kedua gajahnya" |
+| 26,73–30,00 | Follow, nanti sore: orangutan yang upload foto! | `[excited]` | Orangutan dengan sobekan kertas di kepala (frame pertama #135) | Pixabay i:3509788 ("foto stok") | FOLLOW / @titikheran · kecil "nanti sore: orangutan yang upload foto" |
+
+Sampul (flyer-carousel, `videos/sampul/flyer-carousel/png/`): **01-134A** (gaya A: judul "Gajah ini belajar bahasa Korea. Alasannya bikin nyesek!" di atas gajah dengan belalai di mulut + balon "안녕!", ilustrasi H1) dan **02-134B** (gaya B: kartu kosakata buatan kita "안녕 · ANNYEONG = halo · Murid: Koshik · Kelas: gajah" di samping gajah dan penjaganya, ilustrasi H3). Keduanya memakai label seri. Rekomendasi: A.
