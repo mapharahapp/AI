@@ -4738,6 +4738,120 @@ elif EP == "135":
         ("masih", "end", "masih ada satwa yang kelakuannya kayak kita", LBL),
     ]
     FIX = {}
+elif EP == "136":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo136.mp3"  # one v4 take, 31,79 s (TTS "cet" for chat); Scribe heard every word right; plain pauses are
+    # shortened to about 0,24 s, the ones after "sambung...", "dikerjain..." and "malam..." are kept
+    TIGHT = {"sambung": 1.0, "dikerjain": 1.0, "malam": 1.0, "nanya": 0.24, "militer": 0.24, "bukan": 0.24, "udara": 0.24,
+             "koran": 0.24, "nangis": 0.24, "pelacak": 0.24, "lagi": 0.2, "chat": 0.22}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    # Real Pixabay photos open the reel (stock pictures, not the people of the story: 7701573 and 7701574, one boy with a
+    # rotary phone, our own balloon on the second; 79529, a radar screen and lit keys, cut so that no face shows). The Muse
+    # Image 2.0 images of this batch (Higgsfield, 23 Dec 2026, one character sheet and one empty room as references), framed
+    # by prep136.py: H1/H1t (the colonel from behind, the glass map), H2 (the boy dials), H3 (he cries on the floor), H4 (the
+    # colonel plays Santa), H5/H5t (the sleigh on the plotting board). The CTA ends on 3262715 (an octopus, one arm raised),
+    # the frame #137 opens on. skema136.py: iklan (the newspaper ad, the red dot falls and becomes the ring around the small
+    # print), kartu (the save card with tonight's hours over clip 119507), chat (a message lands in the family group).
+    SHOTS = [
+        (0, "yang", "img/7701573v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("yang", "dia", "img/79529v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("dia", "ini#2", "img/7701574v.jpg", 0, "f", False, {"zoom": 0.04, "grade": "pop", "tag": "foto stok"}),
+        ("ini#2", "padahal", "img/7701574b.jpg", 0, "f", False, {"zoom": 0.05, "grade": "pop", "tag": "foto stok"}),
+        ("padahal", "tahun", "img/H1.jpg", 0, "f", False, {"zoom": 0.08, "grade": "base", "tag": "ilustrasi"}),
+        ("tahun", "nomornya", "img/H2.jpg", 0, "f", False, {"zoom": 0.07, "grade": "warm", "tag": "ilustrasi"}),
+        ("nomornya", "kata", "clips/skema_iklan.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("kata", "sampai", "img/H1t.jpg", 0, "f", False, {"zoom": 0.09, "grade": "base", "tag": "ilustrasi"}),
+        ("sampai", "akhirnya", "img/H3.jpg", 0, "f", False, {"zoom": 0.05, "grade": "warm", "tag": "ilustrasi"}),
+        ("akhirnya", "anak", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("anak", "kereta", "img/H5.jpg", 0, "f", False, {"zoom": 0.06, "grade": "base", "tag": "ilustrasi"}),
+        ("kereta", "dan", "img/H5t.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("dan", "kirim", "clips/skema_kartu.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("kirim", "follow", "clips/skema_chat.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "img/3262715v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "yang", f"{{\\fs84}}{WT}BOCAH INI\\N{{\\fs108}}{Y}SALAH SAMBUNG..."),
+        ("yang", "dia", f"{{\\fs84}}{WT}YANG ANGKAT:\\N{{\\fs150}}{Y}MARKAS\\NMILITER!"),
+        ("markas", "markas+0.2", FLASH, {"raw": True}),
+        ("dia", "ini#2", f"{{\\fs130}}{Y}DIA NANYA..."),
+        ("padahal", "tahun", f"{{\\fs84}}{WT}TUGAS MEREKA: MANTAU\\N{{\\fs130}}{Y}SERANGAN\\NUDARA!"),
+        ("tugas", "tahun", "CONAD, komando pertahanan udara\\Nmasa Perang Dingin", LBL),
+        ("tahun", "nomornya", f"{{\\fs190}}{Y}1955\\N{{\\fs76}}{WT}COLORADO, AMERIKA"),
+        ("nomornya", "kata", f"{{\\fs84}}{WT}NOMORNYA DARI\\N{{\\fs130}}{Y}IKLAN KORAN"),
+        ("nomornya", "kata", "saduran iklan toko, 1955", LBL),
+        ("kata", "sampai", f"{{\\fs84}}{WT}KOLONELNYA KIRA\\N{{\\fs130}}{Y}DIKERJAIN..."),
+        ("kata", "sampai", "menurut cerita keluarganya (NPR, 2014)", LBL),
+        ("sampai", "akhirnya", f"{{\\fs84}}{WT}BOCAHNYA\\N{{\\fs150}}{Y}NANGIS..."),
+        ("akhirnya", "anak", f"{{\\fs150}}{Y}“HO HO HO!”\\N{{\\fs76}}{WT}SATU RUANGAN MELONGO"),
+        ("anak", "kereta", f"{{\\fs84}}{WT}ANAK BUAHNYA\\N{{\\fs130}}{Y}IKUTAN!"),
+        ("kereta", "dan", f"{{\\fs84}}{WT}DI PAPAN PELACAK\\N{{\\fs150}}{Y}PESAWAT!"),
+        ("dan", "kirim", f"{{\\fs84}}{WT}BUKA NANTI MALAM\\N{{\\fs130}}{Y}18.00 WIB"),
+        ("kirim", "follow", f"{{\\fs76}}{WT}TEMANMU YANG SUKA\\N{{\\fs100}}{Y}SALAH KIRIM CHAT"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("follow", "end", "nanti sore: gurita nonjok ikan", LBL),
+    ]
+    FIX = {}  # "lima lima" is in NUMS
+elif EP == "137":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo137.mp3"  # one v4 take, 31,24 s; Scribe heard every word right ("ngebales" for "ngebalas", both are said);
+    # plain pauses are shortened to about 0,24-0,28 s, the ones after "ikan...", "ikut..." and "lagi..." are kept
+    TIGHT = {"ikan": 1.0, "ikut": 1.0, "lagi": 1.0, "kelompok": 0.26, "makanan": 0.26, "tonjok": 0.26, "merekamnya": 0.28,
+             "mutusin": 0.26, "berhenti": 0.28, "ngebalas": 0.28, "makan": 0.24, "indonesia": 0.24, "nama#2": 0.24}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    PILL = "{\\fs30\\bord10\\shad0\\3c&H2D32EB&\\3a&H00&\\1c&HFFFFFF&}SATWA KAYAK KITA"
+    # Real Pixabay photos open the reel (stock animals, not the ones of the study: 3262715 an octopus with one arm raised,
+    # 1886582 a grouper seen from below with our own name sticker, 1118892 a red grouper on the coral). The Muse Image 2.0
+    # images of this batch (Higgsfield, 23 Dec 2026, one character sheet and one empty reef as references), framed by
+    # prep137.py: H1 (the grouper hangs around while two goatfish dig), H4/H4t (all move on), H5t (the grouper keeps off).
+    # 1198 is an octopus walking off (Pixabay). The reel ends on 3262715, the frame it opens on. skema137.py: tonjok (H5,
+    # then the punch H2 with a jolt), laut (reef clip 123272 filmed in the Red Sea, the red dot falls on the map), tugas (H3,
+    # then the task card to save), indo (red dots on Wakatobi and Banggai), laporan (the report cover, stamp NUMPANG NAMA).
+    SHOTS = [
+        (0, "yang", "img/3262715v.jpg", 0, "f", False, {"zoom": 0.10, "grade": "pop", "tag": "foto stok"}),
+        ("yang", "nama", "img/1886582v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("nama", "kerapu", "img/1886582s.jpg", 0, "f", False, {"zoom": 0.06, "grade": "pop", "tag": "foto stok"}),
+        ("kerapu", "cuma", "img/1118892v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "bright", "tag": "foto stok"}),
+        ("cuma", "hampir", "img/H1.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "ilustrasi"}),
+        ("hampir", "peneliti", "clips/skema_tonjok.mp4", 0, "v", False, {"zoom": 0.0, "grade": "pop", "tag": "ilustrasi"}),
+        ("peneliti", "ikan#2", "clips/skema_laut.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("ikan#2", "begitu", "clips/skema_tugas.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("begitu", "tonjokannya", "img/H4.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "ilustrasi"}),
+        ("tonjokannya", "ikannya", "img/H4t.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "ilustrasi"}),
+        ("ikannya", "kalau", "img/H5t.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "ilustrasi"}),
+        ("kalau", "jenis", "clips/1198v.mp4", 0, "v", False, {"zoom": 0.04, "grade": "pop", "tag": "video stok"}),
+        ("jenis", "kirim", "clips/skema_indo.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("kirim", "follow", "clips/skema_laporan.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("follow", "end", "img/3262715v.jpg", 0, "f", False, {"zoom": "pull", "grade": "pop", "tag": "foto stok"}),
+    ]
+    TITLES = [
+        (0, "end", PILL, {"style": "Label", "pos": (7, 40, 112)}),
+        (0, "yang", f"{{\\fs84}}{WT}GURITA INI\\N{{\\fs120}}{Y}NONJOK IKAN..."),
+        ("yang", "di", f"{{\\fs84}}{WT}YANG\\N{{\\fs120}}{Y}NUMPANG NAMA"),
+        ("di", "kerapu", f"{{\\fs84}}{WT}DI KERJA\\N{{\\fs140}}{Y}KELOMPOK!"),
+        ("kerapu", "cuma", f"{{\\fs84}}{WT}KERAPU INI\\N{{\\fs120}}{Y}JARANG NYARI"),
+        ("cuma", "hampir", f"{{\\fs84}}{WT}YANG LAIN NYARI,\\N{{\\fs112}}{Y}DIA NUNGGUIN!"),
+        ("hampir", "kena", f"{{\\fs84}}{WT}HAMPIR SEPARUH\\N{{\\fs120}}{Y}WAKTU IKUT..."),
+        ("kena", "peneliti", f"{{\\fs84}}{WT}KENA\\N{{\\fs170}}{Y}TONJOK!"),
+        ("peneliti", "ikan#2", f"{{\\fs84}}{WT}DIREKAM DI\\N{{\\fs130}}{Y}LAUT MERAH"),
+        ("ikan#2", "gurita#2", f"{{\\fs84}}{WT}IKAN LAIN\\N{{\\fs130}}{Y}NYARI"),
+        ("gurita#2", "begitu", f"{{\\fs84}}{WT}GURITA YANG\\N{{\\fs130}}{Y}MUTUSIN"),
+        ("begitu", "tonjokannya", f"{{\\fs84}}{WT}KELOMPOKNYA\\N{{\\fs120}}{Y}GERAK LAGI?"),
+        ("tonjokannya", "ikannya", f"{{\\fs84}}{WT}TONJOKANNYA\\N{{\\fs130}}{Y}BERHENTI"),
+        ("ikannya", "kalau", f"{{\\fs84}}{WT}IKANNYA\\N{{\\fs112}}{Y}NGGAK NGEBALAS"),
+        ("kalau", "jenis", f"{{\\fs84}}{WT}GURITA PERGI ="),
+        ("semua", "jenis", f"{{\\fs84}} \\N{{\\fs100}}{Y}SEMUA\\NNGGAK MAKAN!"),
+        ("pergi", "jenis", "kata penelitinya", LBL),
+        ("jenis", "kirim", f"{{\\fs84}}{WT}BANYAK DI LAUT\\N{{\\fs130}}{Y}INDONESIA!"),
+        ("gurita#3", "kirim", "gurita siang (Octopus cyanea)", LBL),
+        ("kirim", "follow", f"{{\\fs76}}{WT}TEMANMU YANG CUMA\\N{{\\fs120}}{Y}NUMPANG NAMA"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("masih", "end", "masih banyak satwa kayak kita", LBL),
+    ]
+    FIX = {}
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -6735,6 +6849,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "133": [("dua bulan,", "2 bulan,")],
         "134": [("enam belas", "16"), ("tujuh tahun", "7 tahun"), ("dua gajah:", "2 gajah:")],
         "135": [("tujuh puluh lima ribu!", "75 ribu!"), ("satu kismis.", "1 kismis."), ("dua puluh", "20")],
+        "136": [("lima lima,", "1955,")],
+        "137": [],
         "129": [("sembilan belas empat puluh empat,", "1944,"), ("tiga puluh lima", "35"),
                 ("sembilan belas empat puluh tujuh...", "1947...")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),

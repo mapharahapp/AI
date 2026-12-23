@@ -274,7 +274,7 @@ Aturan pakai hasil:
 1. **BOCAH INI SALAH SAMBUNG KE MARKAS MILITER**
 2. **SALAH SAMBUNG 1955 YANG MASIH DIBUKA MALAM INI**
 
-Sampul dibuat saat video dibuat, lewat skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4): **gaya A** (foto bocah 7701573 + judul besar, kabel telepon jadi garis merah menuju siluet peta) dan **gaya B** (benda dari cerita: **kartu catatan telepon masuk** tahun 1955 buatan kita: "DARI: BOCAH · CARI: SINTERKLAS · TERSAMBUNG KE: MARKAS MILITER", dicap merah miring **"SALAH SAMBUNG"**, ada noda kopi di sudut). Semua tulisan dibuat oleh kita di flyer-carousel (bukan AI), tanpa logo atau lambang asli.
+**Sampul sudah jadi** (skill flyer-carousel, PNG 1080x1920, judul di dalam crop 3:4): **gaya A** = foto bocah 7701573 + judul besar + catatan "yang dicari: Sinterklas"; **gaya B** = **catatan telepon 1955** buatan kita (rekonstruksi) yang dicap merah **"SALAH SAMBUNG"** di depan kolonel. Semua tulisan dibuat oleh kita di flyer-carousel (bukan AI), tanpa logo atau lambang asli.
 
 ### Caption Instagram, salin dari sini
 ```
@@ -332,4 +332,26 @@ Cara memasukkan tanpa merusak cerita: jangan di dalam video (video tetap fakta m
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir mengikuti take Akram): waktu, VO, arahan suara, visual, Pixabay ID/Muse, teks layar.
+Video final: `videos/titik-heran-136-bocah-salah-sambung-markas-militer.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (31,79 dtk, 290 kredit ElevenLabs; cek Scribe 172 kredit: 68 kata cocok, "Sinterklas", "kolonel", "mantau", "dikerjain" terdengar benar), 9 jeda dirapatkan (31,76 -> 30,67 dtk), tempo 1,036. Master -14,9 LUFS, true peak -2,0 dBFS. Watermark @titikheran samar di tengah. Gambar Muse Image 2.0 dari Higgsfield, 23 Des 2026 (character sheet 136-CS). Skema dari `videos/tools/skema136.py`, bingkai dari `prep136.py`.
+
+**Perubahan dari storyboard:** titik merah tidak jatuh di peta, tapi jadi **ujung pulpen yang melingkari "pastikan nomornya benar, ya"** di iklan (adegannya cuma 1,5 detik, peta dan iklan sekaligus terlalu ramai); "Colorado, Amerika" pindah ke judul layar. Judul "INI SIAPA YANG ISENG?" diganti **"KOLONELNYA KIRA DIKERJAIN..."**, karena kalimat aslinya tidak tercatat dan kita tidak mengarang kutipan. "PAPAN PELACAK PESAWAT" memakai crop rapat H5 supaya gambar keretanya besar. Emoji di teks layar tidak dipasang.
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–2,00 | Bocah ini salah sambung... | `[excited]` | Bocah bertopi fedora memegang gagang telepon putar, zoom pelan ke wajah datarnya | Pixabay i:7701573 ("foto stok") | BOCAH INI / SALAH SAMBUNG... |
+| 2,00–4,17 | yang angkat markas militer! | `[dramatic]` | Layar radar dan tombol menyala merah di ruangan biru; kilat putih saat judul jatuh | Pixabay i:79529 (crop kiri tanpa wajah, "foto stok") | YANG ANGKAT: / MARKAS MILITER! |
+| 4,17–5,00 | Dia nanya: | `[curious]` | Bocah yang sama menoleh, telepon di pangkuan | Pixabay i:7701574 ("foto stok") | DIA NANYA... |
+| 5,00–6,43 | ini Sinterklas, bukan? | `[curious]` | Bingkai yang sama, balon ucapan muncul | Pixabay i:7701574 + balon buatan sendiri ("foto stok") | balon "INI SINTERKLAS, BUKAN?" |
+| 6,43–9,20 | Padahal tugas mereka mantau serangan udara! | `[dramatic]` | Ruang komando gelap, peta kaca menyala, kolonel dari belakang dengan gagang telepon | Muse 136-H1 ("ilustrasi") | TUGAS MEREKA: MANTAU / SERANGAN UDARA! · kecil "CONAD, komando pertahanan udara masa Perang Dingin" |
+| 9,20–10,43 | Tahun lima lima, | `[curious]` | Bocah berpiyama memutar telepon di lorong, sobekan koran di tangan | Muse 136-H2 ("ilustrasi") | 1955 / COLORADO, AMERIKA |
+| 10,43–11,97 | nomornya dari iklan koran. | `[curious]` | Guntingan iklan jatuh, titik merah menggambar lingkaran di "pastikan nomornya benar, ya" | skema_iklan ("skema") | NOMORNYA DARI / IKLAN KORAN · kecil "saduran iklan toko, 1955" |
+| 11,97–14,93 | Kata keluarganya, si kolonel kira dikerjain... | `[dramatic]` | Crop rapat ke kepala, tangan, dan gagang telepon kolonel | Muse 136-H1 (crop, "ilustrasi") | KOLONELNYA KIRA / DIKERJAIN... · kecil "menurut cerita keluarganya (NPR, 2014)" |
+| 14,93–16,60 | sampai bocahnya nangis. | `[dramatic]` | Bocah duduk di lantai, lengan piyama menutup mata, gagang masih di telinga | Muse 136-H3 ("ilustrasi") | BOCAHNYA / NANGIS... |
+| 16,60–19,23 | Akhirnya ia pura-pura jadi Sinterklas! | `[excited]` | Kolonel merentangkan satu tangan, siluet staf menoleh | Muse 136-H4 ("ilustrasi") | "HO HO HO!" / SATU RUANGAN MELONGO |
+| 19,23–20,20 | Anak buahnya gambar | `[curious]` | Tangan staf menggambar kereta dan rusa di peta kaca | Muse 136-H5 ("ilustrasi") | ANAK BUAHNYA / IKUTAN! |
+| 20,20–22,07 | kereta Sinterklas di papan pelacak! | `[curious]` | Gambar yang sama, crop rapat ke kereta dan spidol | Muse 136-H5 (crop, "ilustrasi") | DI PAPAN PELACAK / PESAWAT! |
+| 22,07–24,50 | Dan nanti malam... teleponnya buka lagi! | `[excited]` | Tangan mengangkat gagang telepon putar putih, lalu kartu simpan dengan angka berjalan | Pixabay v:119507 dtk 3,4 + skema_kartu ("video stok · skema") | BUKA NANTI MALAM / 18.00 WIB · kartu "71 TAHUN KEMUDIAN · 430.000+ telepon masuk tahun lalu · 24 Des 18.00 – 25 Des 14.00 WIB · peta gratis: noradsanta.org · SIMPAN" |
+| 24,50–26,47 | Kirim ke temanmu yang suka salah kirim chat! | `[excited]` | Chat grup keluarga: "Sayang, aku kangen" terkirim, dihapus, "Pakde sedang mengetik...", cap TELAT! | skema_chat ("skema") | TEMANMU YANG SUKA / SALAH KIRIM CHAT |
+| 26,47–30,00 | Follow, nanti sore: gurita nonjok ikan! | `[excited]` | Gurita dengan satu lengan terangkat (frame pertama #137) | Pixabay i:3262715 ("foto stok") | FOLLOW / @titikheran · kecil "nanti sore: gurita nonjok ikan" |
+
+Sampul (flyer-carousel, `videos/sampul/flyer-carousel/png/`): **01-136A** (gaya A: judul "Bocah ini salah sambung ke markas militer!" di atas bocah dengan telepon putar + catatan "yang dicari: Sinterklas", foto stok 7701573) dan **02-136B** (gaya B: catatan telepon 1955 buatan kita "Dari: seorang bocah · Mencari: Sinterklas · Tersambung ke: markas militer", dicap SALAH SAMBUNG, tertulis "rekonstruksi", di depan kolonel di ruang komando, ilustrasi H1). Rekomendasi: A. Menunggu pilihan Arif.

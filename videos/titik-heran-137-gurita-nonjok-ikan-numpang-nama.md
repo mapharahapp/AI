@@ -268,7 +268,7 @@ Aturan pakai hasil:
 1. **GURITA INI NONJOK IKAN YANG NUMPANG NAMA**
 2. **KERJA KELOMPOK VERSI GURITA: NEBENG = DITONJOK**
 
-Sampul dibuat saat video dibuat, lewat skill flyer-carousel (PNG 1080x1920, judul di dalam crop 3:4, label seri "SATWA KAYAK KITA" di kedua opsi): **gaya A** (foto gurita 3262715 + judul besar + garis gerak di lengan yang terangkat) dan **gaya B** (benda dari cerita: **halaman depan laporan kelompok**, "TUGAS: BERBURU BARENG · 1. Ikan biji nangka · 2. Gurita · 3. Kerapu", nama Kerapu dicoret merah dan dicap "NUMPANG NAMA", bekas isapan gurita di sudut). Semua tulisan dibuat oleh kita di flyer-carousel (bukan AI).
+**Sampul sudah jadi** (skill flyer-carousel, PNG 1080x1920, judul di dalam crop 3:4, label seri "SATWA KAYAK KITA" di kedua opsi): **gaya A** = adegan tonjokan (H2) + judul besar + catatan "nebeng mulu!"; **gaya B** = **halaman depan laporan kelompok** buatan kita, nama Kerapu dicoret merah dan dicap "NUMPANG NAMA". Semua tulisan dibuat oleh kita di flyer-carousel (bukan AI).
 
 ### Caption Instagram, salin dari sini
 ```
@@ -330,4 +330,27 @@ Cara memasukkan tanpa merusak cerita: jangan di dalam video (video tetap fakta m
 
 ## 8. Shot list final
 
-Diisi saat video dibuat (waktu akhir mengikuti take Akram): waktu, VO, arahan suara, visual, Pixabay ID/Muse, teks layar.
+Video final: `videos/titik-heran-137-gurita-nonjok-ikan-numpang-nama.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (31,24 dtk, 290 kredit ElevenLabs; cek Scribe 175 kredit: 68 kata cocok, "nonjok", "nungguin", "ngebalas" terdengar benar), 10 jeda dirapatkan (31,20 -> 29,87 dtk), tempo 1,009. Master -14,9 LUFS, true peak -2,2 dBFS. Watermark @titikheran samar di tengah. Label seri merah "SATWA KAYAK KITA" di pojok kiri atas sepanjang video. Gambar Muse Image 2.0 dari Higgsfield, 23 Des 2026 (character sheet 137-CS). Skema dari `videos/tools/skema137.py`, bingkai dari `prep137.py`.
+
+**Perubahan dari storyboard:** "Hampir separuh waktu ia ikut" memakai H5 dengan jam lingkaran yang terisi hampir setengah, lalu dipotong ke H2 (framing sama) tepat di kata "kena" supaya tinjunya terasa mendadak. Kartu tugas muncul lebih awal (12,6 dtk) supaya terbaca ±2,5 detik. Bekas isapan gurita di laporan tidak dipasang karena bikin baris 4 susah dibaca. Emoji di teks layar tidak dipasang.
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–2,17 | Gurita ini nonjok ikan... | `[excited]` | Gurita dengan satu lengan terangkat melingkar, zoom ke lengan | Pixabay i:3262715 ("foto stok") | GURITA INI / NONJOK IKAN... |
+| 2,17–2,90 | yang numpang | `[dramatic]` | Kerapu besar bermuka cemberut dari bawah | Pixabay i:1886582 ("foto stok") | YANG / NUMPANG NAMA |
+| 2,90–4,50 | nama di kerja kelompok! | `[dramatic]` | Bingkai yang sama, stiker nama tertempel di badannya | Pixabay i:1886582 + stiker buatan sendiri ("foto stok") | DI KERJA / KELOMPOK! · stiker "ANGGOTA: NUMPANG NAMA" |
+| 4,50–6,13 | Kerapu ini jarang nyari, | `[curious]` | Kerapu merah rebahan di atas karang | Pixabay i:1118892 ("foto stok") | KERAPU INI / JARANG NYARI |
+| 6,13–7,63 | cuma nungguin makanan! | `[curious]` | Kerapu melayang santai, dua ikan biji nangka mengaduk pasir di belakangnya | Muse 137-H1 ("ilustrasi") | YANG LAIN NYARI, / DIA NUNGGUIN! |
+| 7,63–9,86 | Hampir separuh waktu ia ikut... | `[dramatic]` | Kerapu nongkrong di dekat celah gurita, lingkaran "waktu ikut" terisi hampir setengah | Muse 137-H5 + skema_tonjok ("ilustrasi") | HAMPIR SEPARUH / WAKTU IKUT... |
+| 9,86–10,93 | kena tonjok! | `[excited]` | Lengan gurita menghantam pipi kerapu; kilat, goyangan kecil, frame ditahan 0,3 detik | Muse 137-H2 + skema_tonjok ("ilustrasi") | KENA / TONJOK! |
+| 10,93–12,20 | Peneliti merekamnya: | `[curious]` | Terumbu Laut Merah asli, titik merah jatuh di peta | Pixabay v:123272 dtk 3,0 + skema_laut ("video stok · skema") | DIREKAM DI / LAUT MERAH · "13 perburuan direkam" |
+| 12,20–15,17 | ikan lain nyari mangsa, gurita yang mutusin. | `[curious]` | Ikan biji nangka memeriksa celah dan gurita menyusul, lalu kartu tugas tiga baris yang distabilo bergantian | Muse 137-H3 + skema_tugas ("ilustrasi · skema") | IKAN LAIN / NYARI, lalu GURITA YANG / MUTUSIN · kartu "PEMBAGIAN TUGAS KELOMPOK · SIMPAN" |
+| 15,17–17,07 | Begitu kelompoknya gerak lagi... | `[dramatic]` | Gurita, dua ikan biji nangka, dan kerapu bergerak bareng | Muse 137-H4 ("ilustrasi") | KELOMPOKNYA / GERAK LAGI? |
+| 17,07–18,30 | tonjokannya berhenti. | `[dramatic]` | Gambar yang sama, crop ke gurita dan kerapu yang berdampingan | Muse 137-H4 (crop, "ilustrasi") | TONJOKANNYA / BERHENTI |
+| 18,30–19,67 | Ikannya nggak ngebalas... | `[curious]` | Crop rapat ke muka datar si kerapu | Muse 137-H5 (crop, "ilustrasi") | IKANNYA / NGGAK NGEBALAS |
+| 19,67–22,37 | kalau guritanya pergi, semua nggak makan! | `[curious]` | Gurita asli berjalan menjauh di dasar laut | Pixabay v:1198 dtk 56,6 ("video stok") | GURITA PERGI = / SEMUA NGGAK MAKAN! · kecil "kata penelitinya" |
+| 22,37–25,03 | Jenis gurita ini banyak di laut Indonesia! | `[excited]` | Peta Indonesia menyala, gurita kecil muncul, dua titik merah jatuh di Banggai dan Wakatobi | skema_indo ("skema") | BANYAK DI LAUT / INDONESIA! · kecil "gurita siang (Octopus cyanea)" |
+| 25,03–27,20 | Kirim ke temanmu yang cuma numpang nama! | `[excited]` | Meja kerja kelompok, lalu halaman depan laporan "1. kamu 2. kamu 3. kamu lagi 4. dia", cap merah jatuh di baris 4 | Pixabay i:2557399 + skema_laporan ("foto stok · skema") | TEMANMU YANG CUMA / NUMPANG NAMA |
+| 27,20–30,00 | Follow, masih banyak satwa kayak kita! | `[curious]` | Kembali ke foto detik 0, zoom mundur sampai pas dengan frame pertama (loop) | Pixabay i:3262715 ("foto stok") | FOLLOW / @titikheran · kecil "masih banyak satwa kayak kita" |
+
+Sampul (flyer-carousel, `videos/sampul/flyer-carousel/png/`): **03-137A** (gaya A: judul "Gurita ini nonjok ikan yang numpang nama!" di atas gurita yang menonjok kerapu + catatan "nebeng mulu!", ilustrasi H2) dan **04-137B** (gaya B: halaman depan laporan kelompok buatan kita, nama Kerapu dicoret dan dicap NUMPANG NAMA, di samping si kerapu, ilustrasi H5). Keduanya memakai label seri. Rekomendasi: A. Menunggu pilihan Arif.
