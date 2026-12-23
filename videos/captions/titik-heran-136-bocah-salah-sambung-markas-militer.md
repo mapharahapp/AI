@@ -37,7 +37,7 @@ Bonus: koran 1955 mencatat jawaban kolonelnya lebih galak 😅 "Mungkin memang a
 
 **Judul cadangan:** SALAH SAMBUNG 1955 YANG MASIH DIBUKA MALAM INI
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** dua pilihan. A: `01-136A-bocah-salah-sambung-markas-militer-gaya-judul.png` (bocah dengan telepon putar + judul, rekomendasi). B: `02-136B-bocah-salah-sambung-markas-militer-catatan-telepon.png` (catatan telepon 1955 dicap "SALAH SAMBUNG").
+**Sampul (PNG 1080x1920, skill flyer-carousel):** **A (dipilih Arif, 23 Des)**: `01-136A-bocah-salah-sambung-markas-militer-gaya-judul.png` (bocah dengan telepon putar + judul). Cadangan B: `02-136B-bocah-salah-sambung-markas-militer-catatan-telepon.png`.
 
 **Nama audio (opsional):** Salah Sambung ke Markas Militer · Titik Heran
 

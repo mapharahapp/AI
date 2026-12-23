@@ -38,7 +38,7 @@ Bonus: gurita di Jervis Bay, Australia, juga terekam melempar pasir dan kerang ð
 
 **Judul cadangan:** KERJA KELOMPOK VERSI GURITA: NEBENG = DITONJOK
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** dua pilihan, keduanya dengan label seri. A: `03-137A-gurita-nonjok-ikan-numpang-nama-gaya-judul.png` (adegan tonjokan + judul, rekomendasi). B: `04-137B-gurita-nonjok-ikan-numpang-nama-laporan-kelompok.png` (laporan kelompok, nama Kerapu dicoret).
+**Sampul (PNG 1080x1920, skill flyer-carousel):** **A (dipilih Arif, 23 Des)**: `03-137A-gurita-nonjok-ikan-numpang-nama-gaya-judul.png` (adegan tonjokan + judul, label seri). Cadangan B: `04-137B-gurita-nonjok-ikan-numpang-nama-laporan-kelompok.png`.
 
 **Nama audio (opsional):** Gurita Nonjok Ikan Â· Titik Heran
 
