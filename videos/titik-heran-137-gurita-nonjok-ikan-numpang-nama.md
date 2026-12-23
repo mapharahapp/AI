@@ -248,6 +248,7 @@ Aturan pakai hasil:
 - **Hitung lengan gurita di setiap gambar.** Lebih dari delapan = edit atau buat ulang. Kurang dari delapan boleh kalau sisanya memang tertutup badan atau karang.
 - Cek takik V di ekor kerapu, garis merah karatnya, gelang pucat di lengan gurita, dan jumlah ikan biji nangka (dua).
 - Kerapu tidak boleh terlihat terluka. Kesan yang dicari: kaget dan malu.
+- **Hasil uji 23 Des (dibuat lewat Higgsfield, 2K):** gurita, kerapu, ikan biji nangka, dan karang konsisten di H1–H5 tanpa perlu diulang; lengan gurita tidak pernah lebih dari delapan. Kelemahan kecil: gelang pucat muncul di lebih dari satu lengan di H3 dan H4. Gambar terpilih: `/mnt/project-files/higgsfield/137/`.
 - Kalau setelah 3 percobaan tokohnya tetap berubah, cadangannya **Nano Banana 2** (2 kredit) khusus untuk gambar yang gagal, dengan prompt dan acuan yang sama.
 
 ---
