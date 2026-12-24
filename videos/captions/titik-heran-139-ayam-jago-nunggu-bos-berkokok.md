@@ -39,7 +39,7 @@ Bonus: ayam jago nggak cuma ngikutin cahaya matahari. Tim peneliti yang sama di 
 
 **Judul cadangan:** AYAM JAGO JUGA NUNGGUIN BOS
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** pilih satu. **A (rekomendasi)**: `03-139A-ayam-jago-nunggu-bos-berkokok-gaya-judul.png` (bos berkokok sendirian, tiga lainnya menunggu + judul, label seri). **B**: `04-139B-ayam-jago-nunggu-bos-berkokok-bagan-kandang.png` (bagan Struktur Organisasi Kandang).
+**Sampul (PNG 1080x1920, skill flyer-carousel):** **A (dipilih Arif, 24 Des)**: `03-139A-ayam-jago-nunggu-bos-berkokok-gaya-judul.png` (bos berkokok sendirian, tiga lainnya menunggu + judul, label seri). Cadangan B: `04-139B-ayam-jago-nunggu-bos-berkokok-bagan-kandang.png` (bagan Struktur Organisasi Kandang).
 
 **Nama audio (opsional):** Ayam Jago Nungguin Bos · Titik Heran
 
