@@ -4852,6 +4852,123 @@ elif EP == "137":
         ("masih", "end", "masih banyak satwa kayak kita", LBL),
     ]
     FIX = {}
+elif EP == "138":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo138.mp3"  # one v4 take, 32,99 s (TTS "Niil" for Neil); Scribe heard every word right; plain pauses are
+    # shortened to about 0,2-0,24 s, the ones after "sembarangan...", "orang...", "main..." and "aturan..." are kept
+    TIGHT = {"sembarangan": 1.0, "orang": 1.0, "main": 1.0, "aturan": 1.0, "tangan": 0.24, "kerja": 0.22, "neil": 0.2,
+             "digeser": 0.22, "ton": 0.2, "ini#2": 0.2, "tasmania": 0.22, "peneliti": 0.18, "gulat": 0.22, "manusianya": 0.24,
+             "sembarangan#2": 0.22}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    PILL = "{\\fs30\\bord10\\shad0\\3c&H2D32EB&\\3a&H00&\\1c&HFFFFFF&}SATWA KAYAK KITA"
+    # Real Pixabay photos open the reel (stock elephant seals, not Neil: 3873680 with our own cone and no-parking stickers,
+    # 5027743 the side-eye, 5027744 asleep on its back; later 337608 with its mouth open and 3175407 two of them sparring).
+    # The Muse Image 2.0 images of this batch (Higgsfield, 24 Dec 2026, one character sheet and one empty street as
+    # references), framed by prep138.py: H1 (asleep across the driveway), H2 (chin on a fallen post), H4 (alone on the road),
+    # H3 (leans on the car). skema138.py: stiker (the stickers drop), timbangan (a dial hits 1.000 kg), tasmania (drone clip
+    # 208945 filmed in Tasmania, the red dot falls on the map), tagihan (the bill), aturan (the rules board), manusia (H5: the
+    # camera pans from the sleeping seal to the three cars behind the cones), tilang (the joke parking ticket to send). The CTA
+    # ends on 105226 (a black rooster, beak shut), the frame #139 opens on.
+    SHOTS = [
+        (0, "sampai", "clips/skema_stiker.mp4", 0, "v", False, {"zoom": 0.0, "grade": "pop", "tag": "foto stok"}),
+        ("sampai", "pernah", "img/5027743v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("pernah", "pemiliknya", "img/5027744v.jpg", 0, "f", False, {"zoom": 0.06, "grade": "pop", "tag": "foto stok"}),
+        ("pemiliknya", "namanya", "img/H1.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("namanya", "beratnya", "img/337608v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok"}),
+        ("beratnya", "tengah", "clips/skema_timbangan.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi · skema"}),
+        ("tengah", "neil#2", "clips/skema_tasmania.mp4", 0, "v", False, {"zoom": 0.0, "tag": "video stok · skema"}),
+        ("neil#2", "tiang", "img/H2.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("tiang", "kata", "clips/skema_tagihan.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("kata", "ia", "img/3175407v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok"}),
+        ("ia", "jadi", "img/H4.jpg", 0, "f", False, {"zoom": 0.05, "grade": "base", "tag": "ilustrasi"}),
+        ("jadi", "akhirnya", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("akhirnya", "yang", "clips/skema_aturan.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("yang", "kirim", "clips/skema_manusia.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi"}),
+        ("kirim", "follow", "clips/skema_tilang.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "clips/105226v.mp4", 0, "v", False, {"zoom": 0.0, "grade": "pop", "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "end", PILL, {"style": "Label", "pos": (7, 40, 112)}),
+        (0, "sampai", f"{{\\fs84}}{WT}ANJING LAUT INI\\N{{\\fs100}}{Y}PARKIR\\NSEMBARANGAN..."),
+        ("sampai", "pernah", f"{{\\fs84}}{WT}SAMPAI\\N{{\\fs120}}{Y}PEMERINTAH\\NTURUN TANGAN!"),
+        ("pernah", "pemiliknya", f"{{\\fs84}}{WT}NGALANGIN\\N{{\\fs120}}{Y}MOBIL ORANG..."),
+        ("pemiliknya", "namanya", f"{{\\fs84}}{WT}PEMILIKNYA\\N{{\\fs130}}{Y}BATAL KERJA!"),
+        ("pemiliknya", "namanya", "NPR, 2023", LBL),
+        ("namanya", "mau", f"{{\\fs84}}{WT}NAMANYA\\N{{\\fs190}}{Y}NEIL"),
+        ("mau", "beratnya", f"{{\\fs84}}{WT}MAU\\N{{\\fs150}}{Y}DIGESER?"),
+        ("beratnya", "tengah", f"{{\\fs84}}{WT}BERATNYA\\N{{\\fs170}}{Y}1 TON!"),
+        ("tengah", "neil#2", f"{{\\fs84}}{WT}TENGAH TAHUN INI\\N{{\\fs120}}{Y}DI TASMANIA"),
+        ("neil#2", "tiang", f"{{\\fs84}}{WT}NEIL ROBOHIN\\N{{\\fs150}}{Y}10 TIANG!"),
+        ("tiang", "kata", f"{{\\fs84}}{WT}TAGIHANNYA\\N{{\\fs130}}{Y}±Rp380 JUTA"),
+        ("kata", "ia", f"{{\\fs84}}{WT}BIASANYA GULAT\\N{{\\fs130}}{Y}SAMA TEMAN"),
+        ("ia", "jadi", f"{{\\fs84}}{WT}NEIL?\\N{{\\fs140}}{Y}SENDIRIAN..."),
+        ("jadi", "akhirnya", f"{{\\fs84}}{WT}LAWANNYA\\N{{\\fs170}}{Y}MOBIL!"),
+        ("akhirnya", "yang", f"{{\\fs84}}{WT}PEMERINTAH\\N{{\\fs120}}{Y}BIKIN ATURAN"),
+        ("yang", "malah", f"{{\\fs84}}{WT}YANG PARKIRNYA\\N{{\\fs130}}{Y}DIBATASI..."),
+        ("malah", "malah+0.2", FLASH, {"raw": True}),
+        ("malah", "kirim", f"{{\\fs84}}{WT}MALAH\\N{{\\fs130}}{Y}MANUSIANYA!"),
+        ("kirim", "follow", f"{{\\fs76}}{WT}TEMANMU YANG PARKIR\\N{{\\fs112}}{Y}SEMBARANGAN"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("nanti", "end", "nanti sore: ayam jago takut sama bos", LBL),
+    ]
+    FIX = {}
+elif EP == "139":
+    STYLE, LUFS, PAD, TARGET = 2, -15, 0.4, 30.0
+    AUDIO = "vo139.mp3"  # one v4 take, 30,28 s; Scribe heard every word right; plain pauses are shortened a little, the ones
+    # after "berkokok...", "seruangan..." and "berkokok..." are kept
+    TIGHT = {"berkokok": 1.0, "berkokok#2": 1.0, "seruangan": 1.0, "telat": 1.0, "dipindahin": 1.0}
+    Y, WT = "{\\c&H00E1FF&}", "{\\c&HFFFFFF&}"
+    LBL = {"style": "Label", "pos": (5, 540, 1500)}
+    FLASH = "{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\1a&H40&\\fad(0,200)\\p1}m 0 0 l 1080 0 1080 1920 0 1920{\\p0}"
+    PILL = "{\\fs30\\bord10\\shad0\\3c&H2D32EB&\\3a&H00&\\1c&HFFFFFF&}SATWA KAYAK KITA"
+    # Real Pixabay pictures open the reel (stock animals, not the ones of the study: 105226 a black rooster with its beak
+    # shut, 10558011 a red rooster crowing, 6804328 an office at night, 3919446 chickens in a row; later 154675 a rooster
+    # crowing on a trunk and 5494052 a red junglefowl). The Muse Image 2.0 images of this batch (Higgsfield, 24 Dec 2026, one
+    # character sheet and one empty yard as references), framed by prep139.py: H2 (the boss asleep, three wait), H3 (number two
+    # crows), H5 (four cages, one crows), H4 (two keep their beaks shut). skema139.py: diam (a thought cloud with three dots), pindah
+    # (the boss is lifted off his perch, a dashed outline stays), bagan (the coop's organisation chart to save), peta (red dots
+    # on Sumatra and Java), grup (the coop's group chat). The reel ends on the frame it opens on.
+    SHOTS = [
+        (0, "kalau", "clips/skema_diam.mp4", 0, "v", False, {"zoom": 0.0, "grade": "pop", "tag": "video stok"}),
+        ("kalau", "mirip", "img/10558011v.jpg", 0, "f", False, {"zoom": "punch", "grade": "pop", "tag": "foto stok"}),
+        ("mirip", "bosnya#2", "img/6804328v.jpg", 0, "f", False, {"zoom": 0.08, "grade": "pop", "tag": "foto stok"}),
+        ("bosnya#2", "semua", "img/3919446v.jpg", 0, "f", False, {"zoom": 0.05, "grade": "pop", "tag": "foto stok"}),
+        ("semua", "bosnya#3", "img/H2.jpg", 0, "f", False, {"zoom": 0.06, "grade": "base", "tag": "ilustrasi"}),
+        ("bosnya#3", "nomor", "clips/skema_pindah.mp4", 0, "v", False, {"zoom": 0.0, "tag": "ilustrasi"}),
+        ("nomor", "peneliti", "img/H3.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("peneliti", "urutannya", "img/H5.jpg", 0, "f", False, {"zoom": 0.07, "grade": "base", "tag": "ilustrasi"}),
+        ("urutannya", "padahal", "clips/skema_bagan.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("padahal", "tapi", "clips/154675v.mp4", 0, "v", False, {"zoom": 0.04, "grade": "pop", "tag": "video stok"}),
+        ("tapi", "leluhur", "img/H4.jpg", 0, "f", False, {"zoom": "punch", "grade": "base", "tag": "ilustrasi"}),
+        ("leluhur", "liar", "img/5494052v.jpg", 0, "f", False, {"zoom": 0.07, "grade": "pop", "tag": "foto stok"}),
+        ("liar", "kirim", "clips/skema_peta.mp4", 0, "v", False, {"zoom": 0.0, "tag": "foto stok · skema"}),
+        ("kirim", "follow", "clips/skema_grup.mp4", 0, "v", False, {"zoom": 0.0, "tag": "skema"}),
+        ("follow", "end", "clips/105226l.mp4", 0, "v", False, {"zoom": 0.0, "grade": "pop", "tag": "video stok"}),
+    ]
+    TITLES = [
+        (0, "end", PILL, {"style": "Label", "pos": (7, 40, 112)}),
+        (0, "kalau", f"{{\\fs84}}{WT}AYAM JAGO NGGAK\\N{{\\fs100}}{Y}BERANI BERKOKOK..."),
+        ("kalau", "mirip", f"{{\\fs84}}{WT}KALAU BOSNYA\\N{{\\fs130}}{Y}BELUM MULAI!"),
+        ("mirip", "bosnya#2", f"{{\\fs84}}{WT}MIRIP KITA\\N{{\\fs100}}{Y}NUNGGUIN\\NBOS PULANG"),
+        ("bosnya#2", "semua", f"{{\\fs84}}{WT}BOSNYA\\N{{\\fs170}}{Y}TELAT?"),
+        ("semua", "bosnya#3", f"{{\\fs84}}{WT}SEMUA\\N{{\\fs130}}{Y}IKUT NUNGGU!"),
+        ("bosnya#3", "nomor", f"{{\\fs84}}{WT}BOSNYA\\N{{\\fs140}}{Y}DIPINDAHIN?"),
+        ("nomor", "peneliti", f"{{\\fs84}}{WT}NO. 2 LANGSUNG\\N{{\\fs140}}{Y}AMBIL ALIH!"),
+        ("peneliti", "urutannya", f"{{\\fs84}}{WT}PENELITI JEPANG UJI\\N{{\\fs104}}{Y}4 JAGO SERUANGAN"),
+        ("peneliti", "urutannya", "Scientific Reports, 2015", LBL),
+        ("urutannya", "padahal", f"{{\\fs68}}{WT}URUTANNYA HAMPIR SELALU\\N{{\\fs110}}{Y}SESUAI PANGKAT!"),
+        ("padahal", "tapi", f"{{\\fs84}}{WT}YANG LAIN\\N{{\\fs104}}{Y}SEBENARNYA BISA"),
+        ("tapi", "leluhur", f"{{\\fs84}}{WT}TAPI\\N{{\\fs140}}{Y}PILIH SABAR!"),
+        ("leluhur", "liar", f"{{\\fs84}}{WT}LELUHURNYA\\N{{\\fs98}}{Y}AYAM HUTAN MERAH"),
+        ("leluhur", "liar", "Gallus gallus", LBL),
+        ("liar", "kirim", f"{{\\fs84}}{WT}MASIH LIAR DI\\N{{\\fs120}}{Y}SUMATRA & JAWA"),
+        ("kirim", "follow", f"{{\\fs76}}{WT}TEMANMU YANG PALING\\N{{\\fs112}}{Y}TAKUT SAMA BOS"),
+        ("follow", "end", f"{{\\fs130}}{Y}FOLLOW\\N{{\\fs58}}{WT}@titikheran"),
+        ("masih#2", "end", "masih banyak satwa kayak kita", LBL),
+    ]
+    FIX = {}
 elif EP == "102":
     STYLE, LUFS, PAD, TARGET = 2, -15, 0.6, 30.0
     AUDIO = "vo102.mp3"  # one v4 take, 32,13 s (TTS "Pitagoras"); plain pauses tightened, the dramatic ones after
@@ -6851,6 +6968,8 @@ NUMS = {"05": [("enam puluh enam juta", "66 juta"), ("sembilan belas sembilan pu
         "135": [("tujuh puluh lima ribu!", "75 ribu!"), ("satu kismis.", "1 kismis."), ("dua puluh", "20")],
         "136": [("lima lima,", "1955,")],
         "137": [],
+        "138": [("satu ton!", "1 ton!"), ("sepuluh", "10")],
+        "139": [("nomor dua", "nomor 2"), ("empat", "4")],
         "129": [("sembilan belas empat puluh empat,", "1944,"), ("tiga puluh lima", "35"),
                 ("sembilan belas empat puluh tujuh...", "1947...")],
         "117": [("sosro bahu.", "Sosrobahu."), ("empat ratus delapan puluh ton", "480 ton"),
@@ -6922,7 +7041,9 @@ for a, b, t, *rest in TT:
     pos = "\\an{}\\pos({},{})".format(*o["pos"]) if "pos" in o else ""
     # raw: the text brings its own override tags (a vector drawing such as a strike-through), so no pop-in
     pop = "" if a == 0 or o.get("raw") else "\\fad(60,0)\\fscx70\\fscy70\\t(0,110,\\fscx108\\fscy108)\\t(110,200,\\fscx100\\fscy100)"
-    ass.append(f"Dialogue: 2,{ts(a)},{ts(b)},{o.get('style', 'Title')},,0,0,0,,{{{pos}{pop}}}{t}")
+    # from #138 on titles break only at \\N: the 108 % of the pop-in used to push a wide line onto two lines for a few frames
+    nowrap = "\\q2" if EP.isdigit() and int(EP) >= 138 else ""
+    ass.append(f"Dialogue: 2,{ts(a)},{ts(b)},{o.get('style', 'Title')},,0,0,0,,{{{nowrap}{pos}{pop}}}{t}")
 open(f"seg{EP}/subs.ass", "w").write("\n".join(ass) + "\n")
 
 # ---------- SRT for the upload: one clause per cue, on two balanced lines when it is long ----------

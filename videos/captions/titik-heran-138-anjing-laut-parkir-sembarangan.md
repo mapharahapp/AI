@@ -33,7 +33,7 @@ Bonus: tahun 2022 Neil masih bisa dipindahin. Sekitar 10 orang ngangkat dia paka
 
 **Judul cadangan:** PEMERINTAH KALAH SAMA ANJING LAUT 1 TON
 
-**Sampul (PNG 1080x1920, skill flyer-carousel):** dibuat setelah gambar Muse jadi. Rencana A: Neil menutup jalan mobil + judul. Rencana B: Surat Tilang ala Neil.
+**Sampul (PNG 1080x1920, skill flyer-carousel):** pilih satu. **A (rekomendasi)**: `01-138A-anjing-laut-parkir-sembarangan-gaya-judul.png` (Neil menutup jalan mobil + judul, label seri). **B**: `02-138B-anjing-laut-parkir-sembarangan-surat-tilang.png` (Surat Tilang ala Neil).
 
 **Nama audio (opsional):** Anjing Laut Parkir Sembarangan · Titik Heran
 

@@ -173,6 +173,8 @@ Catatan produksi:
 
 ## 6. Storyboard 30 detik
 
+> Ini rencana awal. Yang benar-benar ada di video tercatat di **bagian 8 (Shot list final)**.
+
 Format 1080x1920, STYLE 2, watermark otomatis. Label pojok: "foto stok"/"video stok" (Pixabay), "ilustrasi" (Muse Image 2.0), "skema" (kartu dan peta). Label seri tetap di pojok kiri atas: pil kecil merah-putih **"SATWA KAYAK KITA"** (di luar pita watermark dan area subtitle). Grade: langit pucat dan pasir abu-abu, kontras hangat di badan anjing laut, oranye kerucut sebagai aksen.
 
 Skema: **skema138.py** empat bagian:
@@ -242,6 +244,20 @@ Pixabay tidak punya anjing laut di jalan perumahan, jadi **H1–H5 diperlukan**.
 | **138-H4** | 5b (nggak punya teman main) | 1) 138-CS 2) 138-LOC | `Use NEIL from @Image1 as the only animal and the street in @Image2 as the location. NEIL lies alone in the middle of the empty road, small in the frame, seen from behind and slightly above, his head raised and turned towards the sea at the far end, left shoulder visible. THE STREET: a quiet seaside suburban street, one low cream weatherboard house with a green tin roof on the right, a short concrete driveway in front of it, a strip of short grass with a straight row of white wooden posts along the road, the beach and a calm grey-blue sea at the far end of the road. Vertical 9:16, 28 mm lens at chest height, soft overcast late-afternoon winter light, muted natural colour, quiet and slightly funny mood, large calm pale sky in the upper third. KEEP IDENTICAL: NEIL: one young male southern elephant seal, about three metres long and very heavy, short smooth silvery grey-brown fur with a paler belly, thick rolls of blubber at the neck, a short fleshy rounded nose that has only just started to grow into a trunk, large glossy round black eyes, long pale whiskers, two short front flippers with dark claws, one pale crescent-shaped scar on his left shoulder. No other animals, no cars in this picture. No people, no cartoon style, no human features on the animal, no clothes, no road signs, no lettering, no logos, no watermark.` |
 | **138-H5** | 6b (yang parkirnya dibatasi malah manusianya) | 1) 138-CS 2) 138-LOC | `Use NEIL from @Image1 as the only animal and the street in @Image2 as the location. NEIL sleeps on his side on the strip of grass in the foreground, eyes closed, one front flipper resting on his belly, left shoulder towards the camera; around him the road is completely empty, and far away in the background, behind a neat line of plain orange traffic cones, three small ordinary cars wait at a distance. THE STREET: a quiet seaside suburban street, one low cream weatherboard house with a green tin roof on the right, a short concrete driveway in front of it, a strip of short grass with a straight row of white wooden posts along the road, the beach and a calm grey-blue sea at the far end of the road. Vertical 9:16, 35 mm lens at knee height, low soft afternoon sun after rain, natural colour, peaceful and triumphant mood, calm pale sky in the upper third. KEEP IDENTICAL: NEIL: one young male southern elephant seal, about three metres long and very heavy, short smooth silvery grey-brown fur with a paler belly, thick rolls of blubber at the neck, a short fleshy rounded nose that has only just started to grow into a trunk, large glossy round black eyes, long pale whiskers, two short front flippers with dark claws, one pale crescent-shaped scar on his left shoulder. Exactly three distant cars, no car near the animal. No people, no cartoon style, no human features on the animal, no clothes, no road signs, no lettering, no logos, no watermark.` |
 
+**Hasil 24 Des 2026 (Muse Image 2.0, 2K, dibuat lewat Higgsfield MCP setelah disetujui Arif):**
+
+| Kode | Dipakai | Job Higgsfield | Cadangan |
+|---|---|---|---|
+| 138-CS | varian b | `4362a649-8bd2-4773-9aa3-2d7ef5bd5790` | varian pertama gagal di server, kreditnya kembali |
+| 138-LOC | varian b | `13652b42-407f-4984-b89c-49f2df73d0b7` | a |
+| 138-H1 | varian b | `02daa0f3-7b09-4bc6-a17a-d3197c95278a` | a |
+| 138-H2 | varian a | `2173da42-eefe-44f2-8362-1d42a3b0a91e` | b |
+| 138-H3 | varian a | `9d219d43-6253-4bf8-b953-0cbbb90a776b` | b |
+| 138-H4 | varian a | `319f9a95-a81e-4a08-99ae-b38aa5643f3a` | b |
+| 138-H5 | varian b | `9d099b4a-aa39-4d0d-ad26-9dbaf094d39a` | a |
+
+File: `/mnt/project-files/higgsfield/138/` (yang dipakai, `138-semua-gambar.jpg`, dan folder `cadangan/`). Biaya nyata #138 + #139: **7,25 kredit** (29 gambar x 0,25; tiga yang gagal tidak dihitung).
+
 Aturan pakai hasil:
 - Semua hasil Muse diberi label **"ilustrasi"** dan tidak dipakai sebelum detik 5,2.
 - Cek di setiap gambar: bekas luka bulan sabit, **dua** sirip depan, tidak ada taring gading, tidak ada tulisan di pelat, rumah, atau jalan.
@@ -266,7 +282,7 @@ Aturan pakai hasil:
 1. **ANJING LAUT INI PARKIR SEMBARANGAN**
 2. **PEMERINTAH KALAH SAMA ANJING LAUT 1 TON**
 
-**Rencana sampul** (skill flyer-carousel, PNG 1080x1920, judul di dalam crop 3:4, label seri "SATWA KAYAK KITA" di kedua opsi, dibuat setelah gambarnya jadi): **gaya A** = Neil menutup jalan mobil (H1) + judul besar; **gaya B** = **"Surat Tilang ala Neil"** dengan cap sirip. Rekomendasi awal: A.
+**Sampul sudah jadi** (24 Des): `videos/sampul/flyer-carousel/png/01-138A-anjing-laut-parkir-sembarangan-gaya-judul.png` dan `02-138B-anjing-laut-parkir-sembarangan-surat-tilang.png`. Rencananya (skill flyer-carousel, PNG 1080x1920, judul di dalam crop 3:4, label seri "SATWA KAYAK KITA" di kedua opsi, dibuat setelah gambarnya jadi): **gaya A** = Neil menutup jalan mobil (H1) + judul besar; **gaya B** = **"Surat Tilang ala Neil"** dengan cap sirip. Rekomendasi: A.
 
 ### Caption Instagram, salin dari sini
 ```
@@ -318,3 +334,32 @@ Cara memasukkan tanpa merusak cerita: jangan di dalam video (video tetap fakta m
 - NPR (21 Des 2023) (warga **batal kerja** karena mobilnya terhalang Neil; bonus: ±10 orang dan terpal besar): https://www.npr.org/2023/12/21/1221045912/meet-neil-the-seal-the-elephant-seal-in-tasmania-captivating-the-internet
 - Bukti viral (vidIQ, 24 Des 2026): https://www.instagram.com/reel/DgqZqEWOhzY , https://www.instagram.com/reel/DhPeh8sBvZ_ , https://www.tiktok.com/@supercuteseals/video/7710767101090254093 (struktur dipelajari, rekaman tidak dipakai).
 - Cek Indonesia (vidIQ, 24 Des 2026): satu pencarian YouTube; cuma klip berbahasa asing, terbesar 11.891 tayangan.
+
+---
+
+## 8. Shot list final
+
+Video final: `videos/titik-heran-138-anjing-laut-parkir-sembarangan.mp4` (30,0 dtk, 1080x1920, 30 fps). Satu take Akram v4 (32,99 dtk, 305 kredit ElevenLabs; cek Scribe 181 kredit: 67 kata cocok, "Neil", "ngalangin", "robohin", "Tasmania", "digeser" terdengar benar), 8 jeda biasa dirapatkan (32,96 -> 32,17 dtk), tempo 1,087. Master -14,9 LUFS, true peak -2,2 dBFS. Watermark @titikheran samar di tengah. Label seri merah "SATWA KAYAK KITA" di pojok kiri atas sepanjang video. Gambar Muse Image 2.0 dari Higgsfield, 24 Des 2026 (character sheet 138-CS). Skema dari `videos/tools/skema138.py`, bingkai dari `prep138.py`.
+
+**Perubahan dari storyboard:** "Beratnya satu ton!" memakai timbangan buatan kita dengan Neil dari character sheet di atasnya (bukan crop foto 3873680), supaya angkanya terbaca. Papan aturan berisi tiga aturan asli saja; baris candaan "Neil: bebas rebahan" tidak dipasang supaya tidak dikira aturan resmi. "Yang parkirnya dibatasi malah manusianya" satu gerakan kamera: dari Neil yang tidur, geser ke mobil-mobil di balik kerucut, lalu dilingkari merah. Tagihan menyebut "15 hari di Seven Mile Beach". Emoji di teks layar tidak dipasang.
+
+| Waktu | VO | Arahan suara | Visual | Sumber / ID | Teks layar |
+|---|---|---|---|---|---|
+| 0,00–2,37 | Anjing laut ini parkir sembarangan... | `[excited]` | Anjing laut gajah rebahan, stiker kerucut dan tanda dilarang parkir jatuh satu-satu mengepungnya | Pixabay i:3873680 + skema_stiker ("foto stok") | ANJING LAUT INI / PARKIR SEMBARANGAN... |
+| 2,37–4,30 | sampai pemerintah turun tangan! | `[dramatic]` | Lirikan sinis dari dekat, zoom cepat ke wajah | Pixabay i:5027743 ("foto stok") | SAMPAI / PEMERINTAH TURUN TANGAN! |
+| 4,30–5,80 | Pernah ngalangin mobil orang... | `[curious]` | Anjing laut gajah tidur telentang di antara kayu | Pixabay i:5027744 ("foto stok") | NGALANGIN / MOBIL ORANG... |
+| 5,80–7,47 | pemiliknya batal kerja! | `[excited]` | Neil tidur melintang di jalan masuk rumah, mobil hijau di belakangnya tidak bisa keluar | Muse 138-H1 ("ilustrasi") | PEMILIKNYA / BATAL KERJA! · kecil "NPR, 2023" |
+| 7,47–9,20 | Namanya Neil. Mau digeser? | `[curious]` | Anjing laut gajah menatap kamera dengan mulut terbuka | Pixabay i:337608 ("foto stok") | NAMANYA / NEIL, lalu MAU / DIGESER? |
+| 9,20–10,70 | Beratnya satu ton! | `[dramatic]` | Neil duduk di timbangan, angka berputar sampai mentok | Muse 138-CS (potongan) + skema_timbangan ("ilustrasi · skema") | BERATNYA / 1 TON! · timbangan "±1.000 KG" |
+| 10,70–11,80 | Tengah tahun ini, | `[excited]` | Pesisir Tasmania asli dari udara, titik merah jatuh di peta | Pixabay v:208945 + skema_tasmania ("video stok · skema") | TENGAH TAHUN INI / DI TASMANIA |
+| 11,80–12,90 | Neil robohin sepuluh | `[excited]` | Neil di antara tiang yang roboh, dagunya di atas salah satu tiang | Muse 138-H2 ("ilustrasi") | NEIL ROBOHIN / 10 TIANG! |
+| 12,90–14,63 | tiang pembatas di Tasmania! | `[excited]` | Struk tagihan turun baris demi baris | skema_tagihan ("skema") | TAGIHANNYA / ±Rp380 JUTA · struk "Tiang pembatas x10, Rambu x1, Pagar x1", kecil "A$31.540, sebagian besar ongkos petugas" |
+| 14,63–15,70 | Kata peneliti, | `[dramatic]` | Dua anjing laut gajah saling dorong dada | Pixabay i:3175407 ("foto stok") | BIASANYA GULAT / SAMA TEMAN |
+| 15,70–17,20 | ia nggak punya teman main... | `[dramatic]` | Neil kecil sendirian di tengah jalan kosong | Muse 138-H4 ("ilustrasi") | NEIL? / SENDIRIAN... |
+| 17,20–19,03 | jadi mobil diajak gulat! | `[excited]` | Neil menyandarkan dada ke mobil, mulut terbuka | Muse 138-H3 ("ilustrasi") | LAWANNYA / MOBIL! |
+| 19,03–21,27 | Akhirnya pemerintah bikin aturan... | `[dramatic]` | Papan aturan, tiga baris muncul bergantian, baris parkir distabilo | skema_aturan ("skema") | PEMERINTAH / BIKIN ATURAN · papan "ATURAN DEKAT NEIL: jaga jarak 30 meter, anjing dikendalikan, parkir dibatasi", kecil "Tasmania, 15 Nov 2026 · bareng rencana 27 halaman khusus Neil" |
+| 21,27–23,97 | yang parkirnya dibatasi malah manusianya! | `[excited]` | Neil tidur pulas, kamera geser ke mobil-mobil yang menunggu di balik kerucut, dilingkari merah | Muse 138-H5 + skema_manusia ("ilustrasi") | YANG PARKIRNYA / DIBATASI..., lalu MALAH / MANUSIANYA! |
+| 23,97–26,27 | Kirim ke temanmu yang parkirnya sembarangan! | `[excited]` | Surat tilang meluncur masuk, dua centang merah, cap sirip jatuh | Muse 138-CS (foto kecil) + skema_tilang ("skema") | TEMANMU YANG PARKIR / SEMBARANGAN · kartu "SURAT TILANG ALA NEIL · SIMPAN & KIRIM", kecil "bukan surat resmi" |
+| 26,27–30,00 | Follow, nanti sore: ayam jago takut sama bos! | `[curious]` | Ayam jago hitam dari dekat, paruh tertutup (pembuka #139) | Pixabay v:105226 dtk 5,95 diperlambat ("video stok") | FOLLOW / @titikheran · kecil "nanti sore: ayam jago takut sama bos" |
+
+Sampul (flyer-carousel, `videos/sampul/flyer-carousel/png/`): **01-138A** (gaya A: judul "Anjing laut ini parkir sembarangan!" di atas Neil yang menutup jalan mobil + catatan "bentar doang kok!", ilustrasi H1) dan **02-138B** (gaya B: Surat Tilang ala Neil dengan cap sirip, Neil nongol di sudut kartu, ilustrasi LOC + CS). Keduanya memakai label seri. Rekomendasi: A.
