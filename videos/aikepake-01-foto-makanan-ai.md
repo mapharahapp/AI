@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**. Video pertama dengan nama baru.
 Tayang: **Sabtu 26 Desember 2026, 07.00–08.00 WIB** (dipindah dari 11.30–13.00 atas permintaanmu, 25 Des). Slot 17.00–18.00 dipakai aikepake-02.
-Durasi: **±70 detik** (batas 90), vertikal 9:16. VO **mapharahapp - Professional** (suara pemilik akun di ElevenLabs). Tanpa wajah, musik, atau efek suara. Subtitle karaoke, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah dipakai (dipilih 25 Des), menunggu persetujuan biaya**. Belum ada suara atau gambar yang dibuat.
+Durasi: **73,1 detik** (batas 90), vertikal 9:16. VO **mapharahapp - Professional** (suara pemilik akun di ElevenLabs). Tanpa wajah, musik, atau efek suara. Subtitle karaoke, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 25 Des, menunggu cek akhirmu.** Biaya disetujui 25 Des 09.55 WIB.
 
 Pembaruan 25 Des: jam tayang, prompt Muse Image 2.0 dengan tokoh yang tetap sama (bagian 8), dan produk Shopee (bagian 9). **Kalimat VO tidak diubah.**
 
@@ -332,3 +332,33 @@ Caption lengkap: `/mnt/project-files/caption/aikepake-01-foto-makanan-ai.md`.
 Sebelum diunggah, cek: (1) angka suka di komentar masih "hampir 4 ribu"; (2) label "gambar AI", "foto stok", "contoh salah" ada di tempatnya; (3) tidak ada nama pengguna, logo, atau merek; (4) perintah di layar sama persis dengan yang diucapkan; (5) nama akun sudah jadi @aikepake; (6) **label AI Instagram dinyalakan**.
 
 Yang tidak dijanjikan video ini: pembeli pasti balik atau jualan pasti laris. Orang yang memang tidak suka AI bisa saja tetap melewatinya.
+
+## Shot list final
+
+Sesuai video jadi (73,1 detik). Yang beda dari storyboard awal: 16 adegan dipecah jadi 19 shot supaya tiap shot tidak lebih dari ±7 detik. Hasil edit di adegan 15 dan 17 dibuat dengan perintah yang sama persis dengan yang diajarkan, di Nano Banana 3 (model yang dipakai Gemini), dari foto stok yang sengaja digelapkan.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,3 | Spanduknya pakai AI? Skip warungnya! | Penasaran, lalu tegas di "skip" | Nadia berhenti menatap spanduk ayam buatan AI, cap SKIP! jatuh di spanduk | H1, Muse Image 2.0 | SPANDUKNYA AI? · SKIP! |
+| 2 | 0:03,3–0:06,5 | Komentar ini disukai hampir empat ribu orang. | Kagum, tekan "empat ribu" | Kartu komentar digambar ulang, angka suka berjalan sampai 3,9 rb | Animasi | komentar asli, nama disamarkan · 3,9 rb suka |
+| 3 | 0:06,5–0:10,7 | Padahal niat penjualnya sederhana: pengin makanannya kelihatan enak. | Hangat | Bu Tini memasang spanduk di atas bangku | H3, Muse Image 2.0 | NIATNYA SEDERHANA: KELIHATAN ENAK |
+| 4 | 0:10,7–0:13,4 | Fotonya gelap, mejanya berantakan... | Pelan, simpati | Bu Tini di dapur gelap, meja berantakan | H4, Muse Image 2.0 | FOTONYA GELAP · MEJA BERANTAKAN |
+| 5 | 0:13,4–0:15,4 | jadi minta dibikinin AI. | Ringan | Chat minta gambar ke AI, gambar ayam muncul sebagai jawaban | G1, Muse Image 2.0 | chat ilustrasi, gambar AI |
+| 6 | 0:15,4–0:20,0 | Masalahnya bukan gambarnya jelek... banyak yang takut aslinya beda! | Naik, tekan "beda" | Gambar AI penuh, lalu layar dibelah dengan foto makanan asli | G1 dan foto stok Pixabay 6223457 | GAMBARNYA BAGUS KOK · DI SPANDUK · YANG DATANG |
+| 7 | 0:20,0–0:25,6 | Di India, aplikasi pesan makanan Zomato sampai melarang foto menu buatan AI. | Seperti membawa kabar | Menu aplikasi digambar ulang, tiga foto AI dicoret | Animasi, potongan G1 | INDIA · ZOMATO · FOTO MENU AI: DILARANG |
+| 8 | 0:25,6–0:27,8 | Soalnya, banyak yang komplain. | Datar | Balon keluhan masuk satu per satu | Animasi | BANYAK YANG KOMPLAIN · keluhan ilustrasi |
+| 9 | 0:27,8–0:29,6 | Menurut peneliti Carnegie Mellon, | Jelas | Sampul riset digambar ulang | Animasi | RISET LARANGAN FOTO MENU AI · Dai, Li & Telang |
+| 10 | 0:29,6–0:34,5 | setelah itu pesanannya naik sekitar sepuluh persen... dibanding aplikasi saingannya. | Heran, jeda sebelum "dibanding" | Angka naik ke 10,4% dan dua batang Swiggy dan Zomato | Animasi | PESANAN SETELAH DILARANG +10,4% · dibanding Swiggy |
+| 11 | 0:34,5–0:39,2 | Terus, harus berhenti pakai AI? Nggak. Ganti aja tugasnya. | Tanya, lalu tegas | Pertanyaan besar di layar gelap, cap NGGAK, lalu diganti | H4 diburamkan | BERHENTI PAKAI AI? · NGGAK · GANTI TUGASNYA |
+| 12 | 0:39,2–0:42,3 | Jadikan AI tukang lampu... bukan tukang masak! | Mantap | Lampu menyala di atas, panci abu-abu di bawah | Potongan H4 | TUKANG LAMPU ✓ · TUKANG MASAK ✗ |
+| 13 | 0:42,3–0:45,5 | Caranya, foto makanan aslimu di dekat jendela. | Seperti menemani | Bu Tini memotret makanan di dekat jendela | H10, Muse Image 2.0 | 1. FOTO YANG ASLI DEKAT JENDELA |
+| 14 | 0:45,5–0:53,0 | Buka Gemini, masukkan fotonya, lalu tulis: rapikan latarnya, terangkan cahayanya, jangan ubah makanannya. | Pelan, bisa diikuti | Layar chat Gemini digambar ulang, perintah diketik sesuai suara | Animasi | 2. BUKA GEMINI · 2. TULIS INI |
+| 15 | 0:53,0–0:58,3 | Habis itu, cocokkan sama foto asli. Jumlahnya, ukurannya, isinya. | Tiap kata berhenti sebentar | Geser sebelum dan sesudah, tiga centang masuk | Foto stok yang digelapkan dan hasil edit Nano Banana 3 (G2D) | 3. COCOKKAN SAMA ASLINYA · JUMLAH · UKURAN · ISI |
+| 16 | 0:58,3–1:01,5 | Ayamnya tiba-tiba nambah satu? Jangan dipakai! | Kaget, lalu tegas | Foto hasil yang salah, potongan tambahan dilingkari | G3, Muse Image 2.0 | AYAMNYA NAMBAH? · JANGAN DIPAKAI! · contoh salah, sengaja dibuat |
+| 17 | 1:01,5–1:06,1 | Terakhir, kasih keterangan: foto asli, latar dirapikan AI. | Jelas | Contoh unggahan dengan keterangan | G2D | 4. KASIH KETERANGAN · Foto asli, latar dirapikan AI |
+| 18 | 1:06,1–1:09,0 | Buat jualan online, aturannya memang minta begitu. | Datar, tidak menakut-nakuti | Kartu aturan | Animasi | BUAT JUALAN ONLINE MEMANG ATURANNYA · Permendag 19/2026, Pasal 47 |
+| 19 | 1:09,0–1:13,1 | Kirim ke temanmu yang jualan makanan... sebelum dia cetak spanduk! | Senyum, tekan "sebelum" | Spanduk sudah diganti foto asli, Nadia makan di warung. Bingkai akhirnya sama dengan bingkai pembuka | H16, Muse Image 2.0 | KIRIM KE YANG JUALAN MAKANAN · @aikepake |
+
+**Biaya nyata untuk dua video:** 14,75 kredit Higgsfield (52 gambar, batas 20) dan ±1.482 kredit ElevenLabs (batas 4.500, termasuk tes pengucapan).
+
+**Berkas:** `video/aikepake-01-foto-makanan-ai.mp4`, `video/aikepake-01-foto-makanan-ai.srt`, `sampul/flyer-carousel/aikepake-01-A.png` dan `-B.png`, gambar di `higgsfield/aikepake-01/`.

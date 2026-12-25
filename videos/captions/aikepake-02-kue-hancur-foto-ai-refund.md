@@ -29,6 +29,8 @@ Sumber bonus: [OpenAI Verify](https://openai.com/research/verify/), dibaca 25 De
 
 **Judul cadangan:** FOTO RUSAK INI BUATAN AI?
 
+**Sampul:** `sampul/flyer-carousel/aikepake-02-A.png` dan `-B.png`. A (kue hancur dari dekat) atau B (foto polaroid berstempel "ASLI ATAU AI?"). Saran: B. Menunggu pilihanmu.
+
 **Jadwal:** Sabtu 26 Desember 2026, 17.00–18.00 WIB.
 
 **Label AI Instagram:** nyalakan.

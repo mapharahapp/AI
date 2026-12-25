@@ -29,6 +29,8 @@ Sumber bonus: [blog Google Indonesia, 9 Des 2026](https://blog.google/intl/id-id
 
 **Judul cadangan:** AI TUKANG LAMPU, BUKAN TUKANG MASAK
 
+**Sampul:** `sampul/flyer-carousel/aikepake-01-A.png` dan `-B.png`. A (adegan warung dengan cap SKIP!) atau B (spanduk dengan kertas tempel). Saran: A. Menunggu pilihanmu.
+
 **Jadwal:** Sabtu 26 Desember 2026, 07.00–08.00 WIB.
 
 **Label AI Instagram:** nyalakan.

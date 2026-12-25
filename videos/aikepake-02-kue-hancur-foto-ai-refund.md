@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Waspada AI** (jatah 1 per minggu) untuk orang yang jualan.
 Tayang: **Sabtu 26 Desember 2026, 17.00–18.00 WIB.**
-Durasi: **±78 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **menunggu persetujuan naskah dan biaya.** Belum ada suara atau gambar yang dibuat.
+Durasi: **74,0 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 25 Des, menunggu cek akhirmu.** Biaya disetujui 25 Des 09.55 WIB.
 
 ---
 
@@ -367,3 +367,36 @@ Sebelum diunggah, cek: (1) angka suka komentarnya masih di atas 9 ribu; (2) kaki
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Kalau makanan, masa dibalikin?"** Sepakati dari awal di chat: komplain makanan harus di hari yang sama dan barangnya diambil kurir. Ini saran, bukan aturan resmi.
 - **"Kalau di Shopee gimana?"** Penjual bisa mengajukan banding kalau pengembaliannya tidak sesuai syarat ([detikInet, 11 Jul 2025](https://inet.detik.com/business/d-8006362/lindungi-penjual-shopee-tingkatkan-sistem-pengembalian-pesanan/amp)). Aturannya bisa berubah, jadi cek di aplikasinya.
+
+## Shot list final
+
+Sesuai video jadi (74,0 detik). Yang beda dari storyboard awal: jawaban Gemini **tidak** ditampilkan, karena belum ada hasil uji dari HP. Yang tampil hanya pertanyaannya dan arti dua kemungkinan jawabannya. Di adegan 15, WARNA dan ISI diberi silang karena dalam kuenya putih, bukan cokelat. Satu kalimat ("Pembelinya ditahan polisi delapan hari.") direkam ulang karena pengucapannya kurang jelas.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:02,8 | Kuenya hancur, Kak! Balikin uangku sekarang! | Menirukan pembeli yang marah | Foto kue hancur memenuhi layar, dua balon chat masuk | E1, Nano Banana 3 | chat ilustrasi, gambar AI |
+| 2 | 0:02,8–0:06,6 | Bentar, zoom fotonya... dalam kuenya putih. | Jadi penyelidik, pelan | Kamera masuk ke bagian putih, lingkaran kuning mengunci | E1 | DALAMNYA PUTIH? |
+| 3 | 0:06,6–0:08,5 | Padahal yang dikirim brownies! | Kaget, tekan "brownies" | Layar dibelah: kue yang dikirim dan foto pembeli | E0, Muse Image 2.0, dan E1 | YANG DIKIRIM: BROWNIES! · DI FOTO PEMBELI: PUTIH |
+| 4 | 0:08,5–0:10,7 | Cerita ini muncul di kolom komentar, | Turun, seperti cerita ke teman | Mbak Rani menutup mulut melihat HP | H3, Muse Image 2.0 | CERITA INI DARI KOLOM KOMENTAR |
+| 5 | 0:10,7–0:13,0 | disukai sembilan ribu orang lebih. | Kagum | Kartu komentar digambar ulang, angka suka berjalan sampai 9,5 rb | Animasi | komentar asli, nama disamarkan · 9,5 rb suka |
+| 6 | 0:13,0–0:15,1 | Fotonya diduga buatan AI. | Tekan "diduga" | Foto kue diberi cap | E1 | DIDUGA FOTO AI |
+| 7 | 0:15,1–0:19,5 | Bulan lalu, studio keramik di Wales dikirimi foto mug pecah. | Seperti membawa kabar | Pecahan mug di meja | E2, Muse Image 2.0 | WALES, BULAN LALU · FOTO MUG PECAH · Laporan BBC, 29 November 2026 |
+| 8 | 0:19,5–0:23,0 | Kata pemiliknya, pecahannya nggak cukup buat jadi satu mug! | Heran, agak geli | Garis putus-putus bentuk mug, bagian kosong diberi tanda tanya | E2 dan animasi | PECAHANNYA KURANG · SISANYA KE MANA? |
+| 9 | 0:23,0–0:26,5 | Di China malah pakai video. Kepitingnya dibilang mati... | Naik tempo | Kepiting di nampan putih | E3, Muse Image 2.0 | CHINA, NOV 2025 · KATANYA MATI |
+| 10 | 0:26,5–0:28,4 | tapi ada yang kakinya sembilan! | Berhenti sebentar, lalu "sembilan" | Angka 1 sampai 9 mendarat di tiap kaki, yang ke-9 merah | E3 dan animasi | KAKINYA 9?! · normalnya 8, belum termasuk capit |
+| 11 | 0:28,4–0:31,2 | Pembelinya ditahan polisi delapan hari. | Datar dan serius | Angka 8 besar di layar gelap | Animasi | DITAHAN POLISI 8 HARI · China Daily, 12 Desember 2025 |
+| 12 | 0:31,2–0:34,7 | Repotnya, ada juga pembeli yang barangnya beneran rusak. | Lebih lembut | Dina bertopi ulang tahun, sedih melihat kue yang memang rusak | H6, Muse Image 2.0 | YANG JUJUR JUGA ADA |
+| 13 | 0:34,7–0:37,1 | Salah tuduh, kamu kehilangan pelanggan. | Pelan | Gambar yang sama, dari kue mundur ke wajah Dina | H6 | SALAH TUDUH? PELANGGAN HILANG |
+| 14 | 0:37,1–0:41,1 | Jadi jangan refund dulu, jangan marah dulu. Cek tiga hal. | Titik balik, tenang | Mbak Rani menarik napas, satu telapak tangan terangkat | H7, Muse Image 2.0 | JANGAN REFUND DULU · JANGAN MARAH DULU · CEK 3 HAL |
+| 15 | 0:41,1–0:47,1 | Satu, cocokkan fotonya sama barang yang kamu kirim. Warnanya, isinya, jumlahnya. | Tiap kata berhenti sebentar | Dua foto berdampingan, dibesarkan ke bagian dalam kue | E0 dan E1 | 1. COCOKKAN · WARNA ✗ · ISI ✗ · JUMLAH ✓ |
+| 16 | 0:47,1–0:53,0 | Dua, masukkan fotonya ke Gemini, lalu tanya: gambar ini dibuat atau diedit pakai AI? | Pelan, jeda setelah "tanya" | Layar chat Gemini digambar ulang, pertanyaan diketik sesuai suara | E1 dan animasi | 2. MASUKKAN KE GEMINI · 2. TANYA INI |
+| 17 | 0:53,0–0:58,4 | Nggak ketemu tandanya? Belum tentu asli. Yang dikenali terutama buatan AI Google. | Serius | Dua kartu arti jawabannya | Animasi | NGGAK KETEMU TANDANYA? BELUM TENTU ASLI · KETEMU: petunjuk, belum vonis · TERUTAMA KENAL AI GOOGLE |
+| 18 | 0:58,4–1:02,2 | Tiga, ini yang paling kuat: minta barangnya dikirim balik. | Mantap | Mbak Rani menerima kotak kue dari kurir | H11, Muse Image 2.0 | 3. MINTA BARANGNYA DIKIRIM BALIK · PALING KUAT! |
+| 19 | 1:02,2–1:04,0 | Memang rusak? Ganti. | Hangat | Mbak Rani menyerahkan kotak baru ke Dina | H12, Muse Image 2.0 | MEMANG RUSAK? GANTI |
+| 20 | 1:04,0–1:06,4 | Ngotot nggak mau balikin? Boleh curiga. | Agak jahil | Balon chat penolakan | Animasi | BOLEH CURIGA · chat ilustrasi |
+| 21 | 1:06,4–1:09,7 | Mulai hari ini, foto dulu barangmu sebelum dikirim. | Ringan | Mbak Rani memotret kue sebelum dikirim | H13, Muse Image 2.0 | FOTO DULU, BARU KIRIM |
+| 22 | 1:09,7–1:14,0 | Simpan video ini... sebelum chat kayak tadi masuk ke HP-mu! | Senyum, tekan "sebelum" | Mbak Rani memegang HP, lalu chat pembuka naik menutup layar dan menyambung ke awal | H3 dan E1 | SIMPAN DULU · @aikepake |
+
+**Biaya nyata untuk dua video:** 14,75 kredit Higgsfield (52 gambar, batas 20) dan ±1.482 kredit ElevenLabs (batas 4.500, termasuk tes pengucapan).
+
+**Berkas:** `video/aikepake-02-kue-hancur-foto-ai-refund.mp4`, `video/aikepake-02-kue-hancur-foto-ai-refund.srt`, `sampul/flyer-carousel/aikepake-02-A.png` dan `-B.png`, gambar di `higgsfield/aikepake-02/`.
