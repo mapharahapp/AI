@@ -54,7 +54,7 @@ EYES = ''.join(f'<div class="eye" style="left:{x}px;top:{y}px"></div>' for x, y 
 
 SLIDES = {
     'aikepake-01-A': f"""
-<div class="p" style="left:-190px;top:-20px;width:1460px;height:2600px;background-image:{H1}"></div>
+<div class="p" style="left:-70px;top:-20px;width:1460px;height:2600px;background-image:{H1}"></div>
 <div class="h" style="top:272px;font-size:158px"><span class="k">Spanduknya</span></div>
 <div class="h" style="top:480px;font-size:158px"><span class="k">pakai AI?</span></div>
 <div class="st" style="left:56px;top:1000px;font-size:292px;transform:rotate(-8deg)">Skip!</div>

@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**. Video pertama dengan nama baru.
 Tayang: **Sabtu 26 Desember 2026, 07.00–08.00 WIB** (dipindah dari 11.30–13.00 atas permintaanmu, 25 Des). Slot 17.00–18.00 dipakai aikepake-02.
-Durasi: **73,1 detik** (batas 90), vertikal 9:16. VO **mapharahapp - Professional** (suara pemilik akun di ElevenLabs). Tanpa wajah, musik, atau efek suara. Subtitle karaoke, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video, subtitle, dan sampul A/B selesai 25 Des, menunggu cek akhirmu.** Biaya disetujui 25 Des 09.55 WIB.
+Durasi: **72,8 detik** (batas 90), vertikal 9:16. VO **mapharahapp - Professional** (suara pemilik akun di ElevenLabs). Tanpa wajah, musik, atau efek suara. Subtitle karaoke, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **dirender ulang 25 Des sore: tokoh orang nyata, "AI" dibaca ei-ai. Video, subtitle, dan sampul A/B selesai, menunggu cek akhirmu.** Biaya disetujui 25 Des 09.55 WIB.
 
 Pembaruan 25 Des: jam tayang, prompt Muse Image 2.0 dengan tokoh yang tetap sama (bagian 8), dan produk Shopee (bagian 9). **Kalimat VO tidak diubah.**
 
@@ -113,7 +113,7 @@ Kenapa ini jadi video pertama, bukan "Berapa, Kak?" seperti rencana awal:
 
 Kalau hasil rekaman lewat 85 detik, buang kalimat 4, lalu "Soalnya" di kalimat 6. Yang tidak boleh dibuang: "menurut peneliti", "dibanding aplikasi saingannya", dan "buat jualan online".
 
-Ejaan untuk mesin suara: "AI" ditulis **"e-ai"**, "Zomato" cek "zo-ma-to", "Carnegie Mellon" ditulis **"Karnegi Melon"**, "Gemini" ditulis **"Jeminai"**, "skip" cek bunyi "skip" bukan "sekip". Subtitle memakai ejaan biasa.
+Ejaan untuk mesin suara (diperbarui 25 Des sore): "AI" ditulis dengan lambang bunyi **/ˌeɪˈaɪ/** di antara garis miring, supaya dibaca "ei-ai" seperti bahasa Inggris. Ditulis "AI" atau "A.I." hasilnya "a-i", ditulis "ei-ai" hasilnya lebih sering "ei-ei". Zomato, Carnegie Mellon, Gemini, dan skip ditulis biasa dan sudah terbaca benar. Subtitle memakai ejaan biasa.
 
 ## 7. Storyboard
 
@@ -138,7 +138,7 @@ Ejaan untuk mesin suara: "AI" ditulis **"e-ai"**, "Zomato" cek "zo-ma-to", "Carn
 
 Catatan visual:
 - **Foto asli = Pixabay 6223457** (ayam goreng kremes, nasi, sambal di meja kayu, diunggah 2021, sudah saya lihat langsung). Satu foto ini dipakai dari awal sampai akhir supaya perbandingannya jujur.
-- **Tokoh cerita dibuat dari tanah liat miniatur**, jadi sekali lihat orang tahu itu ilustrasi. Foto makanan asli tetap foto asli. Spanduk di semua gambar tokoh sengaja kosong, isinya (G1 atau G2) ditempel lewat kode.
+- **Tokoh cerita sekarang orang nyata buatan AI** (permintaanmu 25 Des), supaya senada dengan foto makanannya. Bu Tini dan Nadia adalah dua dari tiga tokoh tetap akun ini. Tiap adegan bertokoh diberi tulisan "gambar AI, ilustrasi" supaya tidak dikira orang sungguhan. Foto makanan asli tetap foto asli. Spanduk di semua gambar tokoh sengaja kosong, isinya (G1 atau G2) ditempel lewat kode.
 - **G1 dan G3** dibuat dengan Muse Image 2.0. **G2 harus tetap Nano Banana 3**, model yang sama dengan yang ada di Gemini, karena video menyebut Gemini. Kalau G2 dibuat dengan Muse, kita menunjukkan hasil yang bukan dari Gemini.
 - Kalau G2 ternyata tetap mengubah makanannya, itu ditampilkan apa adanya dan perintahnya diperbaiki dulu. Yang tayang harus perintah yang memang berhasil.
 - Layar chat digambar ulang tanpa logo. Nama Gemini hanya disebut sebagai teks.
@@ -146,136 +146,138 @@ Catatan visual:
 
 ## 8. Prompt gambar Muse Image 2.0 (Higgsfield)
 
+**Tokoh sekarang orang nyata buatan AI, bukan tanah liat** (permintaanmu 25 Des). Lembar tokohnya sudah jadi di `tokoh/aikepake-tokoh-*.jpg` dan dipakai untuk semua video. Kalau mau membuat adegan baru, unggah lembar itu sebagai acuan dan lewati langkah CS. Nomor adegan di bagian ini mengikuti Shot list final.
+
 **Cara pakai supaya tokohnya tetap sama:**
 1. Pilih model **Muse Image 2.0**, resolusi **2K**, rasio sesuai yang tertulis di tiap prompt.
-2. Buat **CS-A, CS-B, LOC-A, dan LOC-B dulu**. Ambil hasil terbaik, jangan lanjut sebelum empat gambar ini kamu suka.
+2. Buat **CS-TINI, CS-NADIA, LOC-A, dan LOC-B dulu**. Ambil hasil terbaik, jangan lanjut sebelum gambar-gambar ini kamu suka.
 3. Untuk adegan berikutnya, unggah acuan **sesuai urutan** yang tertulis. Urutan unggah menentukan mana @Image1, @Image2, dan seterusnya.
-4. Blok **KEEP IDENTICAL** jangan diubah, bahkan satu kata pun. Blok itu yang menjaga wajah, baju, dan warungnya.
+4. Blok **KEEP IDENTICAL** jangan diubah, bahkan satu kata pun. Blok itu yang menjaga wajah, baju, dan tempatnya.
 5. Buat 2 hasil per prompt, pilih satu. Cek cepat penandanya: **Bu Tini** kacamata bulat toska dan sendok kayu di celemek, **Nadia** jaket oranye dan tas toska berpin kuning.
 6. Kalau cuma ada cacat kecil, jangan ulang dari nol. Unggah hasil itu saja lalu tulis: `Edit @Image1: [yang salah]. Keep everything else exactly the same.`
 
-#### CS-A · lembar tokoh Bu Tini (pemilik warung)
+#### CS-TINI · lembar tokoh Bu Tini (pemilik warung)
 - Rasio: **1:1** · Acuan: **tanpa acuan**
 
 ```
-Character sheet of one clay puppet on a plain light-grey background: the same figure shown four times in one row, front view, three-quarter view, side view and back view, full body, same height, neutral friendly expression, arms relaxed, empty hands. Even soft studio light, camera at the puppet's eye level, 50 mm macro lens.
+Character reference sheet of one real woman on a plain light-grey studio background, three views of the same person side by side: on the left a large head-and-shoulders portrait facing the camera; in the middle her full body from the front; on the right her full body in three-quarter view. Neutral friendly expression, arms relaxed, empty hands. Even soft studio light, camera at chest height, 50 mm lens.
 
-BU TINI: a clay woman in her late fifties, plump round face, warm brown clay skin, small round black bead eyes, short curly clay hair in black with grey streaks, big round turquoise glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
+BU TINI: an Indonesian woman aged about 57, plump round face with laugh lines, warm brown skin, short curly black hair with grey streaks, big round turquoise-framed glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
-The four views must be the same person with the same clothes and colours. No text, no letters, no labels, no logos, no watermark, no other objects.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
+The three views must be the same person with the same face, clothes and colours. No text, no letters, no labels, no logos, no watermark, no other objects.
 ```
 
-#### CS-B · lembar tokoh Nadia (pembeli)
+#### CS-NADIA · lembar tokoh Nadia (pembeli, karyawan muda)
 - Rasio: **1:1** · Acuan: **tanpa acuan**
 
 ```
-Character sheet of one clay puppet on a plain light-grey background: the same figure shown four times in one row, front view, three-quarter view, side view and back view, full body, same height, neutral friendly expression, arms relaxed, empty hands. Even soft studio light, camera at the puppet's eye level, 50 mm macro lens.
+Character reference sheet of one real woman on a plain light-grey studio background, three views of the same person side by side: on the left a large head-and-shoulders portrait facing the camera; in the middle her full body from the front; on the right her full body in three-quarter view. Neutral friendly expression, arms relaxed, empty hands. Even soft studio light, camera at chest height, 50 mm lens.
 
-NADIA: a clay woman in her twenties, slim face, light-brown clay skin, small round black bead eyes, long black ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
+NADIA: an Indonesian woman aged about 24, slim oval face, light-brown skin, long black hair in one ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
-The four views must be the same person with the same clothes and colours. No text, no letters, no labels, no logos, no watermark, no other objects.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
+The three views must be the same person with the same face, clothes and colours. No text, no letters, no labels, no logos, no watermark, no other objects.
 ```
 
 #### LOC-A · depan warung kosong
 - Rasio: **9:16** · Acuan: **tanpa acuan**
 
 ```
-Empty miniature set, vertical 9:16, nobody in the picture. Bright late-morning light from the right, camera at counter height, 35 mm macro lens.
+Empty place, vertical 9:16, nobody in the picture. Bright late-morning light from the right, camera at chest height, 35 mm lens.
 
-STALL: a small roadside food stall with a wooden counter, exactly two red plastic stools, a yellow-and-green striped awning, one glass food cabinet on the left end of the counter, a pale-blue wall behind, and one large blank cream cloth banner hanging above the counter.
-The banner is completely empty plain cloth, flat and facing the camera, and fills the upper half of the frame.
+STALL: a small roadside Indonesian food stall with a wooden counter, exactly two red plastic stools, a yellow-and-green striped awning, one glass food cabinet on the left end of the counter, a pale-blue wall behind, and one large blank cream cloth banner hanging above the counter.
+The banner is completely empty plain cream cloth, flat and facing the camera, and fills the upper half of the frame.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No people, no animals, no phone. No text, no letters, no logos, no watermark.
 ```
 
-#### LOC-B · pojok dapur kosong
+#### LOC-B · pojok dapur warung kosong
 - Rasio: **9:16** · Acuan: **tanpa acuan**
 
 ```
-Empty miniature set, vertical 9:16, nobody in the picture. Soft daylight from the window on the left, camera at table height, 35 mm macro lens. The upper third of the frame is plain wall.
+Empty place, vertical 9:16, nobody in the picture. Soft daylight from the window on the left, camera at table height, 35 mm lens. The upper third of the frame is plain wall.
 
-COOKING CORNER: a corner behind the stall with a pale-blue wall, one small wooden table, one window with a wooden frame on the left, one bare light bulb hanging above the table, one shelf with two metal pots.
+COOKING CORNER: the cooking corner behind the stall with a pale-blue wall, one small wooden table, one window with a wooden frame on the left, one bare light bulb hanging above the table, one shelf with two metal pots.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No people, no animals, no phone. No text, no letters, no logos, no watermark.
 ```
 
 #### H1 · adegan 1, dasar spanduk
-- Rasio: **9:16** · Acuan: **1 = CS-B, 2 = LOC-A**
+- Rasio: **9:16** · Acuan: **1 = CS-NADIA, 2 = LOC-A**
 
 ```
-NADIA from @Image1 walks past the food stall from @Image2 toward the right edge of the frame. She leans away from the stall, looks back up at the banner with one raised eyebrow and a doubtful mouth, both hands in her hoodie pockets. She stands in the lower third of the frame, full body. Nobody is behind the counter. Bright late-morning light from the right, camera at counter height, 35 mm macro lens.
-The banner is completely empty plain cloth, flat and facing the camera, and fills the upper half of the frame.
+NADIA from @Image1 walks past the food stall from @Image2 toward the right edge of the frame. She leans away from the stall and looks back up at the banner with one raised eyebrow and a doubtful mouth, both hands in her hoodie pockets. She stands in the lower third of the frame, full body. Nobody is behind the counter. Bright late-morning light from the right, camera at chest height, 35 mm lens.
+The banner is completely empty plain cream cloth, flat and facing the camera, and fills the upper half of the frame.
 
 KEEP IDENTICAL:
-NADIA: a clay woman in her twenties, slim face, light-brown clay skin, small round black bead eyes, long black ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
-STALL: a small roadside food stall with a wooden counter, exactly two red plastic stools, a yellow-and-green striped awning, one glass food cabinet on the left end of the counter, a pale-blue wall behind, and one large blank cream cloth banner hanging above the counter.
+NADIA: an Indonesian woman aged about 24, slim oval face, light-brown skin, long black hair in one ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
+STALL: a small roadside Indonesian food stall with a wooden counter, exactly two red plastic stools, a yellow-and-green striped awning, one glass food cabinet on the left end of the counter, a pale-blue wall behind, and one large blank cream cloth banner hanging above the counter.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No text, no letters, no numbers, no logos, no brand marks, no watermark, no extra people, no extra hands. No phone.
 ```
 
 #### H3 · adegan 3, niat penjual
-- Rasio: **9:16** · Acuan: **1 = CS-A, 2 = LOC-A**
+- Rasio: **9:16** · Acuan: **1 = CS-TINI, 2 = LOC-A**
 
 ```
-BU TINI from @Image1 stands on one of the red stools in front of the food stall from @Image2 and proudly smooths the lower edge of the banner with both hands, seen from the side, smiling, chin up. Full body in the lower half of the frame. Bright late-morning light from the right, camera at counter height, 35 mm macro lens.
-The banner is completely empty plain cloth, flat and facing the camera, and fills the upper half of the frame.
+BU TINI from @Image1 stands in front of the food stall from @Image2, reaches up and proudly smooths the lower edge of the banner with both hands, seen from the side, smiling, chin up. Full body in the lower half of the frame. Bright late-morning light from the right, camera at chest height, 35 mm lens.
+The banner is completely empty plain cream cloth, flat and facing the camera, and fills the upper half of the frame.
 
 KEEP IDENTICAL:
-BU TINI: a clay woman in her late fifties, plump round face, warm brown clay skin, small round black bead eyes, short curly clay hair in black with grey streaks, big round turquoise glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
-STALL: a small roadside food stall with a wooden counter, exactly two red plastic stools, a yellow-and-green striped awning, one glass food cabinet on the left end of the counter, a pale-blue wall behind, and one large blank cream cloth banner hanging above the counter.
+BU TINI: an Indonesian woman aged about 57, plump round face with laugh lines, warm brown skin, short curly black hair with grey streaks, big round turquoise-framed glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
+STALL: a small roadside Indonesian food stall with a wooden counter, exactly two red plastic stools, a yellow-and-green striped awning, one glass food cabinet on the left end of the counter, a pale-blue wall behind, and one large blank cream cloth banner hanging above the counter.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No text, no letters, no numbers, no logos, no brand marks, no watermark, no extra people, no extra hands. No phone.
 ```
 
 #### H4 · adegan 4, foto gelap dan meja berantakan
-- Rasio: **9:16** · Acuan: **1 = CS-A, 2 = LOC-B**
+- Rasio: **9:16** · Acuan: **1 = CS-TINI, 2 = LOC-B**
 
 ```
-BU TINI from @Image1 stands at the small table in the cooking corner from @Image2 at night. The window is dark and only the bare bulb gives weak yellow light. The table is messy with onion skins, a crumpled cloth and three dirty bowls around one plate of fried chicken with rice. She holds one phone with both hands above the plate, its back facing the camera, and frowns at it with a worried mouth. Medium shot, camera at table height, 50 mm macro lens. The upper third of the frame is plain dim wall.
+BU TINI from @Image1 stands at the small table in the cooking corner from @Image2 at night. The window is dark and only the bare bulb gives weak yellow light. The table is messy with onion skins, a crumpled cloth and three dirty bowls around one plate of fried chicken with rice. She holds one phone with both hands above the plate, its back facing the camera, and frowns at it with a worried mouth. Medium shot, camera at table height, 50 mm lens. The upper third of the frame is plain dim wall.
 
 KEEP IDENTICAL:
-BU TINI: a clay woman in her late fifties, plump round face, warm brown clay skin, small round black bead eyes, short curly clay hair in black with grey streaks, big round turquoise glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
-COOKING CORNER: a corner behind the stall with a pale-blue wall, one small wooden table, one window with a wooden frame on the left, one bare light bulb hanging above the table, one shelf with two metal pots.
+BU TINI: an Indonesian woman aged about 57, plump round face with laugh lines, warm brown skin, short curly black hair with grey streaks, big round turquoise-framed glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
+COOKING CORNER: the cooking corner behind the stall with a pale-blue wall, one small wooden table, one window with a wooden frame on the left, one bare light bulb hanging above the table, one shelf with two metal pots.
 
-There is exactly one phone in the picture, a plain dark-grey slab with no logo.
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+There is exactly one phone in the picture, a plain dark-grey smartphone with no logo.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No text, no letters, no numbers, no logos, no brand marks, no watermark, no extra people, no extra hands.
 ```
 
-#### H10 · adegan 10, tempat produk Shopee
-- Rasio: **9:16** · Acuan: **1 = CS-A, 2 = LOC-B**
+#### H10 · adegan 13, tempat produk Shopee
+- Rasio: **9:16** · Acuan: **1 = CS-TINI, 2 = LOC-B**
 
 ```
-BU TINI from @Image1 stands at the small table in the cooking corner from @Image2 in the morning. The table is clean, with one plain light-wood board and one plate of fried chicken with rice on it, close to the window. One phone is clipped to a small black tabletop tripod and points at the plate. A plain white card stands behind the plate and bounces the window light back. She taps the phone with one finger and smiles. Medium shot, camera at table height, 50 mm macro lens, bright soft daylight from the window on the left. The upper third of the frame is plain wall.
+BU TINI from @Image1 stands at the small table in the cooking corner from @Image2 in the morning. The table is clean, with one plain light-wood board and one plate of fried chicken with rice on it, close to the window. One phone is clipped to a small black tabletop tripod and points at the plate. A plain white card stands behind the plate and bounces the window light back. She taps the phone with one finger and smiles. Medium shot, camera at table height, 50 mm lens, bright soft daylight from the window on the left. The upper third of the frame is plain wall.
 
 KEEP IDENTICAL:
-BU TINI: a clay woman in her late fifties, plump round face, warm brown clay skin, small round black bead eyes, short curly clay hair in black with grey streaks, big round turquoise glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
-COOKING CORNER: a corner behind the stall with a pale-blue wall, one small wooden table, one window with a wooden frame on the left, one bare light bulb hanging above the table, one shelf with two metal pots.
+BU TINI: an Indonesian woman aged about 57, plump round face with laugh lines, warm brown skin, short curly black hair with grey streaks, big round turquoise-framed glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
+COOKING CORNER: the cooking corner behind the stall with a pale-blue wall, one small wooden table, one window with a wooden frame on the left, one bare light bulb hanging above the table, one shelf with two metal pots.
 
-There is exactly one phone in the picture, a plain dark-grey slab with no logo.
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+There is exactly one phone in the picture, a plain dark-grey smartphone with no logo.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No text, no letters, no numbers, no logos, no brand marks, no watermark, no extra people, no extra hands.
 ```
 
-#### H16 · adegan 16, spanduk penutup
-- Rasio: **9:16** · Acuan: **1 = CS-B, 2 = CS-A, 3 = H1**
+#### H16 · adegan 19, spanduk penutup
+- Rasio: **9:16** · Acuan: **1 = CS-NADIA, 2 = CS-TINI, 3 = H1**
 
 ```
-The same stall, light, framing and banner as @Image3. NADIA from @Image1 now sits on the right red stool at the counter with a plate of fried chicken and rice in front of her and smiles while chewing. BU TINI from @Image2 stands behind the counter with folded arms and a proud smile. Both are in the lower half of the frame. Bright late-morning light from the right, camera at counter height, 35 mm macro lens.
-The banner is completely empty plain cloth, flat and facing the camera, and fills the upper half of the frame.
+The same stall, light, framing and banner as @Image3. NADIA from @Image1 now sits on the right red stool at the counter with a plate of fried chicken and rice in front of her and smiles while chewing. BU TINI from @Image2 stands behind the counter with folded arms and a proud smile. Both are in the lower half of the frame. Bright late-morning light from the right, camera at chest height, 35 mm lens.
+The banner is completely empty plain cream cloth, flat and facing the camera, and fills the upper half of the frame.
 
 KEEP IDENTICAL:
-NADIA: a clay woman in her twenties, slim face, light-brown clay skin, small round black bead eyes, long black ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
-BU TINI: a clay woman in her late fifties, plump round face, warm brown clay skin, small round black bead eyes, short curly clay hair in black with grey streaks, big round turquoise glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
-STALL: a small roadside food stall with a wooden counter, exactly two red plastic stools, a yellow-and-green striped awning, one glass food cabinet on the left end of the counter, a pale-blue wall behind, and one large blank cream cloth banner hanging above the counter.
+NADIA: an Indonesian woman aged about 24, slim oval face, light-brown skin, long black hair in one ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
+BU TINI: an Indonesian woman aged about 57, plump round face with laugh lines, warm brown skin, short curly black hair with grey streaks, big round turquoise-framed glasses, a navy short-sleeved blouse, a red-and-white checked apron with one wooden spoon standing in its front pocket, black sandals.
+STALL: a small roadside Indonesian food stall with a wooden counter, exactly two red plastic stools, a yellow-and-green striped awning, one glass food cabinet on the left end of the counter, a pale-blue wall behind, and one large blank cream cloth banner hanging above the counter.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 Exactly two people. No phone. No text, no letters, no numbers, no logos, no brand marks, no watermark.
 ```
 
@@ -286,7 +288,7 @@ Exactly two people. No phone. No text, no letters, no numbers, no logos, no bran
 Vertical 9:16 advertising photo of Indonesian ayam goreng kremes with rice and red sambal on one plate, impossibly perfect and glossy: a towering pile of exactly six identical fried chicken pieces under golden crispy crumbs, bright orange rim light, tiny chillies and crumbs frozen in mid-air, dark smoky background, 85 mm lens, camera slightly below the plate. No text, no letters, no logos, no watermark, no people, no hands.
 ```
 
-#### G3 · contoh hasil yang salah, adegan 13
+#### G3 · contoh hasil yang salah, adegan 16
 - Rasio: **ikuti foto** · Acuan: **1 = foto asli Pixabay 6223457**
 
 ```
@@ -294,7 +296,7 @@ Edit @Image1: add exactly one more piece of fried chicken with the same crispy c
 ```
 
 #### G2 · hasil perintah di video, dibuat di Nano Banana 3 (bukan Muse)
-- Rasio: **ikuti foto** · Acuan: **1 = foto asli Pixabay 6223457** · dipakai di adegan 11, 12, 14, 16
+- Rasio: **ikuti foto** · Acuan: **1 = foto asli Pixabay 6223457** · dipakai di adegan 15, 17, dan 19
 
 ```
 Rapikan latarnya, terangkan cahayanya, jangan ubah makanannya.
@@ -304,9 +306,9 @@ Rapikan latarnya, terangkan cahayanya, jangan ubah makanannya.
 
 | Produk | Muncul di | Kata kunci pencarian di Shopee |
 |---|---|---|
-| **Tripod HP kecil untuk foto makanan** (paling cocok) | Adegan 10 | `tripod hp mini meja`, `holder hp overhead foto makanan` |
-| Alas foto makanan | Adegan 10 | `alas foto makanan motif kayu`, `backdrop foto produk` |
-| Pemantul cahaya | Adegan 10 | `reflektor foto mini`, `styrofoam board putih` |
+| **Tripod HP kecil untuk foto makanan** (paling cocok) | Adegan 13 di shot list final | `tripod hp mini meja`, `holder hp overhead foto makanan` |
+| Alas foto makanan | Adegan 13 di shot list final | `alas foto makanan motif kayu`, `backdrop foto produk` |
+| Pemantul cahaya | Adegan 13 di shot list final | `reflektor foto mini`, `styrofoam board putih` |
 | Kotak foto mini dengan lampu | Teks caption atau Story | `mini studio foto produk lampu led`, `photo box lipat` |
 
 - Produknya masuk wajar di adegan "foto makanan aslimu di dekat jendela". VO tidak menyebut produk, supaya ajakan penutupnya tetap satu.
@@ -335,30 +337,32 @@ Yang tidak dijanjikan video ini: pembeli pasti balik atau jualan pasti laris. Or
 
 ## Shot list final
 
-Sesuai video jadi (73,1 detik). Yang beda dari storyboard awal: 16 adegan dipecah jadi 19 shot supaya tiap shot tidak lebih dari ±7 detik. Hasil edit di adegan 15 dan 17 dibuat dengan perintah yang sama persis dengan yang diajarkan, di Nano Banana 3 (model yang dipakai Gemini), dari foto stok yang sengaja digelapkan.
+Sesuai video jadi (72,8 detik). Yang beda dari storyboard awal: 16 adegan dipecah jadi 19 shot supaya tiap shot pendek. Yang terpanjang adegan 14 (7,6 detik), dengan pergantian tulisan di dalamnya. Tokohnya sekarang orang nyata buatan AI (Bu Tini dan Nadia), bukan tanah liat. Hasil edit di adegan 15 dan 17 dibuat dengan perintah yang sama persis dengan yang diajarkan, di Nano Banana 3 (model yang dipakai Gemini), dari foto stok yang sengaja digelapkan. Suara direkam ulang 25 Des sore supaya "AI" dibaca "ei-ai": satu rekaman utuh, kata "AI" muncul 6 kali.
 
 | # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
 |---|---|---|---|---|---|---|
 | 1 | 0:00,0–0:03,3 | Spanduknya pakai AI? Skip warungnya! | Penasaran, lalu tegas di "skip" | Nadia berhenti menatap spanduk ayam buatan AI, cap SKIP! jatuh di spanduk | H1, Muse Image 2.0 | SPANDUKNYA AI? · SKIP! |
 | 2 | 0:03,3–0:06,5 | Komentar ini disukai hampir empat ribu orang. | Kagum, tekan "empat ribu" | Kartu komentar digambar ulang, angka suka berjalan sampai 3,9 rb | Animasi | komentar asli, nama disamarkan · 3,9 rb suka |
-| 3 | 0:06,5–0:10,7 | Padahal niat penjualnya sederhana: pengin makanannya kelihatan enak. | Hangat | Bu Tini memasang spanduk di atas bangku | H3, Muse Image 2.0 | NIATNYA SEDERHANA: KELIHATAN ENAK |
-| 4 | 0:10,7–0:13,4 | Fotonya gelap, mejanya berantakan... | Pelan, simpati | Bu Tini di dapur gelap, meja berantakan | H4, Muse Image 2.0 | FOTONYA GELAP · MEJA BERANTAKAN |
+| 3 | 0:06,5–0:10,8 | Padahal niat penjualnya sederhana: pengin makanannya kelihatan enak. | Hangat | Bu Tini memasang spanduk di atas bangku | H3, Muse Image 2.0 | NIATNYA SEDERHANA: KELIHATAN ENAK |
+| 4 | 0:10,8–0:13,4 | Fotonya gelap, mejanya berantakan... | Pelan, simpati | Bu Tini di dapur gelap, meja berantakan | H4, Muse Image 2.0 | FOTONYA GELAP · MEJA BERANTAKAN |
 | 5 | 0:13,4–0:15,4 | jadi minta dibikinin AI. | Ringan | Chat minta gambar ke AI, gambar ayam muncul sebagai jawaban | G1, Muse Image 2.0 | chat ilustrasi, gambar AI |
 | 6 | 0:15,4–0:20,0 | Masalahnya bukan gambarnya jelek... banyak yang takut aslinya beda! | Naik, tekan "beda" | Gambar AI penuh, lalu layar dibelah dengan foto makanan asli | G1 dan foto stok Pixabay 6223457 | GAMBARNYA BAGUS KOK · DI SPANDUK · YANG DATANG |
-| 7 | 0:20,0–0:25,6 | Di India, aplikasi pesan makanan Zomato sampai melarang foto menu buatan AI. | Seperti membawa kabar | Menu aplikasi digambar ulang, tiga foto AI dicoret | Animasi, potongan G1 | INDIA · ZOMATO · FOTO MENU AI: DILARANG |
-| 8 | 0:25,6–0:27,8 | Soalnya, banyak yang komplain. | Datar | Balon keluhan masuk satu per satu | Animasi | BANYAK YANG KOMPLAIN · keluhan ilustrasi |
-| 9 | 0:27,8–0:29,6 | Menurut peneliti Carnegie Mellon, | Jelas | Sampul riset digambar ulang | Animasi | RISET LARANGAN FOTO MENU AI · Dai, Li & Telang |
-| 10 | 0:29,6–0:34,5 | setelah itu pesanannya naik sekitar sepuluh persen... dibanding aplikasi saingannya. | Heran, jeda sebelum "dibanding" | Angka naik ke 10,4% dan dua batang Swiggy dan Zomato | Animasi | PESANAN SETELAH DILARANG +10,4% · dibanding Swiggy |
-| 11 | 0:34,5–0:39,2 | Terus, harus berhenti pakai AI? Nggak. Ganti aja tugasnya. | Tanya, lalu tegas | Pertanyaan besar di layar gelap, cap NGGAK, lalu diganti | H4 diburamkan | BERHENTI PAKAI AI? · NGGAK · GANTI TUGASNYA |
-| 12 | 0:39,2–0:42,3 | Jadikan AI tukang lampu... bukan tukang masak! | Mantap | Lampu menyala di atas, panci abu-abu di bawah | Potongan H4 | TUKANG LAMPU ✓ · TUKANG MASAK ✗ |
-| 13 | 0:42,3–0:45,5 | Caranya, foto makanan aslimu di dekat jendela. | Seperti menemani | Bu Tini memotret makanan di dekat jendela | H10, Muse Image 2.0 | 1. FOTO YANG ASLI DEKAT JENDELA |
-| 14 | 0:45,5–0:53,0 | Buka Gemini, masukkan fotonya, lalu tulis: rapikan latarnya, terangkan cahayanya, jangan ubah makanannya. | Pelan, bisa diikuti | Layar chat Gemini digambar ulang, perintah diketik sesuai suara | Animasi | 2. BUKA GEMINI · 2. TULIS INI |
-| 15 | 0:53,0–0:58,3 | Habis itu, cocokkan sama foto asli. Jumlahnya, ukurannya, isinya. | Tiap kata berhenti sebentar | Geser sebelum dan sesudah, tiga centang masuk | Foto stok yang digelapkan dan hasil edit Nano Banana 3 (G2D) | 3. COCOKKAN SAMA ASLINYA · JUMLAH · UKURAN · ISI |
-| 16 | 0:58,3–1:01,5 | Ayamnya tiba-tiba nambah satu? Jangan dipakai! | Kaget, lalu tegas | Foto hasil yang salah, potongan tambahan dilingkari | G3, Muse Image 2.0 | AYAMNYA NAMBAH? · JANGAN DIPAKAI! · contoh salah, sengaja dibuat |
-| 17 | 1:01,5–1:06,1 | Terakhir, kasih keterangan: foto asli, latar dirapikan AI. | Jelas | Contoh unggahan dengan keterangan | G2D | 4. KASIH KETERANGAN · Foto asli, latar dirapikan AI |
-| 18 | 1:06,1–1:09,0 | Buat jualan online, aturannya memang minta begitu. | Datar, tidak menakut-nakuti | Kartu aturan | Animasi | BUAT JUALAN ONLINE MEMANG ATURANNYA · Permendag 19/2026, Pasal 47 |
-| 19 | 1:09,0–1:13,1 | Kirim ke temanmu yang jualan makanan... sebelum dia cetak spanduk! | Senyum, tekan "sebelum" | Spanduk sudah diganti foto asli, Nadia makan di warung. Bingkai akhirnya sama dengan bingkai pembuka | H16, Muse Image 2.0 | KIRIM KE YANG JUALAN MAKANAN · @aikepake |
+| 7 | 0:20,0–0:25,3 | Di India, aplikasi pesan makanan Zomato sampai melarang foto menu buatan AI. | Seperti membawa kabar | Menu aplikasi digambar ulang, tiga foto AI dicoret | Animasi, potongan G1 | INDIA · ZOMATO · FOTO MENU AI: DILARANG |
+| 8 | 0:25,3–0:27,4 | Soalnya, banyak yang komplain. | Datar | Balon keluhan masuk satu per satu | Animasi | BANYAK YANG KOMPLAIN · keluhan ilustrasi |
+| 9 | 0:27,4–0:29,1 | Menurut peneliti Carnegie Mellon, | Jelas | Sampul riset digambar ulang | Animasi | RISET LARANGAN FOTO MENU AI · Dai, Li & Telang |
+| 10 | 0:29,1–0:34,1 | setelah itu pesanannya naik sekitar sepuluh persen... dibanding aplikasi saingannya. | Heran, jeda sebelum "dibanding" | Angka naik ke 10,4% dan dua batang Swiggy dan Zomato | Animasi | PESANAN SETELAH DILARANG +10,4% · dibanding Swiggy |
+| 11 | 0:34,1–0:38,7 | Terus, harus berhenti pakai AI? Nggak. Ganti aja tugasnya. | Tanya, lalu tegas | Pertanyaan besar di layar gelap, cap NGGAK, lalu diganti | H4 diburamkan | BERHENTI PAKAI AI? · NGGAK · GANTI TUGASNYA |
+| 12 | 0:38,7–0:41,9 | Jadikan AI tukang lampu... bukan tukang masak! | Mantap | Lampu menyala di atas, panci abu-abu di bawah | Potongan H4 | TUKANG LAMPU ✓ · TUKANG MASAK ✗ |
+| 13 | 0:41,9–0:45,0 | Caranya, foto makanan aslimu di dekat jendela. | Seperti menemani | Bu Tini memotret makanan di dekat jendela | H10, Muse Image 2.0 | 1. FOTO YANG ASLI DEKAT JENDELA |
+| 14 | 0:45,0–0:52,6 | Buka Gemini, masukkan fotonya, lalu tulis: rapikan latarnya, terangkan cahayanya, jangan ubah makanannya. | Pelan, bisa diikuti | Layar chat Gemini digambar ulang, perintah diketik sesuai suara | Animasi | 2. BUKA GEMINI · 2. TULIS INI |
+| 15 | 0:52,6–0:57,9 | Habis itu, cocokkan sama foto asli. Jumlahnya, ukurannya, isinya. | Tiap kata berhenti sebentar | Geser sebelum dan sesudah, tiga centang masuk | Foto stok yang digelapkan dan hasil edit Nano Banana 3 (G2D) | 3. COCOKKAN SAMA ASLINYA · JUMLAH · UKURAN · ISI |
+| 16 | 0:57,9–1:01,2 | Ayamnya tiba-tiba nambah satu? Jangan dipakai! | Kaget, lalu tegas | Foto hasil yang salah, potongan tambahan dilingkari | G3, Muse Image 2.0 | AYAMNYA NAMBAH? · JANGAN DIPAKAI! · contoh salah, sengaja dibuat |
+| 17 | 1:01,2–1:05,7 | Terakhir, kasih keterangan: foto asli, latar dirapikan AI. | Jelas | Contoh unggahan dengan keterangan | G2D | 4. KASIH KETERANGAN · Foto asli, latar dirapikan AI |
+| 18 | 1:05,7–1:08,6 | Buat jualan online, aturannya memang minta begitu. | Datar, tidak menakut-nakuti | Kartu aturan | Animasi | BUAT JUALAN ONLINE MEMANG ATURANNYA · Permendag 19/2026, Pasal 47 |
+| 19 | 1:08,6–1:12,8 | Kirim ke temanmu yang jualan makanan... sebelum dia cetak spanduk! | Senyum, tekan "sebelum" | Spanduk sudah diganti foto asli, Nadia makan di warung. Bingkai akhirnya sama dengan bingkai pembuka | H16, Muse Image 2.0 | KIRIM KE YANG JUALAN MAKANAN · @aikepake |
 
-**Biaya nyata untuk dua video:** 14,75 kredit Higgsfield (52 gambar, batas 20) dan ±1.482 kredit ElevenLabs (batas 4.500, termasuk tes pengucapan).
+**Cek pengucapan "AI":** saya tidak bisa mendengar, jadi tiap kata "AI" diukur bunyi vokalnya (harus bergerak dari "e" ke "i", lalu dari "a" ke "i") dan dicocokkan dengan pengenal ucapan. Hasilnya ei-ai di semua tempat. Tolong dengarkan sekali sebelum tayang.
 
-**Berkas:** `video/aikepake-01-foto-makanan-ai.mp4`, `video/aikepake-01-foto-makanan-ai.srt`, `sampul/flyer-carousel/aikepake-01-A.png` dan `-B.png`, gambar di `higgsfield/aikepake-01/`.
+**Biaya nyata untuk dua video, termasuk render ulang:** 19,25 kredit Higgsfield (batas 20; 14,75 untuk versi pertama dan 4,5 untuk tokoh orang nyata) dan ±4.264 kredit ElevenLabs (batas 4.500; ±1.482 untuk versi pertama dan ±2.782 untuk perbaikan pengucapan, termasuk rekaman "ei-ai" yang tidak jadi dipakai).
+
+**Berkas:** `video/aikepake-01-foto-makanan-ai.mp4`, `video/aikepake-01-foto-makanan-ai.srt`, `sampul/flyer-carousel/aikepake-01-A.png` dan `-B.png`, gambar di `higgsfield/aikepake-01/`, lembar tokoh di `tokoh/`.

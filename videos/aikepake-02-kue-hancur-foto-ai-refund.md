@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Waspada AI** (jatah 1 per minggu) untuk orang yang jualan.
 Tayang: **Sabtu 26 Desember 2026, 17.00–18.00 WIB.**
-Durasi: **74,0 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video, subtitle, dan sampul A/B selesai 25 Des, menunggu cek akhirmu.** Biaya disetujui 25 Des 09.55 WIB.
+Durasi: **77,4 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **dirender ulang 25 Des sore: tokoh orang nyata, "AI" dibaca ei-ai. Video, subtitle, dan sampul A/B selesai, menunggu cek akhirmu.** Biaya disetujui 25 Des 09.55 WIB.
 
 ---
 
@@ -120,7 +120,7 @@ Komentar pertama jadi langkah 3, komentar kedua jadi hook, komentar ketiga jadi 
 
 Kalau hasilnya lewat 88 detik, buang "Mulai hari ini, foto dulu barangmu sebelum dikirim", lalu "Pembelinya ditahan polisi delapan hari". Yang tidak boleh dibuang: "diduga", "belum tentu asli", dan "terutama buatan AI Google".
 
-Ejaan untuk mesin suara: "AI" ditulis **"e-ai"**, "Gemini" ditulis **"Jeminai"**, "Wales" dicek supaya berbunyi "weils", "mug" berbunyi "mag", "refund" berbunyi "rifan". Subtitle memakai ejaan biasa.
+Ejaan untuk mesin suara (diperbarui 25 Des sore): "AI" ditulis dengan lambang bunyi **/ˌeɪˈaɪ/** di antara garis miring, supaya dibaca "ei-ai" seperti bahasa Inggris. Ditulis "AI" atau "A.I." hasilnya "a-i", ditulis "ei-ai" hasilnya lebih sering "ei-ei". Gemini, Wales, mug, refund, dan brownies ditulis biasa dan sudah terbaca benar. Subtitle memakai ejaan biasa.
 
 ## 7. Storyboard
 
@@ -136,180 +136,182 @@ Ejaan untuk mesin suara: "AI" ditulis **"e-ai"**, "Gemini" ditulis **"Jeminai"**
 | 8 | 0:23,8–0:27,6 | Di China malah pakai video. Kepitingnya dibilang mati... | **E3** dari atas, bingkai pemutar video di sekelilingnya | **CHINA**, NOV 2025 · "gambar AI, ilustrasi" | Naik tempo, "malah" ditekan |
 | 9 | 0:27,6–0:30,0 | tapi ada yang kakinya sembilan! | Angka 1 sampai 9 mendarat di kaki kepiting satu per satu, kaki ke-9 merah | **9 KAKI** · normalnya 8, belum termasuk capit | Berhenti sebentar, lalu "sembilan" |
 | 10 | 0:30,0–0:32,4 | Pembelinya ditahan polisi delapan hari. | Kartu gelap, angka 8 besar | DITAHAN **8 HARI** · China Daily, Des 2025 | Datar dan serius |
-| 11 | 0:32,4–0:38,6 | Repotnya, ada juga pembeli yang barangnya beneran rusak. Salah tuduh, kamu kehilangan pelanggan. | **H6**: Dina bertopi ulang tahun, sedih melihat kue yang memang penyok | YANG JUJUR **JUGA ADA** | Lebih lembut, jangan menuduh |
+| 11 | 0:32,4–0:38,6 | Repotnya, ada juga pembeli yang barangnya beneran rusak. Salah tuduh, kamu kehilangan pelanggan. | **H6**: Nadia bertopi ulang tahun, sedih melihat kue yang memang penyok | YANG JUJUR **JUGA ADA** | Lebih lembut, jangan menuduh |
 | 12 | 0:38,6–0:43,3 | Jadi jangan refund dulu, jangan marah dulu. Cek tiga hal. | **H7**: Mbak Rani menarik napas, satu telapak tangan terangkat. Dua tombol REFUND dan MARAH meredup, tombol CEK DULU menyala | **CEK DULU 3 HAL** | Titik balik, tenang dan tegas |
 | 13 | 0:43,3–0:48,6 | Satu, cocokkan fotonya sama barang yang kamu kirim. Warnanya, isinya, jumlahnya. | E0 dan E1 bersebelahan. Tanda silang merah di ISI, centang di WARNA dan JUMLAH | **1. COCOKKAN:** WARNA · ISI · JUMLAH | Tiap kata berhenti sebentar |
 | 14 | 0:48,6–0:51,0 | Dua, masukkan fotonya ke Gemini, | Layar chat digambar ulang tanpa logo, E1 masuk ke kolom kirim | **2. MASUKKAN KE GEMINI** | Jelas, seperti menemani |
 | 15 | 0:51,0–0:55,2 | lalu tanya: gambar ini dibuat atau diedit pakai AI? | Pertanyaan diketik huruf demi huruf, lalu jawaban asli hasil uji muncul diringkas | **TANYA INI:** Gambar ini dibuat atau diedit pakai AI? | Pelan, jeda setelah "tanya" |
 | 16 | 0:55,2–1:01,0 | Nggak ketemu tandanya? Belum tentu asli. Yang dikenali terutama buatan AI Google. | Dua kartu: "KETEMU = petunjuk, belum vonis", "NGGAK KETEMU = belum tentu asli" | NGGAK KETEMU **≠ ASLI** · login dulu, jatah cek harian terbatas | Serius, ini batas alatnya |
 | 17 | 1:01,0–1:05,2 | Tiga, ini yang paling kuat: minta barangnya dikirim balik. | **H11**: Mbak Rani menerima kotak kue bertali merah dari tangan kurir | **3. MINTA BARANGNYA BALIK** · "paling kuat" | Mantap, tekan "paling kuat" |
-| 18 | 1:05,2–1:06,7 | Memang rusak? Ganti. | **H12**: Mbak Rani menyerahkan kotak baru ke Dina, dua-duanya senyum | RUSAK BENERAN? **GANTI** ✓ | Hangat, "ganti" pendek |
+| 18 | 1:05,2–1:06,7 | Memang rusak? Ganti. | **H12**: Mbak Rani menyerahkan kotak baru ke Nadia, dua-duanya senyum | RUSAK BENERAN? **GANTI** ✓ | Hangat, "ganti" pendek |
 | 19 | 1:06,7–1:09,5 | Ngotot nggak mau balikin? Boleh curiga. | Balon chat: "Nggak mau balikin, refund aja!" lalu tanda tanya kuning besar | NGOTOT NGGAK MAU? **BOLEH CURIGA** · "chat ilustrasi" | Alis naik, agak jahil |
 | 20 | 1:09,5–1:13,3 | Mulai hari ini, foto dulu barangmu sebelum dikirim. | **H13**: HP di dudukan memotret kue di samping kotak terbuka | **FOTO DULU, BARU KIRIM** | Ringan, langsung bisa dikerjakan |
 | 21 | 1:13,3–1:18,1 | Simpan video ini... sebelum chat kayak tadi masuk ke HP-mu! | H3 lagi, HP di tangan Mbak Rani bergetar, balon chat adegan 1 naik menutup layar | **SIMPAN DULU** · @aikepake | Senyum, tekan "sebelum" |
 
 Catatan visual:
-- Tokoh cerita dibuat dari **tanah liat miniatur**. Sekali lihat orang tahu itu ilustrasi, dan tokohnya lebih gampang dijaga supaya tetap sama. "Foto bukti" dibuat seperti foto HP biasa supaya kelihatan beda dunia.
+- Tokoh cerita sekarang **orang nyata buatan AI** (permintaanmu 25 Des): Mbak Rani si penjual dan Nadia si pembeli, dua dari tiga tokoh tetap akun ini. Pembeli di adegan ulang tahun sekarang Nadia, bukan Dina. Tiap adegan bertokoh diberi tulisan "gambar AI, ilustrasi" supaya tidak dikira orang sungguhan. "Foto bukti" dibuat seperti foto HP biasa supaya kelihatan beda dunia.
 - Semua foto bukti diberi tulisan **"gambar AI"**, semua chat diberi tulisan **"chat ilustrasi"**.
 - Layar Gemini digambar ulang tanpa logo. Jawabannya memakai hasil uji sungguhan.
 - Pertanyaan yang diketik di layar harus sama persis dengan yang diucapkan.
 
 ## 8. Prompt gambar Muse Image 2.0 (Higgsfield)
 
+**Tokoh sekarang orang nyata buatan AI, bukan tanah liat** (permintaanmu 25 Des). Lembar tokohnya sudah jadi di `tokoh/aikepake-tokoh-*.jpg` dan dipakai untuk semua video. Kalau mau membuat adegan baru, unggah lembar itu sebagai acuan dan lewati langkah CS. Nomor adegan di bagian ini mengikuti Shot list final.
+
 **Cara pakai supaya tokohnya tetap sama:**
 1. Pilih model **Muse Image 2.0**, resolusi **2K**, rasio sesuai yang tertulis di tiap prompt.
-2. Buat **CS-A, CS-B, LOC, dan E0 dulu**. Ambil hasil terbaik, jangan lanjut sebelum empat gambar ini kamu suka.
+2. Buat **CS-RANI, CS-NADIA, LOC, dan E0 dulu**. Ambil hasil terbaik, jangan lanjut sebelum gambar-gambar ini kamu suka.
 3. Untuk adegan berikutnya, unggah acuan **sesuai urutan** yang tertulis. Urutan unggah menentukan mana @Image1, @Image2, dan seterusnya.
-4. Blok **KEEP IDENTICAL** jangan diubah, bahkan satu kata pun. Blok itu yang menjaga wajah, baju, dan dapurnya.
-5. Buat 2 hasil per prompt, pilih satu. Cek cepat penandanya: **Mbak Rani** bando kuning dan satu kancing biru besar, **Dina** topi ulang tahun merah putih dan kaus kaki oranye.
+4. Blok **KEEP IDENTICAL** jangan diubah, bahkan satu kata pun. Blok itu yang menjaga wajah, baju, dan tempatnya.
+5. Buat 2 hasil per prompt, pilih satu. Cek cepat penandanya: **Mbak Rani** bando kuning dan satu kancing biru besar, **Nadia** jaket oranye dan tas toska berpin kuning.
 6. Kalau cuma ada cacat kecil, jangan ulang dari nol. Unggah hasil itu saja lalu tulis: `Edit @Image1: [yang salah]. Keep everything else exactly the same.`
 
-#### CS-A · lembar tokoh Mbak Rani (penjual brownies)
+#### CS-RANI · lembar tokoh Rani (penjual online)
 - Rasio: **1:1** · Acuan: **tanpa acuan**
 
 ```
-Character sheet of one clay puppet on a plain light-grey background: the same figure shown four times in one row, front view, three-quarter view, side view and back view, full body, same height, neutral friendly expression, arms relaxed, empty hands. Even soft studio light, camera at the puppet's eye level, 50 mm macro lens.
+Character reference sheet of one real woman on a plain light-grey studio background, three views of the same person side by side: on the left a large head-and-shoulders portrait facing the camera; in the middle her full body from the front; on the right her full body in three-quarter view. Neutral friendly expression, arms relaxed, empty hands. Even soft studio light, camera at chest height, 50 mm lens.
 
-RANI: a clay woman in her early thirties, round face, light-brown clay skin, small round black bead eyes, thin black eyebrows, black clay hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
+RANI: an Indonesian woman aged about 30, round friendly face, light-brown skin, dark-brown eyes, black hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown canvas apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
-The four views must be the same person with the same clothes and colours. No text, no letters, no labels, no logos, no watermark, no other objects.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
+The three views must be the same person with the same face, clothes and colours. No text, no letters, no labels, no logos, no watermark, no other objects.
 ```
 
-#### CS-B · lembar tokoh Dina (pembeli jujur)
+#### CS-NADIA · lembar tokoh Nadia (pembeli, karyawan muda)
 - Rasio: **1:1** · Acuan: **tanpa acuan**
 
 ```
-Character sheet of one clay puppet on a plain light-grey background: the same figure shown four times in one row, front view, three-quarter view, side view and back view, full body, same height, neutral friendly expression, arms relaxed, empty hands. Even soft studio light, camera at the puppet's eye level, 50 mm macro lens.
+Character reference sheet of one real woman on a plain light-grey studio background, three views of the same person side by side: on the left a large head-and-shoulders portrait facing the camera; in the middle her full body from the front; on the right her full body in three-quarter view. Neutral friendly expression, arms relaxed, empty hands. Even soft studio light, camera at chest height, 50 mm lens.
 
-DINA: a clay teenage girl, oval face, medium-brown clay skin, small round black bead eyes, short black bob with a straight fringe, a small red-and-white striped paper party hat, a lilac short-sleeved dress, orange knee socks, white shoes.
+NADIA: an Indonesian woman aged about 24, slim oval face, light-brown skin, long black hair in one ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
-The four views must be the same person with the same clothes and colours. No text, no letters, no labels, no logos, no watermark, no other objects.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
+The three views must be the same person with the same face, clothes and colours. No text, no letters, no labels, no logos, no watermark, no other objects.
 ```
 
-#### LOC · dapur kosong
+#### LOC · dapur rumah kosong
 - Rasio: **9:16** · Acuan: **tanpa acuan**
 
 ```
-Empty miniature set, vertical 9:16, nobody in the picture. Soft morning light from the window on the right, warm lamp glow, camera at table height, 35 mm macro lens. The upper third of the frame is plain tiled wall.
+Empty place, vertical 9:16, nobody in the picture. Soft morning light from the window on the right, warm lamp glow, camera at table height, 35 mm lens. The upper third of the frame is plain tiled wall.
 
-KITCHEN: a tiny home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
+KITCHEN: a small Indonesian home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No people, no animals, no phone. No text, no letters, no logos, no watermark.
 ```
 
-#### H3 · adegan 4 dan 21
-- Rasio: **9:16** · Acuan: **1 = CS-A, 2 = LOC**
+#### H3 · adegan 4 dan 22
+- Rasio: **9:16** · Acuan: **1 = CS-RANI, 2 = LOC**
 
 ```
-RANI from @Image1 stands behind the worktable in the kitchen from @Image2. She holds one phone in her right hand at chest height, its back facing the camera, and covers her open mouth with her left hand. Raised eyebrows, wide shocked eyes looking down at the phone. Medium shot from the waist up, camera at her eye level, 50 mm macro lens, soft morning light from the window on the right. The upper third of the frame is plain tiled wall.
+RANI from @Image1 stands behind the worktable in the kitchen from @Image2. She holds one phone in her right hand at chest height, its back facing the camera, and covers her open mouth with her left hand. Raised eyebrows, wide shocked eyes looking down at the phone. Medium shot from the waist up, camera at her eye level, 50 mm lens, soft morning light from the window on the right. The upper third of the frame is plain tiled wall.
 
 KEEP IDENTICAL:
-RANI: a clay woman in her early thirties, round face, light-brown clay skin, small round black bead eyes, thin black eyebrows, black clay hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
-KITCHEN: a tiny home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
+RANI: an Indonesian woman aged about 30, round friendly face, light-brown skin, dark-brown eyes, black hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown canvas apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
+KITCHEN: a small Indonesian home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
 
-There is exactly one phone in the picture, a plain dark-grey slab with no logo.
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+There is exactly one phone in the picture, a plain dark-grey smartphone with no logo.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No text, no letters, no numbers, no logos, no brand marks, no watermark, no extra people, no extra hands.
 ```
 
-#### H6 · adegan 11
-- Rasio: **9:16** · Acuan: **1 = CS-B, 2 = E0**
+#### H6 · adegan 12 dan 13
+- Rasio: **9:16** · Acuan: **1 = CS-NADIA, 2 = E0**
 
 ```
-DINA from @Image1 sits at a small birthday table with two balloons behind her, one red and one yellow. In front of her is an open kraft cardboard cake box. Inside is a clay version of the chocolate brownie cake from @Image2, with one side dented and leaning, dark-brown crumb showing in the dent. She looks down at it with a sad, disappointed face, both hands flat on the table. Medium shot, camera slightly above the table, 50 mm macro lens, warm evening light from the left. The upper third of the frame is a plain peach-coloured wall.
+NADIA from @Image1 sits at a small birthday table with two balloons behind her, one red and one yellow. She wears a small red-and-white striped paper party hat. In front of her is an open kraft cardboard cake box with the chocolate brownie cake from @Image2 inside, one side crushed and leaning, dark-brown crumb showing in the dent. She looks down at it with a sad, disappointed face, both hands flat on the table. Medium shot, camera slightly above the table, 50 mm lens, warm evening light from the left. The upper third of the frame is a plain peach-coloured wall.
 
 KEEP IDENTICAL:
-DINA: a clay teenage girl, oval face, medium-brown clay skin, small round black bead eyes, short black bob with a straight fringe, a small red-and-white striped paper party hat, a lilac short-sleeved dress, orange knee socks, white shoes.
+NADIA: an Indonesian woman aged about 24, slim oval face, light-brown skin, long black hair in one ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No text, no letters, no numbers, no logos, no brand marks, no watermark, no extra people, no extra hands. No candles, no phone.
 ```
 
-#### H7 · adegan 12
-- Rasio: **9:16** · Acuan: **1 = CS-A, 2 = LOC, 3 = H3**
+#### H7 · adegan 14
+- Rasio: **9:16** · Acuan: **1 = CS-RANI, 2 = LOC, 3 = H3**
 
 ```
-RANI from @Image1 stands behind the worktable in the kitchen from @Image2, with the same light and framing as @Image3. The phone now lies face down on the table. She has her eyes closed, cheeks slightly puffed as she breathes out calmly, and holds one open palm up toward the camera like a gentle stop sign. Her other hand rests on the table. Medium shot from the waist up, camera at her eye level, 50 mm macro lens. The upper third of the frame is plain tiled wall.
+RANI from @Image1 stands behind the worktable in the kitchen from @Image2, with the same light and framing as @Image3. The phone now lies face down on the table. She has her eyes closed, breathes out calmly, and holds one open palm up toward the camera like a gentle stop sign. Her other hand rests on the table. Medium shot from the waist up, camera at her eye level, 50 mm lens. The upper third of the frame is plain tiled wall.
 
 KEEP IDENTICAL:
-RANI: a clay woman in her early thirties, round face, light-brown clay skin, small round black bead eyes, thin black eyebrows, black clay hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
-KITCHEN: a tiny home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
+RANI: an Indonesian woman aged about 30, round friendly face, light-brown skin, dark-brown eyes, black hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown canvas apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
+KITCHEN: a small Indonesian home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
 
-There is exactly one phone in the picture, a plain dark-grey slab with no logo.
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+There is exactly one phone in the picture, a plain dark-grey smartphone with no logo.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No text, no letters, no numbers, no logos, no brand marks, no watermark, no extra people, no extra hands.
 ```
 
-#### H11 · adegan 17
-- Rasio: **9:16** · Acuan: **1 = CS-A, 2 = LOC**
+#### H11 · adegan 18
+- Rasio: **9:16** · Acuan: **1 = CS-RANI, 2 = LOC**
 
 ```
-RANI from @Image1 stands at the open front door of the home from @Image2, with the same sage-green tiles visible behind her. She receives the cake box with both hands from a courier who is outside the frame: only the courier's two clay forearms in plain grey sleeves enter from the left edge. The box is slightly scuffed on one corner. She looks at the box with a calm, attentive face. Medium shot, camera at chest height, 50 mm macro lens, bright morning light from the doorway on the left.
+RANI from @Image1 stands at the open front door of the home from @Image2, with the same sage-green tiles visible behind her. She receives the cake box with both hands from a courier who is outside the frame: only the courier's two forearms in plain grey sleeves enter from the left edge. The box is slightly scuffed on one corner. She looks at the box with a calm, attentive face. Medium shot, camera at chest height, 50 mm lens, bright morning light from the doorway on the left.
 
 KEEP IDENTICAL:
-RANI: a clay woman in her early thirties, round face, light-brown clay skin, small round black bead eyes, thin black eyebrows, black clay hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
+RANI: an Indonesian woman aged about 30, round friendly face, light-brown skin, dark-brown eyes, black hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown canvas apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
 CAKE BOX: a plain kraft cardboard cake box tied with one red twine bow.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No phone. No text, no letters, no numbers, no logos, no brand marks, no watermark, no third person.
 ```
 
-#### H12 · adegan 18
-- Rasio: **9:16** · Acuan: **1 = CS-A, 2 = CS-B, 3 = LOC**
+#### H12 · adegan 19
+- Rasio: **9:16** · Acuan: **1 = CS-RANI, 2 = CS-NADIA, 3 = LOC**
 
 ```
-RANI from @Image1 stands on the left and hands a new cake box to DINA from @Image2, who stands on the right, in the kitchen from @Image3. Both hold the box with both hands between them. Both smile with relief and look at each other. Full-body shot, camera at chest height, 35 mm macro lens, soft morning light from the window on the right. The upper third of the frame is plain tiled wall.
+RANI from @Image1 stands on the left and hands a new cake box to NADIA from @Image2, who stands on the right, in the kitchen from @Image3. Both hold the box with both hands between them. Both smile with relief and look at each other. Full-body shot, camera at chest height, 35 mm lens, soft morning light from the window on the right. The upper third of the frame is plain tiled wall.
 
 KEEP IDENTICAL:
-RANI: a clay woman in her early thirties, round face, light-brown clay skin, small round black bead eyes, thin black eyebrows, black clay hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
-DINA: a clay teenage girl, oval face, medium-brown clay skin, small round black bead eyes, short black bob with a straight fringe, a small red-and-white striped paper party hat, a lilac short-sleeved dress, orange knee socks, white shoes.
-KITCHEN: a tiny home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
+RANI: an Indonesian woman aged about 30, round friendly face, light-brown skin, dark-brown eyes, black hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown canvas apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
+NADIA: an Indonesian woman aged about 24, slim oval face, light-brown skin, long black hair in one ponytail, an orange zip-up hoodie, grey ankle-length trousers, a teal backpack with exactly one round yellow badge, white sneakers.
+KITCHEN: a small Indonesian home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
 CAKE BOX: a plain kraft cardboard cake box tied with one red twine bow.
 
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 Exactly two people. No phone. No text, no letters, no numbers, no logos, no brand marks, no watermark.
 ```
 
-#### H13 · adegan 20, tempat produk Shopee
-- Rasio: **9:16** · Acuan: **1 = CS-A, 2 = LOC, 3 = E0**
+#### H13 · adegan 21, tempat produk Shopee
+- Rasio: **9:16** · Acuan: **1 = CS-RANI, 2 = LOC, 3 = E0**
 
 ```
-RANI from @Image1 packs an order at the worktable in the kitchen from @Image2. On the table, one phone is clipped to a small black gooseneck holder and points straight down at an open kraft cardboard cake box with a clay version of the whole chocolate brownie cake from @Image3 inside, five strawberries on top, undamaged. A roll of clear tape and a strip of bubble wrap lie next to the box. RANI presses the phone with one finger and holds the box steady with the other hand, pleased and focused. Medium-wide shot, camera slightly above the table, 35 mm macro lens, soft morning light from the window on the right.
+RANI from @Image1 packs an order at the worktable in the kitchen from @Image2. On the table, one phone is clipped to a small black gooseneck holder and points straight down at an open kraft cardboard cake box with the whole chocolate brownie cake from @Image3 inside, five strawberries on top, undamaged. A roll of clear tape and a strip of bubble wrap lie next to the box. RANI presses the phone with one finger and holds the box steady with the other hand, pleased and focused. Medium-wide shot, camera slightly above the table, 35 mm lens, soft morning light from the window on the right.
 
 KEEP IDENTICAL:
-RANI: a clay woman in her early thirties, round face, light-brown clay skin, small round black bead eyes, thin black eyebrows, black clay hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
-KITCHEN: a tiny home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
+RANI: an Indonesian woman aged about 30, round friendly face, light-brown skin, dark-brown eyes, black hair in one low bun, a mustard-yellow cloth headband with a small knot on top, a cream long-sleeved shirt, a cocoa-brown canvas apron with exactly one big sky-blue button in the centre of the chest, dark-green trousers, brown slippers.
+KITCHEN: a small Indonesian home kitchen with sage-green wall tiles, one wooden worktable in the centre, one wooden shelf with exactly three glass jars, one small window on the right with a white curtain, one round paper lamp above the table.
 
-There is exactly one phone in the picture, a plain dark-grey slab with no logo.
-Look: handmade stop-motion claymation miniature, soft modelling clay with visible fingerprints and tool marks, real fabric scraps and tiny wooden props, shot with a macro lens, shallow depth of field, soft contact shadows.
+There is exactly one phone in the picture, a plain dark-grey smartphone with no logo.
+Look: realistic documentary photograph of everyday life in Indonesia, real people with natural skin texture and ordinary proportions, real materials, natural light, true-to-life colours, slight background blur.
 No text, no letters, no numbers, no logos, no brand marks, no watermark, no extra people, no extra hands.
 ```
 
-#### E0 · "yang dikirim", adegan 3 dan 13
+#### E0 · "yang dikirim", adegan 3 dan 15
 - Rasio: **9:16** · Acuan: **tanpa acuan**
 
 ```
 Ordinary vertical 9:16 phone photo of a square chocolate brownie cake in an open plain kraft cardboard box on a light wooden table. One slice is cut away at the front so the moist dark-brown crumb inside is clearly visible. Glossy dark chocolate glaze, exactly five red strawberries in one row on top. Soft window light from the left, camera 45 degrees above the cake, 28 mm phone lens, realistic texture, slight phone-camera noise. The upper quarter of the frame is plain table. No text, no letters, no logos, no watermark, no people, no hands.
 ```
 
-#### E2 · mug pecah, adegan 6 dan 7
+#### E2 · mug pecah, adegan 7 dan 8
 - Rasio: **9:16** · Acuan: **tanpa acuan**
 
 ```
 Ordinary vertical 9:16 phone photo of a broken handmade ceramic mug on a white kitchen counter: one loose C-shaped handle and exactly three small curved shards, spread apart, clearly far too few pieces to form a whole mug. Speckled ocean-blue glaze outside, cream glaze inside, raw clay on the broken edges. Overcast daylight from a window on the right, camera 60 degrees above the counter, 28 mm phone lens, realistic texture, slight phone-camera noise. The upper third of the frame is empty counter. No text, no letters, no logos, no maker's mark, no watermark, no people, no hands.
 ```
 
-#### E3 · kepiting 9 kaki, adegan 8 dan 9
+#### E3 · kepiting 9 kaki, adegan 9 dan 10
 - Rasio: **9:16** · Acuan: **tanpa acuan**
 
 ```
 Overhead photo of one olive-green crab lying still on a plain white plastic tray, seen from directly above, centred. All legs are spread flat, straight and clearly separated so each one can be counted: exactly two front claws, exactly five walking legs on its left side and exactly four walking legs on its right side. Even daylight, 35 mm phone lens, realistic shell texture, slight phone-camera noise. The upper quarter of the frame is empty white tray. No text, no letters, no logos, no watermark, no people, no hands, no blood.
 ```
 #### E1 · foto palsu, dibuat di Nano Banana 3 (bukan Muse)
-- Rasio: **9:16** · Acuan: **1 = E0** · dipakai di adegan 1, 2, 3, 13, 14
+- Rasio: **9:16** · Acuan: **1 = E0** · dipakai di adegan 1, 2, 3, 6, 15, 16, dan 22
 - Kenapa beda model: gambar ini yang nanti dicek di Gemini. Nano Banana 3 buatan Google, jadi tanda AI-nya bisa dikenali. Muse buatan Meta, jadi kemungkinan besar tidak ketemu.
 
 ```
@@ -322,10 +324,10 @@ Edit the attached photo: the same cake in the same box on the same table, but sm
 
 | Produk | Muncul di | Kata kunci pencarian di Shopee |
 |---|---|---|
-| **Dudukan HP fleksibel untuk merekam packing** (paling cocok) | Adegan 20 | `holder hp lazypod meja`, `tripod hp overhead`, `holder hp rekam packing` |
+| **Dudukan HP fleksibel untuk merekam packing** (paling cocok) | Adegan 21 di shot list final | `holder hp lazypod meja`, `tripod hp overhead`, `holder hp rekam packing` |
 | Stiker segel paket | Teks caption atau Story | `stiker segel jangan diterima jika rusak`, `stiker fragile` |
-| Kotak kue dan pelindungnya | Adegan 17, 18, 20 | `box brownies mika`, `dus kue kraft`, `bubble wrap` |
-| Lakban bening | Adegan 20 | `lakban bening tebal` |
+| Kotak kue dan pelindungnya | Adegan 18, 19, 21 di shot list final | `box brownies mika`, `dus kue kraft`, `bubble wrap` |
+| Lakban bening | Adegan 21 di shot list final | `lakban bening tebal` |
 
 - Produknya masuk wajar di adegan "foto dulu barangmu". VO tidak menyebut produk, supaya ajakan penutupnya tetap satu.
 - Taruh tautannya di bio atau Story, beri tulisan **"tautan afiliasi"**. Menandai produk Shopee langsung di Reels baru bisa mulai 1.000 pengikut.
@@ -360,7 +362,7 @@ Angka itu dari YouTube karena Instagram tidak membuka datanya. Teks alternatif: 
 | **Total gambar** | **±7,5 kredit**, batas atas 10. Saldo 3.982 |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-**Satu langkah yang butuh HP-mu:** setelah E1 jadi, buka aplikasi Gemini, unggah gambarnya, tulis "Gambar ini dibuat atau diedit pakai AI?", lalu kirim tangkapan layarnya ke sini. Saya tidak bisa membuka aplikasi itu. Kalau jawabannya beda dari perkiraan, adegan 15 dan 16 disesuaikan dengan hasil aslinya.
+**Uji di HP sudah selesai (25 Des, 14.38 WIB).** Kamu mengunggah E1 ke aplikasi Gemini dan bertanya "Gambar ini dibuat atau diedit pakai AI?". Jawabannya: "Ya, sebagian besar atau seluruh gambar ini dibuat atau diedit menggunakan AI Google", dengan keterangan bahwa pemeriksaan menemukan tanda air digital SynthID. Adegan 16 dan 17 digambar ulang mengikuti tangkapan layarmu, tanpa nama dan foto profil.
 
 Sebelum diunggah, cek: (1) angka suka komentarnya masih di atas 9 ribu; (2) kaki kepiting benar-benar sembilan; (3) tulisan "gambar AI", "chat ilustrasi", dan "diduga" ada di tempatnya; (4) tidak ada nama pengguna, logo, atau merek; (5) **label AI Instagram menyala**.
 
@@ -370,33 +372,35 @@ Sebelum diunggah, cek: (1) angka suka komentarnya masih di atas 9 ribu; (2) kaki
 
 ## Shot list final
 
-Sesuai video jadi (74,0 detik). Yang beda dari storyboard awal: jawaban Gemini **tidak** ditampilkan, karena belum ada hasil uji dari HP. Yang tampil hanya pertanyaannya dan arti dua kemungkinan jawabannya. Di adegan 15, WARNA dan ISI diberi silang karena dalam kuenya putih, bukan cokelat. Satu kalimat ("Pembelinya ditahan polisi delapan hari.") direkam ulang karena pengucapannya kurang jelas.
+Sesuai video jadi (77,4 detik). Yang beda dari storyboard awal: tokohnya sekarang orang nyata buatan AI (Mbak Rani dan Nadia), bukan tanah liat. Jawaban Gemini di adegan 17 diambil dari uji di HP-mu (25 Des, 14.38 WIB) dan digambar ulang tanpa nama dan foto profil. Di adegan 15, WARNA dan ISI diberi silang karena dalam kuenya putih, bukan cokelat. Suara direkam ulang 25 Des sore supaya "AI" dibaca "ei-ai": tiga kalimat yang memuat kata "AI" direkam terpisah dengan lambang bunyi, lalu disambung ke rekaman utama tepat di jeda antarkalimat.
 
 | # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
 |---|---|---|---|---|---|---|
-| 1 | 0:00,0–0:02,8 | Kuenya hancur, Kak! Balikin uangku sekarang! | Menirukan pembeli yang marah | Foto kue hancur memenuhi layar, dua balon chat masuk | E1, Nano Banana 3 | chat ilustrasi, gambar AI |
-| 2 | 0:02,8–0:06,6 | Bentar, zoom fotonya... dalam kuenya putih. | Jadi penyelidik, pelan | Kamera masuk ke bagian putih, lingkaran kuning mengunci | E1 | DALAMNYA PUTIH? |
-| 3 | 0:06,6–0:08,5 | Padahal yang dikirim brownies! | Kaget, tekan "brownies" | Layar dibelah: kue yang dikirim dan foto pembeli | E0, Muse Image 2.0, dan E1 | YANG DIKIRIM: BROWNIES! · DI FOTO PEMBELI: PUTIH |
-| 4 | 0:08,5–0:10,7 | Cerita ini muncul di kolom komentar, | Turun, seperti cerita ke teman | Mbak Rani menutup mulut melihat HP | H3, Muse Image 2.0 | CERITA INI DARI KOLOM KOMENTAR |
-| 5 | 0:10,7–0:13,0 | disukai sembilan ribu orang lebih. | Kagum | Kartu komentar digambar ulang, angka suka berjalan sampai 9,5 rb | Animasi | komentar asli, nama disamarkan · 9,5 rb suka |
-| 6 | 0:13,0–0:15,1 | Fotonya diduga buatan AI. | Tekan "diduga" | Foto kue diberi cap | E1 | DIDUGA FOTO AI |
-| 7 | 0:15,1–0:19,5 | Bulan lalu, studio keramik di Wales dikirimi foto mug pecah. | Seperti membawa kabar | Pecahan mug di meja | E2, Muse Image 2.0 | WALES, BULAN LALU · FOTO MUG PECAH · Laporan BBC, 29 November 2026 |
-| 8 | 0:19,5–0:23,0 | Kata pemiliknya, pecahannya nggak cukup buat jadi satu mug! | Heran, agak geli | Garis putus-putus bentuk mug, bagian kosong diberi tanda tanya | E2 dan animasi | PECAHANNYA KURANG · SISANYA KE MANA? |
-| 9 | 0:23,0–0:26,5 | Di China malah pakai video. Kepitingnya dibilang mati... | Naik tempo | Kepiting di nampan putih | E3, Muse Image 2.0 | CHINA, NOV 2025 · KATANYA MATI |
-| 10 | 0:26,5–0:28,4 | tapi ada yang kakinya sembilan! | Berhenti sebentar, lalu "sembilan" | Angka 1 sampai 9 mendarat di tiap kaki, yang ke-9 merah | E3 dan animasi | KAKINYA 9?! · normalnya 8, belum termasuk capit |
-| 11 | 0:28,4–0:31,2 | Pembelinya ditahan polisi delapan hari. | Datar dan serius | Angka 8 besar di layar gelap | Animasi | DITAHAN POLISI 8 HARI · China Daily, 12 Desember 2025 |
-| 12 | 0:31,2–0:34,7 | Repotnya, ada juga pembeli yang barangnya beneran rusak. | Lebih lembut | Dina bertopi ulang tahun, sedih melihat kue yang memang rusak | H6, Muse Image 2.0 | YANG JUJUR JUGA ADA |
-| 13 | 0:34,7–0:37,1 | Salah tuduh, kamu kehilangan pelanggan. | Pelan | Gambar yang sama, dari kue mundur ke wajah Dina | H6 | SALAH TUDUH? PELANGGAN HILANG |
-| 14 | 0:37,1–0:41,1 | Jadi jangan refund dulu, jangan marah dulu. Cek tiga hal. | Titik balik, tenang | Mbak Rani menarik napas, satu telapak tangan terangkat | H7, Muse Image 2.0 | JANGAN REFUND DULU · JANGAN MARAH DULU · CEK 3 HAL |
-| 15 | 0:41,1–0:47,1 | Satu, cocokkan fotonya sama barang yang kamu kirim. Warnanya, isinya, jumlahnya. | Tiap kata berhenti sebentar | Dua foto berdampingan, dibesarkan ke bagian dalam kue | E0 dan E1 | 1. COCOKKAN · WARNA ✗ · ISI ✗ · JUMLAH ✓ |
-| 16 | 0:47,1–0:53,0 | Dua, masukkan fotonya ke Gemini, lalu tanya: gambar ini dibuat atau diedit pakai AI? | Pelan, jeda setelah "tanya" | Layar chat Gemini digambar ulang, pertanyaan diketik sesuai suara | E1 dan animasi | 2. MASUKKAN KE GEMINI · 2. TANYA INI |
-| 17 | 0:53,0–0:58,4 | Nggak ketemu tandanya? Belum tentu asli. Yang dikenali terutama buatan AI Google. | Serius | Dua kartu arti jawabannya | Animasi | NGGAK KETEMU TANDANYA? BELUM TENTU ASLI · KETEMU: petunjuk, belum vonis · TERUTAMA KENAL AI GOOGLE |
-| 18 | 0:58,4–1:02,2 | Tiga, ini yang paling kuat: minta barangnya dikirim balik. | Mantap | Mbak Rani menerima kotak kue dari kurir | H11, Muse Image 2.0 | 3. MINTA BARANGNYA DIKIRIM BALIK · PALING KUAT! |
-| 19 | 1:02,2–1:04,0 | Memang rusak? Ganti. | Hangat | Mbak Rani menyerahkan kotak baru ke Dina | H12, Muse Image 2.0 | MEMANG RUSAK? GANTI |
-| 20 | 1:04,0–1:06,4 | Ngotot nggak mau balikin? Boleh curiga. | Agak jahil | Balon chat penolakan | Animasi | BOLEH CURIGA · chat ilustrasi |
-| 21 | 1:06,4–1:09,7 | Mulai hari ini, foto dulu barangmu sebelum dikirim. | Ringan | Mbak Rani memotret kue sebelum dikirim | H13, Muse Image 2.0 | FOTO DULU, BARU KIRIM |
-| 22 | 1:09,7–1:14,0 | Simpan video ini... sebelum chat kayak tadi masuk ke HP-mu! | Senyum, tekan "sebelum" | Mbak Rani memegang HP, lalu chat pembuka naik menutup layar dan menyambung ke awal | H3 dan E1 | SIMPAN DULU · @aikepake |
+| 1 | 0:00,0–0:02,9 | Kuenya hancur, Kak! Balikin uangku sekarang! | Menirukan pembeli yang marah | Foto kue hancur memenuhi layar, dua balon chat masuk | E1, Nano Banana 3 | chat ilustrasi, gambar AI |
+| 2 | 0:02,9–0:06,9 | Bentar, zoom fotonya... dalam kuenya putih. | Jadi penyelidik, pelan | Kamera masuk ke bagian putih, lingkaran kuning mengunci | E1 | DALAMNYA PUTIH? |
+| 3 | 0:06,9–0:08,9 | Padahal yang dikirim brownies! | Kaget, tekan "brownies" | Layar dibelah: kue yang dikirim dan foto pembeli | E0, Muse Image 2.0, dan E1 | YANG DIKIRIM: BROWNIES! · DI FOTO PEMBELI: PUTIH |
+| 4 | 0:08,9–0:11,3 | Cerita ini muncul di kolom komentar, | Turun, seperti cerita ke teman | Mbak Rani menutup mulut melihat HP | H3, Muse Image 2.0 | CERITA INI DARI KOLOM KOMENTAR |
+| 5 | 0:11,3–0:13,8 | disukai sembilan ribu orang lebih. | Kagum | Kartu komentar digambar ulang, angka suka berjalan sampai 9,5 rb | Animasi | komentar asli, nama disamarkan · 9,5 rb suka |
+| 6 | 0:13,8–0:16,3 | Fotonya diduga buatan AI. | Tekan "diduga" | Foto kue diberi cap | E1 | DIDUGA FOTO AI |
+| 7 | 0:16,3–0:20,5 | Bulan lalu, studio keramik di Wales dikirimi foto mug pecah. | Seperti membawa kabar | Pecahan mug di meja | E2, Muse Image 2.0 | WALES, BULAN LALU · FOTO MUG PECAH · Laporan BBC, 29 November 2026 |
+| 8 | 0:20,5–0:24,1 | Kata pemiliknya, pecahannya nggak cukup buat jadi satu mug! | Heran, agak geli | Garis putus-putus bentuk mug, bagian kosong diberi tanda tanya | E2 dan animasi | PECAHANNYA KURANG · SISANYA KE MANA? |
+| 9 | 0:24,1–0:27,7 | Di China malah pakai video. Kepitingnya dibilang mati... | Naik tempo | Kepiting di nampan putih | E3, Muse Image 2.0 | CHINA, NOV 2025 · KATANYA MATI |
+| 10 | 0:27,7–0:29,8 | tapi ada yang kakinya sembilan! | Berhenti sebentar, lalu "sembilan" | Angka 1 sampai 9 mendarat di tiap kaki, yang ke-9 merah | E3 dan animasi | KAKINYA 9?! · normalnya 8, belum termasuk capit |
+| 11 | 0:29,8–0:32,5 | Pembelinya ditahan polisi delapan hari. | Datar dan serius | Angka 8 besar di layar gelap | Animasi | DITAHAN POLISI 8 HARI · China Daily, 12 Desember 2025 |
+| 12 | 0:32,5–0:36,2 | Repotnya, ada juga pembeli yang barangnya beneran rusak. | Lebih lembut | Nadia bertopi ulang tahun, sedih melihat kue yang memang rusak | H6, Muse Image 2.0 | YANG JUJUR JUGA ADA |
+| 13 | 0:36,2–0:38,7 | Salah tuduh, kamu kehilangan pelanggan. | Pelan | Gambar yang sama, dari kue mundur ke wajah Nadia | H6 | SALAH TUDUH? PELANGGAN HILANG |
+| 14 | 0:38,7–0:42,7 | Jadi jangan refund dulu, jangan marah dulu. Cek tiga hal. | Titik balik, tenang | Mbak Rani menarik napas, satu telapak tangan terangkat | H7, Muse Image 2.0 | JANGAN REFUND DULU · JANGAN MARAH DULU · CEK 3 HAL |
+| 15 | 0:42,7–0:48,7 | Satu, cocokkan fotonya sama barang yang kamu kirim. Warnanya, isinya, jumlahnya. | Tiap kata berhenti sebentar | Dua foto berdampingan, dibesarkan ke bagian dalam kue | E0 dan E1 | 1. COCOKKAN · WARNA ✗ · ISI ✗ · JUMLAH ✓ |
+| 16 | 0:48,7–0:55,4 | Dua, masukkan fotonya ke Gemini, lalu tanya: gambar ini dibuat atau diedit pakai AI? | Pelan, jeda setelah "tanya" | Layar chat Gemini digambar ulang mengikuti tangkapan layarmu, foto masuk lalu pertanyaan diketik sesuai suara | E1 dan animasi | 2. MASUKKAN KE GEMINI · 2. TANYA INI · tampilan digambar ulang, foto AI |
+| 17 | 0:55,4–1:01,5 | Nggak ketemu tandanya? Belum tentu asli. Yang dikenali terutama buatan AI Google. | Serius | Jawaban Gemini dari uji di HP-mu digambar ulang, lalu tiga tulisan artinya | Animasi, teks dari tangkapan layarmu | jawaban Gemini 25 Des 2026, digambar ulang · NGGAK KETEMU TANDANYA? · BELUM TENTU ASLI · TERUTAMA KENAL AI GOOGLE · Login dulu, jatah cek harian terbatas |
+| 18 | 1:01,5–1:05,3 | Tiga, ini yang paling kuat: minta barangnya dikirim balik. | Mantap | Mbak Rani menerima kotak kue dari kurir | H11, Muse Image 2.0 | 3. MINTA BARANGNYA DIKIRIM BALIK · PALING KUAT! |
+| 19 | 1:05,3–1:07,0 | Memang rusak? Ganti. | Hangat | Mbak Rani menyerahkan kotak baru ke Nadia | H12, Muse Image 2.0 | MEMANG RUSAK? GANTI |
+| 20 | 1:07,0–1:09,5 | Ngotot nggak mau balikin? Boleh curiga. | Agak jahil | Balon chat penolakan | Animasi | BOLEH CURIGA · chat ilustrasi |
+| 21 | 1:09,5–1:12,8 | Mulai hari ini, foto dulu barangmu sebelum dikirim. | Ringan | Mbak Rani memotret kue sebelum dikirim | H13, Muse Image 2.0 | FOTO DULU, BARU KIRIM |
+| 22 | 1:12,8–1:17,4 | Simpan video ini... sebelum chat kayak tadi masuk ke HP-mu! | Senyum, tekan "sebelum" | Mbak Rani memegang HP, lalu chat pembuka naik menutup layar dan menyambung ke awal | H3 dan E1 | SIMPAN DULU · @aikepake |
 
-**Biaya nyata untuk dua video:** 14,75 kredit Higgsfield (52 gambar, batas 20) dan ±1.482 kredit ElevenLabs (batas 4.500, termasuk tes pengucapan).
+**Cek pengucapan "AI":** saya tidak bisa mendengar, jadi tiap kata "AI" diukur bunyi vokalnya (harus bergerak dari "e" ke "i", lalu dari "a" ke "i") dan dicocokkan dengan pengenal ucapan. Hasilnya ei-ai di semua tempat. Tolong dengarkan sekali sebelum tayang.
 
-**Berkas:** `video/aikepake-02-kue-hancur-foto-ai-refund.mp4`, `video/aikepake-02-kue-hancur-foto-ai-refund.srt`, `sampul/flyer-carousel/aikepake-02-A.png` dan `-B.png`, gambar di `higgsfield/aikepake-02/`.
+**Biaya nyata untuk dua video, termasuk render ulang:** 19,25 kredit Higgsfield (batas 20; 14,75 untuk versi pertama dan 4,5 untuk tokoh orang nyata) dan ±4.264 kredit ElevenLabs (batas 4.500; ±1.482 untuk versi pertama dan ±2.782 untuk perbaikan pengucapan, termasuk rekaman "ei-ai" yang tidak jadi dipakai).
+
+**Berkas:** `video/aikepake-02-kue-hancur-foto-ai-refund.mp4`, `video/aikepake-02-kue-hancur-foto-ai-refund.srt`, `sampul/flyer-carousel/aikepake-02-A.png` dan `-B.png`, gambar di `higgsfield/aikepake-02/`, lembar tokoh di `tokoh/`.

@@ -12,7 +12,7 @@ window.EP={scenes:[
 {id:'b3',start:'@padahal',html:`${belah('E0.jpg',0,950,42,'.5 .5 1.0 .56 .7 1.1')}${belah('E1.jpg',964,956,87,'.5 .5 1.08 .53 .48 1.2')}<div class="tag">gambar AI, ilustrasi</div>
  <div class="title" style="top:268px"><span class="row"><span class="st c" data-i="s+.05">Yang dikirim:</span></span><span class="row"><span class="st y" data-i="@brownies" data-a="stamp" style="font-size:140px">Brownies!</span></span></div>
  <div class="title" style="top:1010px"><span class="row"><span class="st r" data-i="s+.05" style="font-size:84px">Di foto pembeli: putih</span></span></div>`,capY:1490},
-{id:'b4',start:'@cerita',html:`<div class="frame full">${img('H3.jpg','.5 .5 1.02 .49 .52 1.24','data-ke="io"')}</div><div class="tag">gambar AI, ilustrasi</div>
+{id:'b4',start:'@cerita',html:`${geser('H3.jpg','.5 .5 1.0 .47 .45 1.1',120,'data-ke="io"')}<div class="tag">gambar AI, ilustrasi</div>
  <div class="title" style="top:268px"><span class="row"><span class="st c" data-i="s+.05">Cerita ini dari</span></span><span class="row"><span class="st y" data-i="@kolom">kolom komentar</span></span></div>`,capY:1440},
 {id:'b5',start:'@disukai',html:`<div class="frame full" style="filter:blur(14px) brightness(.5)">${img('H3.jpg','.49 .52 1.24 .49 .52 1.3')}</div><div class="tag">komentar asli, nama disamarkan</div>
  <div class="card" style="left:70px;top:300px;width:940px;height:625px;padding:46px 56px" data-i="s" data-a="up">
@@ -38,11 +38,11 @@ window.EP={scenes:[
  <div class="title" style="top:330px"><span class="row"><span class="st r" data-i="@ditahan" style="font-size:128px">Ditahan polisi</span></span></div>
  <div class="abs" style="left:0;right:0;top:530px;text-align:center;font-family:Anton;font-size:560px;line-height:1.15;color:#fff" data-i="@delapan" data-a="stamp">8</div>
  <div class="title" style="top:1130px"><span class="row"><span class="st c" data-i="@hari" style="font-size:112px">hari</span></span></div>${sumber('China Daily, 12 Desember 2025')}`},
-{id:'b12',start:'@repotnya',html:`${geser('H6.jpg','.5 .5 1.0 .5 .45 1.08',130,'data-ke="io"')}<div class="tag">gambar AI, ilustrasi</div>
- <div class="title" style="top:262px"><span class="row"><span class="st y" data-i="@ada" style="font-size:104px">Yang jujur juga ada</span></span></div>`,capY:1140},
-{id:'b13',start:'@salah',html:`<div class="frame full">${img('H6.jpg','.66 .66 1.5 .5 .46 1.18','data-ke="io"')}</div><div class="tag">gambar AI, ilustrasi</div>
- <div class="title" style="top:268px"><span class="row"><span class="st k" data-i="s+.05">Salah tuduh?</span></span><span class="row"><span class="st r" data-i="@kehilangan">Pelanggan hilang</span></span></div>`,capY:1440},
-{id:'b14',start:'@jadi',html:`<div class="frame full">${img('H7.jpg','.5 .5 1.04 .5 .53 1.22','data-ke="io"')}</div><div class="tag">gambar AI, ilustrasi</div>
+{id:'b12',start:'@repotnya',html:`${geser('H6.jpg','.5 .5 1.0 .5 .5 1.04',100,'data-ke="io"')}<div class="tag">gambar AI, ilustrasi</div>
+ <div class="title" style="top:262px"><span class="row"><span class="st y" data-i="@ada" style="font-size:96px">Yang jujur juga ada</span></span></div>`,capY:1140},
+{id:'b13',start:'@salah',html:`<div class="frame full">${img('H6.jpg','.5 .48 1.08 .47 .44 1.32','data-ke="io"')}</div><div class="tag">gambar AI, ilustrasi</div>
+ <div class="title" style="top:268px"><span class="row"><span class="st k" data-i="s+.05">Salah tuduh?</span></span><span class="row"><span class="st r" data-i="@kehilangan">Pelanggan hilang</span></span></div>`,capY:1140},
+{id:'b14',start:'@jadi',html:`${geser('H7.jpg','.5 .5 1.0 .47 .47 1.1',130,'data-ke="io"')}<div class="tag">gambar AI, ilustrasi</div>
  <div class="title" style="top:268px"><span class="row"><span class="st c" data-i="@refund" data-o="@cek">Jangan refund dulu</span></span><span class="row"><span class="st c" data-i="@marah" data-o="@cek">Jangan marah dulu</span></span></div>
  <div class="title" style="top:300px"><span class="row"><span class="st y" data-i="@cek" data-a="stamp" style="font-size:150px">Cek 3 hal</span></span></div>`,capY:1440},
 {id:'b15',start:'@satu',bg:'cream',html:`<div class="tag">gambar AI, ilustrasi</div><div class="title" style="top:262px"><span class="row"><span class="st k" data-i="s">1. Cocokkan</span></span></div>
@@ -51,30 +51,33 @@ window.EP={scenes:[
 {id:'b16',start:'@dua',bg:'cream',html:`<div class="tag">tampilan digambar ulang, foto AI</div>
  <div class="title" style="top:262px"><span class="row"><span class="st k" data-i="s" data-o="@tanya" style="font-size:92px">2. Masukkan ke Gemini</span></span></div>
  <div class="title" style="top:262px"><span class="row"><span class="st r" data-i="@tanya" style="font-size:92px">2. Tanya ini:</span></span></div>
- <div class="card" style="left:60px;top:430px;width:960px;height:790px;border-radius:44px;border:3px solid var(--line)" data-i="s" data-a="up">
+ <div class="card" style="left:60px;top:400px;width:960px;height:830px;border-radius:44px;border:3px solid var(--line)" data-i="s" data-a="up">
   <div class="abs" style="left:44px;top:30px;font-weight:700;font-size:40px;color:#77756d">Gemini</div>
-  <div class="abs" style="left:44px;top:96px;width:300px;height:300px;border-radius:26px;overflow:hidden;background:url(${A}E1.jpg) 50% 62%/115%" data-i="@masukkan" data-a="pop"></div>
-  <div class="abs" style="left:376px;top:190px;font-weight:600;font-size:38px;color:#77756d;line-height:1.35" data-i="@fotonya" data-a="fade">foto-kue.jpg<br>sudah masuk</div>
-  <div class="abs" style="left:44px;top:440px;width:872px;font-weight:700;font-size:64px;line-height:1.24" data-type data-t0="@gambar" data-t1="@AI+.3">Gambar ini dibuat atau diedit pakai AI?</div>
-  <div class="abs" style="left:44px;bottom:36px">${ICON.plus}</div><div class="abs" style="right:40px;bottom:32px" data-i="@AI+.3" data-a="pop">${ICON.send}</div></div>`},
-{id:'b17',start:'@nggak',bg:'cream',html:`<div class="title" style="top:262px"><span class="row"><span class="st k" data-i="s" style="font-size:92px">Nggak ketemu tandanya?</span></span><span class="row"><span class="st r" data-i="@belum" style="font-size:112px">Belum tentu asli</span></span></div>
- <div class="card" style="left:90px;top:600px;width:900px;height:180px;display:flex;align-items:center;gap:34px;padding:0 44px" data-i="s+.15" data-a="up"><span style="font-family:Anton;font-size:60px;color:var(--green);width:390px">KETEMU</span><span style="font-weight:700;font-size:44px;line-height:1.25">petunjuk,<br>belum vonis</span></div>
- <div class="card" style="left:90px;top:806px;width:900px;height:180px;display:flex;align-items:center;gap:34px;padding:0 44px" data-i="@belum" data-a="up"><span style="font-family:Anton;font-size:60px;color:var(--red);width:390px;white-space:nowrap">NGGAK KETEMU</span><span style="font-weight:700;font-size:44px;line-height:1.25">belum tentu asli</span></div>
- <div class="title" style="top:1040px"><span class="row"><span class="st y" data-i="@dikenali" style="font-size:76px">Terutama kenal AI Google</span></span></div>
- <div class="src" style="top:1440px">Login dulu, jatah cek harian terbatas<br>Sumber: Bantuan Google</div>`},
-{id:'b18',start:'@tiga',html:`${geser('H11.jpg','.5 .5 1.0 .47 .5 1.09',170,'data-ke="io"')}<div class="tag">gambar AI, ilustrasi</div>
+  <div class="abs" style="right:44px;top:34px;width:260px;height:260px;border-radius:32px;overflow:hidden;background:url(${A}E1.jpg) 50% 62%/115%" data-i="@masukkan" data-a="pop"></div>
+  <div class="abs" style="right:44px;top:314px;width:740px;box-sizing:border-box;background:#EEE9DD;border-radius:46px 46px 12px 46px;padding:30px 42px 34px" data-i="@tanya" data-a="pop"><div style="font-weight:700;font-size:56px;line-height:1.25;min-height:70px" data-type data-t0="@gambar" data-t1="@AI+.3">Gambar ini dibuat atau diedit pakai AI?</div></div>
+  <div class="abs" style="left:36px;right:36px;bottom:30px;height:104px;border-radius:52px;background:var(--cream);box-shadow:0 0 0 2px var(--line)"><div class="abs" style="left:12px;top:10px">${ICON.plus}</div><div class="abs" style="left:122px;top:27px;font-weight:600;font-size:38px;color:#8b8a84">Minta Gemini</div></div></div>`},
+{id:'b17',start:'@nggak',bg:'cream',html:`<div class="tag">jawaban Gemini 25 Des 2026, digambar ulang</div>
+ <div class="card" style="left:60px;top:262px;width:960px;box-sizing:border-box;border-radius:44px;border:3px solid var(--line);padding:28px 44px 36px" data-i="s" data-a="fade">
+  <div style="font-weight:700;font-size:40px;color:#77756d">Gemini</div>
+  <div style="margin-top:16px;font-weight:600;font-size:46px;line-height:1.3">Ya, sebagian besar atau seluruh gambar ini dibuat atau diedit menggunakan <b style="font-weight:800;background:linear-gradient(transparent 58%,#FFD23F 58%)">AI Google</b>.</div>
+  <div style="margin-top:14px;font-weight:500;font-size:36px;line-height:1.32;color:#55544e">Pemeriksaan mendeteksi adanya tanda air digital (<b>SynthID</b>)…</div></div>
+ <div class="title" style="top:770px"><span class="row"><span class="st k" data-i="@nggak" style="font-size:88px">Nggak ketemu tandanya?</span></span></div>
+ <div class="title" style="top:1000px"><span class="row"><span class="st r" data-i="@belum" style="font-size:112px">Belum tentu asli</span></span></div>
+ <div class="title" style="top:1164px"><span class="row"><span class="st y" data-i="@dikenali" style="font-size:76px">Terutama kenal AI Google</span></span></div>
+ <div class="src" style="top:1500px">Login dulu, jatah cek harian terbatas<br>Sumber: Bantuan Google</div>`,capY:1400},
+{id:'b18',start:'@tiga',html:`${geser('H11.jpg','.5 .5 1.0 .48 .46 1.04',340,'data-ke="io"')}<div class="tag">gambar AI, ilustrasi</div>
  <div class="title" style="top:262px"><span class="row"><span class="st k" data-i="s">3. Minta barangnya</span></span><span class="row"><span class="st y" data-i="@balik">dikirim balik</span></span></div>
- <div class="stamp" style="left:90px;top:1010px;font-size:96px" data-i="@paling" data-o="@minta" data-a="stamp" data-r="-8">Paling kuat!</div>`,capY:1520},
-{id:'b19',start:'@memang',html:`${geser('H12.jpg','.5 .5 1.0 .47 .48 1.08',120)}<div class="tag">gambar AI, ilustrasi</div>
+ <div class="stamp" style="left:90px;top:1300px;font-size:96px" data-i="@paling" data-o="@minta" data-a="stamp" data-r="-8">Paling kuat!</div>`,capY:1180},
+{id:'b19',start:'@memang',html:`${geser('H12.jpg','.5 .5 1.0 .5 .48 1.04',210)}<div class="tag">gambar AI, ilustrasi</div>
  <div class="title" style="top:262px"><span class="row"><span class="st c" data-i="s+.03">Memang rusak?</span></span><span class="row"><span class="st g" data-i="@ganti" data-a="stamp">Ganti</span></span></div>`,capY:1480},
 {id:'b20',start:'@ngotot',bg:'cream',html:`<div class="tag">chat ilustrasi</div>
  <div class="bub me" style="right:60px;top:480px;font-size:56px;max-width:760px" data-i="s" data-a="up" data-d=".2">Kuenya tolong dikirim balik dulu ya, Kak</div>
  <div class="bub in" style="left:60px;top:740px;font-size:62px;font-weight:700;max-width:900px" data-i="@nggak" data-a="up" data-d=".25">Nggak mau! Refund aja!</div>
  <div class="abs" style="left:70px;top:880px;font-weight:600;font-size:40px;color:#77756d" data-i="@balikin" data-a="fade">sedang mengetik...</div>
  <div class="title" style="top:268px"><span class="row"><span class="st r" data-i="@boleh" data-a="stamp" style="font-size:140px" data-r="-2">Boleh curiga</span></span></div>`},
-{id:'b21',start:'@mulai',html:`${geser('H13.jpg','.5 .5 1.0 .5 .5 1.07',110,'data-ke="io"')}<div class="tag">gambar AI, ilustrasi</div>
- <div class="title" style="top:262px"><span class="row"><span class="st k" data-i="s+.05" style="font-size:112px">Foto dulu,</span></span><span class="row"><span class="st y" data-i="@sebelum" style="font-size:112px">baru kirim</span></span></div>`,capY:1520},
-{id:'b22',start:'@simpan',html:`<div class="frame full">${img('H3.jpg','.5 .52 1.2 .47 .54 1.42')}</div><div class="tag">gambar AI, ilustrasi</div>
+{id:'b21',start:'@mulai',html:`<div class="frame full">${img('H13.jpg','.5 .5 1.0 .5 .5146 1.03','data-ke="io"')}</div><div class="tag">gambar AI, ilustrasi</div>
+ <div class="title" style="top:262px"><span class="row"><span class="st k" data-i="s+.05" style="font-size:112px">Foto dulu,</span></span><span class="row"><span class="st y" data-i="@sebelum" style="font-size:112px">baru kirim</span></span></div>`,capY:1275},
+{id:'b22',start:'@simpan',html:`${geser('H3.jpg','.5 .5 1.0 .47 .47 1.12',150)}<div class="tag">gambar AI, ilustrasi</div>
  <div class="title" style="top:268px"><span class="row"><span class="st y" data-i="s" style="font-size:130px">Simpan dulu</span></span></div>
  <div class="abs" style="left:0;right:0;top:470px;text-align:center" data-i="@video" data-a="pop"><span style="display:inline-block;background:var(--ink);color:#fff;font-weight:800;font-size:60px;padding:14px 34px 18px;border-radius:60px">@aikepake</span></div>
  <div class="frame" style="left:0;top:0;width:1080px;height:1920px;z-index:40" data-i="@HP-mu" data-a="rise" data-d=".45"><div class="frame full">${img('E1.jpg',E1A+' '+E1A)}</div>${buka}</div>`,capY:1490}
