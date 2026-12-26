@@ -29,7 +29,7 @@ Sumber bonus: [Microsoft, pemisah rumus](https://learn.microsoft.com/en-us/offic
 
 **Judul cadangan:** 300 KARYAWAN, SORE INI?!
 
-**Sampul:** gaya A (Nadia di balik menara map) atau gaya B (lembar Excel, angka 5 dicoret). Berkas: `sampul/flyer-carousel/aikepake-04-A.png` dan `-B.png`. Saran: A.
+**Sampul:** gaya A, dipilih Arif 26 Des 2026. Berkas: `sampul/flyer-carousel/aikepake-04-A.png`.
 
 **Jadwal:** Minggu 27 Desember 2026, 17.00–18.00 WIB.
 

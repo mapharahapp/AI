@@ -3,7 +3,7 @@
 Niche: **AI untuk masalah nyata**, kelompok **Kerja** (memahami kontrak).
 Tayang: **Minggu 27 Desember 2026, 07.00–08.00 WIB.**
 Durasi: **71,4 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video, subtitle, dan sampul A/B selesai 26 Des 2026, menunggu cek akhirmu.** Naskah, tokoh baru, dan biaya kamu setujui 26 Des 11.43 WIB. Belum ada yang diunggah.
+Status: **video, subtitle, dan sampul selesai 26 Des 2026. Sampul A dipilih 26 Des 13.03 WIB.** Belum ada yang diunggah.
 
 ---
 
