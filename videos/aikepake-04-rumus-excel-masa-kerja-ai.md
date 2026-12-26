@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja** (rumus Excel).
 Tayang: **Minggu 27 Desember 2026, 17.00–18.00 WIB.** Malam sebelum masuk kantor lagi.
-Durasi: **perkiraan 75 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu.** Belum ada suara atau gambar yang dibuat.
+Durasi: **64,0 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 26 Des 2026, menunggu cek akhirmu.** Naskah, tokoh baru, dan biaya kamu setujui 26 Des 11.43 WIB. Belum ada yang diunggah.
 
 ---
 
@@ -114,7 +114,7 @@ Komentar pertama jadi godaan di awal cerita. Komentar ketiga menunjukkan orang m
 [excited] Simpan video ini buat hari Senin... [angry] pas bosmu bilang, sore ini, ya!
 ```
 
-**156 kata**, perkiraan 75 detik dengan tempo suaramu di video 01 dan 02.
+**156 kata**, hasil rekamannya 64,0 detik.
 
 Kalau hasilnya lewat 88 detik, buang "Yang suka dua ratus orang lebih". Yang tidak boleh dibuang: "hitung tahun yang sudah genap" dan bagian cek orang yang genapnya baru besok.
 
@@ -122,7 +122,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "C2"
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata. Angka pastinya ditulis ulang setelah suara direkam.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -319,24 +319,19 @@ No text, no letters, no numbers, no logos, no brand marks, no watermark, no extr
 ## 11. Judul sampul, caption, komentar sematan
 
 - Judul sampul: **JANGAN SURUH AI NGITUNG!** Cadangan: **300 KARYAWAN, SORE INI?!**
-- Sampul gaya A: Nadia mengintip dari balik menara map (H1). Sampul gaya B: lembar Excel dengan angka 5 dicoret merah dan angka 4 dilingkari.
+- Sampul gaya A: Nadia mengintip dari balik menara map, Pak Yudi menunjuk pergelangan tangannya (H1). Sampul gaya B: lembar Excel dengan angka 5 dicoret merah dan angka 4 dilingkari.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-04-rumus-excel-masa-kerja-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±650 kredit ElevenLabs |
 | 8 prompt Muse, 2 hasil per prompt (Nadia sudah ada) | 4.0 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-**Satu uji di HP-mu (±1 menit), supaya jawaban AI di adegan 10 dan 11 asli:** buka ChatGPT atau Gemini versi gratis, tempel pertanyaan di bawah, lalu kirim tangkapan layarnya.
-
-```
-Kolom B isinya tanggal masuk. Buatkan rumus Excel buat masa kerja sampai hari ini, hitung tahun yang sudah genap.
-```
-
-Kalau rumus yang keluar beda dari `=DATEDIF(B2,TODAY(),"Y")`, saya uji dulu di 500 baris yang sama, baru dipakai di layar.
+### Hasil uji di HP-mu (26 Des 2026, 11.42 WIB, aplikasi Gemini)
+Gemini memberi `=DATEDIF(B2, TODAY(), "Y")`, sama dengan rumus yang saya uji di 500 baris data buatan. Gemini juga menyebut versi titik koma `=DATEDIF(B2; TODAY(); "Y")` untuk pengaturan Indonesia. Dipakai di adegan 12, digambar ulang.
 
 Sebelum diunggah, cek: (1) angka suka komentarnya masih di atas 200; (2) tidak ada NIK, nomor HP, atau nama orang di tabel; (3) tulisan "data contoh" dan "gambar AI" ada di tempatnya; (4) **label AI Instagram menyala**.
 
@@ -344,3 +339,36 @@ Sebelum diunggah, cek: (1) angka suka komentarnya masih di atas 200; (2) tidak a
 - **"Kantorku punya Copilot atau Gemini berbayar, boleh kirim file?"** Aturannya beda untuk akun kantor. Tanya bagian IT-mu dulu.
 - **"Kok hasilnya #VALUE!?"** Biasanya tanggalnya tersimpan sebagai teks. Ubah dulu kolomnya jadi format tanggal.
 - **"Mau tahun dan bulannya?"** Tambahkan ke pertanyaannya: "tampilkan tahun dan bulan".
+
+## Shot list final
+
+Sesuai video jadi (64,0 detik). Yang beda dari storyboard awal: 18 adegan jadi 20 shot. Ada satu shot tambahan yang menunjukkan kolom B, karena istilah itu ternyata membingungkan. Rumus di layar disalin dari jawaban Gemini di HP-mu dan sama dengan rumus yang saya uji di 500 baris.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,6 | Hitung masa kerja tiga ratus karyawan. Sore ini, ya! | Menirukan bos yang buru-buru | Menara map di meja, Nadia melotot, Pak Yudi menunjuk pergelangan tangannya | H1, Muse Image 2.0 | "300 KARYAWAN. SORE INI, YA!" |
+| 2 | 0:03,6–0:05,9 | Kata kolom komentar sih gampang. | Santai, agak jahil | Nadia nyengir di depan laptop | H2, Muse Image 2.0 | GAMPANG, KATANYA |
+| 3 | 0:05,9–0:11,0 | Kirim file-nya ke AI, suruh hitung, beres. Yang suka dua ratus orang lebih. | Tiga potongan pendek, lalu kagum | Kartu komentar distabilo, angka suka berjalan sampai 205 | Animasi | komentar asli, nama disamarkan · 205 suka |
+| 4 | 0:11,0–0:12,5 | Eits, tahan! | Rem mendadak | Nadia menarik tangannya dari laptop | H3, Muse Image 2.0 | EITS, TAHAN! |
+| 5 | 0:12,5–0:17,6 | Di file itu ada NIK, gaji, nomor HP orang sekantor. | Serius | Tabel contoh, tiga kolomnya ditutup balok merah | Animasi | DATA ORANG SEKANTOR · NIK · GAJI · NO. HP · data contoh |
+| 6 | 0:17,6–0:21,3 | Google sendiri minta, jangan masukkan info rahasia ke Gemini. | Seperti membawa kabar | Kartu dari Pusat Privasi Gemini | Animasi | JANGAN MASUKKAN INFO RAHASIA · Sebagian chat dibaca peninjau manusia · diperbarui 14 Desember 2026 |
+| 7 | 0:21,3–0:24,7 | Lagian kalau satu baris salah, kamu tahunya dari mana? | Heran, pelan di "dari mana" | Tabel 300 baris bergulir, satu baris berkedip merah lalu hilang | Animasi | KALAU 1 BARIS SALAH? · YANG SALAH YANG MANA? |
+| 8 | 0:24,7–0:28,7 | Jadi jangan suruh AI ngitung. Suruh dia bikinin rumusnya! | Titik balik, paling bersemangat | Dua permintaan ke AI, satu disilang dan satu dicentang | Animasi | JANGAN SURUH NGITUNG · MINTA RUMUSNYA! |
+| 9 | 0:28,7–0:30,9 | Nggak usah kirim file. Ketik aja: | Lega, jeda setelah "ketik aja" | Nadia mengetik dengan tenang | H4, Muse Image 2.0 | TANPA KIRIM FILE · KETIK AJA · Gemini versi gratis cukup |
+| 10 | 0:30,9–0:33,0 | kolom B isinya tanggal masuk. | Jelas | Lembar Excel, kolom B menyala hijau | Animasi | KOLOM B: TANGGAL MASUK · Tanggalmu di kolom lain? Ganti hurufnya. |
+| 11 | 0:33,0–0:37,9 | Buatkan rumus Excel buat masa kerja sampai hari ini, hitung tahun yang sudah genap. | Pelan, supaya bisa disalin | Pertanyaan diketik sama persis dengan suara | Animasi | KETIK INI: Kolom B isinya tanggal masuk. Buatkan rumus Excel buat masa kerja sampai hari ini, hitung tahun yang sudah genap. |
+| 12 | 0:37,9–0:41,3 | Salin rumusnya, tempel di C2, tarik ke bawah. | Tiap langkah berhenti sebentar | Rumus dari Gemini disalin, masuk ke C2, lalu ditarik turun | Animasi | =DATEDIF(B2, TODAY(), "Y") · Muncul error? Ganti koma jadi titik koma. |
+| 13 | 0:41,3–0:43,3 | Tiga ratus baris, beres! | Puas | Kolom C terisi sampai baris 301 | Animasi | 300 BARIS · BERES! |
+| 14 | 0:43,3–0:45,4 | Tapi jangan langsung setor. | Berhenti di "tapi" | Nadia mengintip lewat kaca pembesar | H5, Muse Image 2.0 | JANGAN LANGSUNG SETOR |
+| 15 | 0:45,4–0:48,1 | Cari orang yang genap lima tahunnya baru besok. | Seperti detektif | Satu baris dilingkari merah | Animasi | CEK BARIS INI DULU · hari ini 28 Des 2026 · genap 5 tahun 29 Des 2026 |
+| 16 | 0:48,1–0:52,3 | Rumus yang asal ngurangin tahun bakal nulis lima. Padahal dia baru empat! | Tekan "lima", jeda, lalu "empat" | Dua hitungan dibandingkan | Animasi | 2026 − 2021 = 5 (silang) · yang sudah genap: 4 tahun (centang) |
+| 17 | 0:52,3–0:56,8 | Kalau keluarnya lima, bilang ke AI: dia belum genap, perbaiki rumusnya. | Ringan, seperti menegur teman | Balasan ke AI diketik | Animasi | KELUARNYA 5? · BALAS INI: Dia belum genap, perbaiki rumusnya. |
+| 18 | 0:56,8–0:59,2 | Hasilnya empat? Baru setor ke bos. | Bangga, pendek | Nadia menyerahkan hasilnya, Pak Yudi melongo, mejanya kosong | H6, Muse Image 2.0 | HASILNYA 4? BARU SETOR |
+| 19 | 0:59,2–1:01,2 | Simpan video ini buat hari Senin... | Senyum | Kamera mundur, ikon simpan jatuh | H4 | SIMPAN BUAT HARI SENIN · @aikepake |
+| 20 | 1:01,2–1:04,0 | pas bosmu bilang, sore ini, ya! | Menirukan bos lagi | Kembali ke gambar pembuka, bingkai akhirnya sama dengan detik 0 | H1 | "SORE INI, YA!" |
+
+**Cek pengucapan:** Pengenal ucapan membaca semua kata sesuai naskah. "AI" di tiga tempat terukur ei-ai. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali.
+
+**Biaya nyata untuk dua video:** **9,5 kredit Higgsfield** (38 gambar Muse 2K, batas 14) dan **1.148 kredit ElevenLabs** (601 untuk 03, 547 untuk 04, batas 2.500). Satu rekaman utuh per video, tanpa rekam ulang.
+
+**Berkas:** `video/aikepake-04-rumus-excel-masa-kerja-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-04-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-04/`, lembar tokoh di `tokoh/`.

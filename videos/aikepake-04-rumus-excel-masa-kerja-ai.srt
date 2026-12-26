@@ -1,0 +1,152 @@
+1
+00:00:00,040 --> 00:00:02,350
+Hitung masa kerja tiga ratus karyawan.
+
+2
+00:00:02,460 --> 00:00:03,440
+Sore ini, ya!
+
+3
+00:00:03,660 --> 00:00:05,890
+Kata kolom komentar sih gampang.
+
+4
+00:00:06,000 --> 00:00:07,900
+Kirim file-nya ke AI,
+
+5
+00:00:07,920 --> 00:00:09,080
+suruh hitung, beres.
+
+6
+00:00:09,170 --> 00:00:11,010
+Yang suka dua ratus orang lebih.
+
+7
+00:00:11,040 --> 00:00:12,430
+Eits, tahan!
+
+8
+00:00:12,550 --> 00:00:14,930
+Di file itu ada NIK,
+
+9
+00:00:14,950 --> 00:00:17,430
+gaji, nomor HP orang sekantor.
+
+10
+00:00:17,680 --> 00:00:18,880
+Google sendiri minta,
+
+11
+00:00:18,900 --> 00:00:21,300
+jangan masukkan info rahasia ke Gemini.
+
+12
+00:00:21,350 --> 00:00:23,360
+Lagian kalau satu baris salah,
+
+13
+00:00:23,380 --> 00:00:24,730
+kamu tahunya dari mana?
+
+14
+00:00:24,780 --> 00:00:26,900
+Jadi jangan suruh AI ngitung.
+
+15
+00:00:26,920 --> 00:00:28,680
+Suruh dia bikinin rumusnya!
+
+16
+00:00:28,760 --> 00:00:30,050
+Nggak usah kirim file.
+
+17
+00:00:30,070 --> 00:00:32,950
+Ketik aja: kolom B isinya tanggal masuk.
+
+18
+00:00:33,120 --> 00:00:34,560
+Buatkan rumus Excel buat
+
+19
+00:00:34,580 --> 00:00:36,330
+masa kerja sampai hari ini,
+
+20
+00:00:36,350 --> 00:00:37,870
+hitung tahun yang sudah genap.
+
+21
+00:00:37,940 --> 00:00:39,120
+Salin rumusnya,
+
+22
+00:00:39,140 --> 00:00:41,360
+tempel di C2, tarik ke bawah.
+
+23
+00:00:41,380 --> 00:00:42,660
+Tiga ratus baris,
+
+24
+00:00:42,680 --> 00:00:43,350
+beres!
+
+25
+00:00:43,370 --> 00:00:45,350
+Tapi jangan langsung setor.
+
+26
+00:00:45,430 --> 00:00:46,580
+Cari orang yang genap
+
+27
+00:00:46,600 --> 00:00:48,060
+lima tahunnya baru besok.
+
+28
+00:00:48,150 --> 00:00:49,360
+Rumus yang asal ngurangin
+
+29
+00:00:49,380 --> 00:00:50,870
+tahun bakal nulis lima.
+
+30
+00:00:50,980 --> 00:00:52,290
+Padahal dia baru empat!
+
+31
+00:00:52,340 --> 00:00:53,730
+Kalau keluarnya lima,
+
+32
+00:00:53,780 --> 00:00:55,670
+bilang ke AI: dia belum genap,
+
+33
+00:00:55,690 --> 00:00:56,820
+perbaiki rumusnya.
+
+34
+00:00:56,860 --> 00:00:57,870
+Hasilnya empat?
+
+35
+00:00:57,960 --> 00:00:59,240
+Baru setor ke bos.
+
+36
+00:00:59,260 --> 00:01:01,270
+Simpan video ini buat hari Senin...
+
+37
+00:01:01,290 --> 00:01:02,340
+pas bosmu bilang,
+
+38
+00:01:02,360 --> 00:01:03,710
+sore ini, ya!
+

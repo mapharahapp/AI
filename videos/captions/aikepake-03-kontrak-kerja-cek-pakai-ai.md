@@ -28,7 +28,7 @@ Sumber bonus: PP 35/2021 Pasal 16 ([PDF resmi](https://jdih.kemnaker.go.id/asset
 
 **Judul cadangan:** AI-MU PAKAI ATURAN LAMA?
 
-**Sampul:** gaya A dan B dibuat bersama video.
+**Sampul:** gaya A (Bayu dan tangan yang menutupi kontrak) atau gaya B (kontrak dengan stabilo merah). Berkas: `sampul/flyer-carousel/aikepake-03-A.png` dan `-B.png`. Saran: A.
 
 **Jadwal:** Minggu 27 Desember 2026, 07.00–08.00 WIB.
 

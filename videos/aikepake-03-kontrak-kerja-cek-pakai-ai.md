@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja** (memahami kontrak).
 Tayang: **Minggu 27 Desember 2026, 07.00–08.00 WIB.**
-Durasi: **perkiraan 74 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu.** Belum ada suara atau gambar yang dibuat.
+Durasi: **71,4 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 26 Des 2026, menunggu cek akhirmu.** Naskah, tokoh baru, dan biaya kamu setujui 26 Des 11.43 WIB. Belum ada yang diunggah.
 
 ---
 
@@ -66,7 +66,7 @@ Komentar terakhir jadi inti cerita. Sukanya cuma 2, jadi VO bilang "ada yang cer
 | Sekarang maksimal 4 tahun (2 tahun, lalu dua kali perpanjangan masing-masing paling lama 1 tahun) | PDF resmi Pasal 82 ayat 2, sama dengan Zonaku dan [SKBB](https://skbblegal.co.id/pkwt-uu-27-2026-kontrak-kerja/) |
 | Dulu maksimal 5 tahun | [PDF resmi PP 35/2021](https://jdih.kemnaker.go.id/asset/data_puu/PP352021.pdf) Pasal 8 ayat 1 |
 | Kontrak seperti ini tidak boleh memakai masa percobaan (teks layar) | PDF resmi UU 27/2026 Pasal 86 ayat 1 |
-| AI bisa menjawab pakai aturan lama | Dasarnya logis: aturannya baru dua bulan dan tulisan di web masih bertentangan. Satu artikel firma hukum tertanggal 7 November 2026 masih menulis maksimal 5 tahun. **Jawaban Gemini-nya sendiri belum diuji**, lihat bagian 12 |
+| AI bisa menjawab pakai aturan lama | Dasarnya logis: aturannya baru dua bulan dan tulisan di web masih bertentangan. Satu artikel firma hukum tertanggal 7 November 2026 masih menulis maksimal 5 tahun. Di uji 26 Des, **Gemini sendiri sudah menjawab benar**, dan itu ditulis di layar. VO memakai kata "bisa" |
 | Situs Kemnaker menyediakan PDF undang-undangnya | Tautan JDIH di atas, terbaca 25 Desember |
 | Gemini menerima foto dan dokumen | [Bantuan Google](https://support.google.com/gemini/answer/14903178?hl=en): harus login, sampai 10 file per pertanyaan, 100 MB per file, jatah lebih besar untuk pelanggan berbayar |
 | Bonus komentar: masa kerja ÷ 12 × upah sebulan | PP 35/2021 Pasal 16. Masih dipakai sampai peraturan barunya terbit, paling lambat 28 Oktober 2027 (Zonaku, CallMyLawyer) |
@@ -122,7 +122,7 @@ Komentar terakhir jadi inti cerita. Sukanya cuma 2, jadi VO bilang "ada yang cer
 [excited] Kirim ini ke temanmu yang kontraknya habis akhir tahun... sebelum ada yang bilang, isinya sama, kok!
 ```
 
-**154 kata**, perkiraan 74 detik dengan tempo suaramu di video 01 dan 02.
+**154 kata**, hasil rekamannya 71,4 detik.
 
 Kalau hasilnya lewat 88 detik, buang "Dan dia udah mau tanda tangan lagi". Yang tidak boleh dibuang: "bisa", "cocokkan sendiri", dan "AI bisa salah kutip".
 
@@ -130,7 +130,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. NIK,
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata. Angka pastinya ditulis ulang setelah suara direkam.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -142,7 +142,7 @@ Detiknya perkiraan dari jumlah kata. Angka pastinya ditulis ulang setelah suara 
 | 6 | 0:19,2–0:23,6 | Padahal menurut undang-undang, kontrak habis, uang kompensasinya wajib dibayar! | Layar gelap, kartu pasal muncul, kata WAJIB dicap besar | **WAJIB DIBAYAR** · UU 27/2026 Pasal 88 ayat 1 · kecil "usaha mikro dan kecil: besarnya sesuai kesepakatan" | Tegas, tekan "wajib" |
 | 7 | 0:23,6–0:26,9 | Mau nanya HRD, sungkan. Baca sendiri, pusing. | **H3**: malam di kamar kos, Bayu memegang kepala di depan lembaran kontrak | TANYA HRD? SUNGKAN · BACA SENDIRI? **PUSING** | Capek, dua kalimat pendek |
 | 8 | 0:26,9–0:29,8 | Tanya AI? Boleh. Tapi ada jebakannya! | H3 lagi, kamera pindah ke HP di meja yang menyala | TANYA AI? **BOLEH, TAPI...** | Naik semangat, berhenti sebelum "tapi" |
-| 9 | 0:29,8–0:32,7 | AI bisa menjawab pakai aturan lama. | Layar chat digambar ulang. Pertanyaan "kontrak PKWT maksimal berapa tahun?" lalu jawaban asli dari uji di HP-mu | AI BISA PAKAI **ATURAN LAMA** | Pelan, seperti membuka rahasia (bukan berbisik) |
+| 9 | 0:29,8–0:32,7 | AI bisa menjawab pakai aturan lama. | Dua artikel web yang bertentangan (5 dan 4 tahun), digambar ulang, nama situs disamarkan | AI BISA PAKAI **ATURAN LAMA** | Pelan, seperti membuka rahasia (bukan berbisik) |
 | 10 | 0:32,7–0:36,1 | Dulu kontrak maksimal lima tahun... sekarang empat! | Dua batang tahun. Lima kotak dicoret, lalu tersusun 2 + 1 + 1 | DULU 5 · **SEKARANG 2+1+1 = 4 TAHUN** · Pasal 82, kontrak berjangka waktu | Jeda di titik-titik, tekan "empat" |
 | 11 | 0:36,1–0:38,9 | Jadi jangan cuma nanya. Kasih bahannya. | Dua ikon masuk ke kotak chat: KONTRAKMU dan UNDANG-UNDANGNYA | **KASIH BAHANNYA** | Titik balik, tenang dan yakin |
 | 12 | 0:38,9–0:43,3 | Satu, tutup nama, NIK, sama gajimu, baru foto kontraknya. | **H4** dari atas: tangan menempel sticky note di kontrak, lalu **H5** Bayu memotretnya | **1. TUTUP** NAMA · NIK · GAJI, **BARU FOTO** | Jelas, tiap data berhenti sebentar |
@@ -340,24 +340,22 @@ No text, no letters, no numbers, no logos, no brand marks, no watermark, no extr
 ## 11. Judul sampul, caption, komentar sematan
 
 - Judul sampul: **JANGAN TANDA TANGAN DULU!** Cadangan: **AI-MU PAKAI ATURAN LAMA?**
-- Sampul gaya A: Bayu menatap tangan yang menutupi kontrak (H1). Sampul gaya B: lembar kontrak dengan stabilo merah dan sticky note bertulisan "ISINYA SAMA?".
+- Sampul gaya A: Bayu menatap tangan yang menutupi kontrak (H1). Sampul gaya B: lembar kontrak dengan stabilo merah dan sticky note "isinya sama, kok!", judulnya "TANDA TANGAN? JANGAN DULU!".
 - Caption lengkap: `/mnt/project-files/caption/aikepake-03-kontrak-kerja-cek-pakai-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±650 kredit ElevenLabs |
 | 10 prompt Muse, 2 hasil per prompt | 5.0 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-**Satu uji di HP-mu (±3 menit), supaya jawaban AI di adegan 9 dan 15 asli:**
-1. Buka Gemini, mulai chat baru, ketik: `Kontrak kerja PKWT maksimal berapa tahun?` Lalu kirim tangkapan layarnya.
-2. Unduh [PDF UU 27/2026](https://jdih.kemnaker.go.id/asset/data_puu/2026uu027.pdf). Di chat baru, lampirkan PDF itu dan gambar `uji-hp/aikepake-03-contoh-kontrak.jpg`, ketik: `Bagian mana di kontrakku yang nggak cocok sama undang-undang ini? Kutip pasalnya.` Kirim tangkapan layarnya juga.
-
-Kontrak contohnya saya buat dengan tiga kejanggalan: jangka waktu 3 tahun sekaligus (Pasal 82), masa percobaan 3 bulan (Pasal 86), dan tanpa kompensasi (Pasal 88). Jadi kita bisa menilai jawaban AI-nya benar atau tidak.
-
-**Kalau hasil ujinya beda dari dugaan:** kalau Gemini sudah menjawab 4 tahun, adegan 9 menampilkan dua jawaban web yang bertentangan (5 dan 4 tahun, nama situs disamarkan). VO tetap benar karena memakai kata "bisa".
+### Hasil uji di HP-mu (26 Des 2026, aplikasi Gemini)
+| Uji | Jawaban Gemini | Dipakai di |
+|---|---|---|
+| "Kontrak kerja PKWT maksimal berapa tahun?" (11.33 WIB) | **Benar.** 4 tahun menurut UU 27/2026 Pasal 82 ayat 2, dan Gemini menyebut aturan lama 5 tahun | Adegan 10, ditulis apa adanya |
+| PDF UU 27/2026 + kontrak contoh (11.38 WIB) | **Menemukan ketiga kejanggalan** yang saya tanam: 3 tahun (Pasal 82 ayat 2), masa percobaan (Pasal 86 ayat 1), tanpa kompensasi (Pasal 88 ayat 1). Kutipannya cocok dengan PDF resmi | Adegan 17, diringkas dan digambar ulang |
 
 Sebelum diunggah, cek: (1) belum ada peraturan pemerintah baru soal kontrak; (2) tautan PDF masih terbuka; (3) tulisan "contoh" dan "gambar AI" ada di tempatnya; (4) **label AI Instagram menyala**.
 
@@ -365,3 +363,37 @@ Sebelum diunggah, cek: (1) belum ada peraturan pemerintah baru soal kontrak; (2)
 - **"Kontrakku mulai sebelum Oktober, ikut aturan mana?"** Undang-undang barunya tidak mengatur khusus kontrak yang sedang berjalan. Tanyakan ke HRD atau Dinas Tenaga Kerja sebelum menandatangani perpanjangan.
 - **"Kerjaku di usaha kecil, dapat juga?"** Untuk usaha mikro dan kecil, besarnya berdasarkan kesepakatan (PP 35/2021 Pasal 16 ayat 6).
 - **"Baru kerja sebulan, dapat?"** Syaratnya sudah bekerja paling sedikit 1 bulan terus-menerus (PP 35/2021 Pasal 15).
+
+## Shot list final
+
+Sesuai video jadi (71,4 detik). Yang beda dari storyboard awal: 19 adegan dipecah jadi 21 shot. Di uji HP-mu, Gemini ternyata sudah menjawab benar (4 tahun), jadi adegan 9 tidak menampilkan jawaban Gemini yang salah. Isinya dua artikel web yang memang bertentangan, dan adegan 10 menulis terang-terangan bahwa Gemini sudah benar.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,3 | Tanda tangan aja, isinya sama kayak tahun lalu! | Menirukan HRD yang santai, senyum | Tangan HRD menyodorkan pulpen, telapak satunya menutupi kontrak. Bayu melirik | H1, Muse Image 2.0 | "ISINYA SAMA, KOK!" |
+| 2 | 0:03,3–0:08,0 | Eh, jangan dulu. Aturan kontrak kerja baru ganti Oktober kemarin! | Rem mendadak di "eh", lalu serius | Cap jatuh, lalu kamera masuk ke telapak yang menutupi kertas | H1 | EH, JANGAN DULU · ATURANNYA BARU GANTI · UU 27/2026, berlaku 28 Oktober 2026 |
+| 3 | 0:08,0–0:10,0 | Ada yang cerita di kolom komentar. | Turun, seperti cerita ke teman | Kartu komentar digambar ulang, kalimatnya utuh | Animasi | CERITA DI KOLOM KOMENTAR · komentar asli, nama disamarkan |
+| 4 | 0:10,0–0:14,1 | Di kontraknya tertulis, karyawan nggak dapat kompensasi apa pun. | Pelan, tekan "apa pun" | Kartu didekatkan, empat kata distabilo satu per satu | Animasi | "...tidak mendapatkan kompensasi apapun..." |
+| 5 | 0:14,1–0:16,9 | Dan dia udah mau tanda tangan lagi. | Pelan, agak miris | Bayu memegang pulpen di atas kertas | H2, Muse Image 2.0 | MAU TANDA TANGAN LAGI |
+| 6 | 0:16,9–0:22,3 | Padahal menurut undang-undang, kontrak habis, uang kompensasinya wajib dibayar! | Tegas, tekan "wajib" | Kartu pasal, cap besar jatuh | Animasi | UU 27/2026, Pasal 88 ayat (1) · WAJIB DIBAYAR · Usaha mikro dan kecil: besarnya sesuai kesepakatan |
+| 7 | 0:22,3–0:26,7 | Mau nanya HRD, sungkan. Baca sendiri, pusing. | Capek, dua kalimat pendek | Malam di kamar kos, Bayu memegang kepala | H3, Muse Image 2.0 | NANYA HRD? SUNGKAN · BACA SENDIRI? PUSING |
+| 8 | 0:26,7–0:30,3 | Tanya AI? Boleh. Tapi ada jebakannya! | Naik semangat, berhenti sebelum "tapi" | Kamera dekat ke HP yang menyala di meja | H3 | TANYA AI? BOLEH · TAPI ADA JEBAKANNYA! |
+| 9 | 0:30,3–0:32,8 | AI bisa menjawab pakai aturan lama. | Pelan, seperti membuka rahasia | Dua artikel di web yang bertentangan, digambar ulang | Animasi | AI BISA PAKAI ATURAN LAMA · 5 tahun (7 November 2026) · 4 tahun (4 Desember 2026) · nama disamarkan |
+| 10 | 0:32,8–0:36,5 | Dulu kontrak maksimal lima tahun... sekarang empat! | Jeda di titik-titik, tekan "empat" | Lima kotak tahun dicoret, lalu tersusun 2 + 1 + 1 | Animasi | DULU: 5 TAHUN · SEKARANG: 4 TAHUN · Diuji 26 Des 2026: Gemini sudah benar, 4 tahun. Tetap cek sendiri. |
+| 11 | 0:36,5–0:39,5 | Jadi jangan cuma nanya. Kasih bahannya. | Titik balik, tenang dan yakin | Kolom chat, lalu kontrak dan PDF undang-undang masuk | Animasi, kontrak contoh | JANGAN CUMA NANYA · KASIH BAHANNYA |
+| 12 | 0:39,5–0:42,9 | Satu, tutup nama, NIK, sama gajimu, | Jelas, tiap data berhenti sebentar | Tangan menempelkan tiga sticky note di kertas | H4, Muse Image 2.0, tulisannya lewat kode | 1. TUTUP DATA PRIBADI · nama · NIK · gaji |
+| 13 | 0:42,9–0:44,3 | baru foto kontraknya. | Jelas | Bayu memotret kontrak yang sudah ditutup | H5, Muse Image 2.0 | BARU FOTO KONTRAKNYA |
+| 14 | 0:44,3–0:48,1 | Dua, unduh PDF undang-undang barunya di situs Kemnaker. | Santai, seperti menemani | Alamat situs diketik, PDF muncul, tombol unduh ditekan | Animasi | 2. UNDUH PDF UU-NYA · jdih.kemnaker.go.id · 2026uu027.pdf |
+| 15 | 0:48,1–0:52,2 | Tiga, kirim dua-duanya ke Gemini atau ChatGPT, lalu ketik: | Tempo naik, jeda setelah "ketik" | Dua lampiran masuk ke kolom chat | Animasi | 3. KIRIM DUA-DUANYA · Gemini · ChatGPT · Versi gratis bisa, jatah unggahnya terbatas |
+| 16 | 0:52,2–0:56,2 | bagian mana di kontrakku yang nggak cocok sama undang-undang ini? Kutip pasalnya. | Pelan, supaya bisa disalin | Pertanyaan diketik sama persis dengan suara | Animasi | KETIK INI: Bagian mana di kontrakku yang nggak cocok sama undang-undang ini? Kutip pasalnya. |
+| 17 | 0:56,2–0:58,4 | Habis itu, buka pasalnya, | Serius | Tiga temuan dari jawaban Gemini di HP-mu, nomor pasalnya dilingkari | Animasi | YANG NGGAK COCOK: 3 · Pasal 82 (2) · Pasal 86 (1) · Pasal 88 (1) · jawaban Gemini 26 Des 2026, diringkas |
+| 18 | 0:58,4–1:01,3 | cocokkan sendiri. AI bisa salah kutip. | Serius, ini batas alatnya | Bayu mencocokkan kertas dengan layar HP | H6, Muse Image 2.0 | COCOKKAN SENDIRI · AI BISA SALAH KUTIP |
+| 19 | 1:01,3–1:05,3 | Ada yang janggal? Tanya HRD baik-baik, sebelum tanda tangan. | Hangat, jangan mengajak ribut | Bayu bertanya sopan ke HRD sambil menunjuk satu baris | H7, Muse Image 2.0 | TANYA BAIK-BAIK SEBELUM TANDA TANGAN · Bisa juga tanya ke Dinas Tenaga Kerja |
+| 20 | 1:05,3–1:08,2 | Kirim ini ke temanmu yang kontraknya habis akhir tahun... | Senyum, mengajak | Kamera mundur dari kertas | H2 | KIRIM KE TEMANMU YANG MASIH KONTRAK · @aikepake |
+| 21 | 1:08,2–1:11,4 | sebelum ada yang bilang, isinya sama, kok! | Menirukan HRD lagi, jahil | Kembali ke gambar pembuka, bingkai akhirnya sama dengan detik 0 | H1 | "ISINYA SAMA, KOK!" |
+
+**Cek pengucapan:** Pengenal ucapan membaca semua kata sesuai naskah. "AI" di tiga tempat diukur bunyi vokalnya dan bergerak dari "e" ke "i", lalu dari "a" ke "i". Kemnaker terdengar "kem-na-ker". Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali.
+
+**Biaya nyata untuk dua video:** **9,5 kredit Higgsfield** (38 gambar Muse 2K, batas 14) dan **1.148 kredit ElevenLabs** (601 untuk 03, 547 untuk 04, batas 2.500). Satu rekaman utuh per video, tanpa rekam ulang.
+
+**Berkas:** `video/aikepake-03-kontrak-kerja-cek-pakai-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-03-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-03/`, lembar tokoh di `tokoh/`.
