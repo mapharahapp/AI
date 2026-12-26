@@ -41,7 +41,7 @@ Solusinya satu kalimat: **jangan suruh AI menghitung, suruh dia membuat rumusnya
 - **Rasa penasaran:** kalau AI boleh dipakai, kenapa file-nya tidak boleh dikirim?
 - **Tiga kejutan:** menara map (detik 0), "eits, tahan!" (sekitar detik 13), dan baris yang bikin rumus ketahuan salah.
 - **Alasan disimpan:** satu pertanyaan siap salin dan satu cara mengecek.
-- **Celah yang kita isi:** video lain berhenti di "beres". Tidak ada yang bilang cara tahu rumusnya salah.
+- **Celah yang kita isi:** video lain berhenti di "beres". Yang menunjukkan cara tahu rumusnya salah belum saya temukan.
 
 ### Kata-kata penonton (nama disamarkan)
 | Komentar | Suka |

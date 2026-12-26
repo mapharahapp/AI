@@ -35,7 +35,7 @@ Solusinya: beri AI kontraknya sekaligus undang-undang barunya, minta kutipan pas
 | Rujukan | Angka (vidIQ, 26 Des 2026) | Yang ditiru, strukturnya saja |
 |---|---|---|
 | [@jonathanjason.7, 17 Nov](https://www.instagram.com/reel/Df1vReWSFxZ) | **7,3 juta tayangan** Instagram, 2,2 juta TikTok | Satu aturan kerja yang langsung kena ke penonton |
-| [@hrdaily.id, 14 Nov](https://www.instagram.com/reel/DfuD_Kdynp1) | **4,1 juta tayangan** Instagram, 5 juta TikTok | Dibuka dari perubahan aturannya |
+| [@hrdaily.id, 14 Nov](https://www.instagram.com/reel/DfuD_Kdynp1) | **4,1 juta tayangan** Instagram, 5 juta TikTok (@hrdailyy) | Dibuka dari perubahan aturannya |
 | [@metronom.hcm, 14 Des](https://www.instagram.com/reel/Dg7E8qGvV2F) | **2 juta tayangan**, sekitar 595 kali tayangan biasanya | "Kontrak habis, emang boleh diputus gitu aja?" Pertanyaan yang ada di kepala orang |
 | [@mtaufanr, 16 Des](https://www.instagram.com/reel/DhASR-sBqsE) | **837 ribu tayangan** dari akun 7,6 ribu pengikut | Adegan HRD menyodorkan surat, dua tokoh, satu jebakan |
 | [@chris.ck, 5 Des](https://www.instagram.com/reel/DgjIi41K12V) | **939 ribu tayangan** dari akun 1,9 ribu pengikut | Aturan ditutup langkah yang bisa dicoba dengan AI |
@@ -44,7 +44,7 @@ Solusinya: beri AI kontraknya sekaligus undang-undang barunya, minta kutipan pas
 - **Rasa penasaran:** kalau aturannya baru ganti, bagian mana di kontrakku yang salah?
 - **Tiga kejutan sebelum detik 20:** telapak tangan yang menutupi kontrak, aturan yang baru ganti, kalimat "tidak mendapatkan kompensasi apapun".
 - **Alasan dikirim:** semua orang punya satu teman yang masih kontrak.
-- **Celah yang kita isi:** video lain memberi tahu aturannya. Tidak ada yang mengingatkan bahwa AI bisa menjawab dengan aturan yang sudah diganti.
+- **Celah yang kita isi:** video lain memberi tahu aturannya. Yang mengingatkan bahwa AI bisa menjawab dengan aturan yang sudah diganti belum saya temukan.
 
 ### Kata-kata penonton (nama disamarkan)
 | Komentar | Suka |
