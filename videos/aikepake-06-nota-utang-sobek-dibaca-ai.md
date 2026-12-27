@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Jualan** (catatan utang warung), menumpang kabar AI yang sedang ramai.
 Tayang: **Senin 28 Desember 2026, 11.00–12.00 WIB.** Jam orang turun makan ke warung.
-Durasi: perkiraan **65 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu.** Belum ada suara atau gambar yang dibuat.
+Durasi: **67,4 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 27 Des 2026, menunggu cek akhirmu.** Naskah dan biaya kamu setujui 27 Des 09.53 WIB. Belum ada yang diunggah.
 
 ---
 
@@ -111,7 +111,7 @@ Penonton langsung membayangkan cara menghilangkan bukti. Itu persis pikiran Pak 
 [excited] Kirim ke teman yang utangnya masih nyangkut di warung. [dramatic] Sebelum dia bilang... notanya sobek, Bu.
 ```
 
-**146 kata**, perkiraan 65 detik.
+**146 kata**, hasil rekamannya 67,4 detik.
 
 Kalau hasilnya lewat 88 detik, buang "Dia nggak minta kertasnya disusun". Yang tidak boleh dibuang: "yang nggak kebaca, tulis tidak terbaca, jangan ditebak" dan hitungan totalnya.
 
@@ -119,7 +119,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. Angk
 
 ## 7. Storyboard
 
-Detiknya perkiraan. Versi yang sama persis dengan video ditulis setelah suaranya jadi.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -307,27 +307,20 @@ Teks alternatif: "Pelanggan warung menunjukkan nota utang yang sobek, lalu pemil
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **NOTANYA SOBEK. LUNAS?** Cadangan: **JANGAN BIARKAN AI NEBAK!**
-- Sampul gaya A: Pak Yudi mengangkat dua sobekan (H1). Sampul gaya B: nota contoh yang sobek dengan lubang dilingkari merah dan cap "TIDAK TERBACA".
+- Judul sampul: **"NOTANYA SOBEK, UTANG LUNAS?"** di gaya A dan B.
+- Sampul gaya A: Pak Yudi mengangkat dua sobekan, judulnya di spanduk kosong (H1). Sampul gaya B: nota contoh yang sobek di meja kayu, lubangnya dilingkari merah, cap "TIDAK TERBACA".
 - Caption lengkap: `/mnt/project-files/caption/aikepake-06-nota-utang-sobek-dibaca-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±600 kredit ElevenLabs |
 | 6 prompt Muse, 2 hasil per prompt (tokoh dan warung sudah ada) | 3 kredit Higgsfield (0,25 per gambar 2K) |
 | Nota contoh, animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP-mu (sekali saja, sekitar 2 menit)
-1. Simpan gambar [nota contoh](/mnt/project-files/uji-hp/aikepake-06-contoh-nota-sobek.jpg) ke HP.
-2. Buka Gemini, lampirkan gambarnya, tempel kalimat ini, lalu kirim tangkapan layar jawabannya ke sini:
-
-```
-Salin nota ini jadi daftar: nama barang, jumlah, harga, dan totalnya. Yang nggak kebaca, tulis TIDAK TERBACA. Jangan ditebak.
-```
-
-Yang saya lihat: baris nasi rames ditulis TIDAK TERBACA atau ditebak, dan empat baris lainnya benar.
+### Hasil uji di HP-mu (27 Des 2026, antara 09.36 dan 09.45 WIB, aplikasi Gemini)
+Gemini menyalin empat baris dengan benar (Kopi 6 gls 30.000, Gorengan 12 bj 18.000, Mi rebus 3 36.000, Es teh 5 gls 20.000), menulis **Harga: TIDAK TERBACA** untuk nasi rames (jumlah 4), dan total 176.000. Tidak ada angka yang ditebak. Dipakai di shot 12 dan 13, digambar ulang. Di tangkapan layarmu tertulis "Gemini Helium". Saya tidak tahu itu paket gratis atau berbayar, jadi di layar hanya ditulis tanggal ujinya. Kalimat "Gemini yang gratis" bersandar pada keterangan resminya bahwa versi gratis menerima foto, bukan pada uji di akun gratis.
 
 Sebelum diunggah, cek: (1) tulisan "nota contoh" dan "gambar AI" ada di tempatnya; (2) GPT-6.3 Astra masih khusus paket berbayar; (3) angka di layar sama dengan suara; (4) **label AI Instagram menyala**.
 
@@ -335,3 +328,37 @@ Sebelum diunggah, cek: (1) tulisan "nota contoh" dan "gambar AI" ada di tempatny
 - **"Kalau dibakar gimana?"** Selesai, nggak ada yang bisa dibaca. Makanya foto notanya sejak awal.
 - **"Kalau totalnya ikut sobek?"** Angkanya nggak bisa dihitung mundur. Tanyakan baik-baik ke orangnya, jangan suruh AI menebak.
 - **"Bisa pakai ChatGPT?"** Kalimatnya sama saja. Hasil tiap aplikasi bisa beda, jadi tetap cocokkan dengan kertasnya.
+
+## Shot list final
+
+Sesuai video jadi (67,4 detik). Yang beda dari storyboard awal: 18 adegan jadi 21 shot. Kalimat panjang dipecah, dan daftar dari Gemini dibagi dua: empat baris yang kebaca, lalu baris nasi rames. Angka 60.000 di shot 8 dan 9 adalah contoh tebakan buatan dan ditulis begitu di layar, karena di uji HP-mu Gemini tidak menebak.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,8 | Notanya sobek, Bu. Berarti utang saya lunas, ya? | Menirukan orang yang sok polos, naik di "lunas, ya" | Pak Yudi mengangkat dua sobekan kertas di samping wajah sok polosnya, Bu Tini melotot di belakang | H1, Muse Image 2.0 | "NOTANYA SOBEK, BU. BERARTI LUNAS, YA?" |
+| 2 | 0:03,8–0:06,8 | Bu Tini nggak marah. Sobekannya dia pungut, | Datar, bikin curiga | Bu Tini tenang, HP-nya sudah di tangan | H2, Muse Image 2.0 | BU TINI NGGAK MARAH · SOBEKANNYA DIPUNGUT |
+| 3 | 0:06,8–0:09,3 | dijejer di meja, terus difoto. | Tiga gerakan, tiga jeda pendek | Nota contoh dari atas: empat sobekan bergeser ke tempatnya, bingkai kamera, kilatan | Animasi, nota contoh | DIJEJER, DIFOTO DARI ATAS |
+| 4 | 0:09,3–0:12,0 | Lagi rame kan, AI nyusun kertas sobek? | Antusias, seperti habis lihat videonya | Serpihan kertas buatan sendiri menyatu di layar gelap | Animasi | LAGI RAME: AI NYUSUN KERTAS SOBEK |
+| 5 | 0:12,0–0:16,7 | Model yang lagi heboh itu berbayar. Bu Tini pakai Gemini yang gratis. | Turun di "berbayar", lega di "gratis" | Dua kartu bersebelahan, kartu Gemini menyala | Animasi | GPT-6.3 Astra, untuk ChatGPT Plus ke atas: BERBAYAR · Gemini, bisa terima foto, ada batas pakainya: GRATIS · dicek 27 Des 2026 |
+| 6 | 0:16,7–0:21,5 | Dia nggak minta kertasnya disusun. Dia minta isinya disalin jadi daftar. | Jelas, tekan "disalin jadi daftar" | Kolom chat digambar ulang: foto nota menempel, kalimat pertama diketik | Animasi | BUKAN MINTA DISUSUN · MINTA ISINYA DISALIN · Salin nota ini jadi daftar: nama barang, jumlah, harga, dan totalnya. |
+| 7 | 0:21,5–0:26,1 | Tapi satu angkanya bolong. Nah, di sini bahayanya. | Rem mendadak, lalu pelan | Kamera masuk ke lubang di baris nasi rames | Animasi, nota contoh | SATU ANGKANYA BOLONG · DI SINI BAHAYANYA |
+| 8 | 0:26,1–0:28,6 | Kalau nggak dilarang, AI bisa nebak. | Pelan dan serius | Di lubang itu angka 60.000 mengetik dirinya sendiri | Animasi | KALAU NGGAK DILARANG · AI BISA NEBAK · contoh tebakan, bukan hasil uji |
+| 9 | 0:28,6–0:31,2 | Angkanya rapi, padahal karangan! | Tegas di "karangan" | Angka tebakan berdiri rapi, lalu dicap merah | Animasi | ANGKANYA RAPI · KARANGAN! · contoh tebakan, bukan hasil uji |
+| 10 | 0:31,2–0:33,5 | Makanya Bu Tini nambah satu kalimat: | Naik, mau membagi trik | Bu Tini mengangkat telunjuk | H4, Muse Image 2.0 | BU TINI NAMBAH 1 KALIMAT |
+| 11 | 0:33,5–0:37,6 | yang nggak kebaca, tulis tidak terbaca. Jangan ditebak! | Pelan, supaya bisa disalin | Kolom chat, kalimat kedua diketik dan distabilo | Animasi | TAMBAH KALIMAT INI: Yang nggak kebaca, tulis TIDAK TERBACA. Jangan ditebak. |
+| 12 | 0:37,6–0:41,8 | Kopi, gorengan, mi rebus, es teh, kebaca. | Cepat seperti mengabsen | Daftar dari jawaban Gemini di HP-mu, digambar ulang, empat baris dicentang | Animasi | 4 BARIS KEBACA · Kopi 6 gls 30.000 · Gorengan 12 bj 18.000 · Mi rebus 3 36.000 · Es teh 5 gls 20.000 · jawaban Gemini 27 Des 2026, digambar ulang |
+| 13 | 0:41,8–0:44,1 | Nasi rames... tidak terbaca. | Berhenti di "nasi rames", lalu pelan | Satu baris dibesarkan | Animasi | NASI RAMES · Jumlah: 4 · Harga: TIDAK TERBACA · NGGAK DITEBAK! |
+| 14 | 0:44,1–0:46,3 | Tuh kan, Bu. Nggak ada buktinya! | Sombong, nyaris ketawa | Pak Yudi menunjuk menang, tangan kanannya mengepal di balik punggung, kepalannya dilingkari kuning | H3, Muse Image 2.0 | "TUH KAN, BU." · "NGGAK ADA BUKTINYA!" |
+| 15 | 0:46,3–0:48,8 | Eits, totalnya masih ada. | Bangkit, senyum menang | Bu Tini mengangkat telunjuk, kalkulator di depannya | H4 | EITS! · TOTALNYA MASIH ADA |
+| 16 | 0:48,8–0:53,4 | 176.000, dikurangi yang kebaca, 104.000. | Pelan, seperti detektif menyusun bukti | Papan hitung: total, lalu empat baris yang kebaca | Animasi | TOTAL 176.000 − YANG KEBACA 104.000 (30.000 + 18.000 + 36.000 + 20.000) · SISANYA ? |
+| 17 | 0:53,4–0:55,4 | Sisanya 72.000. | Turun, puas | Sobekan bertulis 72.000 jatuh tepat ke lubang di nota | Animasi, nota contoh | SISANYA 72.000 |
+| 18 | 0:55,4–0:58,1 | Pak Yudi pelan-pelan buka genggamannya. | Tahan napas | Kamera mendekat ke kepalan Pak Yudi di balik punggung | H3 | PAK YUDI PELAN-PELAN BUKA GENGGAMANNYA |
+| 19 | 0:58,1–1:01,2 | Di situ sobekannya. 72.000! | Lepas di angkanya | Telapak tangan terbuka, di atasnya sobekan bertulis 72.000 (tulisannya ditempel lewat kode) | H5, Muse Image 2.0 | DI SITU SOBEKANNYA · 72.000. COCOK! |
+| 20 | 1:01,2–1:05,2 | Kirim ke teman yang utangnya masih nyangkut di warung. Sebelum dia bilang... | Jahil | Pak Yudi mencuci menara piring di dapur warung, Bu Tini bersedekap puas | H6, Muse Image 2.0 | KIRIM KE TEMAN YANG UTANGNYA NYANGKUT · @aikepake |
+| 21 | 1:05,2–1:07,4 | notanya sobek, Bu. | Menirukan Pak Yudi lagi, menyambung ke awal | Kembali ke gambar pembuka, bingkai akhirnya sama dengan detik 0 | H1 | "NOTANYA SOBEK, BU..." |
+
+**Cek pengucapan:** Kalimat "Kalau nggak dilarang, AI bisa nebak" (0:26) direkam ulang karena "AI" terdengar "e-a", lalu disambung ke rekaman utama. Pengenal ucapan masih ragu di 0:10, 0:27, 0:44, dan 0:50. Dari ukuran bunyinya itu salah dengar mesin, tapi saya tidak bisa mendengar langsung. Tolong dengarkan empat titik itu.
+
+**Biaya nyata untuk tiga video:** **9,5 kredit Higgsfield** (38 gambar Muse 2K, batas 14) dan **1.760 kredit ElevenLabs** (582 untuk 05, 533 + 68 untuk 06, 577 untuk 07, batas 2.600). Satu rekaman utuh per video. Di video 06 satu kalimat direkam ulang lalu disambung.
+
+**Berkas:** `video/aikepake-06-nota-utang-sobek-dibaca-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-06-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-06/`, lembar tokoh di `tokoh/`.

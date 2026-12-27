@@ -51,7 +51,7 @@ async function boot(){
   });
   CH=chunks();
   await Promise.all([...document.images].map(i=>i.decode().catch(e=>{throw Error('gambar gagal: '+i.src)})));
-  await Promise.all(['Anton','Caveat','Plex'].map(f=>document.fonts.load('700 40px '+f)));
+  await Promise.all(['Anton','Caveat','Plex','Kalam'].map(f=>document.fonts.load('700 40px '+f)));await document.fonts.load('400 40px Kalam');
   await document.fonts.load('500 40px Plex');await document.fonts.load('800 40px Inter');await document.fonts.load('700 40px Inter');await document.fonts.ready;
   return {dur:DUR,scenes:EP.scenes.map(s=>({id:s.id,t0:s.t0,t1:s.t1})),chunks:CH.map(c=>({t0:c.t0,t1:c.t1,text:c.ws.map(w=>w.w).join(' ')}))};
 }

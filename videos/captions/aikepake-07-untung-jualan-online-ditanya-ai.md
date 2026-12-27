@@ -1,6 +1,6 @@
 # Caption @aikepake 07: Laku 50 Bungkus, Kok Untungnya Cuma Segini?
 
-**Judul:** LAKU 50, UNTUNG SEGINI?
+**Judul:** "LAKU 50 BUNGKUS, UNTUNG SEGINI?"
 
 **Caption:**
 ```
@@ -11,7 +11,7 @@ Sejak 1 Desember 2026 potongan program Gratis Ongkir XTRA di Shopee naik untuk p
 Jangan tanya AI "untungku berapa". Suruh dia nanya kamu dulu. Ketik ini di Gemini, isinya tinggal diganti:
 "Aku jualan keripik online, harganya Rp20.000 sebungkus. Tanyai aku satu per satu sampai semua biaya jualanku ketemu. Jangan hitung dulu."
 
-Pas ditanya potongan toko, jangan dikira-kira. Buka rincian pesananmu dan salin angkanya. Terakhir, jumlahkan lagi pakai kalkulator.
+Potongan toko belum tentu ditanya, jadi sebut sendiri. Jangan dikira-kira: buka rincian pesananmu dan salin angkanya. Terakhir, jumlahkan lagi pakai kalkulator.
 
 Biaya apa yang paling sering kamu lupa hitung?
 
@@ -29,7 +29,9 @@ Sumber bonus: [Katadata, 25 Jun 2026](https://katadata.co.id/digital/e-commerce/
 
 **Judul cadangan:** SURUH AI YANG NANYA!
 
-**Sampul:** gaya A dan B dibuat setelah naskah disetujui.
+**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-07-A.png` dan `aikepake-07-B.png`. Saran: A.
+
+**Video dan subtitle:** `video/aikepake-07-untung-jualan-online-ditanya-ai.mp4` dan `video/aikepake-07-untung-jualan-online-ditanya-ai.srt`.
 
 **Jadwal:** Senin 28 Desember 2026, 17.00–18.00 WIB.
 

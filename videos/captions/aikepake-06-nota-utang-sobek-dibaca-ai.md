@@ -1,6 +1,6 @@
 # Caption @aikepake 06: Notanya Sobek, Bu. Utang Saya Lunas, Ya?
 
-**Judul:** NOTANYA SOBEK. LUNAS?
+**Judul:** "NOTANYA SOBEK, UTANG LUNAS?"
 
 **Caption:**
 ```
@@ -28,7 +28,9 @@ Sumber bonus: [Hukumonline, Pasal 1381 KUHPerdata](https://www.hukumonline.com/k
 
 **Judul cadangan:** JANGAN BIARKAN AI NEBAK!
 
-**Sampul:** gaya A dan B dibuat setelah naskah disetujui.
+**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-06-A.png` dan `aikepake-06-B.png`. Saran: A.
+
+**Video dan subtitle:** `video/aikepake-06-nota-utang-sobek-dibaca-ai.mp4` dan `video/aikepake-06-nota-utang-sobek-dibaca-ai.srt`.
 
 **Jadwal:** Senin 28 Desember 2026, 11.00–12.00 WIB.
 

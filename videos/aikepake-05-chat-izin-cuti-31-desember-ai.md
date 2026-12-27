@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja** (chat izin cuti ke atasan).
 Tayang: **Senin 28 Desember 2026, 07.00–08.00 WIB.** Ditonton di jalan, sebelum ketemu bosnya.
-Durasi: perkiraan **68 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu.** Belum ada suara atau gambar yang dibuat.
+Durasi: **65,7 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 27 Des 2026, menunggu cek akhirmu.** Naskah dan biaya kamu setujui 27 Des 09.53 WIB. Belum ada yang diunggah.
 
 ---
 
@@ -125,7 +125,7 @@ Nadanya pasrah sambil bercanda, jadi naskahnya juga bercanda dulu sebelum member
 [dramatic] Malamnya, Pak Yudi ngetik ke bosnya sendiri. [curious] Bos... tanggal tiga puluh satu libur, nggak?
 ```
 
-**153 kata**, perkiraan 68 detik.
+**153 kata**, hasil rekamannya 65,7 detik.
 
 Kalau hasilnya lewat 88 detik, buang "Disetujui atau nggak, tetap ikut aturan kantormu" dan biarkan tulisannya saja di layar. Yang tidak boleh dibuang: "jangan tambahin alasan yang nggak aku sebut".
 
@@ -133,7 +133,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. Tang
 
 ## 7. Storyboard
 
-Detiknya perkiraan. Versi yang sama persis dengan video ditulis setelah suaranya jadi.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -336,26 +336,20 @@ Angka vidIQ untuk bahasa Indonesia memang tipis, jadi kata kuncinya saya ambil j
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **JANGAN NANYA LIBUR!** Cadangan: **"KERJA!" KATA BOS**
-- Sampul gaya A: Bayu dengan ban renang di depan Pak Yudi (H1). Sampul gaya B: lembar kalender Desember dengan 31 dilingkari dan tempelan catatan "ajukan cuti".
+- Judul sampul: **"TANGGAL 31 LIBUR, NGGAK?"** di gaya A, **NANYA LIBUR? AJUKAN CUTI!** di gaya B.
+- Sampul gaya A: Bayu dengan ban renang di depan Pak Yudi (H1), cap merah "KERJA!". Sampul gaya B: lembar kalender Desember 2026 dengan 31 dilingkari, kupon cuti, dan tulisan tangan "tanggal 31 masih kerja!".
 - Caption lengkap: `/mnt/project-files/caption/aikepake-05-chat-izin-cuti-31-desember-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±600 kredit ElevenLabs |
 | 8 prompt Muse, 2 hasil per prompt (tokoh dan kantor sudah ada) | 4 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP-mu (sekali saja, sekitar 1 menit)
-Buka Gemini, tempel kalimat ini, lalu kirim tangkapan layarnya ke sini:
-
-```
-Buatkan chat izin cuti ke atasanku, paling banyak empat kalimat, sopan. Cuti tanggal 31 Desember. Laporan stok selesai tanggal 30. Yang gantiin Dimas. Jangan tambahin alasan yang nggak aku sebut.
-```
-
-Yang saya lihat: jumlah kalimatnya, dan apakah ia menambahkan alasan yang tidak ditulis.
+### Hasil uji di HP-mu (27 Des 2026, antara 09.36 dan 09.45 WIB, aplikasi Gemini)
+Gemini membalas **empat kalimat** dan **tidak menambahkan alasan** yang tidak ditulis. Balasannya dipakai di shot 15, digambar ulang tanpa nama dan foto. Di tangkapan layarmu tertulis "Gemini Helium". Saya tidak tahu itu paket gratis atau berbayar, jadi di layar hanya ditulis tanggal ujinya.
 
 Sebelum diunggah, cek: (1) tulisan "gambar AI" ada di tempatnya; (2) tanggal di kalender benar; (3) videonya tayang sebelum 31 Desember; (4) **label AI Instagram menyala**.
 
@@ -363,3 +357,36 @@ Sebelum diunggah, cek: (1) tulisan "gambar AI" ada di tempatnya; (2) tanggal di 
 - **"Aku belum setahun kerja, gimana?"** Hak cuti tahunan minimal itu untuk yang sudah 12 bulan. Sebelum itu, tanya aturan izin di kantormu.
 - **"Bosku tetap bilang nggak."** Bisa terjadi. Tawarkan tanggal lain di chat yang sama.
 - **"Ini pakai AI apa?"** Contohnya Gemini versi gratis. Kalimatnya bisa dicoba di ChatGPT juga, tapi yang diuji untuk video ini Gemini.
+
+## Shot list final
+
+Sesuai video jadi (65,7 detik). Yang beda dari storyboard awal: 19 adegan jadi 20 shot, karena kalimat Pak Yudi dipecah dua supaya tiap shot tidak lewat 6 detik. Balasan Gemini di shot 15 disalin dari uji di HP-mu.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,1 | Bos, tanggal 31 libur, nggak? | Menirukan karyawan yang sopan tapi berharap banget | Bayu memakai ban renang di atas baju kerja dan menangkupkan tangan, Pak Yudi menatap datar dari balik meja | H1, Muse Image 2.0 | "BOS, TANGGAL 31 LIBUR, NGGAK?" |
+| 2 | 0:03,1–0:05,3 | Kerja! Minggu ini banyak yang nanya | Satu kata, pendek dan galak. Lalu senyum, mulai bercerita | Telapak tangan Pak Yudi memenuhi layar, cap jatuh | H2, Muse Image 2.0 | KERJA! |
+| 3 | 0:05,3–0:07,9 | gitu. Jawabannya gampang ditebak, | Seperti cerita ke teman | Bayu pergi dengan ban renang yang sudah kempes | H3, Muse Image 2.0 | LAGI RAME BANGET · JAWABANNYA KETEBAK · 5 video serupa: 2,8 juta+ tayangan (vidIQ, 27 Des) |
+| 4 | 0:07,9–0:10,3 | soalnya pertanyaannya salah. | Jeda sebelum "pertanyaannya salah" | Balon chat "Bos, tanggal 31 libur, nggak?" dicoret merah | Animasi | PERTANYAANNYA SALAH! · chat ilustrasi |
+| 5 | 0:10,3–0:15,1 | 31 Desember memang bukan tanggal merah. Cuti bersama juga bukan. | Datar, seperti membacakan kabar buruk | Kalender Desember 2026 digambar ulang: 24 cuti bersama, 25 libur nasional, 31 dilingkari | Animasi | KAMIS, 31 DESEMBER · BUKAN TANGGAL MERAH · BUKAN CUTI BERSAMA · hari kerja · SKB 3 Menteri |
+| 6 | 0:15,1–0:17,7 | Yang kamu punya itu jatah cuti. | Naik, titik balik pertama | Dua belas kupon "CUTI 1 hari" jatuh satu per satu | Animasi | YANG KAMU PUNYA: JATAH CUTI |
+| 7 | 0:17,7–0:21,3 | Paling sedikit 12 hari kerja, kalau sudah setahun kerja. | Jelas, angkanya ditekan | Angka berjalan sampai 12, kartu pasal naik | Animasi | PALING SEDIKIT 12 HARI KERJA · Setelah 12 bulan kerja terus-menerus · UU 27/2026 Pasal 118 ayat (5) |
+| 8 | 0:21,3–0:24,5 | Jadi jangan nanya libur. Ajukan cuti! | Paling bersemangat | "Nanya libur?" dicoret, cap hijau jatuh | Animasi | NANYA LIBUR? (dicoret) · AJUKAN CUTI! · Libur itu dikasih. Cuti itu hakmu. |
+| 9 | 0:24,5–0:28,7 | Masalahnya, begitu dengar cuti, Pak Yudi cuma mikir satu: | Seperti membuka rahasia | Pak Yudi memeluk menara map yang hampir roboh | H4, Muse Image 2.0 | BEGITU DENGAR "CUTI" · PAK YUDI MIKIR SATU |
+| 10 | 0:28,7–0:30,7 | terus kerjaannya siapa yang pegang? | Menirukan bos yang panik | Kamera mendekat ke wajah Pak Yudi | H4 | "TERUS KERJAANNYA SIAPA YANG PEGANG?" |
+| 11 | 0:30,7–0:33,9 | Makanya Bayu nggak minta AI bikinin alasan. | Santai, percaya diri | Bayu mengetik di HP, ban renangnya tergantung di sandaran kursi | H5, Muse Image 2.0 | BAYU NGGAK MINTA ALASAN KE AI |
+| 12 | 0:33,9–0:38,4 | Dia ketik tanggalnya, kerjaan yang bakal beres, sama siapa yang gantiin. | Tiga potongan, tiap potongan berhenti sebentar | Kolom chat digambar ulang, perintahnya diketik, tiga bagian menyala bergantian | Animasi | KETIK 3 HAL INI: Buatkan chat izin cuti ke atasanku, paling banyak empat kalimat, sopan. Cuti tanggal 31 Desember. Laporan stok selesai tanggal 30. Yang gantiin Dimas. · tanggal · kerjaan beres · pengganti |
+| 13 | 0:38,4–0:42,2 | Terus satu kalimat lagi: jangan tambahin alasan yang nggak aku sebut. | Pelan, supaya bisa disalin | Kalimat terakhir diketik dan distabilo | Animasi | + SATU KALIMAT LAGI: Jangan tambahin alasan yang nggak aku sebut. |
+| 14 | 0:42,2–0:46,2 | Soalnya AI bisa ngarang. Tahu-tahu nenekmu masuk rumah sakit! | Rahasia dulu, lalu kaget pura-pura | Nenek berbaju olahraga ungu mengangkat dumbel sambil tertawa | H6, Muse Image 2.0 | AI BISA NGARANG · NENEKMU: SEHAT WALAFIAT |
+| 15 | 0:46,2–0:50,4 | Jadinya empat kalimat. Sopan, jelas, tanpa drama. | Puas | Balasan Gemini dari uji di HP-mu, digambar ulang, tiap kalimat diberi nomor 1 sampai 4 | Animasi | JADINYA 4 KALIMAT · Sopan · Jelas · Tanpa drama · jawaban Gemini 27 Des 2026, digambar ulang |
+| 16 | 0:50,4–0:53,4 | Laporan stok siapa yang pegang? Sudah ada di chat, Pak. | Suara bos curiga, lalu Bayu tenang | Pak Yudi membaca HP dengan alis terangkat, Bayu menunjuk layarnya, dua balon dialog bergantian | H7, Muse Image 2.0 | "Laporan stok siapa yang pegang?" · "Sudah ada di chat, Pak." |
+| 17 | 0:53,4–0:56,6 | Disetujui atau nggak, tetap ikut aturan kantormu. | Jujur, tidak menjanjikan apa-apa | Kamera mendekat pelan ke wajah Pak Yudi | H7 | DISETUJUI ATAU NGGAK? · IKUT ATURAN KANTORMU · Pasal 118 ayat (7): diatur di aturan perusahaan |
+| 18 | 0:56,6–0:59,0 | Kirim ke teman yang mau nanya bosnya minggu ini. | Hangat, mengajak | Kamera mundur dari Bayu, ikon kirim menyala | H5 | KIRIM KE TEMAN YANG MAU NANYA BOSNYA · @aikepake |
+| 19 | 0:59,0–1:02,0 | Malamnya, Pak Yudi ngetik ke bosnya sendiri. | Seperti membuka rahasia | Kantor malam, Pak Yudi sendirian memakai ban renang Bayu, mengetik di HP | H8, Muse Image 2.0 | MALAMNYA... |
+| 20 | 1:02,0–1:05,7 | Bos... tanggal 31 libur, nggak? | Persis nada kalimat pertama, menyambung ke awal | Kamera mendekat, balon chat diketik. Kalimatnya sama dengan detik 0 | H8 | Bos... tanggal 31 libur, nggak? |
+
+**Cek pengucapan:** Pengenal ucapan membaca semua kata sesuai naskah. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali, terutama "AI" di sekitar 0:32 dan 0:42.
+
+**Biaya nyata untuk tiga video:** **9,5 kredit Higgsfield** (38 gambar Muse 2K, batas 14) dan **1.760 kredit ElevenLabs** (582 untuk 05, 533 + 68 untuk 06, 577 untuk 07, batas 2.600). Satu rekaman utuh per video. Di video 06 satu kalimat direkam ulang lalu disambung.
+
+**Berkas:** `video/aikepake-05-chat-izin-cuti-31-desember-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-05-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-05/`, lembar tokoh di `tokoh/`.

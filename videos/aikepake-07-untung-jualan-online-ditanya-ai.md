@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Jualan** (hitung untung).
 Tayang: **Senin 28 Desember 2026, 17.00–18.00 WIB.** Jam penjual selesai mengemas dan membuka saldo.
-Durasi: perkiraan **66 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu.** Belum ada suara atau gambar yang dibuat.
+Durasi: **70,1 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 27 Des 2026, menunggu cek akhirmu.** Naskah dan biaya kamu setujui 27 Des 09.53 WIB. Belum ada yang diunggah.
 
 ---
 
@@ -105,14 +105,14 @@ Komentar soal pemerintah di video itu banyak, tapi tidak kita sentuh.
 [curious] Terus plastiknya? Lakbannya? Biaya admin-nya? Nggak pernah kehitung.
 [excited] Rani buka Gemini. Tapi dia nggak nanya untungnya berapa. Dia suruh AI yang nanya!
 [curious] Ketik gini: tanyai aku satu per satu sampai semua biaya jualanku ketemu. Jangan hitung dulu.
-[dramatic] Bahan? Gampang. Kemasan? Mulai mikir. Potongan toko? Nah... diem.
-[excited] Yang ini jangan dikira-kira, jangan percaya angka dari AI juga. Tarifnya baru ganti. Buka rincian pesananmu, salin angkanya.
+[dramatic] Bahan? Gampang. Kardus sama lakban? Mulai mikir. Gas? Nah... diem.
+[excited] Terus potongan toko. Yang ini jangan dikira-kira, jangan percaya angka dari AI juga. Tarifnya baru ganti. Buka rincian pesananmu, salin angkanya.
 [dramatic] Hasilnya? Dari sebelas ribu, sisa tiga ribu delapan ratus lima puluh. Itu pun belum gas sama tenaga!
 [excited] Jumlahin ulang pakai kalkulator, baru putusin harganya.
 [excited] Simpan video ini, coba ke barangmu yang paling laku. [dramatic] Soalnya yang paling laku... belum tentu paling untung.
 ```
 
-**148 kata**, perkiraan 66 detik.
+**152 kata**, hasil rekamannya 70,1 detik. Baris 7 dan 8 diubah setelah uji di HP-mu, lihat Shot list final.
 
 Kalau hasilnya lewat 88 detik, buang "Itu pun belum gas sama tenaga". Yang tidak boleh dibuang: "Buka rincian pesananmu, salin angkanya".
 
@@ -120,7 +120,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "Sho
 
 ## 7. Storyboard
 
-Detiknya perkiraan. Versi yang sama persis dengan video ditulis setelah suaranya jadi.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -291,26 +291,20 @@ Teks alternatif: "Penjual keripik online menghitung untung sebenarnya setelah bi
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **LAKU 50, UNTUNG SEGINI?** Cadangan: **SURUH AI YANG NANYA!**
-- Sampul gaya A: Rani tertimbun paket dengan tiga koin (H1). Sampul gaya B: struk panjang berisi potongan yang dicoret merah, sisa 3.850 dilingkari.
+- Judul sampul: **"LAKU 50 BUNGKUS, UNTUNG SEGINI?"** di gaya A dan B.
+- Sampul gaya A: Rani tertimbun paket dengan tiga koin (H1). Sampul gaya B: struk hitungan contoh, sisa 3.850 dilingkari.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-07-untung-jualan-online-ditanya-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±620 kredit ElevenLabs |
 | 6 prompt Muse, 2 hasil per prompt (tokoh dan dapur sudah ada) | 3 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP-mu (sekali saja, sekitar 2 menit)
-Buka Gemini, tempel kalimat ini, jawab dua pertanyaan pertamanya, lalu kirim tangkapan layarnya ke sini:
-
-```
-Aku jualan keripik online, harganya Rp20.000 sebungkus. Tanyai aku satu per satu sampai semua biaya jualanku ketemu. Jangan hitung dulu.
-```
-
-Yang saya lihat: ia bertanya satu per satu atau langsung memberi daftar, dan apakah potongan toko ikut ditanyakan.
+### Hasil uji di HP-mu (27 Des 2026, antara 09.36 dan 09.45 WIB, aplikasi Gemini)
+Gemini bertanya satu per satu. Pertanyaan pertama soal bahan baku, lalu kemasan (kardus luar, bubble wrap, lakban, kertas resi), gas, listrik dan penyusutan alat, promosi dan affiliate, serta biaya tak terduga. **Potongan toko tidak pernah ditanyakan.** Karena itu baris 7 dan 8 naskah diubah, lihat Shot list final. Di tangkapan layarmu tertulis "Gemini Helium". Saya tidak tahu itu paket gratis atau berbayar, jadi di layar hanya ditulis tanggal ujinya.
 
 Sebelum diunggah, cek: (1) tarif 9,5% masih tertulis di Seller Centre, kalau kamu punya akses toko; (2) semua angka diberi tulisan "contoh"; (3) tidak ada logo Shopee di gambar; (4) **label AI Instagram menyala**.
 
@@ -318,3 +312,35 @@ Sebelum diunggah, cek: (1) tarif 9,5% masih tertulis di Seller Centre, kalau kam
 - **"Punyaku kok potongannya beda?"** Tiap kategori beda, ukuran barang juga berpengaruh. Yang benar selalu angka di rincian pesananmu.
 - **"Aku jualan di tempat lain."** Perintahnya sama. Yang diganti cuma angka potongannya.
 - **"Berarti harus naikin harga?"** Belum tentu. Cek dulu biaya mana yang paling besar, bisa jadi kemasannya.
+
+## Shot list final
+
+Sesuai video jadi (70,1 detik). Yang beda dari storyboard awal: 17 adegan jadi 19 shot, dan **baris 7 serta 8 naskah diubah** setelah uji di HP-mu. Gemini ternyata tidak pernah menanyakan potongan toko, jadi videonya tidak lagi bilang begitu. Pertanyaan yang tampil (bahan, kardus dan lakban, gas) diambil dari jawaban Gemini-mu, dan potongan toko jadi langkah yang ditambahkan penonton sendiri. Rincian pesanan di shot 14 adalah contoh buatan, bukan tampilan asli aplikasi, karena aplikasi penjualnya tidak bisa saya buka.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,8 | Laku 50 bungkus, kok untungnya cuma segini? | Heran, setengah ketawa setengah nangis | Rani nyaris tertimbun paket, telapak tangannya cuma berisi tiga koin | H1, Muse Image 2.0 | "LAKU 50 BUNGKUS, KOK UNTUNGNYA SEGINI?" |
+| 2 | 0:03,8–0:08,8 | Rani jual keripik online, 20.000 sebungkus. Bahannya 9.000. | Ceria, seperti sedang promosi | Rani memamerkan sebungkus keripik | H2, Muse Image 2.0 | HARGA 20.000 · BAHAN 9.000 · angka contoh |
+| 3 | 0:08,8–0:11,7 | Jadi di kepalanya, untungnya 11.000. | Bangga, terlalu yakin | Kamera mendekat, awan pikiran berisi hitungan | H2 | 20.000 − 9.000 = 11.000 |
+| 4 | 0:11,7–0:17,0 | Padahal sejak 1 Desember, potongan program gratis ongkir Shopee naik. | Seperti membawa kabar | Layar gelap, lembar kalender 1 Des 2026, kartu program | Animasi | SEJAK 1 DESEMBER · POTONGAN NAIK · Program Gratis Ongkir XTRA, untuk penjual non-Mall, programnya opsional · TakarLaba dan Flexeet, merujuk artikel resmi Shopee |
+| 5 | 0:17,0–0:20,5 | Buat keripik, dari 6 jadi 9,5 persen. | Pelan di dua angkanya | Dua balok tarif, balok merah tumbuh | Animasi | MAKANAN RINGAN · 6% dulu · 9,5% sejak 1 Des 2026 · Ukuran biasa, penjual non-Mall. Mall menyusul 1 Jan 2027. |
+| 6 | 0:20,5–0:25,5 | Terus plastiknya? Lakbannya? Biaya admin-nya? Nggak pernah kehitung. | Tiga pertanyaan makin cepat, lalu lemas | Rani baru sadar gulungan lakban melingkar di lengannya | H3, Muse Image 2.0 | PLASTIK? · LAKBAN? · BIAYA ADMIN? · NGGAK PERNAH KEHITUNG |
+| 7 | 0:25,5–0:28,5 | Rani buka Gemini. Tapi dia nggak nanya untungnya | Bikin penasaran | Rani duduk tegak seperti diwawancara, HP di tripod kecil | H4, Muse Image 2.0 | RANI BUKA GEMINI · "Untungku berapa?" (dicoret) |
+| 8 | 0:28,5–0:31,0 | berapa. Dia suruh AI yang nanya! | Titik balik, paling bersemangat | Kamera mendekat ke HP | H4 | DIA SURUH AI YANG NANYA! |
+| 9 | 0:31,0–0:36,9 | Ketik gini: tanyai aku satu per satu sampai semua biaya jualanku ketemu. Jangan hitung dulu. | Pelan, supaya bisa disalin | Kolom chat digambar ulang, perintahnya diketik | Animasi | KETIK INI: Aku jualan keripik online, harganya Rp20.000 sebungkus. Tanyai aku satu per satu sampai semua biaya jualanku ketemu. Jangan hitung dulu. |
+| 10 | 0:36,9–0:41,0 | Bahan? Gampang. Kardus sama lakban? Mulai mikir. | Tanya jawab cepat | Dua pertanyaan Gemini dari uji di HP-mu, diringkas dan digambar ulang. Yang pertama dijawab, yang kedua belum | Animasi | Berapa biaya bahan baku atau harga modal per bungkus? 9.000 · Bagaimana dengan kardus luar, bubble wrap, lakban, dan kertas resi? Hmm... · MULAI MIKIR · pertanyaan Gemini 27 Des 2026, diringkas · jawaban contoh |
+| 11 | 0:41,0–0:43,4 | Gas? Nah... diem. | Senyap di "diem" | Rani bingung, telunjuk di bibir, balon pertanyaan ketiga | H5, Muse Image 2.0 | Biaya gas elpiji, listrik, dan penyusutan alat sudah termasuk? · DIEM. |
+| 12 | 0:43,4–0:46,7 | Terus potongan toko. Yang ini jangan dikira-kira, | Tegas, seperti menahan tangan teman | Kartu "Potongan toko" berisi tebakan tulisan tangan yang dicoret | Animasi | POTONGAN TOKO · JANGAN DIKIRA-KIRA! · contoh |
+| 13 | 0:46,7–0:50,4 | jangan percaya angka dari AI juga. Tarifnya baru ganti. | Tegas | Kartu jawaban AI "6%" dicap | Animasi | ANGKA DARI AI? JANGAN · 6% · TARIF LAMA · Tarifnya ganti 1 Des 2026. Angka lama masih banyak beredar. · contoh jawaban usang, bukan hasil uji |
+| 14 | 0:50,4–0:52,9 | Buka rincian pesananmu, salin angkanya. | Jelas, langkah demi langkah | Kartu rincian satu pesanan, tiga baris potongan menyala bergantian | Animasi | BUKA RINCIAN PESANAN · Biaya admin 10% 2.000 · Gratis Ongkir XTRA 9,5% 1.900 · Biaya proses pesanan 1.250 · contoh rincian, bukan tampilan asli aplikasi |
+| 15 | 0:52,9–0:57,5 | Hasilnya? Dari 11.000, sisa 3.850. | Jeda panjang setelah "hasilnya" | Harga jual dipotong baris demi baris, angka sisa turun dari 11.000 | Animasi | 20.000 − 9.000 − 2.000 − 2.000 − 1.900 − 1.250 · SISA 3.850 · hitungan contoh, 1 pesanan 1 bungkus |
+| 16 | 0:57,5–0:59,5 | Itu pun belum gas sama tenaga! | Kaget sendiri | Angka 3.850 besar, dua cap jatuh | Animasi | SISA PER BUNGKUS 3.850 · BELUM GAS · BELUM TENAGA |
+| 17 | 0:59,5–1:02,9 | Jumlahin ulang pakai kalkulator, baru putusin harganya. | Tenang, sudah pegang kendali | Rani menekan kalkulator, buku catatannya terbuka | H6, Muse Image 2.0 | JUMLAHIN ULANG PAKAI KALKULATOR · BARU PUTUSIN HARGANYA |
+| 18 | 1:02,9–1:05,8 | Simpan video ini, coba ke barangmu yang paling laku. | Hangat, mengajak | Kamera mundur pelan, ikon simpan jatuh | H6 | SIMPAN VIDEO INI · COBA KE BARANG TERLARISMU · @aikepake |
+| 19 | 1:05,8–1:10,1 | Soalnya yang paling laku... belum tentu paling untung. | Pelan, biar nempel. Menyambung ke awal | Kembali ke gambar pembuka, bingkai akhirnya sama dengan detik 0 | H1 | YANG PALING LAKU... BELUM TENTU PALING UNTUNG |
+
+**Cek pengucapan:** Pengenal ucapan membaca semua kata sesuai naskah. "Shopee" ada di sekitar 0:15, "AI" di 0:29 dan 0:48. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali.
+
+**Biaya nyata untuk tiga video:** **9,5 kredit Higgsfield** (38 gambar Muse 2K, batas 14) dan **1.760 kredit ElevenLabs** (582 untuk 05, 533 + 68 untuk 06, 577 untuk 07, batas 2.600). Satu rekaman utuh per video. Di video 06 satu kalimat direkam ulang lalu disambung.
+
+**Berkas:** `video/aikepake-07-untung-jualan-online-ditanya-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-07-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-07/`, lembar tokoh di `tokoh/`.

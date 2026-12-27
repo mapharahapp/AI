@@ -1,6 +1,6 @@
 # Caption @aikepake 05: Bos, Tanggal 31 Libur, Nggak?
 
-**Judul:** JANGAN NANYA LIBUR!
+**Judul:** "TANGGAL 31 LIBUR, NGGAK?"
 
 **Caption:**
 ```
@@ -27,9 +27,11 @@ Bonus: 24 Desember kemarin kantormu ikut cuti bersama? Coba tanya HRD, itu memot
 ```
 Sumber bonus: [Pasal 118](https://pasal.id/peraturan/uu/uu-27-2026/pasal-118), [Harian Jogja, 9 Nov 2026](https://ekbis.harianjogja.com/r-1278152/uu-baru-atur-cuti-bersama-jatah-cuti-tahunan-tak-dipotong), dan [Sekretariat Negara, SKB 2027](https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027), dibaca 27 Des 2026.
 
-**Judul cadangan:** "KERJA!" KATA BOS
+**Judul cadangan:** NANYA LIBUR? AJUKAN CUTI! · "KERJA!" KATA BOS
 
-**Sampul:** gaya A dan B dibuat setelah naskah disetujui.
+**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-05-A.png` dan `aikepake-05-B.png`. Saran: A.
+
+**Video dan subtitle:** `video/aikepake-05-chat-izin-cuti-31-desember-ai.mp4` dan `video/aikepake-05-chat-izin-cuti-31-desember-ai.srt`.
 
 **Jadwal:** Senin 28 Desember 2026, 07.00–08.00 WIB.
 

@@ -2,6 +2,8 @@
 @font-face{font-family:Caveat;font-weight:700;src:url(fonts/caveat700.woff2)}
 @font-face{font-family:Plex;font-weight:500;src:url(fonts/plex500.woff2)}
 @font-face{font-family:Plex;font-weight:700;src:url(fonts/plex700.woff2)}
+@font-face{font-family:Kalam;font-weight:400;src:url(fonts/kalam400.woff2)}
+@font-face{font-family:Kalam;font-weight:700;src:url(fonts/kalam700.woff2)}
 :root{--cream:#F4EFE4;--ink:#17181C;--red:#E6332D;--yellow:#FFD23F;--green:#1E9E5A;--grey:#8b8a84;--line:#ddd5c4}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);font-family:Inter,sans-serif;color:var(--ink)}
