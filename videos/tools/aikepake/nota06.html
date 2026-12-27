@@ -1,0 +1,35 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:K;src:url(fonts/kalam400.woff2)}
+@font-face{font-family:KB;src:url(fonts/kalam700.woff2)}
+body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#8a5a34;position:relative}
+#wood{position:absolute;inset:0}
+.piece{position:absolute;left:150px;top:110px;width:780px;height:1120px;filter:drop-shadow(0 10px 12px rgba(30,12,0,.45))}
+.paper{position:absolute;inset:0;background:#fbf6e6}
+.sheet{position:absolute;inset:0;font-family:K;color:#1d3a86;font-size:44px}
+.ln{position:absolute;left:0;right:0;height:2px;background:#b9cfe0}
+.row{position:absolute;left:46px;right:46px;display:flex}
+.row span:nth-child(1){flex:1}.row span:nth-child(2){width:120px;text-align:center}.row span:nth-child(3){width:180px;text-align:right}
+</style><svg id=wood width=1080 height=1350></svg><div id=root></div><script>
+let s=7;const R=()=>{s=(s*16807)%2147483647;return s/2147483647};
+let w='';for(let i=0;i<9;i++){const x=i*120;w+=`<rect x="${x}" width="118" height="1350" fill="hsl(${24+R()*6},${42+R()*10}%,${31+R()*7}%)"/>`;for(let j=0;j<16;j++){const a=x+R()*115;w+=`<path d="M${a} 0 C ${a+R()*14-7} 400, ${a+R()*14-7} 900, ${a+R()*10-5} 1350" stroke="rgba(40,18,4,${.08+R()*.16})" stroke-width="${1+R()*2}" fill="none"/>`}}
+document.getElementById('wood').innerHTML=w;
+const rows=[['Kopi','6 gls','30.000'],['Gorengan','12 bj','18.000'],['Mi rebus','3','36.000'],['Es teh','5 gls','20.000'],['Nasi rames','4','72.000']];
+let h='<div class=paper></div>';for(let y=200;y<1100;y+=84)h+=`<div class=ln style="top:${y+58}px"></div>`;
+h+=`<div class=sheet><div style="position:absolute;left:46px;top:38px;font:700 56px KB">Nota Utang Pak Yudi</div><div style="position:absolute;left:48px;top:118px;font-size:34px">Desember 2026</div>`;
+rows.forEach((r,i)=>{h+=`<div class=row style="top:${200+(i)*126}px;transform:rotate(${(R()-.5)*1.1}deg)"><span>${r[0]}</span><span>${r[1]}</span><span>${r[2]}</span></div>`});
+h+=`<div style="position:absolute;left:420px;right:40px;top:838px;height:4px;background:#1d3a86;transform:rotate(-.6deg)"></div><div class=row style="top:862px;font-family:KB;font-size:50px"><span>TOTAL</span><span></span><span style="width:240px">176.000</span></div></div>`;
+// jagged line
+function jag(pts,step=16,amp=9){const o=[];for(let i=0;i<pts.length-1;i++){const[a,b]=pts[i],[c,d]=pts[i+1],L=Math.hypot(c-a,d-b),n=Math.max(1,Math.round(L/step));for(let k=0;k<n;k++){const t=k/n,j=k?((R()-.5)*2*amp):0;o.push([a+(c-a)*t+(-(d-b)/L)*j,b+(d-b)*t+((c-a)/L)*j])}}o.push(pts[pts.length-1]);return o}
+const W=780,H=1120;
+const v1=jag([[410,0],[380,180],[430,360],[395,548]]), hL=jag([[0,560],[200,538],[395,548]]), hR=jag([[395,548],[560,558],[780,540]]);
+// hole for nasi rames price
+const hole=jag([[780,680],[560,672],[520,740],[555,815],[780,802]],13,8);
+const v2=jag([[395,548],[430,760],[380,930],[415,1120]]);
+const rev=a=>[...a].reverse();
+const P=[
+ {p:[[0,0],...v1,...rev(hL)],t:'translate(-46px,-30px) rotate(-2.2deg)'},
+ {p:[...v1,...hR.slice(1),[780,0]],t:'translate(44px,-18px) rotate(1.8deg)'},
+ {p:[...hL,...v2.slice(1),[0,1120]],t:'translate(-38px,34px) rotate(1.4deg)'},
+ {p:[...hR,...hole.slice(0),[780,1120],...rev(v2)],t:'translate(46px,46px) rotate(-1.6deg)'}];
+root.innerHTML=P.map(q=>`<div class=piece style="transform:${q.t}"><div style="position:absolute;inset:0;clip-path:polygon(${q.p.map(a=>a[0].toFixed(1)+'px '+a[1].toFixed(1)+'px').join(',')})">${h}</div></div>`).join('');
+</script>
