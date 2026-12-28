@@ -3,7 +3,7 @@
 Niche: **AI untuk masalah nyata**, kelompok **Jualan dan Waspada AI (bukti transfer palsu)**.
 Tayang: **Selasa 29 Desember 2026, 11.00–12.00 WIB.** Menjelang jam makan siang, persis situasi di ceritanya.
 Durasi: **66,1 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih 28 Des 14.00 WIB.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
+Status: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih, dan suaranya sudah kamu dengarkan (28 Des 14.02 WIB). Siap tayang.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -328,7 +328,7 @@ Teks alternatif: "Pembeli bermasker menyodorkan bukti transfer di HP, pemilik wa
 ### Sebelum diunggah
 Tidak ada uji AI di video ini. Urutan "notifikasi, lalu riwayat transaksi" diambil dari panduan Bank Indonesia. Tampilannya contoh, dan di layar tertulis "nama menunya beda tiap aplikasi". Kalau kamu punya aplikasi merchant atau m-banking, buka sekali menunya untuk memastikan. **Jangan kirim tangkapan layarnya**, isinya data pribadi.
 
-Cek juga: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.
+Waktu mengunggah: pastikan **label AI Instagram menyala**.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Transfer kan kadang telat masuk?"** Bisa. Makanya barangnya ditahan sampai masuk, pembelinya tidak perlu dituduh.
@@ -366,7 +366,7 @@ Sesuai video jadi (66,1 detik). Jumlah adegannya sama dengan storyboard yang kam
 Edit @Image1: remove the red string bracelet from the wrist of the hand that holds the plastic bags, so that wrist is bare. The red bracelet on the other wrist, the one of the hand that holds the phone, stays. Keep everything else exactly the same.
 ```
 
-**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali, terutama "AI" di sekitar 0:26 dan 0:28, "HP" di 0:08 dan 0:34.
+**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Kamu sudah mendengarkan ketiganya pada 28 Des 2026. Titik yang paling rawan: "AI" di sekitar 0:26 dan 0:28, "HP" di 0:08 dan 0:34.
 
 **Biaya nyata untuk tiga video:** **13 kredit Higgsfield** (52 gambar Muse 2K, batas 14) dan **1.635 kredit ElevenLabs** (560 untuk 08, 558 untuk 09, 517 untuk 10, batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
 

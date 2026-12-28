@@ -3,7 +3,7 @@
 Niche: **AI untuk masalah nyata**, kelompok **Waspada AI dan Kabar AI (privasi)**.
 Tayang: **Selasa 29 Desember 2026, 17.00–18.00 WIB.** Orang pulang kerja, buka HP di tempat umum.
 Durasi: **59,2 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih 28 Des 14.00 WIB.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
+Status: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih, dan suaranya sudah kamu dengarkan (28 Des 14.02 WIB). Siap tayang.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -325,9 +325,9 @@ Teks alternatif: "Perempuan mendekap HP karena takut PIN m-banking miliknya dite
 | Animasi, subtitle, sampul A dan B | Gratis |
 
 ### Sebelum diunggah
-**[perlu dicek di HP-mu]** Buka m-banking-mu sekali dan pastikan dua hal: ada pilihan masuk pakai sidik jari atau wajah, dan transfer masih meminta PIN. Kalimat di VO memakai "biasanya" karena tiap bank bisa beda. **Jangan kirim tangkapan layarnya.**
+**Sudah dicek di HP-mu, 28 Des 2026 14.02 WIB:** m-banking bisa login pakai sidik jari atau wajah. Soal transfer yang masih meminta PIN, VO memakai "biasanya" karena tiap bank bisa beda.
 
-Cek juga: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.
+Waktu mengunggah: pastikan **label AI Instagram menyala**.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Jadi hoaks atau bukan?"** Tesnya memang ada, tapi baru lima video dan belum ada pembuktian dari pihak lain. Waktu wartawan mencoba, yang berhasil itu tulisan tangan.
@@ -367,7 +367,7 @@ H2: Edit @Image1: change only the phone and the hand that holds it. The phone is
 H7: Edit @Image1: the small black camera cover under the fingertip is now closed. Its surface is one solid, plain matte black without any hole, ring or lens, so the webcam is completely covered. Keep everything else exactly the same.
 ```
 
-**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali, terutama "AI" di sekitar 0:12, 0:19, dan 0:32, "ChatGPT" di 0:14, "The Verge" di 0:25.
+**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Kamu sudah mendengarkan ketiganya pada 28 Des 2026. Titik yang paling rawan: "AI" di sekitar 0:12, 0:19, dan 0:32, "ChatGPT" di 0:14, "The Verge" di 0:25.
 
 **Biaya nyata untuk tiga video:** **13 kredit Higgsfield** (52 gambar Muse 2K, batas 14) dan **1.635 kredit ElevenLabs** (560 untuk 08, 558 untuk 09, 517 untuk 10, batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
 

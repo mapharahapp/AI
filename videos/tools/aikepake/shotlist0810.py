@@ -107,15 +107,15 @@ UJI = {
  '08': '''### Hasil uji di HP-mu (28 Des 2026, 12.17 WIB, aplikasi Gemini)
 Perintahnya sama persis dengan yang tampil di layar. Gemini menjawab `=MOD(C2-B2, 1)*24`, menyuruh mengganti koma jadi titik koma kalau perlu, dan memberi cara lain dengan IF. Kedua rumusnya saya coba di 45 baris contoh, termasuk lembur 21.00 sampai 01.00, dan semuanya benar. Rumus itu yang dipakai di shot 16. Di tangkapan layarmu tertulis "Gemini Helium". Saya tidak tahu itu paket gratis atau berbayar, jadi di layar hanya ditulis tanggal ujinya.
 
-Sebelum diunggah, cek: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.''',
+Waktu mengunggah: pastikan **label AI Instagram menyala**.''',
  '09': '''### Sebelum diunggah
 Tidak ada uji AI di video ini. Urutan "notifikasi, lalu riwayat transaksi" diambil dari panduan Bank Indonesia. Tampilannya contoh, dan di layar tertulis "nama menunya beda tiap aplikasi". Kalau kamu punya aplikasi merchant atau m-banking, buka sekali menunya untuk memastikan. **Jangan kirim tangkapan layarnya**, isinya data pribadi.
 
-Cek juga: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.''',
+Waktu mengunggah: pastikan **label AI Instagram menyala**.''',
  '10': '''### Sebelum diunggah
-**[perlu dicek di HP-mu]** Buka m-banking-mu sekali dan pastikan dua hal: ada pilihan masuk pakai sidik jari atau wajah, dan transfer masih meminta PIN. Kalimat di VO memakai "biasanya" karena tiap bank bisa beda. **Jangan kirim tangkapan layarnya.**
+**Sudah dicek di HP-mu, 28 Des 2026 14.02 WIB:** m-banking bisa login pakai sidik jari atau wajah. Soal transfer yang masih meminta PIN, VO memakai "biasanya" karena tiap bank bisa beda.
 
-Cek juga: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.'''}
+Waktu mengunggah: pastikan **label AI Instagram menyala**.'''}
 SAMPUL_A = {'08': 'Bayu menyodorkan rekap −20 JAM, Nadia panik di belakangnya (H1).', '09': 'pembeli menyodorkan HP dengan centang hijau ke Bu Tini, judulnya di spanduk (H1).', '10': 'Nadia mendekap HP di depan laptop, PIN contoh di atasnya (H1).'}
 SAMPUL_B = {'08': 'rekap lembur contoh ditempel lakban di kardus gudang, −20 dilingkari, tulisan tangan "kok minus?!".', '09': 'bukti transfer contoh dipajang di bingkai emas seperti lukisan, cap merah CUMA GAMBAR.', '10': 'papan PIN dengan urutan sentuhan 5-2-8-0 dan cap BELUM TERBUKTI.'}
 
@@ -158,7 +158,7 @@ def main():
         dt = f'{dur:.1f}'.replace('.', ',')
         s = naskah(d)
         s = ganti(s, r'Durasi: \*\*sekitar \d+ detik\*\*', f'Durasi: **{dt} detik**')
-        s = ganti(s, r'\nStatus: .*', '\nStatus: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih 28 Des 14.00 WIB.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.')
+        s = ganti(s, r'\nStatus: .*', '\nStatus: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih, dan suaranya sudah kamu dengarkan (28 Des 14.02 WIB). Siap tayang.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.')
         s = ganti(s, r'kata\*\*, perkiraan \d+ detik\.', f'kata**, hasil rekamannya {dt} detik.')
         s = ganti(s, r'Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara\.', 'Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.')
         s = ganti(s, r'\| Yang dibayar \| Perkiraan \|', '| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |')
@@ -172,7 +172,7 @@ Sesuai video jadi ({dt} detik). {CATATAN[ep]}
 |---|---|---|---|---|---|---|
 {chr(10).join(rows)}
 {EDIT[ep]}
-**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali, terutama {CEK[ep]}
+**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Kamu sudah mendengarkan ketiganya pada 28 Des 2026. Titik yang paling rawan: {CEK[ep]}
 
 {BIAYA}
 

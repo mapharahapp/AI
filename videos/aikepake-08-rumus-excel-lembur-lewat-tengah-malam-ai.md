@@ -3,7 +3,7 @@
 Niche: **AI untuk masalah nyata**, kelompok **Kerja (rumus Excel, rekap lembur)**.
 Tayang: **Selasa 29 Desember 2026, 07.00–08.00 WIB.** Orang kantor berangkat kerja di minggu rekap akhir bulan.
 Durasi: **63,7 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih 28 Des 14.00 WIB.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
+Status: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih, dan suaranya sudah kamu dengarkan (28 Des 14.02 WIB). Siap tayang.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -310,7 +310,7 @@ Teks alternatif: "Karyawan protes karena lembur empat jam tertulis minus dua pul
 ### Hasil uji di HP-mu (28 Des 2026, 12.17 WIB, aplikasi Gemini)
 Perintahnya sama persis dengan yang tampil di layar. Gemini menjawab `=MOD(C2-B2, 1)*24`, menyuruh mengganti koma jadi titik koma kalau perlu, dan memberi cara lain dengan IF. Kedua rumusnya saya coba di 45 baris contoh, termasuk lembur 21.00 sampai 01.00, dan semuanya benar. Rumus itu yang dipakai di shot 16. Di tangkapan layarmu tertulis "Gemini Helium". Saya tidak tahu itu paket gratis atau berbayar, jadi di layar hanya ditulis tanggal ujinya.
 
-Sebelum diunggah, cek: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.
+Waktu mengunggah: pastikan **label AI Instagram menyala**.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Kok hasilnya error?"** Ganti koma di rumusnya jadi titik koma. Excel mengikuti pengaturan wilayah komputermu.
@@ -344,7 +344,7 @@ Sesuai video jadi (63,7 detik). Jumlah adegannya sama dengan storyboard yang kam
 | 18 | 0:56,5–0:59,1 | Simpan video ini buat rekap lembur bulan ini. | Hangat, mengajak | Bayu mengangkat empat jari, Nadia tertawa lega, ikon simpan jatuh | H6, Muse Image 2.0 | SIMPAN BUAT REKAP AKHIR BULAN · @aikepake |
 | 19 | 0:59,1–1:03,7 | Biar nggak ada lagi yang kerja empat jam... dihitung minus dua puluh. | Pelan. Menyambung ke kalimat pertama | Kembali ke gambar pembuka. Di kertas, 4 JAM berubah lagi jadi −20 JAM, bingkai akhirnya sama dengan detik 0 | H1 | LEMBUR BAYU: 4 JAM, lalu −20 JAM |
 
-**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali, terutama "AI" di sekitar 0:25, 0:30, dan 0:46, "Gemini" di 0:34, "file" di 0:25.
+**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Kamu sudah mendengarkan ketiganya pada 28 Des 2026. Titik yang paling rawan: "AI" di sekitar 0:25, 0:30, dan 0:46, "Gemini" di 0:34, "file" di 0:25.
 
 **Biaya nyata untuk tiga video:** **13 kredit Higgsfield** (52 gambar Muse 2K, batas 14) dan **1.635 kredit ElevenLabs** (560 untuk 08, 558 untuk 09, 517 untuk 10, batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
 
