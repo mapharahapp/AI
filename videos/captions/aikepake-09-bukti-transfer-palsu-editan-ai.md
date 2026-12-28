@@ -29,7 +29,7 @@ Sumber bonus: [Bank Indonesia, Cerita BI](https://www.bi.go.id/id/publikasi/ruan
 
 **Judul cadangan:** LIHAT HP-MU, BUKAN HP DIA
 
-**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-09-A.png` dan `aikepake-09-B.png`. Saran: A.
+**Sampul:** **A, pilihanmu 28 Des 2026:** `sampul/flyer-carousel/aikepake-09-A.png`. Cadangan: `aikepake-09-B.png`.
 
 **Video dan subtitle:** `video/aikepake-09-bukti-transfer-palsu-editan-ai.mp4` dan `video/aikepake-09-bukti-transfer-palsu-editan-ai.srt`.
 

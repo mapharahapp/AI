@@ -158,7 +158,7 @@ def main():
         dt = f'{dur:.1f}'.replace('.', ',')
         s = naskah(d)
         s = ganti(s, r'Durasi: \*\*sekitar \d+ detik\*\*', f'Durasi: **{dt} detik**')
-        s = ganti(s, r'\nStatus: .*', '\nStatus: **video, subtitle, dan sampul A/B selesai 28 Des 2026, menunggu cek akhirmu.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.')
+        s = ganti(s, r'\nStatus: .*', '\nStatus: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih 28 Des 14.00 WIB.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.')
         s = ganti(s, r'kata\*\*, perkiraan \d+ detik\.', f'kata**, hasil rekamannya {dt} detik.')
         s = ganti(s, r'Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara\.', 'Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.')
         s = ganti(s, r'\| Yang dibayar \| Perkiraan \|', '| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |')
@@ -179,7 +179,7 @@ Sesuai video jadi ({dt} detik). {CATATAN[ep]}
 **Berkas:** `video/{slug}.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-{ep}-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-{ep}/`, lembar tokoh di `tokoh/`.
 """
         c = caption(d)
-        c = ganti(c, r'\*\*Sampul:\*\* .*', f'**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-{ep}-A.png` dan `aikepake-{ep}-B.png`. Saran: A.\n\n**Video dan subtitle:** `video/{slug}.mp4` dan `video/{slug}.srt`.')
+        c = ganti(c, r'\*\*Sampul:\*\* .*', f'**Sampul:** **A, pilihanmu 28 Des 2026:** `sampul/flyer-carousel/aikepake-{ep}-A.png`. Cadangan: `aikepake-{ep}-B.png`.\n\n**Video dan subtitle:** `video/{slug}.mp4` dan `video/{slug}.srt`.')
         tulis((f'{slug}.md', f'naskah/{slug}.md'), s)
         tulis((f'captions/{slug}.md', f'caption/{slug}.md'), c)
         print(slug, len(s), pakai, 'kata', dt, 'detik')

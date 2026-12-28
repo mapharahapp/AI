@@ -30,7 +30,7 @@ Sumber bonus: [BCA EdukaTips](https://www.bca.co.id/id/informasi/edukatips/2022/
 
 **Judul cadangan:** LAYARMU KETUTUP. JEMPOLMU?
 
-**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-10-A.png` dan `aikepake-10-B.png`. Saran: A.
+**Sampul:** **A, pilihanmu 28 Des 2026:** `sampul/flyer-carousel/aikepake-10-A.png`. Cadangan: `aikepake-10-B.png`.
 
 **Video dan subtitle:** `video/aikepake-10-ai-tebak-pin-dari-gerakan-jari.mp4` dan `video/aikepake-10-ai-tebak-pin-dari-gerakan-jari.srt`.
 

@@ -29,7 +29,7 @@ Sumber bonus: [Microsoft](https://learn.microsoft.com/en-us/office/troubleshoot/
 
 **Judul cadangan:** EXCEL NGIRA KAMU PULANG SEBELUM BERANGKAT
 
-**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-08-A.png` dan `aikepake-08-B.png`. Saran: A.
+**Sampul:** **A, pilihanmu 28 Des 2026:** `sampul/flyer-carousel/aikepake-08-A.png`. Cadangan: `aikepake-08-B.png`.
 
 **Video dan subtitle:** `video/aikepake-08-rumus-excel-lembur-lewat-tengah-malam-ai.mp4` dan `video/aikepake-08-rumus-excel-lembur-lewat-tengah-malam-ai.srt`.
 

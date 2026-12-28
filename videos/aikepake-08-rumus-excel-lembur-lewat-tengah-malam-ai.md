@@ -3,7 +3,7 @@
 Niche: **AI untuk masalah nyata**, kelompok **Kerja (rumus Excel, rekap lembur)**.
 Tayang: **Selasa 29 Desember 2026, 07.00–08.00 WIB.** Orang kantor berangkat kerja di minggu rekap akhir bulan.
 Durasi: **63,7 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video, subtitle, dan sampul A/B selesai 28 Des 2026, menunggu cek akhirmu.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
+Status: **video dan subtitle selesai 28 Des 2026, sampul A kamu pilih 28 Des 14.00 WIB.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
