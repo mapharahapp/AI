@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja (rumus Excel, rekap lembur)**.
 Tayang: **Selasa 29 Desember 2026, 07.00–08.00 WIB.** Orang kantor berangkat kerja di minggu rekap akhir bulan.
-Durasi: **sekitar 73 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (28 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **63,7 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 28 Des 2026, menunggu cek akhirmu.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -54,12 +54,12 @@ Solusinya: **jangan kirim datanya, ceritakan kasusnya.** AI cukup diberi tahu le
 | Klaim di video | Sumber |
 |---|---|
 | Selesai pukul 01.00 dikurangi mulai pukul 21.00 jadi minus 20 | [Exceljet](https://exceljet.net/formulas/time-difference-in-hours-as-decimal-value): kalau jam selesai lebih kecil dari jam mulai, hasilnya negatif. Saya uji di LibreOffice: `=(C2-B2)*24` menghasilkan −20 |
-| Rumus yang benar menghasilkan 4 | Exceljet: `=MOD(C2-B2,1)` atau bentuk IF, dikali 24 untuk jam desimal. Saya uji 44 baris (4 contoh dan 40 baris acak, 10 di antaranya lewat tengah malam). Kedua rumus benar di 44 baris, rumus biasa minus di 10 baris itu |
+| Rumus yang benar menghasilkan 4 | Exceljet: `=MOD(C2-B2,1)` atau bentuk IF, dikali 24 untuk jam desimal. Saya uji di 45 baris contoh dan acak, sebagian lewat tengah malam. Kedua rumus benar di semua baris, rumus biasa minus tiap kali lewat tengah malam |
 | "Excel nggak tahu itu udah ganti hari" | Selnya cuma berisi jam tanpa tanggal, jadi 01.00 dibaca lebih awal dari 21.00. Exceljet menjelaskan hal yang sama |
 | Kadang yang muncul malah ##### | Exceljet: Excel menampilkan # untuk waktu negatif kalau selnya berformat jam |
 | Contoh lembur 4 jam masih wajar | [iNews, 10 Nov 2026](https://www.rctiplus.com/news/detail/inews/5513345/uu-pelindungan-ketenagakerjaan--waktu-kerja-40-jam--lembur-maksimal-4-jam-sehari): UU 27/2026 Pasal 116, lembur paling lama 4 jam sehari dan 18 jam seminggu. Tidak disebut di VO |
 | Gemini bisa dipakai gratis, ada batas pakainya | [Bantuan Google](https://support.google.com/gemini/answer/16275805), dicek 27 Des 2026: pengguna tanpa paket mendapat batas standar |
-| Jawaban Gemini untuk perintah di layar | **[perlu dicek]** Tunggu satu kali uji di HP-mu, lihat bagian 12 |
+| Jawaban Gemini untuk perintah di layar | Kamu uji di aplikasi Gemini, 28 Des 2026 pukul 12.17 WIB: `=MOD(C2-B2, 1)*24`. Benar di 45 dari 45 baris, lihat bagian 12 |
 
 ### Sengaja tidak dipakai
 - **Tarif upah lembur.** Beda aturan hari kerja dan hari libur. Itu satu video sendiri.
@@ -108,7 +108,7 @@ Solusinya: **jangan kirim datanya, ceritakan kasusnya.** AI cukup diberi tahu le
 [excited] Simpan video ini buat rekap lembur bulan ini. [dramatic] Biar nggak ada lagi yang kerja empat jam... dihitung minus dua puluh.
 ```
 
-**159 kata**, perkiraan 73 detik.
+**159 kata**, hasil rekamannya 63,7 detik.
 
 Kalau hasil rekamannya lewat 80 detik, buang "Istirahatnya kurangin sendiri, ya" dan pindahkan ke teks layar. Yang tidak boleh dibuang: "Isinya nama sama gaji orang sekantor" dan "Coba dulu di baris Bayu".
 
@@ -116,7 +116,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "fil
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -135,7 +135,7 @@ Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
 | 13 | 0:44,7–0:48,8 | Ada yang pulang lewat tengah malam. Hasilnya angka jam. | Kalimat "Ada yang pulang lewat tengah malam" distabilo kuning | Ada yang pulang lewat tengah malam. Hasilnya angka jam. | Tekan di "lewat tengah malam" |
 | 14 | 0:48,8–0:52,0 | Kalimat tengah malam itu jangan sampai ketinggalan. | Kalimat stabilo membesar memenuhi layar | **INI KUNCINYA** | Tegas |
 | 15 | 0:52,0–0:55,2 | AI cuma sepintar cerita yang kamu kasih. | H5 mendekat ke wajah Nadia | **AI CUMA SEPINTAR CERITA YANG KAMU KASIH** | Opini akun ini, yakin dan hangat |
-| 16 | 0:55,2–0:59,3 | Rumusnya keluar? Coba dulu di baris Bayu. Harusnya empat. | Kartu jawaban Gemini digambar ulang, rumusnya masuk ke D2, hasilnya 4 | **=MOD(C2-B2,1)*24** · hasil **4** ✓ · diganti rumus dari uji di HP-mu | Semangat, lalu menunggu hasilnya |
+| 16 | 0:55,2–0:59,3 | Rumusnya keluar? Coba dulu di baris Bayu. Harusnya empat. | Kartu jawaban Gemini digambar ulang, rumusnya masuk ke D2, hasilnya 4 | **=MOD(C2-B2,1)*24** · hasil **4** ✓ | Semangat, lalu menunggu hasilnya |
 | 17 | 0:59,3–1:03,4 | Pas? Baru tarik ke bawah. Istirahatnya kurangin sendiri, ya. | Gagang sel ditarik turun, kolom D terisi. Catatan kecil muncul di samping | **BARU TARIK** · untuk lembur di bawah 24 jam · istirahat belum dipotong | Puas, lalu mengingatkan |
 | 18 | 1:03,4–1:07,0 | Simpan video ini buat rekap lembur bulan ini. | **H6**: Bayu mengangkat empat jari, Nadia tertawa lega. Ikon simpan jatuh | **SIMPAN BUAT REKAP AKHIR BULAN** · @aikepake | Hangat, mengajak |
 | 19 | 1:07,0–1:12,6 | Biar nggak ada lagi yang kerja empat jam... dihitung minus dua puluh. | H1 kembali dengan bingkai yang sama. Di kertas, 4 berubah lagi jadi −20 | **4 JAM ≠ −20 JAM** | Pelan. Menyambung ke kalimat pertama |
@@ -296,26 +296,56 @@ Teks alternatif: "Karyawan protes karena lembur empat jam tertulis minus dua pul
 ## 11. Judul sampul, caption, komentar sematan
 
 - Judul sampul: **"LEMBUR 4 JAM, DIHITUNG −20?"** di gaya A dan B.
-- Sampul gaya A: Bayu menyodorkan rekap −20 JAM (H1). Sampul gaya B: sobekan kertas rekap dengan −20 dilingkari spidol merah.
+- Sampul gaya A: Bayu menyodorkan rekap −20 JAM, Nadia panik di belakangnya (H1). Sampul gaya B: rekap lembur contoh ditempel lakban di kardus gudang, −20 dilingkari, tulisan tangan "kok minus?!".
 - Caption lengkap: `/mnt/project-files/caption/aikepake-08-rumus-excel-lembur-lewat-tengah-malam-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±600 kredit ElevenLabs |
 | 7 prompt Muse, 2 hasil per prompt | 3,5 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP-mu (sekali, sekitar 1 menit)
-Buka Gemini, tempel kalimat ini, lalu kirim tangkapan layarnya ke sini:
-```
-Buatkan rumus Excel buat hitung lembur. Mulai di kolom B, selesai di kolom C. Ada yang pulang lewat tengah malam. Hasilnya angka jam.
-```
-Yang saya cek: rumusnya menghasilkan 4 untuk 21.00 sampai 01.00. Rumus yang tampil di adegan 16 akan disamakan dengan jawaban di HP-mu.
+### Hasil uji di HP-mu (28 Des 2026, 12.17 WIB, aplikasi Gemini)
+Perintahnya sama persis dengan yang tampil di layar. Gemini menjawab `=MOD(C2-B2, 1)*24`, menyuruh mengganti koma jadi titik koma kalau perlu, dan memberi cara lain dengan IF. Kedua rumusnya saya coba di 45 baris contoh, termasuk lembur 21.00 sampai 01.00, dan semuanya benar. Rumus itu yang dipakai di shot 16. Di tangkapan layarmu tertulis "Gemini Helium". Saya tidak tahu itu paket gratis atau berbayar, jadi di layar hanya ditulis tanggal ujinya.
+
+Sebelum diunggah, cek: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Kok hasilnya error?"** Ganti koma di rumusnya jadi titik koma. Excel mengikuti pengaturan wilayah komputermu.
 - **"Hasilnya malah 04:00 atau 0,17."** Ubah format selnya ke Angka, dan pastikan rumusnya dikali 24.
 - **"Kenapa nggak kirim file-nya aja, kan cepat?"** Boleh kalau datanya punyamu sendiri. Kalau ada nama dan gaji orang lain, cukup kirim ceritanya.
 - **"Tarif lemburnya gimana?"** Itu hitungan lain dan beda antara hari kerja dan hari libur. Rumus ini cuma menghitung jam.
+
+## Shot list final
+
+Sesuai video jadi (63,7 detik). Jumlah adegannya sama dengan storyboard yang kamu setujui. Bedanya dua: rumus di shot 16 disalin dari jawaban Gemini di HP-mu, dan shot 3 memakai gambar gudang versi lebar supaya tidak mengulang shot 2.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,2 | Lemburku empat jam, kok ditulis minus dua puluh?! | Tidak terima, setengah ketawa | Bayu menyodorkan kertas rekap ke kamera, Nadia di belakangnya memegang pipi. Tulisan di kertas ditempel lewat kode | H1, Muse Image 2.0 | LEMBUR BAYU: −20 JAM (dilingkari merah) · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:03,2–0:05,6 | Bayu ikut hitung stok akhir tahun. | Santai, mulai bercerita | Bayu menghitung kardus di gudang | H2, Muse Image 2.0 | STOK OPNAME AKHIR TAHUN |
+| 3 | 0:05,6–0:08,6 | Mulai jam sembilan malam, pulang jam satu pagi. | Capek, seperti ikut begadang | Gudang dari jauh, jam digital berputar | H2 versi lebar, Muse Image 2.0 | 21.00 → 01.00 · = 4 JAM |
+| 4 | 0:08,6–0:12,7 | Yang ngerekap Nadia. Empat puluh orang, harus beres sore ini. | Agak terburu-buru | Nadia menopang dagu di depan laptop, daftar 40 baris turun di sampingnya | H3, Muse Image 2.0 | 40 ORANG · SORE INI! |
+| 5 | 0:12,7–0:16,3 | Di Excel, dia cuma ngurangin jam selesai sama jam mulai. | Biasa saja, seolah tidak ada yang salah | Lembar Excel digambar ulang, rumus biasa diketik di D2 | Animasi | =(C2-B2)*24 · contoh data |
+| 6 | 0:16,3–0:19,9 | Masalahnya, Excel nggak tahu itu udah ganti hari. | Seperti membuka rahasia | Garis waktu satu hari: 01.00 di kiri, 21.00 di kanan. Lalu garis sebenarnya, dua hari yang bersambung | Animasi | EXCEL CUMA LIHAT JAMNYA · SEBENARNYA: hari kerja, besoknya, 4 jam |
+| 7 | 0:19,9–0:23,8 | Satu dikurang dua puluh satu... ya minus dua puluh. | Jeda di titik-titik, lalu datar | Hitungan muncul satu per satu, sel lembur Bayu jadi merah | Animasi | 1 − 21 = −20 |
+| 8 | 0:23,8–0:26,6 | Nadia hampir ngirim file-nya ke AI. Eits! | Kaget di "eits" | File rekap bergerak ke lingkaran AI, Nadia menahan pergelangan tangannya sendiri | H4, Muse Image 2.0 | EITS! |
+| 9 | 0:26,6–0:29,7 | Isinya nama sama gaji orang sekantor. | Turun, serius | Lembar nama dan gaji diburamkan, cap merah jatuh | Animasi | INI DATA ORANG LAIN · JANGAN DIKIRIM |
+| 10 | 0:29,7–0:33,6 | Padahal AI nggak butuh datanya. Dia butuh ceritanya. | Ringan, seperti baru sadar | Nadia bercerita ke laptop seperti ke teman dekat | H5, Muse Image 2.0 | DATANYA (dicoret) · CERITANYA |
+| 11 | 0:33,6–0:37,5 | Ketik gini di Gemini: buatkan rumus Excel buat hitung lembur. | Pelan, supaya bisa disalin | Kolom chat digambar ulang, kalimat pertama diketik | Animasi | KETIK INI: Buatkan rumus Excel buat hitung lembur. · Gemini bisa gratis, ada batas pakai |
+| 12 | 0:37,5–0:40,2 | Mulai di kolom B, selesai di kolom C. | Pelan | Kalimat kedua diketik, kolom B dan C di lembar Excel menyala bergantian | Animasi | Mulai di kolom B, selesai di kolom C. |
+| 13 | 0:40,2–0:43,5 | Ada yang pulang lewat tengah malam. Hasilnya angka jam. | Tekan di "lewat tengah malam" | Kalimat ketiga diketik dan distabilo kuning | Animasi | Ada yang pulang lewat tengah malam. Hasilnya angka jam. |
+| 14 | 0:43,5–0:46,5 | Kalimat tengah malam itu jangan sampai ketinggalan. | Tegas | Kalimat berstabilo memenuhi layar | Animasi | INI KUNCINYA! · Ada yang pulang lewat tengah malam. |
+| 15 | 0:46,5–0:49,2 | AI cuma sepintar cerita yang kamu kasih. | Opini akun ini, yakin dan hangat | Kamera mendekat ke wajah Nadia | H5 | AI CUMA SEPINTAR CERITA YANG KAMU KASIH |
+| 16 | 0:49,2–0:52,9 | Rumusnya keluar? Coba dulu di baris Bayu. Harusnya empat. | Semangat, lalu menunggu hasilnya | Rumus dari jawaban Gemini di HP-mu digambar ulang, masuk ke D2, hasilnya 4 | Animasi | =MOD(C2-B2, 1)*24 · 4 JAM · Muncul error? Ganti koma jadi titik koma. · jawaban Gemini 28 Des 2026, digambar ulang |
+| 17 | 0:52,9–0:56,5 | Pas? Baru tarik ke bawah. Istirahatnya kurangin sendiri, ya. | Puas, lalu mengingatkan | Sel ditarik ke bawah, kolom Lembur terisi semua | Animasi | PAS? BARU TARIK · ISTIRAHAT BELUM DIPOTONG · untuk lembur di bawah 24 jam |
+| 18 | 0:56,5–0:59,1 | Simpan video ini buat rekap lembur bulan ini. | Hangat, mengajak | Bayu mengangkat empat jari, Nadia tertawa lega, ikon simpan jatuh | H6, Muse Image 2.0 | SIMPAN BUAT REKAP AKHIR BULAN · @aikepake |
+| 19 | 0:59,1–1:03,7 | Biar nggak ada lagi yang kerja empat jam... dihitung minus dua puluh. | Pelan. Menyambung ke kalimat pertama | Kembali ke gambar pembuka. Di kertas, 4 JAM berubah lagi jadi −20 JAM, bingkai akhirnya sama dengan detik 0 | H1 | LEMBUR BAYU: 4 JAM, lalu −20 JAM |
+
+**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali, terutama "AI" di sekitar 0:25, 0:30, dan 0:46, "Gemini" di 0:34, "file" di 0:25.
+
+**Biaya nyata untuk tiga video:** **13 kredit Higgsfield** (52 gambar Muse 2K, batas 14) dan **1.635 kredit ElevenLabs** (560 untuk 08, 558 untuk 09, 517 untuk 10, batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-08-rumus-excel-lembur-lewat-tengah-malam-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-08-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-08/`, lembar tokoh di `tokoh/`.

@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Jualan dan Waspada AI (bukti transfer palsu)**.
 Tayang: **Selasa 29 Desember 2026, 11.00–12.00 WIB.** Menjelang jam makan siang, persis situasi di ceritanya.
-Durasi: **sekitar 68 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (28 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **66,1 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 28 Des 2026, menunggu cek akhirmu.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -106,7 +106,7 @@ Solusinya satu aturan: **lihat HP-mu, bukan HP dia.** Ditambah satu kalimat sopa
 [excited] Simpan video ini buat yang jaga toko. [dramatic] Soalnya bukti transfer bisa dibikin siapa aja. Uang masuk... nggak bisa.
 ```
 
-**150 kata**, perkiraan 68 detik.
+**150 kata**, hasil rekamannya 66,1 detik.
 
 Kalau hasil rekamannya lewat 80 detik, buang "Di Surabaya, tersangkanya ngaku ngedit pakai AI" dan pindahkan ke teks layar. Yang tidak boleh dibuang: "Buka riwayat transaksi, cocokin nominal sama jamnya".
 
@@ -114,7 +114,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "HP"
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -314,22 +314,60 @@ Teks alternatif: "Pembeli bermasker menyodorkan bukti transfer di HP, pemilik wa
 ## 11. Judul sampul, caption, komentar sematan
 
 - Judul sampul: **"BUKTINYA ADA, UANGNYA NGGAK"** di gaya A dan B.
-- Sampul gaya A: pembeli menyodorkan HP ke Bu Tini (H1). Sampul gaya B: bukti transfer contoh yang dicap merah CUMA GAMBAR.
+- Sampul gaya A: pembeli menyodorkan HP dengan centang hijau ke Bu Tini, judulnya di spanduk (H1). Sampul gaya B: bukti transfer contoh dipajang di bingkai emas seperti lukisan, cap merah CUMA GAMBAR.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-09-bukti-transfer-palsu-editan-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±580 kredit ElevenLabs |
 | 8 prompt Muse, 2 hasil per prompt (warung sudah ada) | 4 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Sebelum produksi
-Tidak ada uji AI di video ini. Kalau kamu punya aplikasi merchant atau m-banking, buka sekali menu notifikasi dan riwayat transaksinya, lalu bilang apakah urutannya masuk akal. **Jangan kirim tangkapan layarnya**, isinya data pribadi.
+### Sebelum diunggah
+Tidak ada uji AI di video ini. Urutan "notifikasi, lalu riwayat transaksi" diambil dari panduan Bank Indonesia. Tampilannya contoh, dan di layar tertulis "nama menunya beda tiap aplikasi". Kalau kamu punya aplikasi merchant atau m-banking, buka sekali menunya untuk memastikan. **Jangan kirim tangkapan layarnya**, isinya data pribadi.
+
+Cek juga: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Transfer kan kadang telat masuk?"** Bisa. Makanya barangnya ditahan sampai masuk, pembelinya tidak perlu dituduh.
 - **"Kalau antreannya panjang?"** Nyalakan notifikasi bersuara. Kamu cukup dengar, tidak perlu buka HP tiap pesanan.
 - **"Aku udah terlanjur ketipu, gimana?"** Simpan bukti dan rekaman, lapor ke bank atau penyedia pembayaranmu. Kalau tidak ditanggapi, hubungi Bank Indonesia di 131.
 - **"Kenapa nggak tanya AI aja?"** AI cuma menilai gambarnya. Uangnya ada atau tidak, itu cuma kelihatan di akunmu.
+
+## Shot list final
+
+Sesuai video jadi (66,1 detik). Jumlah adegannya sama dengan storyboard yang kamu setujui. Teks "Antrean panjang!" ditambahkan di shot 2, dan spanduk di shot terakhir berganti tulisan sebelum kembali ke kalimat pembuka.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:02,8 | Udah transfer, Bu! Masa nggak percaya?! | Suara pembeli yang mendesak | Pembeli bertopi dan bermasker menyodorkan HP, sepuluh kotak nasi sudah di tangannya, Bu Tini menyipitkan mata. Tulisan ditempel di spanduk lewat kode | H1, Muse Image 2.0 | "UDAH TRANSFER, BU!" MASA NGGAK PERCAYA?! · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:02,8–0:07,9 | Jam makan siang. Sepuluh kotak nasi udah di tangannya, antrean panjang. | Cepat, suasana warung ramai | Kamera mendekat ke dua kantong nasi kotak | H1 | 10 NASI KOTAK · Rp250.000 · ANTREAN PANJANG! · harga contoh |
+| 3 | 0:07,9–0:13,4 | Di layar HP-nya semua beres: centang hijau, nominalnya pas, jamnya barusan. | Meyakinkan, seperti ikut percaya | HP pembeli dari dekat, bukti transfer contoh digambar di layarnya, tiga bagian menyala bergantian | H2, Muse Image 2.0 | Transfer berhasil · Rp250.000 · 11.42 · CONTOH |
+| 4 | 0:13,4–0:17,0 | Yang nggak ada cuma satu. Uangnya. | Senyap sebentar sebelum "uangnya" | Dua HP digambar bersebelahan: hitam milik pembeli, toska milik penjual | Animasi | HP DIA: Berhasil · HP-MU: BELUM MASUK · contoh |
+| 5 | 0:17,0–0:21,7 | Bulan ini di Bogor, polisi menangkap pembeli enam puluh delapan kilo ayam beku. | Seperti membawa kabar | Tumpukan ayam beku di samping laci kas kosong | H3, Muse Image 2.0 | BOGOR, DES 2026 · ±68 KG AYAM BEKU · Radar Bogor, 17 Des 2026, menurut polisi |
+| 6 | 0:21,7–0:26,7 | Bukti transfernya editan. Di Surabaya, tersangkanya ngaku ngedit pakai AI. | Makin pelan di "pakai AI" | Dua kartu berita digambar ulang, muncul bergantian | Animasi | BOGOR: Bukti transfernya editan · SURABAYA, MEI 2026: Diedit pakai AI · Memorandum: pengakuan tersangka, kata polisi |
+| 7 | 0:26,7–0:29,8 | Terus, dicek pakai AI aja? Jangan. | Tanya santai, jawab tegas | Chat berisi foto bukti dan pertanyaan, dicoret silang, cap merah jatuh | Animasi | "Ini asli nggak?" · JANGAN · chat ilustrasi |
+| 8 | 0:29,8–0:32,6 | Buat urusan uang, kamu nggak butuh tebakan. | Opini akun ini, yakin | Balon jawaban AI contoh retak | Animasi | URUSAN UANG? · Kemungkinan besar asli. · CUMA TEBAKAN · KAMU BUTUH UANGNYA · contoh jawaban, bukan hasil uji |
+| 9 | 0:32,6–0:36,2 | Bank Indonesia bilang, bukti di HP pembeli itu cuma gambar. | Jelas, seperti mengutip | Bukti transfer lepas dari HP dan miring seperti selembar foto | Animasi | "SEJATINYA HANYALAH GAMBAR" · Bank Indonesia, Cerita BI, 11 November 2026 |
+| 10 | 0:36,2–0:40,1 | Jadi aturannya satu: lihat HP-mu, bukan HP dia. | Paling bersemangat | Bu Tini melihat HP toskanya sendiri, tangannya menahan kantong nasi | H4, Muse Image 2.0 | LIHAT HP-MU, BUKAN HP DIA |
+| 11 | 0:40,1–0:43,0 | Nyalain notifikasi uang masuk. Nggak ada bunyi? | Langkah demi langkah | Menu notifikasi contoh: tombol menyala, lonceng berdering, lalu dicoret | Animasi | 1. NOTIFIKASI UANG MASUK · NGGAK ADA BUNYI? · contoh, nama menunya beda tiap aplikasi |
+| 12 | 0:43,0–0:46,4 | Buka riwayat transaksi, cocokin nominal sama jamnya. | Teliti, tidak buru-buru | Riwayat transaksi contoh, kaca pembesar mencari 250.000 pukul 11.42 | Animasi | 2. CEK RIWAYAT · Cari: 250.000, 11.42 · NGGAK ADA |
+| 13 | 0:46,4–0:48,7 | Belum masuk, barang belum jalan. | Tegas dan pendek | Tangan Bu Tini menahan dua kantong nasi di meja | H4 | BELUM MASUK = BELUM JALAN |
+| 14 | 0:48,7–0:53,2 | Ngomongnya gampang. Maaf Kak, di HP saya belum masuk. Tunggu sebentar, ya. | Menirukan Bu Tini, sopan | Bu Tini tersenyum ramah, telapak kanannya terbuka, kalimatnya muncul sebagai balon | H5, Muse Image 2.0 | "Maaf Kak, di HP saya belum masuk. Tunggu sebentar, ya." |
+| 15 | 0:53,2–0:55,9 | Yang beneran bayar nggak rugi disuruh nunggu. | Ringan | Bu Tini menyerahkan pesanan, HP toska berdiri di dudukan | H6, Muse Image 2.0 | Uang masuk Rp250.000 · NGGAK RUGI NUNGGU · notifikasi contoh |
+| 16 | 0:55,9–0:58,1 | Yang makin galak? Ya tetap nunggu. | Jahil sedikit | Kamera mendekat ke Bu Tini yang tetap tenang, jam pasir berbalik | H5 | MAKIN GALAK? TETAP NUNGGU |
+| 17 | 0:58,1–1:00,2 | Simpan video ini buat yang jaga toko. | Hangat, mengajak | Kamera mundur pelan, ikon simpan jatuh | H6 | SIMPAN BUAT YANG JAGA TOKO · @aikepake |
+| 18 | 1:00,2–1:06,1 | Soalnya bukti transfer bisa dibikin siapa aja. Uang masuk... nggak bisa. | Pelan. Menyambung ke awal | Kembali ke gambar pembuka, tulisan di spanduk berganti, centang hijaunya hilang. Bingkai akhirnya sama dengan detik 0 | H1 | BUKTI BISA DIBIKIN. UANG MASUK NGGAK BISA. · "UDAH TRANSFER, BU!" |
+
+**Gambar yang diedit sekali lagi:** H1. Hasil pertama memberi gelang merah di dua tangan pembeli, jadi yang di tangan kantong dihapus.
+```
+Edit @Image1: remove the red string bracelet from the wrist of the hand that holds the plastic bags, so that wrist is bare. The red bracelet on the other wrist, the one of the hand that holds the phone, stays. Keep everything else exactly the same.
+```
+
+**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali, terutama "AI" di sekitar 0:26 dan 0:28, "HP" di 0:08 dan 0:34.
+
+**Biaya nyata untuk tiga video:** **13 kredit Higgsfield** (52 gambar Muse 2K, batas 14) dan **1.635 kredit ElevenLabs** (560 untuk 08, 558 untuk 09, 517 untuk 10, batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-09-bukti-transfer-palsu-editan-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-09-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-09/`, lembar tokoh di `tokoh/`.

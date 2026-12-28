@@ -29,7 +29,9 @@ Sumber bonus: [Bank Indonesia, Cerita BI](https://www.bi.go.id/id/publikasi/ruan
 
 **Judul cadangan:** LIHAT HP-MU, BUKAN HP DIA
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-09-A.png` dan `aikepake-09-B.png`. Saran: A.
+
+**Video dan subtitle:** `video/aikepake-09-bukti-transfer-palsu-editan-ai.mp4` dan `video/aikepake-09-bukti-transfer-palsu-editan-ai.srt`.
 
 **Jadwal:** Selasa 29 Desember 2026, 11.00–12.00 WIB.
 

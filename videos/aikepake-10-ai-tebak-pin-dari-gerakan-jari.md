@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Waspada AI dan Kabar AI (privasi)**.
 Tayang: **Selasa 29 Desember 2026, 17.00–18.00 WIB.** Orang pulang kerja, buka HP di tempat umum.
-Durasi: **sekitar 58 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (28 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **59,2 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 28 Des 2026, menunggu cek akhirmu.** Naskah dan biaya kamu setujui 28 Des 12.17 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -110,7 +110,7 @@ Solusinya: **takut secukupnya, tapi tangannya ikut ditutup.** Login pakai sidik 
 [excited] Simpan video ini sebelum buka m-banking lagi. [dramatic] Karena yang ngintip sekarang... belum tentu lihat layarmu.
 ```
 
-**127 kata**, perkiraan 58 detik.
+**127 kata**, hasil rekamannya 59,2 detik.
 
 Ini yang paling pendek dari tiga video, dan memang tidak perlu diulur. Yang tidak boleh dibuang: "Videonya cuma lima. Cara ngetesnya juga nggak dibuka", karena bagian itu yang bikin videonya jujur.
 
@@ -118,7 +118,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "The
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -313,22 +313,62 @@ Teks alternatif: "Perempuan mendekap HP karena takut PIN m-banking miliknya dite
 ## 11. Judul sampul, caption, komentar sematan
 
 - Judul sampul: **"PIN-MU KETAHUAN DARI JEMPOL?"** di gaya A dan B.
-- Sampul gaya A: Nadia mendekap HP di depan laptop (H1). Sampul gaya B: punggung HP dengan jejak jempol merah dan cap BELUM TERBUKTI.
+- Sampul gaya A: Nadia mendekap HP di depan laptop, PIN contoh di atasnya (H1). Sampul gaya B: papan PIN dengan urutan sentuhan 5-2-8-0 dan cap BELUM TERBUKTI.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-10-ai-tebak-pin-dari-gerakan-jari.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±500 kredit ElevenLabs |
 | 9 prompt Muse, 2 hasil per prompt | 4,5 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Sebelum produksi
-Buka m-banking-mu sekali dan pastikan dua hal: ada pilihan masuk pakai sidik jari atau wajah, dan transfer masih meminta PIN. Balas "sesuai" atau "beda". **Jangan kirim tangkapan layarnya.**
+### Sebelum diunggah
+**[perlu dicek di HP-mu]** Buka m-banking-mu sekali dan pastikan dua hal: ada pilihan masuk pakai sidik jari atau wajah, dan transfer masih meminta PIN. Kalimat di VO memakai "biasanya" karena tiap bank bisa beda. **Jangan kirim tangkapan layarnya.**
+
+Cek juga: (1) dengarkan suaranya sekali; (2) **label AI Instagram menyala**.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Jadi hoaks atau bukan?"** Tesnya memang ada, tapi baru lima video dan belum ada pembuktian dari pihak lain. Waktu wartawan mencoba, yang berhasil itu tulisan tangan.
 - **"Sidik jari lebih aman dari PIN?"** Untuk urusan diintip, iya, karena tidak ada yang diketik. PIN tetap dipakai, jadi tetap harus dijaga.
 - **"AI-nya bisa dipakai gratis?"** Waktu dirilis 11 Desember, GPT-6.3 Astra cuma untuk pengguna berbayar.
 - **"Harus ganti PIN sekarang?"** Tidak perlu panik. Ganti kalau PIN-mu gampang ditebak atau pernah kamu kasih ke orang.
+
+## Shot list final
+
+Sesuai video jadi (59,2 detik). Jumlah adegannya sama dengan storyboard yang kamu setujui. Jejak jempol dibuat kuning, karena garis merah tidak kelihatan di atas kardigan merah.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,5 | Loh, PIN-ku ketahuan? Layarnya kan nggak kelihatan! | Kaget | Nadia mendekap HP dan mundur dari laptopnya, empat kotak PIN terbuka satu per satu | H1, Muse Image 2.0 | PIN-KU KETAHUAN?! · 5 2 8 0 · PIN contoh · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:03,5–0:07,7 | Layarnya memang nggak kelihatan. Jempolnya yang kelihatan. | Pelan, seperti membuka rahasia | Nadia mengetik di HP, yang tampak cuma punggung HP dan jempolnya. Garis kuning mengikuti gerak jempol | H2, Muse Image 2.0 | YANG KELIHATAN CUMA JEMPOLNYA |
+| 3 | 0:07,7–0:10,2 | Ini lagi rame sejak pertengahan Desember. | Santai, membawa kabar | Lembar kalender 16 Desember 2026, kartu video di belakangnya | Animasi | LAGI RAME · DES 2026, 16 · ilustrasi |
+| 4 | 0:10,2–0:12,6 | Lima video orang ngetik PIN dikasih ke AI | Menghitung | Lima kartu video digambar ulang, semuanya cuma punggung HP | Animasi | 5 VIDEO, PIN 4 ANGKA |
+| 5 | 0:12,6–0:16,6 | baru dari pembuat ChatGPT. Katanya, empat ketebak. | Tekan di "katanya" | Empat dari lima kartu menyala merah | Animasi | 4 DARI 5 KETEBAK? · GPT-6.3 Astra. Tes perusahaan Intelligence, 16 Desember 2026 |
+| 6 | 0:16,6–0:21,3 | Serem? Bentar. Tiap video, AI-nya boleh nebak sepuluh kali. | Mengerem, seperti menahan bahu teman | Kata besar "Serem?" lalu "Bentar...", kemudian daftar 10 tebakan, satu dilingkari | Animasi | SEREM? · BENTAR... · 1 VIDEO = 10 TEBAKAN · contoh daftar tebakan |
+| 7 | 0:21,3–0:24,6 | Videonya cuma lima. Cara ngetesnya juga nggak dibuka. | Datar, menyebut fakta | Angka 5 besar, lalu map CARA TES digembok | Animasi | CUMA 5 VIDEO · CARA TES · NGGAK DIBUKA · dicek 28 Des 2026 |
+| 8 | 0:24,6–0:28,6 | Wartawan The Verge nyoba sendiri. Hasilnya... ngawur. | Jeda di titik-titik, lalu geli | Angka tebakan berjatuhan, semuanya dicoret | Animasi | THE VERGE NYOBA ULANG · NGAWUR · The Verge, lewat The Next Web, 20 Des 2026 · angka contoh |
+| 9 | 0:28,6–0:30,7 | Yang berhasil malah tulisan tangan. | Kejutan | Nadia menulis di balik buku yang berdiri, yang kelihatan cuma ujung pulpennya | H3, Muse Image 2.0 | YANG BERHASIL: TULISAN TANGAN |
+| 10 | 0:30,7–0:34,3 | Kertasnya disembunyiin, AI baca dari gerak pulpennya! | Takjub | Kamera mendekat, tulisan kuning muncul di atas kepala Nadia | H3 | DARI GERAK PULPENNYA! · beli telur · tulisan contoh |
+| 11 | 0:34,3–0:38,3 | Jadi takutnya secukupnya aja. Tapi nutupnya sekalian. | Opini akun ini, sambil senyum | Nadia mengerudungi kepala dan HP-nya dengan kardigan | H4, Muse Image 2.0 | TAKUT SECUKUPNYA, NUTUPNYA SEKALIAN |
+| 12 | 0:38,3–0:40,8 | Selama ini yang kamu tutupin layarnya, kan? | Mengajak mengingat | Kembali ke Nadia yang mengetik, gembok hijau di HP, tangannya dilingkari merah | H2 | LAYAR ✓ · TANGAN ? |
+| 13 | 0:40,8–0:43,0 | Mulai sekarang, tangannya juga. | Mantap | Telapak kiri Nadia jadi atap di atas HP | H5, Muse Image 2.0 | TANGANNYA JUGA |
+| 14 | 0:43,0–0:45,9 | Login m-banking, pakai sidik jari atau wajah. | Langkah demi langkah | Jempol menempel di layar gelap, cahaya hijau menyala | H6, Muse Image 2.0 | 1. LOGIN: SIDIK JARI ATAU WAJAH |
+| 15 | 0:45,9–0:49,8 | Transfer biasanya tetap minta PIN, jadi tutupin tangan yang ngetik. | Jelas | Kamera mendekat ke telapak tangan yang jadi atap | H5 | 2. NGETIK PIN: TUTUPIN TANGANNYA |
+| 16 | 0:49,8–0:52,0 | Lagi video call? Tutup dulu kameranya. | Ringan | Jari menggeser penutup kamera laptop | H7, Muse Image 2.0 | 3. VIDEO CALL: TUTUP KAMERANYA |
+| 17 | 0:52,0–0:55,0 | Simpan video ini sebelum buka m-banking lagi. | Hangat, mengajak | Kamera mundur pelan, ikon simpan jatuh | H7 | SIMPAN DULU SEBELUM BUKA M-BANKING · @aikepake |
+| 18 | 0:55,0–0:59,2 | Karena yang ngintip sekarang... belum tentu lihat layarmu. | Pelan. Menyambung ke awal | Kembali ke gambar pembuka, kotak PIN tertutup lagi satu per satu, bingkai akhirnya sama dengan detik 0 | H1 | BELUM TENTU LIHAT LAYARMU · PIN-KU KETAHUAN?! |
+
+**Gambar yang diedit sekali lagi:** H2 dan H7. Di H2 jempolnya tertutup HP, padahal VO bilang "jempolnya yang kelihatan". Di H7 lubang kameranya masih terbuka, padahal VO bilang ditutup.
+```
+H2: Edit @Image1: change only the phone and the hand that holds it. The phone is now turned sideways about 45 degrees toward the window, so we see its plain dark grey back and its thin left edge, and we never see the screen. Her right thumb reaches around that edge to type on the hidden screen, and the tip of the thumb with its nail is clearly visible sticking out above the edge of the phone. Her other four fingers rest behind the phone. One natural hand with five fingers. No text, no logo, no camera lens details added. Keep everything else exactly the same: her face, hairstyle, brick-red cardigan, white T-shirt, wooden table, teal backpack with the yellow badge, plant, brass lamp, window blinds, light and framing.
+
+H7: Edit @Image1: the small black camera cover under the fingertip is now closed. Its surface is one solid, plain matte black without any hole, ring or lens, so the webcam is completely covered. Keep everything else exactly the same.
+```
+
+**Cek pengucapan:** pengenal ucapan membaca semua kata sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai" di semua tempat. Saya tidak bisa mendengar langsung, jadi tolong dengarkan sekali, terutama "AI" di sekitar 0:12, 0:19, dan 0:32, "ChatGPT" di 0:14, "The Verge" di 0:25.
+
+**Biaya nyata untuk tiga video:** **13 kredit Higgsfield** (52 gambar Muse 2K, batas 14) dan **1.635 kredit ElevenLabs** (560 untuk 08, 558 untuk 09, 517 untuk 10, batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-10-ai-tebak-pin-dari-gerakan-jari.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-10-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-10/`, lembar tokoh di `tokoh/`.

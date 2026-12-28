@@ -39,12 +39,12 @@ E08 = dict(
  ],
  fakta=[
   ('Selesai pukul 01.00 dikurangi mulai pukul 21.00 jadi minus 20', '[Exceljet](https://exceljet.net/formulas/time-difference-in-hours-as-decimal-value): kalau jam selesai lebih kecil dari jam mulai, hasilnya negatif. Saya uji di LibreOffice: `=(C2-B2)*24` menghasilkan −20'),
-  ('Rumus yang benar menghasilkan 4', 'Exceljet: `=MOD(C2-B2,1)` atau bentuk IF, dikali 24 untuk jam desimal. Saya uji 44 baris (4 contoh dan 40 baris acak, 10 di antaranya lewat tengah malam). Kedua rumus benar di 44 baris, rumus biasa minus di 10 baris itu'),
+  ('Rumus yang benar menghasilkan 4', 'Exceljet: `=MOD(C2-B2,1)` atau bentuk IF, dikali 24 untuk jam desimal. Saya uji di 45 baris contoh dan acak, sebagian lewat tengah malam. Kedua rumus benar di semua baris, rumus biasa minus tiap kali lewat tengah malam'),
   ('"Excel nggak tahu itu udah ganti hari"', 'Selnya cuma berisi jam tanpa tanggal, jadi 01.00 dibaca lebih awal dari 21.00. Exceljet menjelaskan hal yang sama'),
   ('Kadang yang muncul malah #####', 'Exceljet: Excel menampilkan # untuk waktu negatif kalau selnya berformat jam'),
   ('Contoh lembur 4 jam masih wajar', '[iNews, 10 Nov 2026](https://www.rctiplus.com/news/detail/inews/5513345/uu-pelindungan-ketenagakerjaan--waktu-kerja-40-jam--lembur-maksimal-4-jam-sehari): UU 27/2026 Pasal 116, lembur paling lama 4 jam sehari dan 18 jam seminggu. Tidak disebut di VO'),
   ('Gemini bisa dipakai gratis, ada batas pakainya', '[Bantuan Google](https://support.google.com/gemini/answer/16275805), dicek 27 Des 2026: pengguna tanpa paket mendapat batas standar'),
-  ('Jawaban Gemini untuk perintah di layar', '**[perlu dicek]** Tunggu satu kali uji di HP-mu, lihat bagian 12'),
+  ('Jawaban Gemini untuk perintah di layar', 'Kamu uji di aplikasi Gemini, 28 Des 2026 pukul 12.17 WIB: `=MOD(C2-B2, 1)*24`. Benar di 45 dari 45 baris, lihat bagian 12'),
  ],
  buang=[
   ('Tarif upah lembur.', 'Beda aturan hari kerja dan hari libur. Itu satu video sendiri.'),
@@ -101,7 +101,7 @@ E08 = dict(
   ('Ada yang pulang lewat tengah malam. Hasilnya angka jam.', 'Kalimat "Ada yang pulang lewat tengah malam" distabilo kuning', 'Ada yang pulang lewat tengah malam. Hasilnya angka jam.', 'Tekan di "lewat tengah malam"'),
   ('Kalimat tengah malam itu jangan sampai ketinggalan.', 'Kalimat stabilo membesar memenuhi layar', '**INI KUNCINYA**', 'Tegas'),
   ('AI cuma sepintar cerita yang kamu kasih.', 'H5 mendekat ke wajah Nadia', '**AI CUMA SEPINTAR CERITA YANG KAMU KASIH**', 'Opini akun ini, yakin dan hangat'),
-  ('Rumusnya keluar? Coba dulu di baris Bayu. Harusnya empat.', 'Kartu jawaban Gemini digambar ulang, rumusnya masuk ke D2, hasilnya 4', '**=MOD(C2-B2,1)*24** · hasil **4** ✓ · diganti rumus dari uji di HP-mu', 'Semangat, lalu menunggu hasilnya'),
+  ('Rumusnya keluar? Coba dulu di baris Bayu. Harusnya empat.', 'Kartu jawaban Gemini digambar ulang, rumusnya masuk ke D2, hasilnya 4', '**=MOD(C2-B2,1)*24** · hasil **4** ✓', 'Semangat, lalu menunggu hasilnya'),
   ('Pas? Baru tarik ke bawah. Istirahatnya kurangin sendiri, ya.', 'Gagang sel ditarik turun, kolom D terisi. Catatan kecil muncul di samping', '**BARU TARIK** · untuk lembur di bawah 24 jam · istirahat belum dipotong', 'Puas, lalu mengingatkan'),
   ('Simpan video ini buat rekap lembur bulan ini.', '**H6**: Bayu mengangkat empat jari, Nadia tertawa lega. Ikon simpan jatuh', '**SIMPAN BUAT REKAP AKHIR BULAN** · @aikepake', 'Hangat, mengajak'),
   ('Biar nggak ada lagi yang kerja empat jam... dihitung minus dua puluh.', 'H1 kembali dengan bingkai yang sama. Di kertas, 4 berubah lagi jadi −20', '**4 JAM ≠ −20 JAM**', 'Pelan. Menyambung ke kalimat pertama'),
@@ -158,7 +158,7 @@ Rumus ini cuma buat lembur di bawah 24 jam, dan jam istirahatnya belum dipotong.
 Kasus paling aneh di rekap kantormu apa?
 
 Suara dan gambar di video ini dibuat dengan AI. Datanya cuma contoh.
-Sumber rumus: Exceljet, diuji lagi di 44 baris contoh.
+Sumber rumus: Exceljet, diuji lagi di 45 baris contoh.
 
 #aikepake #rumusexcel #belajarexcel #geminiai #lembur''',
  sematan='Bonus: rumusnya error? Ganti koma jadi titik koma: =MOD(C2-B2;1)*24. Excel ikut pengaturan wilayah komputermu. Kalau yang muncul malah 04:00, ubah format selnya ke Angka.',

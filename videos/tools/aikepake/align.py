@@ -9,11 +9,18 @@ for li, line in enumerate(l for l in open(vo, encoding='utf-8').read().split('\n
     for tok in line.split():
         W.append({'w': tok, 'line': li})
 A = []
-NUM = {'4000': ['empat', 'ribu'], '9000': ['sembilan', 'ribu'], '10': ['sepuluh', 'persen']}
+SATU = ['nol', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam', 'tujuh', 'delapan', 'sembilan', 'sepuluh', 'sebelas']
+def terbilang(k):
+    if k < 12: return [SATU[k]]
+    if k < 20: return [SATU[k-10], 'belas']
+    if k < 100: return [SATU[k//10], 'puluh'] + (terbilang(k % 10) if k % 10 else [])
+    if k < 1000: return (['seratus'] if k < 200 else [SATU[k//100], 'ratus']) + (terbilang(k % 100) if k % 100 else [])
+    return (['seribu'] if k < 2000 else terbilang(k//1000) + ['ribu']) + (terbilang(k % 1000) if k % 1000 else [])
+ADA = {norm(x['w']) for x in W}   # angka yang memang ditulis sebagai angka di naskah dibiarkan
 for s, e, t in json.load(open(asr)):
     n = norm(t)
     if not n: continue
-    parts = NUM.get(n, [n])
+    parts = [n] if n in ADA or not n.isdigit() or len(n) > 6 else terbilang(int(n)) + (['persen'] if '%' in t else [])
     for i, p in enumerate(parts):
         A.append((s+(e-s)*i/len(parts), s+(e-s)*(i+1)/len(parts), p))
 a, b = [norm(x['w']) for x in W], [x[2] for x in A]

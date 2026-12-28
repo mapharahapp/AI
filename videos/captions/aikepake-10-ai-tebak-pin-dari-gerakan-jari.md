@@ -30,7 +30,9 @@ Sumber bonus: [BCA EdukaTips](https://www.bca.co.id/id/informasi/edukatips/2022/
 
 **Judul cadangan:** LAYARMU KETUTUP. JEMPOLMU?
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-10-A.png` dan `aikepake-10-B.png`. Saran: A.
+
+**Video dan subtitle:** `video/aikepake-10-ai-tebak-pin-dari-gerakan-jari.mp4` dan `video/aikepake-10-ai-tebak-pin-dari-gerakan-jari.srt`.
 
 **Jadwal:** Selasa 29 Desember 2026, 17.00–18.00 WIB.
 

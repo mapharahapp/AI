@@ -16,7 +16,7 @@ Rumus ini cuma buat lembur di bawah 24 jam, dan jam istirahatnya belum dipotong.
 Kasus paling aneh di rekap kantormu apa?
 
 Suara dan gambar di video ini dibuat dengan AI. Datanya cuma contoh.
-Sumber rumus: Exceljet, diuji lagi di 44 baris contoh.
+Sumber rumus: Exceljet, diuji lagi di 45 baris contoh.
 
 #aikepake #rumusexcel #belajarexcel #geminiai #lembur
 ```
@@ -29,7 +29,9 @@ Sumber bonus: [Microsoft](https://learn.microsoft.com/en-us/office/troubleshoot/
 
 **Judul cadangan:** EXCEL NGIRA KAMU PULANG SEBELUM BERANGKAT
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** A dan B sudah jadi, `sampul/flyer-carousel/aikepake-08-A.png` dan `aikepake-08-B.png`. Saran: A.
+
+**Video dan subtitle:** `video/aikepake-08-rumus-excel-lembur-lewat-tengah-malam-ai.mp4` dan `video/aikepake-08-rumus-excel-lembur-lewat-tengah-malam-ai.srt`.
 
 **Jadwal:** Selasa 29 Desember 2026, 07.00–08.00 WIB.
 
