@@ -48,7 +48,7 @@ E11 = dict(
   ('AI **sering** nebak, bukan selalu', 'PCWorld mencatat ChatGPT kadang bertanya sendiri tanpa disuruh. Karena itu VO memakai kata "sering"'),
   ('Restoran yang disebut bisa saja sudah tutup', SALAH),
   ('Gemini bisa dipakai gratis, ada batasnya', GEM),
-  ('Pertanyaan yang dibacakan di VO: kota, tanggal, pedas', '**[perlu dicek]** menunggu uji di HP-mu, lihat bagian 12. Kata-katanya nanti disamakan dengan jawaban aslinya'),
+  ('Gemini bertanya balik soal kota, budget, dan tanggal', 'Kamu uji di aplikasi Gemini, 29 Des 2026 pukul 09.25 WIB. Dia menanyakan lima hal: lokasi, jenis makanan, budget, waktu acara, dan fasilitas'),
  ],
  buang=[
   ('"Hasilnya pasti lebih bagus."', 'Yang diuji media cuma pengalaman penulisnya, bukan penelitian.'),
@@ -82,12 +82,12 @@ E11 = dict(
   '[curious] Nah, kamu juga sering gitu ke AI. Kamu ketik di Gemini, carikan tempat makan buat dua puluh orang. Kotanya mana, tanggalnya kapan, budgetnya berapa, nggak disebut. [dramatic] Ya dia sering nebak. Terus kita yang ngomel.',
   '[dramatic] AI itu bukan dukun. Anggap aja karyawan baru. Pintar, tapi belum kenal kamu.',
   '[excited] Makanya tambahin satu kalimat di ujungnya: kalau ada yang belum jelas, tanya dulu, jangan nebak.',
-  '[curious] Sekarang dia yang nanya. Kota mana? Tanggal berapa? Ada yang nggak makan pedas? Kamu jawab, baru minta tiga pilihan.',
+  '[curious] Sekarang dia yang nanya. Kota mana? Budget berapa? Tanggal berapa? Kamu jawab, baru minta tiga pilihan.',
   '[dramatic] Restorannya tetap kamu telepon dulu, ya. Tempatnya bisa aja udah tutup, AI-nya tetap yakin.',
   '[excited] Simpan kalimatnya, tempel di perintahmu berikutnya.',
   '[curious] Eh, Bayu... sekalian cariin tempat minumnya, ya.',
  ],
- vo_catatan='Kalau hasil rekamannya lewat 80 detik, buang "Ada yang nggak makan pedas?". Yang tidak boleh dibuang: "Restorannya tetap kamu telepon dulu" dan kalimat terakhir, karena kalimat itu yang menyambung ke awal.\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "budgetnya" ditulis **bajetnya** kalau salah baca. Subtitle memakai angka: 20 orang, 3 pilihan.',
+ vo_catatan='Kalau hasil rekamannya lewat 80 detik, buang "Pintar, tapi belum kenal kamu". Yang tidak boleh dibuang: "Restorannya tetap kamu telepon dulu" dan kalimat terakhir, karena kalimat itu yang menyambung ke awal.\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "budgetnya" ditulis **bajetnya** kalau salah baca. Subtitle memakai angka: 20 orang, 3 pilihan.',
  shots=[
   ('Kan Bapak sendiri yang bilang: tempat makan buat dua puluh orang!', '**H1** memenuhi layar: meja Pak Yudi terkubur kotak bekal, Bayu menyodorkan satu lagi', '**"KAN BAPAK YANG BILANG!"** · kecil "gambar AI, ilustrasi"', 'Membela diri, polos, agak tersinggung'),
   ('Padahal Pak Yudi cuma mau pesan restoran, makan siang akhir tahun sekantor.', '**H2**: Pak Yudi melambaikan tangan asal-asalan, Bayu mencatat. Balon pikiran berisi meja restoran digambar lewat kode', '**MAKSUDNYA: RESTORAN**', 'Santai, mulai bercerita'),
@@ -101,7 +101,7 @@ E11 = dict(
   ('Pintar, tapi belum kenal kamu.', 'H6 mendekat ke wajah Bayu', '**PINTAR ✓ · KENAL KAMU ✗**', 'Hangat'),
   ('Makanya tambahin satu kalimat di ujungnya:', 'Chat yang tadi kembali, kursor berkedip di ujung kalimat', '**TAMBAHIN INI DI UJUNGNYA**', 'Mengajak'),
   ('kalau ada yang belum jelas, tanya dulu, jangan nebak.', 'Kalimat diketik lalu distabilo kuning', '**Kalau ada yang belum jelas, tanya dulu, jangan nebak.** · kecil "Gemini gratis bisa, ada batas pakai"', 'Pelan, supaya bisa disalin'),
-  ('Sekarang dia yang nanya. Kota mana? Tanggal berapa? Ada yang nggak makan pedas?', 'Kartu jawaban Gemini digambar ulang, pertanyaan muncul satu per satu. H6 kecil di pojok, tangannya terangkat', 'Pertanyaan disamakan dengan hasil uji di HP-mu', 'Seperti karyawan baru yang rajin'),
+  ('Sekarang dia yang nanya. Kota mana? Budget berapa? Tanggal berapa?', 'Kartu jawaban Gemini digambar ulang, lima pertanyaannya muncul satu per satu. H6 kecil di pojok, tangannya terangkat', '**1. Lokasi? 2. Jenis makanan? 3. Budget? 4. Hari dan tanggal? 5. Fasilitas?** · kecil "jawaban Gemini, dipendekkan"', 'Seperti karyawan baru yang rajin'),
   ('Kamu jawab, baru minta tiga pilihan.', 'Kotak kota, tanggal, dan budget terisi hijau, tiga kartu restoran tanpa nama turun', '**JAWAB → MINTA 3 PILIHAN**', 'Puas'),
   ('Restorannya tetap kamu telepon dulu, ya.', '**H7**: Pak Yudi menelepon dengan serius', '**TELEPON DULU**', 'Mengingatkan teman'),
   ('Tempatnya bisa aja udah tutup, AI-nya tetap yakin.', 'Satu kartu restoran berubah abu-abu dan dapat tanda "TUTUP", padahal di atasnya masih ada centang', '**AI BISA SALAH, DAN TETAP YAKIN**', 'Datar, agak geli'),
@@ -136,16 +136,14 @@ E11 = dict(
   ('10 prompt Muse, 2 hasil per prompt (dua di antaranya lembar baju baru)', '5 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP-mu (sekali, sekitar 2 menit)
-Buka Gemini, buat **chat baru**, tempel kalimat ini, lalu kirim tangkapan layar jawabannya:
+ uji='''### Hasil uji di HP-mu: LOLOS (29 Des 2026, 09.25 WIB)
+Perintah yang dites:
 ```
 Carikan tempat makan buat 20 orang. Kalau ada yang belum jelas, tanya dulu, jangan nebak.
 ```
-Kalau sempat, buat satu chat baru lagi tanpa kalimat kedua, supaya bedanya kelihatan:
-```
-Carikan tempat makan buat 20 orang.
-```
-Yang saya cek: apakah Gemini benar-benar bertanya balik, dan apa saja pertanyaannya. Adegan 13 dan VO-nya akan disamakan dengan jawaban di HP-mu. Kalau ternyata tidak bertanya, kalimatnya saya ganti sebelum direkam.''',
+Gemini tidak langsung menyebut restoran. Dia bertanya lima hal dulu: lokasi, jenis makanan, budget, waktu acara, dan fasilitas. VO dan adegan 13 sudah disamakan.
+
+**Penting saat produksi:** jawaban aslinya menyebut nama kota, kemungkinan dari lokasi HP atau akunmu. Nama kota itu tidak boleh muncul di video, caption, atau berkas mana pun. Di layar cukup ditulis "Lokasi?".''',
  jawab=[
   ('Di ChatGPT bisa juga?', 'Bisa. Kalimatnya sama saja, tidak terikat satu aplikasi.'),
   ('Kok dia tetap langsung jawab?', 'Kadang begitu. Balas saja: "Tanya dulu apa yang kurang jelas sebelum jawab."'),
@@ -167,8 +165,8 @@ Suara dan gambar di video ini dibuat dengan AI. Ceritanya ilustrasi.
 Sumber: panduan Anthropic dan Google, percobaan PCWorld.
 
 #aikepake #geminiai #chatgpt #tipsai #karyawan''',
- sematan='Bonus: kalau pertanyaannya kebanyakan, tambahin batasnya: "Tanya maksimal 3 hal yang paling penting, satu per satu." Jadi kamu nggak merasa lagi isi formulir.',
- sematan_sumber='pola yang sama dengan [PCWorld](https://www.pcworld.com/article/3093921/add-this-one-line-to-your-ai-prompts-for-faster-better-answers.html) ("Ask me 5 clarifying questions first"), jumlahnya diganti. Ikut diuji di HP-mu sebelum disematkan.',
+ sematan='Bonus: waktu dites, Gemini nanya 5 hal: lokasi, jenis makanan, budget, hari dan jamnya, sama fasilitas (parkir, ruang privat). Catat lima itu, sekalian kepakai waktu kamu telepon restorannya.',
+ sematan_sumber='hasil uji di aplikasi Gemini, 29 Des 2026 pukul 09.25 WIB.',
  cadangan='20 KOTAK BEKAL, 0 RESTORAN',
 )
 
@@ -198,7 +196,7 @@ E12 = dict(
  bedah=[
   ('Emosi', 'kesal ke pembelinya, kasihan ke penjualnya, lalu lega.'),
   ('Rasa penasaran', 'ditolak takut kehilangan, diterima rugi. Terus gimana?'),
-  ('Tiga kejutan', 'pesanan besar ternyata nombok Rp105.000, chat yang diketik lalu dihapus, dan larangan menyebut modal.'),
+  ('Tiga kejutan', 'pesanan besar ternyata nombok Rp105.000, larangan menyebut modal, dan jawaban AI yang ternyata masih harus dihitung ulang.'),
   ('Alasan disimpan', 'dibutuhkan lagi tiap ada yang menawar.'),
   ('Celah yang kita isi', 'video lain membuat penonton marah bareng. Kita memberi kalimat balasannya.'),
  ],
@@ -212,9 +210,10 @@ E12 = dict(
   ('Tiap kotak nombok Rp3.500', 'Hitungan contoh: modal Rp11.000 dikurangi tawaran Rp7.500'),
   ('30 kotak nombok Rp105.000', 'Rp3.500 × 30. Dihitung ulang dengan komputer'),
   ('Rp13.500 masih untung', 'Rp2.500 per kotak, Rp75.000 untuk 30 kotak. Harga normal untung Rp120.000'),
-  ('AI bisa salah hitung', SALAH + '. Jadi angkanya disuruh cek lagi'),
+  ('Paket hemat Rp10.000 lebih rendah dari modal isi lengkap', 'Jawaban Gemini di HP-mu menawarkan Rp10.000, padahal modalnya Rp11.000. Masih bisa untung kalau isinya dikurangi, jadi modalnya harus dihitung ulang'),
+  ('AI bisa salah, jangan langsung dikirim', SALAH),
   ('Gemini bisa dipakai gratis, ada batasnya', GEM),
-  ('Isi balasan yang tampil di layar', '**[perlu dicek]** menunggu uji di HP-mu, lihat bagian 12'),
+  ('Isi balasan yang tampil di layar', 'Kamu uji di aplikasi Gemini, 29 Des 2026 pukul 09.26 WIB, lihat bagian 12'),
  ],
  buang=[
   ('"Pembelinya pasti jadi beli."', 'Tidak ada yang bisa menjamin itu.'),
@@ -239,22 +238,22 @@ E12 = dict(
   ('Hook', '1', 'Bu Erna menawar setengah harga sambil "membelah" tumpukan nasi kotak'),
   ('Latar belakang', '2–4', 'Harga Rp15.000, modal Rp11.000, ditawar Rp7.500 untuk malam tahun baru'),
   ('Permasalahan', '5–10', 'Kelihatan rezeki, ternyata nombok Rp105.000. Mau menolak tapi sungkan'),
-  ('Solusi', '11–21', 'Gemini menulis balasannya, modal dirahasiakan, dua pilihan, angkanya dicek'),
-  ('CTA dan akhir', '22', 'Simpan balasannya, lalu kalimat terakhir menyambung ke teriakan Bu Erna'),
+  ('Solusi', '11–22', 'Gemini menulis balasannya, modal dirahasiakan. Paket hematnya ternyata di bawah modal, jadi dihitung ulang dulu'),
+  ('CTA dan akhir', '23', 'Simpan balasannya, lalu kalimat terakhir menyambung ke teriakan Bu Erna'),
  ],
  vo=[
   '[angry] Saya pesan tiga puluh kotak! Masa nggak bisa setengah harga?!',
   '[curious] Rani jualan nasi kotak. Harganya lima belas ribu, modalnya sebelas ribu. Bu Erna nawar tujuh ribu lima ratus, buat malam tahun baru.',
   '[curious] Tiga puluh kotak, kayaknya rezeki nomplok. [dramatic] Coba hitung. Tiap kotak nombok tiga ribu lima ratus. Kali tiga puluh... seratus lima ribu. Makin laris, makin tekor.',
-  '[curious] Mau nolak, nggak enak. Ngetik maaf, dihapus. Ngetik lagi, dihapus lagi.',
+  '[curious] Mau nolak, nggak enak. Ngetik maaf, dihapus lagi.',
   '[excited] Suruh Gemini yang nulis. Pembeli minta tiga puluh nasi kotak, tujuh ribu lima ratus. Harga normalku lima belas ribu, modalku sebelas ribu. Tulis balasan yang ramah: tolak harganya, tawarkan dua pilihan yang tetap untung. Jangan sebut modalku.',
   '[dramatic] Yang terakhir itu wajib. Sekali modalmu kebaca, nawarnya mulai dari situ.',
-  '[curious] Jadinya kira-kira gini. Isi lengkap, tiga belas ribu lima ratus. Atau paket hemat, isinya lebih sederhana. Ibu pilih yang mana?',
-  '[dramatic] Angkanya cek lagi pakai kalkulator. AI juga bisa salah hitung.',
+  '[curious] Ini jawabannya. Isi lengkap, tiga belas ribu lima ratus. Atau paket hemat, sepuluh ribu. Opsi mana yang paling cocok?',
+  '[dramatic] Eits, sepuluh ribu itu di bawah modal tadi. Hitung dulu modal paket hematnya, baru kirim.',
   '[curious] Kalau Bu Erna tetap pergi, ya sudah. Ramah itu gratis. Nasinya nggak.',
   '[excited] Simpan balasannya. [dramatic] Soalnya besok bisa aja ada yang datang terus bilang...',
  ],
- vo_catatan='Kalau hasil rekamannya lewat 85 detik, buang "Ngetik lagi, dihapus lagi". Yang tidak boleh dibuang: "Jangan sebut modalku" dan "Angkanya cek lagi pakai kalkulator".\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. Subtitle memakai angka: 30 kotak, Rp15.000, Rp11.000, Rp7.500, Rp105.000.',
+ vo_catatan='Kalau hasil rekamannya lewat 85 detik, buang "Makin laris, makin tekor". Yang tidak boleh dibuang: "Jangan sebut modalku" dan "Hitung dulu modal paket hematnya".\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. Subtitle memakai angka: 30 kotak, Rp15.000, Rp11.000, Rp7.500, Rp105.000.',
  shots=[
   ('Saya pesan tiga puluh kotak! Masa nggak bisa setengah harga?!', '**H1** memenuhi layar: tangan Bu Erna seperti mau membelah tumpukan nasi kotak, Rani memeluknya', 'Label harga robek dua: ~~Rp15.000~~ **Rp7.500?!** · kecil "gambar AI, ilustrasi"', 'Tidak terima, sedikit berlebihan supaya lucu'),
   ('Rani jualan nasi kotak.', '**H2**: Rani menata ayam ke kotak', '**NASI KOTAK RANI**', 'Hangat'),
@@ -265,16 +264,17 @@ E12 = dict(
   ('Kali tiga puluh... seratus lima ribu.', '**H3**: Rani menarik kantong celemeknya yang kosong, angka merah jatuh di atasnya', '3.500 × 30 = **NOMBOK Rp105.000**', 'Jeda di titik-titik, lalu datar'),
   ('Makin laris, makin tekor.', 'H3 mendekat ke dua kantong kosong', '**MAKIN LARIS, MAKIN TEKOR**', 'Pahit tapi lucu'),
   ('Mau nolak, nggak enak.', '**H4**: Rani menggigit bibir di depan HP', '**NGGAK ENAK NOLAKNYA**', 'Jujur, pelan'),
-  ('Ngetik maaf, dihapus. Ngetik lagi, dihapus lagi.', 'Kolom chat: kata "Maaf Bu" diketik lalu terhapus, dua kali', 'Maaf Bu, ~~Maaf Bu,~~', 'Cepat, menyindir diri sendiri'),
+  ('Ngetik maaf, dihapus lagi.', 'Kolom chat: kata "Maaf Bu" diketik lalu terhapus', 'Maaf Bu, ~~Maaf Bu,~~', 'Cepat, menyindir diri sendiri'),
   ('Suruh Gemini yang nulis.', 'Kolom chat yang gagal tadi digeser pergi, layar Gemini masuk', '**BIAR GEMINI YANG NULIS**', 'Semangat'),
   ('Pembeli minta tiga puluh nasi kotak, tujuh ribu lima ratus.', 'Layar Gemini digambar ulang, kalimat diketik mengikuti suara', '**KETIK INI:** Pembeli minta 30 nasi kotak, Rp7.500 per kotak. · kecil "Gemini gratis bisa, ada batas pakai"', 'Pelan, supaya bisa disalin'),
   ('Harga normalku lima belas ribu, modalku sebelas ribu.', 'Ketikan berlanjut', 'Harga normalku Rp15.000, modalku Rp11.000.', 'Pelan'),
   ('Tulis balasan yang ramah: tolak harganya, tawarkan dua pilihan yang tetap untung.', 'Ketikan berlanjut, "dua pilihan" menyala', 'Tulis balasan yang ramah: tolak harganya, tawarkan dua pilihan yang tetap untung.', 'Pelan, tekan di "dua pilihan"'),
   ('Jangan sebut modalku. Yang terakhir itu wajib.', '**H5**: Rani menaruh telunjuk di bibir, HP ditutup di dada', '**JANGAN SEBUT MODALKU**, distabilo kuning', 'Seperti membisikkan rahasia, tapi suara penuh'),
   ('Sekali modalmu kebaca, nawarnya mulai dari situ.', 'Label "Modal Rp11.000" terbuka, penggeser harga langsung turun ke dekatnya', '**MODAL KEBACA = DITAWAR LAGI**', 'Tegas'),
-  ('Jadinya kira-kira gini. Isi lengkap, tiga belas ribu lima ratus.', '**H6**: dua nasi kotak berdampingan. Yang kiri menyala, balon chat balasan muncul di atasnya', '**1. ISI LENGKAP Rp13.500** · "contoh"', 'Ramah, seperti membalas pembeli'),
-  ('Atau paket hemat, isinya lebih sederhana. Ibu pilih yang mana?', 'H6 bergeser ke kotak kanan, tanda tanya muncul di tengah', '**2. PAKET HEMAT** · Ibu pilih yang mana? · kecil "hitung dulu modal paket hematnya"', 'Ramah dan mantap'),
-  ('Angkanya cek lagi pakai kalkulator. AI juga bisa salah hitung.', '**H7**: Rani membandingkan HP dengan kalkulator', '13.500 − 11.000 = **+2.500** ✓', 'Mengingatkan teman'),
+  ('Ini jawabannya. Isi lengkap, tiga belas ribu lima ratus.', '**H6**: dua nasi kotak berdampingan. Yang kiri menyala, balon chat balasan muncul di atasnya', '**1. ISI LENGKAP Rp13.500** · kecil "jawaban Gemini, dipendekkan"', 'Ramah, seperti membalas pembeli'),
+  ('Atau paket hemat, sepuluh ribu. Opsi mana yang paling cocok?', 'H6 bergeser ke kotak kanan, tanda tanya muncul di tengah', '**2. PAKET HEMAT Rp10.000** · nasi, lauk utama, sambal atau lalapan', 'Ramah dan mantap'),
+  ('Eits, sepuluh ribu itu di bawah modal tadi.', '**H7**: Rani membandingkan HP dengan kalkulator, alisnya naik', '10.000 − 11.000 = **−1.000?!**', 'Kaget di "eits"'),
+  ('Hitung dulu modal paket hematnya, baru kirim.', 'Dua hitungan berdampingan. Isi lengkap dapat centang, paket hemat masih kosong', 'Isi lengkap: 13.500 − 11.000 = **+2.500** ✓ · Paket hemat: 10.000 − **?**', 'Mengingatkan teman'),
   ('Kalau Bu Erna tetap pergi, ya sudah.', '**H8**: Bu Erna berjalan pergi, Rani melambaikan tangan', '**YA SUDAH**', 'Lega, ringan'),
   ('Ramah itu gratis. Nasinya nggak.', 'H8 mendekat ke senyum Rani', '**RAMAH ITU GRATIS. NASINYA NGGAK.**', 'Opini akun ini, yakin dan hangat'),
   ('Simpan balasannya. Soalnya besok bisa aja ada yang datang terus bilang...', 'Balasan lengkap memenuhi layar dan ikon simpan jatuh. Di potongan akhir, bayangan Bu Erna masuk lagi dari kiri', '**SIMPAN SEBELUM ADA YANG NAWAR** · @aikepake', 'Mengajak, lalu menggantung. Menyambung ke kalimat pertama'),
@@ -283,16 +283,16 @@ E12 = dict(
   'Semua adegan bertokoh diberi tulisan **"gambar AI, ilustrasi"**, semua harga diberi **"contoh"**.',
   'Tidak ada uang rupiah di gambar. Angka dan label harga dibuat lewat kode.',
   'Bu Erna dibuat lucu, bukan jahat. Tidak ada merek di tas atau kacamatanya.',
-  'Balasan di adegan 17 dan 18 nanti diambil dari jawaban Gemini di HP-mu, dipendekkan tanpa mengubah maksudnya.',
+  'Balasan di adegan 17 dan 18 diambil dari jawaban Gemini di HP-mu, dipendekkan tanpa mengubah maksudnya.',
   LABEL,
  ],
  lembar='2. **Buat dulu dua lembar tokoh**: CS-RANI 2 (baju baru, acuannya lembar lama) dan CS-BU ERNA (tokoh baru). Dapur kosongnya (LOC-DAPUR) sudah pernah dibuat untuk video 02 dan 07, ambil dari riwayat Higgsfield-mu. CS-RANI 2 dipakai lagi di video 13.',
  penanda='**Rani** tetap berikat kepala kuning, sekarang bercelemek merah bata dengan dua kantong. **Bu Erna** berkacamata hitam di atas kepala, blus ungu, tas emas di siku kiri.',
  shopee_judul='ADA (paling kuat dari tiga video)',
  shopee=[
-  ('**Kotak nasi kertas** (paling cocok)', 'Adegan 1, 2, 17, 18, dan 20', '`kotak nasi kraft tutup mika`, `lunch box kertas isi 50`'),
+  ('**Kotak nasi kertas** (paling cocok)', 'Adegan 1, 2, 17, 18, dan 21', '`kotak nasi kraft tutup mika`, `lunch box kertas isi 50`'),
   ('**Capitan makanan**', 'Adegan 2', '`capitan makanan stainless`'),
-  ('Kalkulator meja', 'Adegan 19', '`kalkulator meja 12 digit`'),
+  ('Kalkulator meja', 'Adegan 19 dan 20', '`kalkulator meja 12 digit`'),
   ('Stiker label usaha', 'Tidak tampil, cocok untuk Story', '`stiker label nasi kotak custom`'),
  ],
  shopee_catatan=['Penontonnya penjual makanan yang memang butuh kemasan, jadi produk pertama paling masuk akal ditaruh di bio atau Story.'],
@@ -309,12 +309,14 @@ E12 = dict(
   ('10 prompt Muse, 2 hasil per prompt (dua di antaranya lembar tokoh)', '5 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP-mu (sekali, sekitar 1 menit)
-Buka Gemini, buat **chat baru**, tempel kalimat ini, lalu kirim tangkapan layar jawabannya:
-```
-Pembeli minta 30 nasi kotak, Rp7.500 per kotak. Harga normalku Rp15.000, modalku Rp11.000. Tulis balasan yang ramah: tolak harganya, tawarkan dua pilihan yang tetap untung. Jangan sebut modalku.
-```
-Yang saya cek: modalnya tidak bocor di balasan, dua pilihannya memang masih untung, dan harganya masuk akal. Angka di adegan 17 dan 18 serta VO-nya akan disamakan dengan jawaban di HP-mu.''',
+ uji='''### Hasil uji di HP-mu: LOLOS, dengan satu temuan (29 Des 2026, 09.26 WIB)
+Perintah yang dites sama persis dengan yang tampil di layar. Jawaban Gemini:
+- Menolak Rp7.500 dengan ramah. Angka modal Rp11.000 tidak disebut.
+- Pilihan 1: isi lengkap **Rp13.500**, untung Rp2.500 per kotak.
+- Pilihan 2: paket hemat **Rp10.000**, isinya nasi, lauk utama porsi ekonomis, dan sambal atau lalapan.
+- Ditutup dengan pertanyaan, opsi mana yang paling cocok.
+
+**Temuannya:** Rp10.000 lebih rendah dari modal isi lengkap. Bisa tetap untung kalau modal paket hematnya di bawah itu, tapi Gemini tidak mengingatkan. Jadi adegan 19 dan 20 sekarang memakai temuan ini.''',
  jawab=[
   ('Terus kalau pembelinya kabur gimana?', 'Bisa saja. Tapi di contoh ini, kalau diterima kamu nombok Rp105.000.'),
   ('Paket hemat isinya apa?', 'Terserah kamu, asal disebut jelas ke pembeli dan modalnya dihitung ulang.'),
@@ -328,7 +330,9 @@ Padahal kalau modalnya Rp11.000 dan ditawar Rp7.500, tiap kotak nombok Rp3.500. 
 Ketik ini di Gemini, versi gratisnya bisa:
 "Pembeli minta 30 nasi kotak, Rp7.500 per kotak. Harga normalku Rp15.000, modalku Rp11.000. Tulis balasan yang ramah: tolak harganya, tawarkan dua pilihan yang tetap untung. Jangan sebut modalku."
 
-Ganti angkanya pakai punyamu. Nama dan nomor pembeli nggak usah ikut ditempel, dan hasil hitungannya cek lagi pakai kalkulator.
+Jangan langsung dikirim, ya. Di contoh ini Gemini nawarin paket hemat Rp10.000, padahal modal isi lengkapnya Rp11.000. Isinya harus dikurangi dan modalnya dihitung ulang dulu.
+
+Ganti angkanya pakai punyamu, dan nama atau nomor pembeli nggak usah ikut ditempel.
 
 Tawaran paling sadis yang pernah kamu terima berapa?
 

@@ -11,7 +11,9 @@ Padahal kalau modalnya Rp11.000 dan ditawar Rp7.500, tiap kotak nombok Rp3.500. 
 Ketik ini di Gemini, versi gratisnya bisa:
 "Pembeli minta 30 nasi kotak, Rp7.500 per kotak. Harga normalku Rp15.000, modalku Rp11.000. Tulis balasan yang ramah: tolak harganya, tawarkan dua pilihan yang tetap untung. Jangan sebut modalku."
 
-Ganti angkanya pakai punyamu. Nama dan nomor pembeli nggak usah ikut ditempel, dan hasil hitungannya cek lagi pakai kalkulator.
+Jangan langsung dikirim, ya. Di contoh ini Gemini nawarin paket hemat Rp10.000, padahal modal isi lengkapnya Rp11.000. Isinya harus dikurangi dan modalnya dihitung ulang dulu.
+
+Ganti angkanya pakai punyamu, dan nama atau nomor pembeli nggak usah ikut ditempel.
 
 Tawaran paling sadis yang pernah kamu terima berapa?
 

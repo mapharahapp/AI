@@ -23,9 +23,9 @@ Sumber: panduan Anthropic dan Google, percobaan PCWorld.
 
 **Komentar tersemat (bonus yang sudah dicek):**
 ```
-Bonus: kalau pertanyaannya kebanyakan, tambahin batasnya: "Tanya maksimal 3 hal yang paling penting, satu per satu." Jadi kamu nggak merasa lagi isi formulir.
+Bonus: waktu dites, Gemini nanya 5 hal: lokasi, jenis makanan, budget, hari dan jamnya, sama fasilitas (parkir, ruang privat). Catat lima itu, sekalian kepakai waktu kamu telepon restorannya.
 ```
-Sumber bonus: pola yang sama dengan [PCWorld](https://www.pcworld.com/article/3093921/add-this-one-line-to-your-ai-prompts-for-faster-better-answers.html) ("Ask me 5 clarifying questions first"), jumlahnya diganti. Ikut diuji di HP-mu sebelum disematkan.
+Sumber bonus: hasil uji di aplikasi Gemini, 29 Des 2026 pukul 09.25 WIB.
 
 **Judul cadangan:** 20 KOTAK BEKAL, 0 RESTORAN
 

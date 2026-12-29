@@ -2,7 +2,7 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja (cara menyuruh AI, pesan tempat makan kantor)**.
 Tayang: **Rabu 30 Desember 2026, 07.00–08.00 WIB.** Jam berangkat kerja, di minggu kantor sibuk mengurus makan-makan akhir tahun.
-Durasi: **sekitar 66 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Durasi: **sekitar 64 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
 Status: **naskah menunggu persetujuanmu (29 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
 
 ---
@@ -59,7 +59,7 @@ Solusinya **satu kalimat di ujung perintah: "Kalau ada yang belum jelas, tanya d
 | AI **sering** nebak, bukan selalu | PCWorld mencatat ChatGPT kadang bertanya sendiri tanpa disuruh. Karena itu VO memakai kata "sering" |
 | Restoran yang disebut bisa saja sudah tutup | [Bantuan Google](https://support.google.com/gemini/answer/16279220): Gemini "can hallucinate and present inaccurate information as factual" |
 | Gemini bisa dipakai gratis, ada batasnya | [Bantuan Google](https://support.google.com/gemini/answer/16275805): pengguna tanpa paket mendapat batas standar yang diisi ulang tiap 5 jam sampai batas mingguan. Dibaca 29 Des 2026 |
-| Pertanyaan yang dibacakan di VO: kota, tanggal, pedas | **[perlu dicek]** menunggu uji di HP-mu, lihat bagian 12. Kata-katanya nanti disamakan dengan jawaban aslinya |
+| Gemini bertanya balik soal kota, budget, dan tanggal | Kamu uji di aplikasi Gemini, 29 Des 2026 pukul 09.25 WIB. Dia menanyakan lima hal: lokasi, jenis makanan, budget, waktu acara, dan fasilitas |
 
 ### Sengaja tidak dipakai
 - **"Hasilnya pasti lebih bagus."** Yang diuji media cuma pengalaman penulisnya, bukan penelitian.
@@ -101,15 +101,15 @@ Solusinya **satu kalimat di ujung perintah: "Kalau ada yang belum jelas, tanya d
 [curious] Nah, kamu juga sering gitu ke AI. Kamu ketik di Gemini, carikan tempat makan buat dua puluh orang. Kotanya mana, tanggalnya kapan, budgetnya berapa, nggak disebut. [dramatic] Ya dia sering nebak. Terus kita yang ngomel.
 [dramatic] AI itu bukan dukun. Anggap aja karyawan baru. Pintar, tapi belum kenal kamu.
 [excited] Makanya tambahin satu kalimat di ujungnya: kalau ada yang belum jelas, tanya dulu, jangan nebak.
-[curious] Sekarang dia yang nanya. Kota mana? Tanggal berapa? Ada yang nggak makan pedas? Kamu jawab, baru minta tiga pilihan.
+[curious] Sekarang dia yang nanya. Kota mana? Budget berapa? Tanggal berapa? Kamu jawab, baru minta tiga pilihan.
 [dramatic] Restorannya tetap kamu telepon dulu, ya. Tempatnya bisa aja udah tutup, AI-nya tetap yakin.
 [excited] Simpan kalimatnya, tempel di perintahmu berikutnya.
 [curious] Eh, Bayu... sekalian cariin tempat minumnya, ya.
 ```
 
-**144 kata**, perkiraan 66 detik.
+**141 kata**, perkiraan 64 detik.
 
-Kalau hasil rekamannya lewat 80 detik, buang "Ada yang nggak makan pedas?". Yang tidak boleh dibuang: "Restorannya tetap kamu telepon dulu" dan kalimat terakhir, karena kalimat itu yang menyambung ke awal.
+Kalau hasil rekamannya lewat 80 detik, buang "Pintar, tapi belum kenal kamu". Yang tidak boleh dibuang: "Restorannya tetap kamu telepon dulu" dan kalimat terakhir, karena kalimat itu yang menyambung ke awal.
 
 Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "budgetnya" ditulis **bajetnya** kalau salah baca. Subtitle memakai angka: 20 orang, 3 pilihan.
 
@@ -131,12 +131,12 @@ Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
 | 10 | 0:35,6–0:37,9 | Pintar, tapi belum kenal kamu. | H6 mendekat ke wajah Bayu | **PINTAR ✓ · KENAL KAMU ✗** | Hangat |
 | 11 | 0:37,9–0:40,6 | Makanya tambahin satu kalimat di ujungnya: | Chat yang tadi kembali, kursor berkedip di ujung kalimat | **TAMBAHIN INI DI UJUNGNYA** | Mengajak |
 | 12 | 0:40,6–0:44,7 | kalau ada yang belum jelas, tanya dulu, jangan nebak. | Kalimat diketik lalu distabilo kuning | **Kalau ada yang belum jelas, tanya dulu, jangan nebak.** · kecil "Gemini gratis bisa, ada batas pakai" | Pelan, supaya bisa disalin |
-| 13 | 0:44,7–0:50,6 | Sekarang dia yang nanya. Kota mana? Tanggal berapa? Ada yang nggak makan pedas? | Kartu jawaban Gemini digambar ulang, pertanyaan muncul satu per satu. H6 kecil di pojok, tangannya terangkat | Pertanyaan disamakan dengan hasil uji di HP-mu | Seperti karyawan baru yang rajin |
-| 14 | 0:50,6–0:53,4 | Kamu jawab, baru minta tiga pilihan. | Kotak kota, tanggal, dan budget terisi hijau, tiga kartu restoran tanpa nama turun | **JAWAB → MINTA 3 PILIHAN** | Puas |
-| 15 | 0:53,4–0:56,1 | Restorannya tetap kamu telepon dulu, ya. | **H7**: Pak Yudi menelepon dengan serius | **TELEPON DULU** | Mengingatkan teman |
-| 16 | 0:56,1–0:59,7 | Tempatnya bisa aja udah tutup, AI-nya tetap yakin. | Satu kartu restoran berubah abu-abu dan dapat tanda "TUTUP", padahal di atasnya masih ada centang | **AI BISA SALAH, DAN TETAP YAKIN** | Datar, agak geli |
-| 17 | 0:59,7–1:02,5 | Simpan kalimatnya, tempel di perintahmu berikutnya. | Kalimat stabilo memenuhi layar, ikon simpan jatuh | **SIMPAN KALIMAT INI** · @aikepake | Hangat, mengajak |
-| 18 | 1:02,5–1:05,8 | Eh, Bayu... sekalian cariin tempat minumnya, ya. | H2 kembali sebentar, Pak Yudi melambaikan tangan lagi. Lalu **H8**: Bayu datang memeluk botol minum, Pak Yudi menutup muka. Potongan terakhir jatuh pas ke H1 | **TEMPAT MINUM?!** | Santai, tidak sadar salahnya. Menyambung ke kalimat pertama |
+| 13 | 0:44,7–0:49,3 | Sekarang dia yang nanya. Kota mana? Budget berapa? Tanggal berapa? | Kartu jawaban Gemini digambar ulang, lima pertanyaannya muncul satu per satu. H6 kecil di pojok, tangannya terangkat | **1. Lokasi? 2. Jenis makanan? 3. Budget? 4. Hari dan tanggal? 5. Fasilitas?** · kecil "jawaban Gemini, dipendekkan" | Seperti karyawan baru yang rajin |
+| 14 | 0:49,3–0:52,0 | Kamu jawab, baru minta tiga pilihan. | Kotak kota, tanggal, dan budget terisi hijau, tiga kartu restoran tanpa nama turun | **JAWAB → MINTA 3 PILIHAN** | Puas |
+| 15 | 0:52,0–0:54,7 | Restorannya tetap kamu telepon dulu, ya. | **H7**: Pak Yudi menelepon dengan serius | **TELEPON DULU** | Mengingatkan teman |
+| 16 | 0:54,7–0:58,4 | Tempatnya bisa aja udah tutup, AI-nya tetap yakin. | Satu kartu restoran berubah abu-abu dan dapat tanda "TUTUP", padahal di atasnya masih ada centang | **AI BISA SALAH, DAN TETAP YAKIN** | Datar, agak geli |
+| 17 | 0:58,4–1:01,1 | Simpan kalimatnya, tempel di perintahmu berikutnya. | Kalimat stabilo memenuhi layar, ikon simpan jatuh | **SIMPAN KALIMAT INI** · @aikepake | Hangat, mengajak |
+| 18 | 1:01,1–1:04,5 | Eh, Bayu... sekalian cariin tempat minumnya, ya. | H2 kembali sebentar, Pak Yudi melambaikan tangan lagi. Lalu **H8**: Bayu datang memeluk botol minum, Pak Yudi menutup muka. Potongan terakhir jatuh pas ke H1 | **TEMPAT MINUM?!** | Santai, tidak sadar salahnya. Menyambung ke kalimat pertama |
 
 Catatan visual:
 - Semua adegan bertokoh diberi tulisan **"gambar AI, ilustrasi"**, isi chat diberi **"contoh"**.
@@ -346,16 +346,14 @@ Teks alternatif: "Karyawan membawa dua puluh kotak bekal karena bosnya cuma bila
 | 10 prompt Muse, 2 hasil per prompt (dua di antaranya lembar baju baru) | 5 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP-mu (sekali, sekitar 2 menit)
-Buka Gemini, buat **chat baru**, tempel kalimat ini, lalu kirim tangkapan layar jawabannya:
+### Hasil uji di HP-mu: LOLOS (29 Des 2026, 09.25 WIB)
+Perintah yang dites:
 ```
 Carikan tempat makan buat 20 orang. Kalau ada yang belum jelas, tanya dulu, jangan nebak.
 ```
-Kalau sempat, buat satu chat baru lagi tanpa kalimat kedua, supaya bedanya kelihatan:
-```
-Carikan tempat makan buat 20 orang.
-```
-Yang saya cek: apakah Gemini benar-benar bertanya balik, dan apa saja pertanyaannya. Adegan 13 dan VO-nya akan disamakan dengan jawaban di HP-mu. Kalau ternyata tidak bertanya, kalimatnya saya ganti sebelum direkam.
+Gemini tidak langsung menyebut restoran. Dia bertanya lima hal dulu: lokasi, jenis makanan, budget, waktu acara, dan fasilitas. VO dan adegan 13 sudah disamakan.
+
+**Penting saat produksi:** jawaban aslinya menyebut nama kota, kemungkinan dari lokasi HP atau akunmu. Nama kota itu tidak boleh muncul di video, caption, atau berkas mana pun. Di layar cukup ditulis "Lokasi?".
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Di ChatGPT bisa juga?"** Bisa. Kalimatnya sama saja, tidak terikat satu aplikasi.
