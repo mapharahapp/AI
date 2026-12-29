@@ -1,0 +1,168 @@
+1
+00:00:00,040 --> 00:00:01,970
+Saya pesan 30 kotak!
+
+2
+00:00:02,260 --> 00:00:03,930
+Masa nggak bisa setengah harga?!
+
+3
+00:00:04,250 --> 00:00:06,030
+Rani jualan nasi kotak.
+
+4
+00:00:06,240 --> 00:00:08,140
+Harganya Rp15.000,
+
+5
+00:00:08,160 --> 00:00:09,740
+modalnya Rp11.000.
+
+6
+00:00:10,070 --> 00:00:12,260
+Bu Erna nawar Rp7.500,
+
+7
+00:00:12,280 --> 00:00:13,630
+buat malam tahun baru.
+
+8
+00:00:13,690 --> 00:00:16,760
+30 kotak, kayaknya rezeki nomplok.
+
+9
+00:00:16,960 --> 00:00:17,780
+Coba hitung.
+
+10
+00:00:18,020 --> 00:00:20,670
+Tiap kotak nombok Rp3.500.
+
+11
+00:00:20,800 --> 00:00:22,070
+Kali 30...
+
+12
+00:00:22,090 --> 00:00:23,280
+Rp105.000.
+
+13
+00:00:23,510 --> 00:00:25,420
+Makin laris, makin tekor.
+
+14
+00:00:25,550 --> 00:00:27,310
+Mau nolak, nggak enak.
+
+15
+00:00:27,480 --> 00:00:29,550
+Ngetik maaf, dihapus lagi.
+
+16
+00:00:29,590 --> 00:00:31,060
+Suruh Gemini yang nulis.
+
+17
+00:00:31,120 --> 00:00:33,200
+Pembeli minta 30 nasi kotak,
+
+18
+00:00:33,220 --> 00:00:34,670
+Rp7.500.
+
+19
+00:00:34,700 --> 00:00:36,560
+Harga normalku Rp15.000,
+
+20
+00:00:36,580 --> 00:00:38,120
+modalku Rp11.000.
+
+21
+00:00:38,260 --> 00:00:39,670
+Tulis balasan yang ramah:
+
+22
+00:00:39,700 --> 00:00:40,810
+tolak harganya,
+
+23
+00:00:40,830 --> 00:00:43,200
+tawarkan 2 pilihan yang tetap untung.
+
+24
+00:00:43,280 --> 00:00:44,690
+Jangan sebut modalku.
+
+25
+00:00:44,720 --> 00:00:46,400
+Yang terakhir itu wajib.
+
+26
+00:00:46,530 --> 00:00:48,190
+Sekali modalmu kebaca,
+
+27
+00:00:48,210 --> 00:00:49,910
+nawarnya mulai dari situ.
+
+28
+00:00:50,100 --> 00:00:51,200
+Ini jawabannya.
+
+29
+00:00:51,340 --> 00:00:53,850
+Isi lengkap, Rp13.500.
+
+30
+00:00:53,880 --> 00:00:55,090
+Atau paket hemat,
+
+31
+00:00:55,110 --> 00:00:56,000
+Rp10.000.
+
+32
+00:00:56,080 --> 00:00:57,350
+Opsi mana yang paling cocok?
+
+33
+00:00:57,390 --> 00:01:00,510
+Eits, Rp10.000 itu di bawah modal tadi.
+
+34
+00:01:00,540 --> 00:01:02,090
+Hitung dulu modal paket hematnya,
+
+35
+00:01:02,110 --> 00:01:03,570
+baru kirim.
+
+36
+00:01:03,600 --> 00:01:05,330
+Kalau Bu Erna tetap pergi,
+
+37
+00:01:05,380 --> 00:01:06,190
+ya sudah.
+
+38
+00:01:06,240 --> 00:01:07,750
+Ramah itu gratis.
+
+39
+00:01:07,770 --> 00:01:08,780
+Nasinya nggak.
+
+40
+00:01:08,800 --> 00:01:10,170
+Simpan balasannya.
+
+41
+00:01:10,190 --> 00:01:12,200
+Soalnya besok bisa aja ada
+
+42
+00:01:12,220 --> 00:01:13,750
+yang datang terus bilang...
+

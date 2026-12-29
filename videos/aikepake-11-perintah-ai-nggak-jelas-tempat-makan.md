@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja (cara menyuruh AI, pesan tempat makan kantor)**.
 Tayang: **Rabu 30 Desember 2026, 07.00–08.00 WIB.** Jam berangkat kerja, di minggu kantor sibuk mengurus makan-makan akhir tahun.
-Durasi: **sekitar 64 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (29 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **61,7 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 29 Des 2026, menunggu kamu dengarkan dan pilih sampulnya.** Naskah dan biaya kamu setujui 29 Des 09.33 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -107,7 +107,7 @@ Solusinya **satu kalimat di ujung perintah: "Kalau ada yang belum jelas, tanya d
 [curious] Eh, Bayu... sekalian cariin tempat minumnya, ya.
 ```
 
-**141 kata**, perkiraan 64 detik.
+**141 kata**, hasil rekamannya 61,7 detik.
 
 Kalau hasil rekamannya lewat 80 detik, buang "Pintar, tapi belum kenal kamu". Yang tidak boleh dibuang: "Restorannya tetap kamu telepon dulu" dan kalimat terakhir, karena kalimat itu yang menyambung ke awal.
 
@@ -115,7 +115,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "bud
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -334,13 +334,13 @@ Teks alternatif: "Karyawan membawa dua puluh kotak bekal karena bosnya cuma bila
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"DISURUH CARI TEMPAT MAKAN..."** di gaya A dan B.
-- Sampul gaya A: Pak Yudi memegang kepala di balik tumpukan kotak bekal (H1). Sampul gaya B: kertas memo kantor bertulisan "TEMPAT MAKAN 20 ORANG", ditindih satu kotak bekal.
+- Judul sampul: **"MINTA TEMPAT MAKAN, DATANGNYA BEGINI?!"** di gaya A, **"AI SALAH NEBAK? PERINTAHNYA KURANG"** di gaya B. Kalimatnya dipendekkan dari rencana awal supaya terbaca di grid.
+- Sampul gaya A: Bayu menyodorkan kotak bekal, Pak Yudi memegang kepala di balik tumpukannya (H1). Sampul gaya B: catatan tempel kuning, "tempat makan" dilingkari, di bawahnya gambar restoran atau wadah.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-11-perintah-ai-nggak-jelas-tempat-makan.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±570 kredit ElevenLabs |
 | 10 prompt Muse, 2 hasil per prompt (dua di antaranya lembar baju baru) | 5 kredit Higgsfield (0,25 per gambar 2K) |
@@ -360,3 +360,35 @@ Gemini tidak langsung menyebut restoran. Dia bertanya lima hal dulu: lokasi, jen
 - **"Kok dia tetap langsung jawab?"** Kadang begitu. Balas saja: "Tanya dulu apa yang kurang jelas sebelum jawab."
 - **"Ribet dong harus jawab pertanyaan dulu?"** Untuk urusan kecil nggak perlu. Pakai kalau salah tebaknya bikin rugi waktu atau uang.
 - **"Restorannya bisa sekalian dipesan AI?"** Anggap belum bisa. Telepon sendiri, sekalian pastikan tempatnya masih buka dan muat.
+
+## Shot list final
+
+Sesuai video jadi (61,7 detik). Adegannya sama dengan storyboard yang kamu setujui. Shot 18 dipecah dua supaya Bayu dengan botol minum punya shot sendiri.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:04,2 | Kan Bapak sendiri yang bilang: tempat makan buat 20 orang! | Membela diri, polos, agak tersinggung | Bayu menyodorkan satu kotak bekal lagi, Pak Yudi memegang kepala di balik tumpukannya | H1, Muse Image 2.0 | KAN BAPAK YANG BILANG! · TEMPAT MAKAN · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:04,2–0:08,9 | Padahal Pak Yudi cuma mau pesan restoran, makan siang akhir tahun sekantor. | Santai, mulai bercerita | Pak Yudi melambaikan tangan asal-asalan, Bayu mencatat. Balon pikiran berisi meja restoran | H2, Muse Image 2.0 | MAKSUDNYA: RESTORAN |
+| 3 | 0:08,9–0:12,1 | Yang datang... 20 kotak bekal. | Jeda di titik-titik, lalu datar | Bayu datang dengan menara kotak bekal, angkanya naik sampai 20 | H3, Muse Image 2.0 | YANG DATANG: 20 KOTAK BEKAL |
+| 4 | 0:12,1–0:15,9 | Bayu salah? Nggak juga. Perintahnya yang kurang. | Membela Bayu | Bayu mengangkat bahu, tulisan pertama dicoret | H4, Muse Image 2.0 | BAYU SALAH? (dicoret) · PERINTAHNYA KURANG |
+| 5 | 0:15,9–0:18,5 | Nah, kamu juga sering gitu ke AI. | Menyindir sambil senyum | Dua baris foto: bos ke bawahan, kamu ke AI | H4 dan H5 dipotong bundar | KAMU JUGA GITU |
+| 6 | 0:18,5–0:22,8 | Kamu ketik di Gemini, carikan tempat makan buat 20 orang. | Biasa saja | Kolom chat digambar ulang, kalimat diketik mengikuti suara | Animasi | KAMU KETIK GINI: Carikan tempat makan buat 20 orang. |
+| 7 | 0:22,8–0:27,0 | Kotanya mana, tanggalnya kapan, budgetnya berapa, nggak disebut. | Menghitung satu per satu | Tiga kotak kosong bertanda tanya muncul di bawah chat | Animasi | KOTA? · TANGGAL? · BUDGET? · NGGAK DISEBUT |
+| 8 | 0:27,0–0:30,1 | Ya dia sering nebak. Terus kita yang ngomel. | Capek, geli sendiri | Pak Yudi memarahi laptop dengan telunjuk | H5, Muse Image 2.0 | DIA NEBAK · KITA NGOMEL |
+| 9 | 0:30,1–0:33,7 | AI itu bukan dukun. Anggap aja karyawan baru. | Opini akun ini, yakin | Bayu duduk tegak seperti hari pertama kerja, tangan terangkat | H6, Muse Image 2.0 | AI BUKAN DUKUN · DIA KARYAWAN BARU |
+| 10 | 0:33,7–0:36,0 | Pintar, tapi belum kenal kamu. | Hangat | Kamera mendekat ke wajah Bayu | H6 | PINTAR ✓ · KENAL KAMU ✗ |
+| 11 | 0:36,0–0:39,0 | Makanya tambahin satu kalimat di ujungnya: | Mengajak | Chat tadi kembali, kursor berkedip di ujung kalimat | Animasi | TAMBAHIN 1 KALIMAT |
+| 12 | 0:39,0–0:42,4 | kalau ada yang belum jelas, tanya dulu, jangan nebak. | Pelan, supaya bisa disalin | Kalimat kedua diketik lalu distabilo kuning | Animasi | Kalau ada yang belum jelas, tanya dulu, jangan nebak. · Gemini gratis bisa, ada batas pakai |
+| 13 | 0:42,4–0:47,0 | Sekarang dia yang nanya. Kota mana? Budget berapa? Tanggal berapa? | Seperti karyawan baru yang rajin | Kartu jawaban Gemini digambar ulang, lima pertanyaannya muncul satu per satu. Bayu kecil di pojok, tangannya terangkat | Animasi + H6 | SEKARANG DIA YANG NANYA · Lokasi? Jenis makanan? Budget? Hari dan tanggal? Fasilitas? · jawaban Gemini 29 Des 2026, dipendekkan |
+| 14 | 0:47,0–0:49,4 | Kamu jawab, baru minta 3 pilihan. | Puas | Kota, tanggal, dan budget terisi hijau, tiga kartu restoran contoh turun | Animasi | KAMU JAWAB · MINTA 3 PILIHAN · contoh |
+| 15 | 0:49,4–0:51,9 | Restorannya tetap kamu telepon dulu, ya. | Mengingatkan teman | Pak Yudi menelepon dengan serius | H7, Muse Image 2.0 | TELEPON DULU |
+| 16 | 0:51,9–0:55,3 | Tempatnya bisa aja udah tutup, AI-nya tetap yakin. | Datar, agak geli | Satu kartu restoran jadi abu-abu dan dapat cap, centangnya tetap menyala | Animasi | AI BISA SALAH DAN TETAP YAKIN · TUTUP · contoh, bukan tempat asli |
+| 17 | 0:55,3–0:58,5 | Simpan kalimatnya, tempel di perintahmu berikutnya. | Hangat, mengajak | Kalimat stabilo memenuhi layar, ikon simpan jatuh | Animasi | SIMPAN KALIMAT INI · @aikepake |
+| 18 | 0:58,5–1:00,2 | Eh, Bayu... sekalian cariin | Santai, tidak sadar salahnya | Pak Yudi melambaikan tangan lagi | H2 | SEKALIAN YA... |
+| 19 | 1:00,2–1:01,7 | tempat minumnya, ya. | Menyambung ke kalimat pertama | Bayu datang memeluk botol minum, Pak Yudi menutup muka. Tulisan terakhirnya sama dengan detik 0 | H8, Muse Image 2.0 | TEMPAT MINUM?! · KAN BAPAK YANG BILANG! |
+
+**Cek pengucapan:** dua pengenal ucapan membaca kata-katanya sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai". Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "AI" di sekitar 0:20, 0:32, dan 0:54, "Gemini" di 0:23, "budgetnya" di 0:28.
+
+**Biaya nyata untuk tiga video:** **14 kredit Higgsfield** (56 gambar Muse 2K, batas 15) dan **sekitar 1.635 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-11-perintah-ai-nggak-jelas-tempat-makan.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-11-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-11/`, lembar tokoh di `tokoh/`.

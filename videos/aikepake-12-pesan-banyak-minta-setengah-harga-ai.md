@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Jualan (balas chat pembeli yang menawar)**.
 Tayang: **Rabu 30 Desember 2026, 11.00–12.00 WIB.** Jam istirahat pedagang makanan, sehari sebelum malam tahun baru.
-Durasi: **sekitar 78 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (29 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **74,0 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 29 Des 2026, menunggu kamu dengarkan dan pilih sampulnya.** Naskah dan biaya kamu setujui 29 Des 09.33 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -108,7 +108,7 @@ Solusinya **suruh Gemini menulis balasannya**: tolak harganya dengan ramah, beri
 [excited] Simpan balasannya. [dramatic] Soalnya besok bisa aja ada yang datang terus bilang...
 ```
 
-**170 kata**, perkiraan 78 detik.
+**170 kata**, hasil rekamannya 74,0 detik.
 
 Kalau hasil rekamannya lewat 85 detik, buang "Makin laris, makin tekor". Yang tidak boleh dibuang: "Jangan sebut modalku" dan "Hitung dulu modal paket hematnya".
 
@@ -116,7 +116,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. Subt
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -337,13 +337,13 @@ Teks alternatif: "Pembeli menawar tiga puluh nasi kotak setengah harga, penjual 
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"PESAN 30, MINTA SETENGAH HARGA?!"** di gaya A dan B.
-- Sampul gaya A: Bu Erna "membelah" tumpukan nasi kotak yang dipeluk Rani (H1). Sampul gaya B: label harga Rp15.000 yang robek dua dan ditempel selotip.
+- Judul sampul: **"PESAN 30 KOTAK, SETENGAH HARGA?!"** di gaya A, **"PESAN 30 KOTAK, MALAH RUGI?!"** di gaya B. Kalimatnya dipendekkan dari rencana awal supaya terbaca di grid.
+- Sampul gaya A: Bu Erna "membelah" tumpukan nasi kotak yang dipeluk Rani (H1). Sampul gaya B: label harga contoh Rp15.000 dicoret jadi Rp7.500 x 30 kotak, cap NOMBOK 105.000.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-12-pesan-banyak-minta-setengah-harga-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±620 kredit ElevenLabs |
 | 10 prompt Muse, 2 hasil per prompt (dua di antaranya lembar tokoh) | 5 kredit Higgsfield (0,25 per gambar 2K) |
@@ -363,3 +363,39 @@ Perintah yang dites sama persis dengan yang tampil di layar. Jawaban Gemini:
 - **"Paket hemat isinya apa?"** Terserah kamu, asal disebut jelas ke pembeli dan modalnya dihitung ulang.
 - **"Aman nggak ngasih tahu modal ke AI?"** Angka modal saja tidak menunjuk ke siapa-siapa. Nama dan nomor pembeli yang jangan ikut ditempel.
 - **"Masa pesan banyak nggak boleh minta diskon?"** Boleh dong. Di contoh ini Rani tetap kasih potongan Rp1.500, yang ditolak cuma setengah harganya.
+
+## Shot list final
+
+Sesuai video jadi (74,0 detik). Jumlah adegannya sama dengan storyboard yang kamu setujui. Di shot 22 harga paket hemat sengaja dikosongkan, supaya penonton menghitung modalnya dulu.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:04,2 | Saya pesan 30 kotak! Masa nggak bisa setengah harga?! | Tidak terima, sedikit berlebihan supaya lucu | Tangan Bu Erna seperti mau membelah tumpukan nasi kotak, Rani memeluknya. Label harga dicoret | H1, Muse Image 2.0 | SETENGAH HARGA?! · Rp15.000 (dicoret) · Rp7.500 · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:04,2–0:06,2 | Rani jualan nasi kotak. | Hangat | Rani menata ayam ke kotak | H2, Muse Image 2.0 | RANI JUALAN NASI KOTAK |
+| 3 | 0:06,2–0:10,0 | Harganya Rp15.000, modalnya Rp11.000. | Menerangkan pelan | Kamera mendekat ke barisan kotak | H2 | HARGA Rp15.000 · MODAL Rp11.000 · harga contoh |
+| 4 | 0:10,0–0:13,6 | Bu Erna nawar Rp7.500, buat malam tahun baru. | Menirukan, agak geli | Chat pembeli digambar ulang tanpa nama dan nomor | Animasi | NAWAR Rp7.500 · Bisa pesan 30 kotak? · Rp7.500 aja, ya · Buat malam tahun baru |
+| 5 | 0:13,6–0:16,9 | 30 kotak, kayaknya rezeki nomplok. | Ikut senang | Ikon kotak jatuh satu per satu sampai 30 | Animasi | 30 KOTAK! · REZEKI NOMPLOK? |
+| 6 | 0:16,9–0:20,7 | Coba hitung. Tiap kotak nombok Rp3.500. | Turun, mulai curiga | Hitungan ditulis tangan di kertas, hasilnya dilingkari merah | Animasi | TIAP KOTAK: 7.500 − 11.000 = −3.500 |
+| 7 | 0:20,7–0:23,4 | Kali 30... Rp105.000. | Jeda di titik-titik, lalu datar | Rani menarik kantong celemeknya yang kosong, cap merah jatuh | H3, Muse Image 2.0 | 3.500 × 30 = −Rp105.000 |
+| 8 | 0:23,4–0:25,5 | Makin laris, makin tekor. | Pahit tapi lucu | Kamera mendekat ke dua kantong kosong | H3 | MAKIN LARIS, MAKIN TEKOR |
+| 9 | 0:25,5–0:27,4 | Mau nolak, nggak enak. | Jujur, pelan | Rani menunduk ragu di depan HP | H4, Muse Image 2.0 | NGGAK ENAK NOLAKNYA |
+| 10 | 0:27,4–0:29,5 | Ngetik maaf, dihapus lagi. | Cepat, menyindir diri sendiri | Kolom chat: "Maaf Bu," diketik lalu terhapus | Animasi | NGETIK... · HAPUS LAGI |
+| 11 | 0:29,5–0:34,7 | Suruh Gemini yang nulis. Pembeli minta 30 nasi kotak, Rp7.500. | Semangat, lalu pelan supaya bisa disalin | Layar Gemini digambar ulang masuk dari kanan, kalimat pertama diketik | Animasi | BIAR GEMINI YANG NULIS · Pembeli minta 30 nasi kotak, Rp7.500 per kotak. · Gemini gratis bisa, ada batas pakai |
+| 12 | 0:34,7–0:38,2 | Harga normalku Rp15.000, modalku Rp11.000. | Pelan | Kalimat kedua diketik | Animasi | KASIH ANGKANYA · Harga normalku Rp15.000, modalku Rp11.000. |
+| 13 | 0:38,2–0:43,2 | Tulis balasan yang ramah: tolak harganya, tawarkan 2 pilihan yang tetap untung. | Pelan, tekan di "dua pilihan" | Kalimat ketiga diketik, bagian "dua pilihan" menyala hijau | Animasi | TOLAK HARGANYA · KASIH 2 PILIHAN · Tulis balasan yang ramah: tolak harganya, tawarkan dua pilihan yang tetap untung. |
+| 14 | 0:43,2–0:46,5 | Jangan sebut modalku. Yang terakhir itu wajib. | Seperti membuka rahasia, tapi suara penuh | Rani menaruh telunjuk di bibir, HP ditutup di dada | H5, Muse Image 2.0 | JANGAN SEBUT MODALKU · WAJIB! |
+| 15 | 0:46,5–0:50,0 | Sekali modalmu kebaca, nawarnya mulai dari situ. | Tegas | Penggeser harga meluncur dari Rp15.000 ke dekat Rp11.000 | Animasi | MODAL KEBACA? DITAWAR LAGI |
+| 16 | 0:50,0–0:53,8 | Ini jawabannya. Isi lengkap, Rp13.500. | Ramah, seperti membalas pembeli | Dua nasi kotak berdampingan, kamera ke kotak kiri | H6, Muse Image 2.0 | INI JAWABANNYA · 1. ISI LENGKAP Rp13.500 · jawaban Gemini, dipendekkan |
+| 17 | 0:53,8–0:57,3 | Atau paket hemat, Rp10.000. Opsi mana yang paling cocok? | Ramah dan mantap | Kamera bergeser ke kotak kanan | H6 | 2. PAKET HEMAT Rp10.000 · nasi, lauk utama, sambal atau lalapan · Opsi mana yang paling cocok? |
+| 18 | 0:57,3–1:00,5 | Eits, Rp10.000 itu di bawah modal tadi. | Kaget di "eits" | Rani membandingkan HP dengan kalkulator | H7, Muse Image 2.0 | EITS! · 10.000 − 11.000 = −1.000?! |
+| 19 | 1:00,5–1:03,5 | Hitung dulu modal paket hematnya, baru kirim. | Mengingatkan teman | Dua hitungan: isi lengkap dapat centang, paket hemat belum | Animasi | HITUNG DULU · 13.500 − 11.000 = +2.500 · 10.000 − MODAL BARU? |
+| 20 | 1:03,5–1:06,2 | Kalau Bu Erna tetap pergi, ya sudah. | Lega, ringan | Bu Erna berjalan pergi, Rani melambaikan tangan | H8, Muse Image 2.0 | TETAP PERGI? · YA SUDAH |
+| 21 | 1:06,2–1:08,7 | Ramah itu gratis. Nasinya nggak. | Opini akun ini, yakin dan hangat | Kamera mendekat ke senyum Rani | H8 | RAMAH GRATIS · NASINYA NGGAK |
+| 22 | 1:08,7–1:12,1 | Simpan balasannya. Soalnya besok bisa aja | Mengajak | Contoh balasan memenuhi layar, ikon simpan jatuh. Harga paket hemat sengaja dikosongkan | Animasi | SIMPAN BALASANNYA · Isi harganya setelah modalnya kamu hitung · @aikepake |
+| 23 | 1:12,1–1:14,0 | ada yang datang terus bilang... | Menggantung. Menyambung ke kalimat pertama | Kembali ke Bu Erna. Bingkai akhirnya sama dengan detik 0 | H1 | ADA YANG DATANG... · SETENGAH HARGA?! |
+
+**Cek pengucapan:** dua pengenal ucapan membaca kata-katanya sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai". Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "nomplok" di 0:16, "Gemini" di 0:30, "eits" di 0:57.
+
+**Biaya nyata untuk tiga video:** **14 kredit Higgsfield** (56 gambar Muse 2K, batas 15) dan **sekitar 1.635 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-12-pesan-banyak-minta-setengah-harga-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-12-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-12/`, lembar tokoh di `tokoh/`.

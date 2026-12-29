@@ -1,6 +1,6 @@
 # Caption @aikepake 12: Pesan Tiga Puluh Kotak, Masa Nggak Bisa Setengah Harga?!
 
-**Judul:** "PESAN 30, MINTA SETENGAH HARGA?!"
+**Judul:** "PESAN 30 KOTAK, SETENGAH HARGA?!"
 
 **Caption:**
 ```
@@ -30,7 +30,9 @@ Sumber bonus: hitungan biasa, dicek ulang dengan komputer 29 Des 2026.
 
 **Judul cadangan:** MAKIN LARIS, MAKIN TEKOR
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** dua gaya, saran saya **A**: `sampul/flyer-carousel/aikepake-12-A.png`. Pilihan lain: `aikepake-12-B.png`.
+
+**Video dan subtitle:** `video/aikepake-12-pesan-banyak-minta-setengah-harga-ai.mp4` dan `video/aikepake-12-pesan-banyak-minta-setengah-harga-ai.srt`.
 
 **Jadwal:** Rabu 30 Desember 2026, 11.00–12.00 WIB.
 

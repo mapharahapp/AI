@@ -1,6 +1,6 @@
 # Caption @aikepake 11: Kan Bapak Sendiri yang Bilang: Tempat Makan!
 
-**Judul:** "DISURUH CARI TEMPAT MAKAN..."
+**Judul:** "MINTA TEMPAT MAKAN, DATANGNYA BEGINI?!"
 
 **Caption:**
 ```
@@ -29,7 +29,9 @@ Sumber bonus: hasil uji di aplikasi Gemini, 29 Des 2026 pukul 09.25 WIB.
 
 **Judul cadangan:** 20 KOTAK BEKAL, 0 RESTORAN
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** dua gaya, saran saya **A**: `sampul/flyer-carousel/aikepake-11-A.png`. Pilihan lain: `aikepake-11-B.png`.
+
+**Video dan subtitle:** `video/aikepake-11-perintah-ai-nggak-jelas-tempat-makan.mp4` dan `video/aikepake-11-perintah-ai-nggak-jelas-tempat-makan.srt`.
 
 **Jadwal:** Rabu 30 Desember 2026, 07.00–08.00 WIB.
 

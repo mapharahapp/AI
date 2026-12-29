@@ -1,6 +1,6 @@
 # Caption @aikepake 13: Bu, Ini Aku! Masa Nggak Kenal Muka Anak Sendiri?!
 
-**Judul:** "ANAKNYA DI HP. ANAKNYA DI BELAKANG."
+**Judul:** "VIDEO CALL ANAKMU, ITU PENIPU?!"
 
 **Caption:**
 ```
@@ -31,7 +31,9 @@ Sumber bonus: [FBI IC3, 3 Des 2024](https://www.ic3.gov/PSA/2024/PSA241203): "Cr
 
 **Judul cadangan:** UDAH VIDEO CALL, MASIH KETIPU
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** dua gaya, saran saya **A**: `sampul/flyer-carousel/aikepake-13-A.png`. Pilihan lain: `aikepake-13-B.png`.
+
+**Video dan subtitle:** `video/aikepake-13-video-call-palsu-deepfake-telepon-balik.mp4` dan `video/aikepake-13-video-call-palsu-deepfake-telepon-balik.srt`.
 
 **Jadwal:** Rabu 30 Desember 2026, 17.00–18.00 WIB.
 

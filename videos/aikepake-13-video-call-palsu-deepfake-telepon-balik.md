@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Waspada AI (video call palsu, deepfake)**.
 Tayang: **Rabu 30 Desember 2026, 17.00–18.00 WIB.** Orang pulang kerja dan mulai kumpul keluarga menjelang libur tahun baru.
-Durasi: **sekitar 64 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (29 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **62,5 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 29 Des 2026, menunggu kamu dengarkan dan pilih sampulnya.** Naskah dan biaya kamu setujui 29 Des 09.33 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -105,7 +105,7 @@ Solusinya **jangan uji mukanya, uji nomornya**: tutup, lalu telepon balik ke nom
 [excited] Simpan video ini, nanti malam tonton bareng ibumu. [dramatic] Biar siap kalau ada yang nelepon sambil bilang...
 ```
 
-**141 kata**, perkiraan 64 detik.
+**141 kata**, hasil rekamannya 62,5 detik.
 
 Kalau hasil rekamannya lewat 80 detik, buang "Nggak diangkat? Tanya keluarga yang lain". Yang tidak boleh dibuang: "Uji nomornya" dan "telepon dari situ".
 
@@ -113,7 +113,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "dee
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -298,13 +298,13 @@ Teks alternatif: "Ibu menerima video call dari wajah anaknya yang minta uang, pa
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"ANAKNYA DI HP. ANAKNYA DI BELAKANG."** di gaya A dan B.
-- Sampul gaya A: Bu Tini memegang HP bermuka Rani, Rani yang asli di belakangnya (H1). Sampul gaya B: layar video call retak dengan tulisan "INI AKU, BU".
+- Judul sampul: **"VIDEO CALL ANAKMU, ITU PENIPU?!"** di gaya A, **"VIDEO CALL ANAKMU, ITU PENIPU?!"** di gaya B. Kalimatnya dipendekkan dari rencana awal supaya terbaca di grid.
+- Sampul gaya A: Bu Tini memegang HP bermuka Rani, Rani yang asli di belakangnya (H1). Sampul gaya B: layar panggilan video masuk dari "Anakku" dengan cap PALSU!
 - Caption lengkap: `/mnt/project-files/caption/aikepake-13-video-call-palsu-deepfake-telepon-balik.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±560 kredit ElevenLabs |
 | 8 prompt Muse, 2 hasil per prompt | 4 kredit Higgsfield (0,25 per gambar 2K) |
@@ -318,3 +318,34 @@ Tidak ada. Langkahnya cuma menutup telepon dan menelepon kontak lama, jadi tidak
 - **"Anakku emang ganti nomor, gimana dong?"** Tanya dulu ke saudara atau temannya yang kamu kenal. Selama belum pasti, uangnya tunggu.
 - **"Suruh aja gerakin tangan di depan muka."** Boleh dicoba, tapi jangan jadi patokan. Yang lolos belum tentu asli.
 - **"Aku udah terlanjur transfer."** Langsung hubungi bankmu, simpan buktinya, lalu lapor di iasc.ojk.go.id atau telepon 157. OJK menyarankan paling lambat 12 jam.
+
+## Shot list final
+
+Sesuai video jadi (62,5 detik). Adegannya sama dengan storyboard yang kamu setujui, dengan tiga beda kecil: penjelasan deepfake dipecah jadi dua shot, petanya memakai satu pulau Kalimantan, dan gembok di shot 13 diganti cap UANGNYA NUNGGU.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,6 | Bu, ini aku! Masa nggak kenal muka anak sendiri?! | Mendesak, agak merengek | Bu Tini memegang HP bermuka Rani, Rani yang asli kaget di belakang sofa | H1 + H2 di layar HP, Muse Image 2.0 | MASA NGGAK KENAL AKU, BU?! · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:03,6–0:07,4 | Di video call itu muka Rani, suaranya juga Rani. | Pelan, seperti ikut yakin | Muka Rani memenuhi layar video call, gambarnya sesekali tersendat | H2, Muse Image 2.0 | MUKA ✓ · SUARA ✓ |
+| 3 | 0:07,4–0:10,6 | Katanya dompet hilang, butuh 5 juta sekarang. | Terburu-buru | Video call berlanjut, kamera mendekat | H2 | DOMPET HILANG · 5 JUTA · SEKARANG! |
+| 4 | 0:10,6–0:15,1 | Masalahnya... Rani yang asli lagi berdiri di belakang ibunya. | Jeda di titik-titik, lalu turun | Kamera di HP, lalu di Rani yang asli, lalu mundur. HP-nya dilingkari merah | H1 | INI RANI · ITU SIAPA? |
+| 5 | 0:15,1–0:16,8 | Namanya deepfake. | Menerangkan, serius | Orang bertopi dari belakang memegang topeng polos di depan HP | H3, Muse Image 2.0 | DEEPFAKE |
+| 6 | 0:16,8–0:21,3 | Penipu pakai AI buat ganti muka dan suara, langsung pas nelepon. | Menerangkan, serius | Kamera mendekat ke topeng, muka Rani muncul di atasnya | H3 + H2 lewat kode | GANTI MUKA · GANTI SUARA · SAAT ITU JUGA |
+| 7 | 0:21,3–0:25,9 | Bulan ini Google ngingetin, video call sebentar udah bukan bukti. | Tegas | Ikon video call dicoret, cap merah jatuh | Animasi | KATA GOOGLE: video call sebentar BUKAN BUKTI · Google, 10 Desember 2026 |
+| 8 | 0:25,9–0:29,4 | Mei lalu, warga Mempawah cerita ditelepon bibinya. | Bercerita, hormat ke korbannya | Peta pulau Kalimantan, titik Mempawah menyala, kartu panggilan dari "Bibi" masuk | Animasi, data peta Natural Earth | MEMPAWAH, KALBAR · Kasus 16 Mei 2026 |
+| 9 | 0:29,4–0:33,6 | Mukanya jelas, suaranya sama. 3 juta terkirim. | Berat | Muka dan suara dicentang, lalu cap merah jatuh | Animasi | MUKA ✓ · SUARA ✓ · Rp3 JUTA TERKIRIM · Menurut korban, yang sudah lapor polisi |
+| 10 | 0:33,6–0:37,0 | Ketahuannya baru pas dia dapat nomor asli si bibi. | Seperti membuka rahasia | Dua kartu kontak tanpa angka: nomor baru merah, nomor asli hijau | Animasi | KETAHUAN DARI... NOMORNYA! |
+| 11 | 0:37,0–0:40,1 | Jadi jangan uji mukanya. Uji nomornya. | Tegas, ini kalimat kuncinya | Bu Tini menatap kamera, tangannya di atas HP | H4, Muse Image 2.0 | UJI MUKANYA (dicoret) · UJI NOMORNYA |
+| 12 | 0:40,1–0:43,2 | Tutup. Buka kontak, cari nomor lama Rani, | Pelan, satu per satu | Kamera mendekat ke HP yang tertelungkup, daftar kontak contoh muncul | H4 | 1. TUTUP · 2. CARI NOMOR LAMA |
+| 13 | 0:43,2–0:48,2 | telepon dari situ. Nggak diangkat? Tanya keluarga yang lain. Uangnya biar nunggu. | Menenangkan, tegas di akhir | Bu Tini menelusuri buku telepon kecil | H5, Muse Image 2.0 | 3. TELEPON BALIK KE NOMOR LAMA · NGGAK DIANGKAT? TANYA KELUARGA LAIN · UANGNYA NUNGGU |
+| 14 | 0:48,2–0:50,4 | Nggak enak nutup telepon anak sendiri? | Hangat, paham perasaannya | Bu Tini mencubit pipi Rani, memastikan ini yang asli | H6, Muse Image 2.0 | NGGAK ENAK? |
+| 15 | 0:50,4–0:53,5 | Anak yang asli nggak bakal marah kamu telepon balik. | Opini akun ini, yakin | Kamera mendekat ke tawa mereka berdua | H6 | ANAK YANG ASLI NGGAK BAKAL MARAH |
+| 16 | 0:53,5–0:56,0 | Yang maksa malah harus dicurigai. | Tegas | Layar video call kembali, merah dan retak | H2 | YANG MAKSA, CURIGAI! |
+| 17 | 0:56,0–0:59,2 | Simpan video ini, nanti malam tonton bareng ibumu. | Hangat, mengajak | Rani dan Bu Tini menonton satu HP, ikon simpan jatuh | H7, Muse Image 2.0 | SIMPAN VIDEO INI · TONTON BARENG IBUMU · @aikepake |
+| 18 | 0:59,2–1:02,5 | Biar siap kalau ada yang nelepon sambil bilang... | Menggantung. Menyambung ke kalimat pertama | Panggilan masuk di HP mereka, lalu potong ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | H7 dan H1 | Rani? panggilan video masuk... · MASA NGGAK KENAL AKU, BU?! |
+
+**Cek pengucapan:** dua pengenal ucapan membaca kata-katanya sesuai naskah, dan ukuran bunyi "AI" cocok dengan "ei-ai". Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "deepfake" di 0:16, "AI" di 0:18, "Mempawah" di 0:27.
+
+**Biaya nyata untuk tiga video:** **14 kredit Higgsfield** (56 gambar Muse 2K, batas 15) dan **sekitar 1.635 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-13-video-call-palsu-deepfake-telepon-balik.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-13-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-13/`, lembar tokoh di `tokoh/`.
