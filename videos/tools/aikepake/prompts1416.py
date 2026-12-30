@@ -1,0 +1,91 @@
+# Prompt Muse Image 2.0 untuk @aikepake 14, 15, 16 (30 Des 2026). Blok tokoh dan tempat disisipkan kata per kata.
+# Semua tokoh memakai baju set 2. Ganti baju berikutnya sekitar video 19 sampai 21.
+import json
+from prompts2 import REAL, PHONE, KIT, K, loc
+from prompts567 import OFF, WALL, p, md
+from prompts0810 import TINI2, NADIA2, BUYER, LAPTOP
+from prompts1113 import BAYU2, YUDI2, RANI2, ERNA, MEAL, TILE, SORE
+
+ENV = "ENVELOPE: exactly one plain brown paper envelope, closed, slightly thick, no print."
+SHEET1 = "SHEET: exactly one white sheet of paper, completely blank."
+FOLD = "FOLDERS: a leaning tower of about fifteen plain manila folders with no print."
+CAL = "DESK CALENDAR: one tent-style desk calendar with completely blank white pages, no dates."
+BOOK = "PLANNER: one open planner book with completely blank cream pages and a plain terracotta cover."
+BAG = "NADIA wears her teal backpack on both shoulders."
+CHAIRBAG = "NADIA's teal backpack hangs on the back of her chair."
+
+YARD = "YARD: the small concrete front yard of a modest Indonesian house, one black metal charcoal grill on thin legs with glowing charcoal in the centre, one low wooden table on the right with a plain turquoise tablecloth, one string of warm round light bulbs hanging across the top, a low white wall at the back, one banana plant in a clay pot on the left."
+GRILL = "Night, warm light from the round bulbs above and an orange glow from the charcoal, thin smoke rising"
+NIGHT = "The upper third of the frame is dark night sky with the string of light bulbs."
+CORN = "CORN: exactly one grilled corn cob on a wooden stick, golden with a few char marks."
+MEAT = "MEAT PLATE: one large white plate piled very high with thin slices of grilled beef, no print on the plate."
+STRUK = "RECEIPT: exactly one long narrow strip of white shop receipt paper, completely blank."
+
+BOARD = "NOTICE BOARD: one large plain brown cork board on a dark wall, covered with about fifteen small blank yellow paper notes."
+HEAD = "HEADSET: one plain black call-centre headset worn over the cap."
+RPHONE = "RANI'S PHONE: exactly one plain dark-grey smartphone with no case and no logo."
+
+ep14 = [
+ ("H1", "9:16", "1 = CS-NADIA 2, 2 = CS-PAK YUDI 2, 3 = LOC-KANTOR", "adegan 1 (gambar pembuka)",
+  p(f"PAK YUDI from @Image2 sits behind the white desk on the right in the office from @Image3, leans back and holds one brown envelope high up behind his shoulder with his right hand, out of reach. His left palm is turned up as if asking a question, eyebrows raised, a mocking, doubtful face, looking at the young woman. NADIA from @Image1 stands on the left and leans far over the desk with both arms stretched toward the envelope, her fingers only a hand's width short of it, mouth open, caught off guard. Medium-wide shot from the front, camera at desk height, 35 mm lens, {SORE}. {WALL}", [NADIA2, YUDI2, OFF, ENV], f"Exactly two people. The envelope is large and clearly visible between their heads. {BAG} No phone, no laptop, no money.")),
+ ("H2", "9:16", "1 = CS-NADIA 2, 2 = LOC-KANTOR", "adegan 2",
+  p(f"Close shot of NADIA from @Image1 standing in the office from @Image2 with a completely blank face: her eyes look up at the ceiling, her mouth is half open, her right index finger rests on her chin and her left hand is raised with only one finger counted. Camera at her eye level, 50 mm lens, {SORE}. {WALL}", [NADIA2, OFF], f"Exactly one person with exactly two hands. {BAG} No phone, no paper.")),
+ ("H3", "9:16", "1 = CS-NADIA 2, 2 = LOC-KANTOR", "adegan 3",
+  p(f"Late evening in the office from @Image2: the window is dark and one warm desk lamp lights the room. NADIA from @Image1 sits alone at the white desk behind one open laptop, seen from the front, so only its plain silver lid faces the camera. A leaning tower of manila folders stands right next to her and is taller than her head. She props the tower up with her left hand and types with her right hand, tired but determined. Medium shot, camera at desk height, 35 mm lens. {WALL}", [NADIA2, OFF, LAPTOP, FOLD], f"Exactly one person with exactly two hands. Exactly one laptop. {CHAIRBAG} No phone.")),
+ ("H4", "9:16", "1 = CS-PAK YUDI 2, 2 = LOC-KANTOR", "adegan 4",
+  p(f"PAK YUDI from @Image1 sits behind the white desk in the office from @Image2, scratches the back of his head with his right hand and looks up to the side, honestly trying to remember something and failing. His left hand holds the brown envelope against his chest. Medium shot from the front, camera at desk height, 50 mm lens, {SORE}. {WALL}", [YUDI2, OFF, ENV], "Exactly one person with exactly two hands. No phone, no laptop.")),
+ ("H5", "9:16", "1 = CS-NADIA 2, 2 = LOC-KANTOR", "adegan 6",
+  p(f"A funny job interview with a computer in the empty office from @Image2. On the left one open laptop stands alone on the seat of a plain black office chair, like an interviewer, its plain silver lid turned toward the camera. On the right NADIA from @Image1 sits very upright on a plain wooden chair facing the laptop, both hands on her knees, a polite, slightly nervous smile. The two chairs face each other with one metre between them. Wide shot from the side, camera at seat height, 35 mm lens, {SORE}. {WALL}", [NADIA2, OFF, LAPTOP], "Exactly one person. Exactly two chairs and exactly one laptop. The teal backpack stands on the floor next to her. No phone.")),
+ ("H6", "9:16", "1 = CS-NADIA 2, 2 = LOC-KANTOR", "adegan 10, tempat produk Shopee",
+  p(f"NADIA from @Image1 sits at the white desk in the office from @Image2 and flips back through the pages of a desk calendar with her right hand. Her left hand holds one phone, its back facing the camera. An open planner with a yellow pen on it lies in front of her. Her eyebrows go up with a delighted aha smile, as if she just found something. Medium shot from the front, camera at desk height, 50 mm lens, {SORE}. {WALL}", [NADIA2, OFF, CAL, BOOK], f"Exactly one person with exactly two hands. {PHONE} Exactly one calendar and exactly one planner, all pages blank. {CHAIRBAG}")),
+ ("H7", "9:16", "1 = CS-NADIA 2, 2 = CS-PAK YUDI 2, 3 = H1", "adegan 14 dan 15",
+  p(f"The same office, desk, light and framing as @Image3. NADIA from @Image1 stands on the left with straight posture and a calm, confident smile, hands folded in front of her. PAK YUDI from @Image2 sits behind the desk on the right and reads one white sheet of paper that he holds with both hands, its back facing the camera, eyebrows raised, impressed. The brown envelope lies on the desk between them. Medium-wide shot from the front, camera at desk height, 35 mm lens. {WALL}", [NADIA2, YUDI2, OFF, ENV, SHEET1], f"Exactly two people. {BAG} No phone, no laptop.")),
+ ("H8", "9:16", "1 = CS-PAK YUDI 2, 2 = LOC-KANTOR", "adegan 17 (penutup, menyambung ke awal)",
+  p(f"PAK YUDI from @Image1 leans into the picture from the right edge in the office from @Image2, only his head, shoulders and one arm visible, very close to the camera. He looks straight into the lens with one raised eyebrow and a teasing, curious smile and holds up the brown envelope next to his face. Medium close shot, camera at his eye level, 35 mm lens, {SORE}. {WALL}", [YUDI2, OFF, ENV], "Exactly one person. Exactly one envelope. No phone.")),
+]
+
+ep15 = [
+ ("LOC-HALAMAN", "9:16", "tanpa acuan", "halaman rumah kosong untuk bakar-bakar",
+  loc(YARD, f"{GRILL}, camera at chest height, 35 mm lens. {NIGHT}")),
+ ("H1", "9:16", "1 = CS-BAYU 2, 2 = CS-BU ERNA, 3 = LOC-HALAMAN", "adegan 1, 6, dan 19 (gambar pembuka)",
+  p(f"BU ERNA from @Image2 stands on the left in the yard from @Image3, close to the camera. She holds a large plate piled very high with grilled beef in her left hand, and stretches her open right palm toward the young man, asking for money with a sweet, innocent smile. BAYU from @Image1 stands on the right, holds up one single grilled corn cob next to his face with his right hand and stares at the mountain of meat with wide outraged eyes and an open mouth. The grill smokes behind them. Medium shot from the front, camera at chest height, 35 mm lens. {GRILL}. {NIGHT}", [BAYU2, ERNA, YARD, CORN, MEAT], "Exactly two people. Exactly one corn cob and exactly one plate. No money, no phone.")),
+ ("H2", "9:16", "1 = CS-BAYU 2, 2 = CS-RANI 2, 3 = CS-NADIA 2, 4 = CS-BU ERNA, 5 = LOC-HALAMAN", "adegan 2, tempat produk Shopee",
+  p(f"A cheerful barbecue in the yard from @Image5. Four people stand in a half circle around the smoking grill, from left to right: BU ERNA from @Image4, NADIA from @Image3, RANI from @Image2 and BAYU from @Image1. RANI turns slices of beef on the grill with metal tongs, NADIA fans the charcoal with a plain woven bamboo fan, BAYU turns a corn cob, BU ERNA only watches the meat with hungry eyes. Everyone laughs. Wide shot from the front, camera at chest height, 28 mm lens. {GRILL}. {NIGHT}", [BAYU2, RANI2, NADIA2, ERNA, YARD], "Exactly four people, every face visible. NADIA does not wear her backpack. No phone.")),
+ ("H3", "9:16", "1 = CS-BU ERNA, 2 = LOC-HALAMAN", "adegan 4, tempat produk Shopee",
+  p(f"BU ERNA from @Image1 sits alone at the low wooden table in the yard from @Image2 and enjoys her food: she hugs a large plate piled very high with grilled beef with her left arm, as if someone could steal it, and lifts one more slice to her mouth with plain metal tongs. Full cheeks, closed happy eyes. Medium shot from the front, camera at table height, 50 mm lens. {GRILL}. {NIGHT}", [ERNA, YARD, MEAT], "Exactly one person with exactly two hands. Exactly one plate. No phone.")),
+ ("H4", "9:16", "1 = CS-BAYU 2, 2 = LOC-HALAMAN", "adegan 5",
+  p(f"BAYU from @Image1 stands in the yard from @Image2 with one grilled corn cob in his left hand. With his right hand he holds an open, plain brown leather wallet upside down, and nothing falls out. He bites his lower lip and looks at the camera with an awkward, silent face, wanting to protest but not daring to. Medium shot from the front, camera at chest height, 50 mm lens. {GRILL}. {NIGHT}", [BAYU2, YARD, CORN], "Exactly one person with exactly two hands. The wallet is completely empty. No money, no phone.")),
+ ("H5", "9:16", "1 = CS-BAYU 2, 2 = LOC-HALAMAN", "adegan 7 (struk kosong, isinya digambar lewat kode)",
+  p(f"BAYU from @Image1 stands at the low wooden table in the yard from @Image2 and takes a photo of a shop receipt: his left hand holds the blank receipt strip flat toward the camera at chest height, his right hand holds one phone above it, the back of the phone facing the camera. He looks down at it, focused, with a small sly smile. Medium shot from the front, camera at chest height, 50 mm lens. {GRILL}. {NIGHT}", [BAYU2, YARD, STRUK], f"Exactly one person with exactly two hands. {PHONE} The receipt is flat, fully visible and completely blank.")),
+ ("H6", "9:16", "1 = CS-BU ERNA, 2 = LOC-HALAMAN, 3 = H3", "adegan 12",
+  p(f"The same table, plate and light as @Image3, but the plate is now empty. BU ERNA from @Image1 sits at the table in the yard from @Image2, holds one phone in front of her with both hands, its back facing the camera, and stares at it in shock: eyebrows high, mouth open, her big black sunglasses have slipped down from her hair onto the tip of her nose. Medium shot from the front, camera at table height, 50 mm lens. {GRILL}. {NIGHT}", [ERNA, YARD], f"Exactly one person with exactly two hands. {PHONE} Exactly one empty white plate.")),
+ ("H7", "9:16", "1 = CS-BAYU 2, 2 = LOC-HALAMAN", "adegan 14 dan 15",
+  p(f"The next morning in the yard from @Image2: pale grey daylight, the bulbs are off, the grill is cold and full of grey ash, a few empty plates on the table. BAYU from @Image1 sits alone on a red plastic stool next to the cold grill, his chin on his left fist, and looks at one phone in his right hand, its back facing the camera, waiting for an answer that does not come. Medium-wide shot from the front, camera at chest height, 35 mm lens, soft morning light. The upper third of the frame is pale morning sky.", [BAYU2, YARD], f"Exactly one person with exactly two hands. {PHONE} No fire, no smoke.")),
+ ("H8", "9:16", "1 = CS-BAYU 2, 2 = CS-RANI 2, 3 = CS-NADIA 2, 4 = LOC-HALAMAN", "adegan 18, tempat produk Shopee",
+  p(f"Dusk in the yard from @Image4, before the barbecue: the charcoal in the grill is still black and cold, the bulbs are already on. BAYU from @Image1 stands in the middle and shows one phone, its back facing the camera, to RANI from @Image2 on the left and NADIA from @Image3 on the right, who lean in and laugh. NADIA holds a plain woven bamboo fan, RANI holds metal tongs. A bag of charcoal without any print and a plate of raw corn cobs stand on the table. Medium-wide shot from the front, camera at chest height, 35 mm lens, blue dusk light mixed with warm bulb light. The upper third of the frame is dark blue evening sky with the string of light bulbs.", [BAYU2, RANI2, NADIA2, YARD], f"Exactly three people. {PHONE} NADIA does not wear her backpack. No fire, no smoke.")),
+]
+
+ep16 = [
+ ("H1", "9:16", "1 = CS-RANI 2, 2 = CS-BU TINI 2, 3 = LOC-DAPUR", "adegan 1, 6, dan 17 (gambar pembuka)",
+  p(f"BU TINI from @Image2 stands on the left in the kitchen from @Image3 and has just snatched a phone away: she holds it high above her head in her left hand, the back of the phone facing the camera, and blocks the young woman with her flat right palm. Her face is alarmed and strict, looking over the top of her turquoise glasses. RANI from @Image1 stands on the right, reaches up for the phone with one arm, her other palm open in protest, mouth open, offended. Medium shot from the front, camera at chest height, 35 mm lens, {SORE}. {TILE}", [RANI2, TINI2, KIT, RPHONE], "Exactly two people. Exactly one phone, held by BU TINI, large and clearly visible between them. No food.")),
+ ("H2", "9:16", "1 = CS-RANI 2, 2 = LOC-DAPUR", "adegan 2 dan 17",
+  p(f"RANI from @Image1 stands at the worktable in the kitchen from @Image2 next to a neat stack of rice boxes. Her left hand is in her hair, her right hand holds one phone in front of her, its back facing the camera. She stares at the screen in panic, wide eyes, biting her lip. Medium shot from the front, camera at table height, 50 mm lens, {SORE}. {TILE}", [RANI2, KIT, MEAL, RPHONE], "Exactly one person with exactly two hands. Exactly one phone. About eight closed rice boxes in the stack.")),
+ ("H3", "9:16", "1 = CS-PEMBELI, tokoh video 09", "adegan 5, kiri layar",
+  p("BUYER from @Image1 sits at a plain dark table in a dim room at night, seen from behind in three-quarter back view, his face hidden. He wears a call-centre headset over his cap, leans back comfortably in a plain office chair and waves his right hand in a warm, friendly gesture, as if chatting with a dear customer. Three plain black phones lie in a row on the table in front of him. Medium shot, camera at shoulder height, 50 mm lens, cold white light from one small desk lamp, the room behind is almost black. The upper third of the frame is plain dark wall.", [BUYER, HEAD], "Exactly one person. No visible face. Exactly three phones, all screens dark. The red string bracelet is visible on his right wrist.")),
+ ("H4", "9:16", "1 = CS-RANI 2, 2 = LOC-DAPUR, 3 = H2", "adegan 5, kanan layar",
+  p(f"The same kitchen, table and light as @Image3. RANI from @Image1 stands in the kitchen from @Image2, holds one phone to her right ear and smiles with relief, eyes half closed, her left hand on her heart, as if she finally found someone kind. Medium shot from the waist up, camera at her eye level, 50 mm lens. {TILE}", [RANI2, KIT, RPHONE], "Exactly one person with exactly two hands. Exactly one phone.")),
+ ("H5", "9:16", "1 = CS-PEMBELI, tokoh video 09", "adegan 8",
+  p("BUYER from @Image1 stands at night in front of a large cork notice board, seen from behind in three-quarter back view, his face hidden. He pins one more small blank yellow note onto the board with his right hand, and holds a thick stack of the same blank notes in his left hand. Medium-wide shot, camera at shoulder height, 35 mm lens, one cold street lamp from the upper left, everything else dark. The upper third of the frame is plain dark wall.", [BUYER, BOARD], "Exactly one person with exactly two hands. No visible face. Every note is completely blank. No phone.")),
+ ("H6", "9:16", "1 = CS-BU TINI 2, 2 = LOC-DAPUR", "adegan 12",
+  p(f"BU TINI from @Image1 stands in the kitchen from @Image2, looks straight into the camera over the top of her turquoise glasses and raises her right index finger, like a mother who explains something for the last time, with a warm half smile. Her left hand holds one phone flat against her apron. Medium shot from the waist up, camera at her eye level, 50 mm lens, {SORE}. {TILE}", [TINI2, KIT, RPHONE], "Exactly one person with exactly two hands. Exactly one phone, its screen not visible.")),
+ ("H7", "9:16", "1 = CS-RANI 2, 2 = CS-BU TINI 2, 3 = LOC-DAPUR", "adegan 13",
+  p(f"RANI from @Image1 and BU TINI from @Image2 stand shoulder to shoulder behind the worktable in the kitchen from @Image3. RANI holds one phone with both hands, its back facing the camera, and taps it with her thumb. BU TINI points at the phone with her right index finger and nods. Both look at the screen, calm and focused. Medium shot from the front, camera at table height, 50 mm lens, {SORE}. {TILE}", [RANI2, TINI2, KIT, RPHONE], "Exactly two people. Exactly one phone.")),
+ ("H8", "9:16", "1 = CS-RANI 2, 2 = LOC-DAPUR", "adegan 14",
+  p(f"RANI from @Image1 stands at the worktable in the kitchen from @Image2 and firmly presses one phone face down on the wooden table with her flat right hand. Her left hand rests on her hip, her lips are pressed together, and she looks into the camera with a determined face. Medium shot from the front, camera at table height, 50 mm lens, {SORE}. {TILE}", [RANI2, KIT, RPHONE], "Exactly one person with exactly two hands. Exactly one phone, lying face down.")),
+]
+
+if __name__ == '__main__':
+    import sys
+    P = {f'{e}-{c}': {'ratio': r, 'refs': a, 'prompt': t} for e, L in (('14', ep14), ('15', ep15), ('16', ep16)) for c, r, a, u, t in L}
+    print(len(P), 'prompt')
+    if len(sys.argv) > 1: json.dump(P, open(sys.argv[1], 'w'), indent=1)
