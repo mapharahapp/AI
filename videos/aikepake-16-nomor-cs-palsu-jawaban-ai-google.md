@@ -3,7 +3,7 @@
 Niche: **AI untuk masalah nyata**, kelompok **Waspada AI (nomor CS palsu di jawaban AI)**.
 Tayang: **Kamis 31 Desember 2026, 17.00–18.00 WIB.** Orang pulang kerja menjelang libur 1 Januari, waktu kantor cabang tutup dan orang mencari bantuan sendiri.
 Durasi: **63,3 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video, subtitle, dan sampul A/B selesai 30 Des 2026, menunggu kamu dengarkan dan pilih sampulnya.** Naskah dan biaya kamu setujui 30 Des 10.27 WIB. Belum ada yang diunggah atau dijadwalkan.
+Status: **video, subtitle, dan sampul selesai 30 Des 2026. Kamu memilih sampul A (30 Des 14.45 WIB).** Naskah dan biaya kamu setujui 30 Des 10.27 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -359,4 +359,4 @@ Sesuai video jadi (63,3 detik). Ceritanya sama dengan storyboard yang kamu setuj
 
 **Biaya nyata untuk tiga video:** **12,5 kredit Higgsfield** (50 gambar Muse 2K, batas 15, tidak ada yang gagal) dan **1.683 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
 
-**Berkas:** `video/aikepake-16-nomor-cs-palsu-jawaban-ai-google.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-16-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-16/`, lembar tokoh di `tokoh/`.
+**Berkas:** `video/aikepake-16-nomor-cs-palsu-jawaban-ai-google.mp4` dan `.srt`, sampul terpilih `sampul/flyer-carousel/aikepake-16-A.png` (cadangan `-B.png`), gambar adegan di `higgsfield/aikepake-16/`, lembar tokoh di `tokoh/`.

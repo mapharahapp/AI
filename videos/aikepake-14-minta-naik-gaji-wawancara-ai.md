@@ -3,7 +3,7 @@
 Niche: **AI untuk masalah nyata**, kelompok **Kerja (menyusun hasil kerja setahun, minta naik gaji)**.
 Tayang: **Kamis 31 Desember 2026, 07.00–08.00 WIB.** Hari kerja terakhir 2026. Banyak yang masuk kantor tapi sepi, jadi langkahnya bisa langsung dikerjakan.
 Durasi: **64,8 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video, subtitle, dan sampul A/B selesai 30 Des 2026, menunggu kamu dengarkan dan pilih sampulnya.** Naskah dan biaya kamu setujui 30 Des 10.27 WIB. Belum ada yang diunggah atau dijadwalkan.
+Status: **video, subtitle, dan sampul selesai 30 Des 2026. Kamu memilih sampul A (30 Des 14.45 WIB).** Naskah dan biaya kamu setujui 30 Des 10.27 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -362,4 +362,4 @@ Sesuai video jadi (64,8 detik). Ceritanya sama dengan storyboard yang kamu setuj
 
 **Biaya nyata untuk tiga video:** **12,5 kredit Higgsfield** (50 gambar Muse 2K, batas 15, tidak ada yang gagal) dan **1.683 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
 
-**Berkas:** `video/aikepake-14-minta-naik-gaji-wawancara-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-14-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-14/`, lembar tokoh di `tokoh/`.
+**Berkas:** `video/aikepake-14-minta-naik-gaji-wawancara-ai.mp4` dan `.srt`, sampul terpilih `sampul/flyer-carousel/aikepake-14-A.png` (cadangan `-B.png`), gambar adegan di `higgsfield/aikepake-14/`, lembar tokoh di `tokoh/`.

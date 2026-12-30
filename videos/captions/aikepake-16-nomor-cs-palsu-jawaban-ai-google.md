@@ -31,7 +31,7 @@ Sumber bonus: [Bisnis.com, 13 Nov 2026](https://teknologi.bisnis.com/read/202611
 
 **Judul cadangan:** YANG KETIPU ANAKNYA, BUKAN IBUNYA
 
-**Sampul:** dua gaya, saran saya **A**: `sampul/flyer-carousel/aikepake-16-A.png`. Pilihan lain: `aikepake-16-B.png`.
+**Sampul yang dipakai:** A, `sampul/flyer-carousel/aikepake-16-A.png` (dipilih 30 Des 2026). Cadangan: `aikepake-16-B.png`.
 
 **Video dan subtitle:** `video/aikepake-16-nomor-cs-palsu-jawaban-ai-google.mp4` dan `video/aikepake-16-nomor-cs-palsu-jawaban-ai-google.srt`.
 

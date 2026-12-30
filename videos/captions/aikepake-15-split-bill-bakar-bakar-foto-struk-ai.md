@@ -29,7 +29,7 @@ Sumber bonus: [Blog GoPay, 4 Okt 2024](https://gopay.co.id/blog/patungan-pakai-f
 
 **Judul cadangan:** BAGI RATA? YANG MAKAN DAGING SIAPA?
 
-**Sampul:** dua gaya, saran saya **A**: `sampul/flyer-carousel/aikepake-15-A.png`. Pilihan lain: `aikepake-15-B.png`.
+**Sampul yang dipakai:** A, `sampul/flyer-carousel/aikepake-15-A.png` (dipilih 30 Des 2026). Cadangan: `aikepake-15-B.png`.
 
 **Video dan subtitle:** `video/aikepake-15-split-bill-bakar-bakar-foto-struk-ai.mp4` dan `video/aikepake-15-split-bill-bakar-bakar-foto-struk-ai.srt`.
 
