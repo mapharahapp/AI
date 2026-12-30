@@ -29,7 +29,9 @@ Sumber bonus: [Bantuan Gmail, operator pencarian](https://support.google.com/mai
 
 **Judul cadangan:** AMPLOPNYA ADA, JAWABANNYA NGGAK
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** dua gaya, saran saya **A**: `sampul/flyer-carousel/aikepake-14-A.png`. Pilihan lain: `aikepake-14-B.png`.
+
+**Video dan subtitle:** `video/aikepake-14-minta-naik-gaji-wawancara-ai.mp4` dan `video/aikepake-14-minta-naik-gaji-wawancara-ai.srt`.
 
 **Jadwal:** Kamis 31 Desember 2026, 07.00–08.00 WIB.
 

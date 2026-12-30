@@ -1,6 +1,6 @@
 # Caption @aikepake 15: Aku Cuma Makan Jagung Satu, Bu! Masa Bayarnya Sama Rata?!
 
-**Judul:** "1 JAGUNG, Rp75.000?!"
+**Judul:** "1 JAGUNG = Rp75.000?!"
 
 **Caption:**
 ```
@@ -29,7 +29,9 @@ Sumber bonus: [Blog GoPay, 4 Okt 2024](https://gopay.co.id/blog/patungan-pakai-f
 
 **Judul cadangan:** BAGI RATA? YANG MAKAN DAGING SIAPA?
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** dua gaya, saran saya **A**: `sampul/flyer-carousel/aikepake-15-A.png`. Pilihan lain: `aikepake-15-B.png`.
+
+**Video dan subtitle:** `video/aikepake-15-split-bill-bakar-bakar-foto-struk-ai.mp4` dan `video/aikepake-15-split-bill-bakar-bakar-foto-struk-ai.srt`.
 
 **Jadwal:** Kamis 31 Desember 2026, 11.00–12.00 WIB.
 

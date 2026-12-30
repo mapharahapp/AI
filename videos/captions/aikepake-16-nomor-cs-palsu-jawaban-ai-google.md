@@ -1,12 +1,12 @@
 # Caption @aikepake 16: Nomornya dari Google, Bu! Masa Penipu?!
 
-**Judul:** "DARI GOOGLE KOK PENIPU?!"
+**Judul:** "DARI GOOGLE, KOK PENIPU?!"
 
 **Caption:**
 ```
 Nomor CS palsu bisa nongol di Google, bahkan ikut dikutip jawaban AI yang kelihatan rapi.
 
-Jawaban AI disusun dari isi internet, dan penipu menaruh nomor mereka di sana. April 2026 BCA mengingatkan ada nomor Halo BCA palsu di situs pemerintah dan lembaga pendidikan. Tanggal 10 Desember 2026 Google juga mengingatkan soal nomor bantuan palsu di forum dan situs yang dibobol.
+Nggak semua pencarian memunculkan jawaban AI. Tapi kalau muncul, isinya disusun dari internet, dan penipu menaruh nomor mereka di sana. April 2026 BCA mengingatkan ada nomor Halo BCA palsu di situs pemerintah dan lembaga pendidikan. Tanggal 10 Desember 2026 Google juga mengingatkan soal nomor bantuan palsu di forum dan situs yang dibobol.
 
 Jadi nomor call center jangan dicari, ambil dari sumbernya:
 1. Buka aplikasinya, masuk ke menu Bantuan.
@@ -31,7 +31,9 @@ Sumber bonus: [Bisnis.com, 13 Nov 2026](https://teknologi.bisnis.com/read/202611
 
 **Judul cadangan:** YANG KETIPU ANAKNYA, BUKAN IBUNYA
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** dua gaya, saran saya **A**: `sampul/flyer-carousel/aikepake-16-A.png`. Pilihan lain: `aikepake-16-B.png`.
+
+**Video dan subtitle:** `video/aikepake-16-nomor-cs-palsu-jawaban-ai-google.mp4` dan `video/aikepake-16-nomor-cs-palsu-jawaban-ai-google.srt`.
 
 **Jadwal:** Kamis 31 Desember 2026, 17.00–18.00 WIB.
 

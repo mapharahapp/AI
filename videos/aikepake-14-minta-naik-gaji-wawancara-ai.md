@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja (menyusun hasil kerja setahun, minta naik gaji)**.
 Tayang: **Kamis 31 Desember 2026, 07.00–08.00 WIB.** Hari kerja terakhir 2026. Banyak yang masuk kantor tapi sepi, jadi langkahnya bisa langsung dikerjakan.
-Durasi: **sekitar 68 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (30 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **64,8 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 30 Des 2026, menunggu kamu dengarkan dan pilih sampulnya.** Naskah dan biaya kamu setujui 30 Des 10.27 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -58,7 +58,7 @@ Solusinya **suruh Gemini mewawancarai kamu**, bulan demi bulan, lalu meringkasny
 | Gemini bisa dipakai gratis, ada batasnya | [Bantuan Google](https://support.google.com/gemini/answer/16275805): pengguna tanpa paket mendapat batas standar yang diisi ulang tiap 5 jam sampai batas mingguan. Dibaca lagi 30 Des 2026 |
 | Cari email terkirim per bulan (bonus komentar) | [Bantuan Gmail](https://support.google.com/mail/answer/7190): operator `from:me`, `after:2004/04/16`, dan `before:2004/04/18` |
 | Data 300 karyawan | Cerita video 04, contoh buatan kita |
-| Gemini benar-benar bertanya satu per satu mulai Januari | **[perlu dicek]** Menunggu uji di HP-mu, lihat bagian 12 |
+| Gemini benar-benar bertanya satu per satu mulai Januari | **Lolos uji di HP-mu, 30 Des 2026.** Pertanyaan pertamanya soal Januari 2026, lanjut setelah dijawab |
 
 ### Sengaja tidak dipakai
 - **"Pakai cara ini, gajimu pasti naik."** Janji penghasilan. VO malah bilang naik gajinya belum tentu.
@@ -104,7 +104,7 @@ Solusinya **suruh Gemini mewawancarai kamu**, bulan demi bulan, lalu meringkasny
 [excited] Simpan perintahnya, kerjain sebelum pulang hari ini. [dramatic] Soalnya cepat atau lambat, pasti ada yang nanya...
 ```
 
-**150 kata**, perkiraan 68 detik.
+**150 kata**, hasil rekamannya 64,8 detik.
 
 Kalau hasil rekamannya lewat 80 detik, buang "Ketemu deh, Maret ngapain, Agustus nyelametin acara siapa". Yang tidak boleh dibuang: "Yang nggak aku sebut, jangan dikarang" dan "Hasilnya tetap dicek".
 
@@ -112,7 +112,7 @@ Ejaan untuk mesin suara: "recency bias" ditulis **/ˈriːsənsi ˈbaɪəs/** sup
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -308,27 +308,58 @@ Teks alternatif: "Bos menahan amplop dan bertanya hasil kerja setahun, karyawann
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"SETAHUN INI NGAPAIN AJA?!"** di gaya A dan B.
-- Sampul gaya A: amplop ditarik menjauh dari tangan Nadia (H1). Sampul gaya B: formulir penilaian dengan kolom "HASIL KERJA 2026" yang kosong melompong dan satu cap tanda tanya merah.
+- Judul sampul: **"SETAHUN INI NGAPAIN AJA?!"** di gaya A, **"MINTA NAIK GAJI? SETAHUN NGAPAIN AJA?!"** di gaya B.
+- Sampul gaya A: Pak Yudi menarik amplop menjauh dari tangan Nadia (H1). Sampul gaya B: formulir "Hasil kerja 2026" yang barisnya kosong, dengan cap merah KOSONG.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-14-minta-naik-gaji-wawancara-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±610 kredit ElevenLabs |
 | 8 prompt Muse, 2 hasil per prompt | 4 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP-mu (sekali saja, sekitar 2 menit)
-Buka aplikasi Gemini, salin ini, lalu kirim tangkapan layar jawaban pertamanya:
+### Hasil uji di HP-mu (30 Des 2026): lolos
+Perintah yang diuji:
 ```
 Wawancarai aku soal kerjaanku tahun 2026. Tanya satu per satu, mulai dari Januari. Habis itu ringkas jadi lima hasil kerja. Yang nggak aku sebut, jangan dikarang.
 ```
-Yang saya cek: dia bertanya satu per satu atau langsung memberondong, dan benar mulai dari Januari atau tidak. Jawab bebas dengan cerita karangan, jangan pakai data kerjamu yang asli. Kalau hasilnya beda, adegan 7 sampai 9 saya sesuaikan.
+Gemini bertanya satu per satu dan mulai dari Januari 2026. Pertanyaan di adegan 11 diambil dari situ, dipendekkan. Jawabanmu sendiri tidak dipakai di video dan tidak disimpan di berkas mana pun.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Di ChatGPT bisa juga?"** Bisa dicoba, perintahnya biasa saja dan tidak terikat satu aplikasi. Yang kami uji di Gemini.
 - **"Kok dia nanya sekaligus sepuluh?"** Balas: "Satu pertanyaan dulu, tunggu jawabanku."
 - **"Aku nggak pakai kalender. Gimana?"** Buka galeri foto atau riwayat chat kerja, geser ke bulannya. Biasanya langsung keingat.
 - **"Boleh nggak data kantornya ditempel?"** Jangan. Ceritakan garis besarnya saja, tanpa nama klien, gaji orang, atau dokumen.
+
+## Shot list final
+
+Sesuai video jadi (64,8 detik). Ceritanya sama dengan storyboard yang kamu setujui. Perintahnya dipecah jadi empat shot supaya tiap syaratnya sempat dibaca, dan pertanyaan Gemini di shot 11 diambil dari hasil ujimu.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,3 | Minta naik gaji? Setahun ini kamu ngapain aja?! | Menantang, seperti bos yang iseng | Pak Yudi menarik amplop menjauh dari tangan Nadia | H1, Muse Image 2.0 | SETAHUN INI NGAPAIN AJA?! · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:03,3–0:07,5 | Nadia langsung blank. Yang dia ingat cuma kerjaan minggu lalu. | Turun, malu sendiri | Nadia berpikir keras, telunjuk di dagu | H2, Muse Image 2.0 | BLANK · YANG KEINGET: MINGGU LALU |
+| 3 | 0:07,5–0:11,0 | Padahal data 300 karyawan, dia yang beresin. | Membela Nadia | Nadia lembur malam-malam di sebelah tumpukan map | H3, Muse Image 2.0 | DATA 300 ORANG · NADIA YANG BERESIN |
+| 4 | 0:11,0–0:14,6 | Bosnya juga lupa. Namanya recency bias: | Menerangkan santai | Pak Yudi menggaruk kepala sambil memegang amplop | H4, Muse Image 2.0 | BOSNYA JUGA LUPA · RECENCY BIAS · istilah penilaian kerja, sumber: SHRM |
+| 5 | 0:14,6–0:20,1 | yang keinget cuma yang baru-baru ini. Jadi kalau kamu aja lupa, apalagi bosmu. | Jeda, lalu menyindir sambil senyum | Dua belas kotak bulan padam satu per satu, tinggal Desember yang dilingkari | Animasi | YANG KEINGET: INI · KAMU AJA LUPA... · APALAGI BOSMU |
+| 6 | 0:20,1–0:23,2 | Mumpung kantor lagi sepi, suruh Gemini wawancarai kamu. | Lega, mengajak | Nadia duduk di kantor yang sepi, laptop menyala di kursi seberangnya seperti pewawancara | H5, Muse Image 2.0 | KANTOR LAGI SEPI · BIAR AI YANG NANYA |
+| 7 | 0:23,2–0:27,5 | Ketik: wawancarai aku soal kerjaanku tahun 2026. | Pelan, supaya bisa disalin | Kolom Gemini digambar ulang, kalimat pertama diketik mengikuti suara | Animasi | KETIK INI · Wawancarai aku soal kerjaanku tahun 2026. · Gemini gratis bisa, ada batas pakai |
+| 8 | 0:27,5–0:30,2 | Tanya satu per satu, mulai dari Januari. | Pelan | Kalimat kedua diketik | Animasi | SATU PER SATU · Tanya satu per satu, mulai dari Januari. |
+| 9 | 0:30,2–0:32,9 | Habis itu ringkas jadi 5 hasil kerja. | Pelan | Kalimat ketiga diketik | Animasi | JADI 5 HASIL KERJA · Habis itu ringkas jadi lima hasil kerja. |
+| 10 | 0:32,9–0:35,1 | Yang nggak aku sebut, jangan dikarang. | Ditekan di "jangan dikarang" | Kalimat keempat diketik lalu distabilo kuning | Animasi | JANGAN DIKARANG · Yang nggak aku sebut, jangan dikarang. |
+| 11 | 0:35,1–0:38,3 | Jawabnya sambil buka kalender sama email terkirim. | Seperti memberi tahu triknya | Nadia membuka buku agenda sambil memegang HP, balon pertanyaan Gemini muncul di atasnya | H6, Muse Image 2.0 | Januari 2026: apa kerjaan utama, proyek, atau pencapaianmu? · Kalender · Email terkirim · pertanyaan Gemini, dipendekkan |
+| 12 | 0:38,3–0:42,4 | Ketemu deh, Maret ngapain, Agustus nyelametin acara siapa. | Kaget senang | Kotak bulan yang tadi padam menyala lagi: Maret dan Agustus | Animasi | KETEMU! · Mar: data 300 karyawan · Agu: acara kantor · contoh |
+| 13 | 0:42,4–0:46,6 | Hasilnya tetap dicek. Ada angka yang nggak kamu kenal? Hapus. | Curiga, tegas di "hapus" | Lima baris hasil kerja contoh, baris yang ada angkanya dicoret merah | Animasi | TETAP DICEK · ANGKA DARI MANA? · HAPUS! · Efisiensi naik 40% (dicoret) |
+| 14 | 0:46,6–0:50,1 | Nama klien sama rahasia kantor, jangan ikut diketik. | Mengingatkan teman | Kamera mendekat ke HP dan agenda Nadia, dua label silang muncul | H6 | JANGAN DIKETIK · Nama klien ✗ · Rahasia kantor ✗ |
+| 15 | 0:50,1–0:53,9 | Sekarang Nadia datang bawa 1 lembar, isinya 5 baris. | Bangga, ringan | Pak Yudi membaca selembar kertas, Nadia berdiri di sebelahnya. Isi lembarnya digambar di sampingnya | H7, Muse Image 2.0 | 1 LEMBAR · 5 BARIS · HASIL KERJA 2026 · contoh |
+| 16 | 0:53,9–0:57,8 | Naik gajinya belum tentu. Tapi dia nggak diam lagi. | Jujur, hangat | Kamera mendekat ke Nadia yang tenang | H7 | NAIK? BELUM TENTU · NGGAK DIAM LAGI |
+| 17 | 0:57,8–1:00,7 | Simpan perintahnya, kerjain sebelum pulang hari ini. | Mengajak | Perintah lengkap memenuhi layar, ikon simpan jatuh | Animasi | SIMPAN PERINTAHNYA · ketik di Gemini · @aikepake |
+| 18 | 1:00,7–1:04,8 | Soalnya cepat atau lambat, pasti ada yang nanya... | Menggantung. Menyambung ke kalimat pertama | Kepala Pak Yudi masuk dari samping sambil memegang amplop, lalu potong ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | H8 dan H1, Muse Image 2.0 | ADA YANG NANYA... · SETAHUN INI NGAPAIN AJA?! |
+
+**Cek pengucapan:** kata-kata yang rawan sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "recency bias" di 0:13, "AI" di 0:22, "Gemini" di 0:23.
+
+**Biaya nyata untuk tiga video:** **12,5 kredit Higgsfield** (50 gambar Muse 2K, batas 15, tidak ada yang gagal) dan **1.683 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-14-minta-naik-gaji-wawancara-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-14-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-14/`, lembar tokoh di `tokoh/`.

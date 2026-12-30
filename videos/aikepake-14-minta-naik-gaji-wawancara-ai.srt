@@ -1,0 +1,148 @@
+1
+00:00:00,060 --> 00:00:01,300
+Minta naik gaji?
+
+2
+00:00:01,420 --> 00:00:03,110
+Setahun ini kamu ngapain aja?!
+
+3
+00:00:03,400 --> 00:00:04,880
+Nadia langsung blank.
+
+4
+00:00:05,080 --> 00:00:07,450
+Yang dia ingat cuma kerjaan minggu lalu.
+
+5
+00:00:07,530 --> 00:00:09,540
+Padahal data 300 karyawan,
+
+6
+00:00:09,560 --> 00:00:10,870
+dia yang beresin.
+
+7
+00:00:11,050 --> 00:00:12,470
+Bosnya juga lupa.
+
+8
+00:00:12,630 --> 00:00:14,690
+Namanya recency bias:
+
+9
+00:00:14,710 --> 00:00:16,850
+yang keinget cuma yang baru-baru ini.
+
+10
+00:00:16,890 --> 00:00:18,700
+Jadi kalau kamu aja lupa,
+
+11
+00:00:18,720 --> 00:00:20,030
+apalagi bosmu.
+
+12
+00:00:20,160 --> 00:00:21,460
+Mumpung kantor lagi sepi,
+
+13
+00:00:21,480 --> 00:00:23,190
+suruh Gemini wawancarai kamu.
+
+14
+00:00:23,290 --> 00:00:25,160
+Ketik: wawancarai aku soal
+
+15
+00:00:25,180 --> 00:00:27,430
+kerjaanku tahun 2026.
+
+16
+00:00:27,540 --> 00:00:28,770
+Tanya satu per satu,
+
+17
+00:00:28,790 --> 00:00:30,140
+mulai dari Januari.
+
+18
+00:00:30,230 --> 00:00:32,870
+Habis itu ringkas jadi 5 hasil kerja.
+
+19
+00:00:32,960 --> 00:00:33,960
+Yang nggak aku sebut,
+
+20
+00:00:33,980 --> 00:00:35,130
+jangan dikarang.
+
+21
+00:00:35,200 --> 00:00:36,880
+Jawabnya sambil buka kalender
+
+22
+00:00:36,900 --> 00:00:38,240
+sama email terkirim.
+
+23
+00:00:38,340 --> 00:00:40,370
+Ketemu deh, Maret ngapain,
+
+24
+00:00:40,390 --> 00:00:42,490
+Agustus nyelametin acara siapa.
+
+25
+00:00:42,510 --> 00:00:44,300
+Hasilnya tetap dicek.
+
+26
+00:00:44,390 --> 00:00:45,810
+Ada angka yang nggak kamu kenal?
+
+27
+00:00:45,830 --> 00:00:46,660
+Hapus.
+
+28
+00:00:46,710 --> 00:00:48,680
+Nama klien sama rahasia kantor,
+
+29
+00:00:48,700 --> 00:00:50,050
+jangan ikut diketik.
+
+30
+00:00:50,150 --> 00:00:52,610
+Sekarang Nadia datang bawa 1 lembar,
+
+31
+00:00:52,630 --> 00:00:53,990
+isinya 5 baris.
+
+32
+00:00:54,010 --> 00:00:55,870
+Naik gajinya belum tentu.
+
+33
+00:00:55,920 --> 00:00:57,810
+Tapi dia nggak diam lagi.
+
+34
+00:00:57,830 --> 00:00:58,940
+Simpan perintahnya,
+
+35
+00:00:58,960 --> 00:01:00,770
+kerjain sebelum pulang hari ini.
+
+36
+00:01:00,790 --> 00:01:02,880
+Soalnya cepat atau lambat,
+
+37
+00:01:02,960 --> 00:01:04,450
+pasti ada yang nanya...
+

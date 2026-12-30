@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Waspada AI (nomor CS palsu di jawaban AI)**.
 Tayang: **Kamis 31 Desember 2026, 17.00–18.00 WIB.** Orang pulang kerja menjelang libur 1 Januari, waktu kantor cabang tutup dan orang mencari bantuan sendiri.
-Durasi: **sekitar 63 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (30 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **63,3 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 30 Des 2026, menunggu kamu dengarkan dan pilih sampulnya.** Naskah dan biaya kamu setujui 30 Des 10.27 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -98,7 +98,7 @@ Solusinya **nomor CS jangan dicari, tapi diambil**: dari menu Bantuan di aplikas
 
 ```
 [angry] Nomornya dari Google, Bu! Masa penipu?!
-[curious] Uang jualan Rani nyangkut, besok tanggal merah. Dia nyari nomor CS di Google. Paling atas, jawaban AI. Rapi, lengkap sama nomornya.
+[curious] Uang jualan Rani nyangkut, besok tanggal merah. Dia nyari nomor CS di Google. Yang nongol paling atas, kebetulan jawaban AI. Rapi, lengkap sama nomornya.
 [curious] Ditelepon, CS-nya ramah banget. Sampai dia minta... kode OTP. [dramatic] Untung HP-nya keburu disambar Bu Tini.
 [curious] Kok bisa? AI itu ngutip dari internet, dan penipu rajin nyebar nomor palsu di sana. April lalu BCA ngingetin, nomor palsunya nongol di situs pemerintah sama lembaga pendidikan. [dramatic] Bulan ini, giliran Google yang ngingetin.
 [dramatic] AI-nya nggak niat bohong. Dia cuma nggak tahu mana yang penipu.
@@ -107,7 +107,7 @@ Solusinya **nomor CS jangan dicari, tapi diambil**: dari menu Bantuan di aplikas
 [excited] Simpan ini buat hari kamu panik. [dramatic] Soalnya kalau lagi panik, kita semua bakal bilang...
 ```
 
-**137 kata**, perkiraan 63 detik.
+**140 kata**, hasil rekamannya 63,3 detik.
 
 Naskahnya paling pendek dari tiga video, jadi tidak perlu dipotong. Yang tidak boleh dibuang: "Buka aplikasinya, cari menu Bantuan" dan "siapa pun yang minta OTP, tutup".
 
@@ -115,27 +115,27 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "CS"
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
 | 1 | 0:00,0–0:02,7 | Nomornya dari Google, Bu! Masa penipu?! | **H1** memenuhi layar: Bu Tini menyambar HP, Rani menggapai sambil protes | **"DARI GOOGLE, BU!"** · kecil "gambar AI, ilustrasi" | Tidak terima, membela diri |
 | 2 | 0:02,7–0:05,9 | Uang jualan Rani nyangkut, besok tanggal merah. | **H2**: Rani panik di sebelah tumpukan nasi kotak. Lembar kalender 1 Januari merah jatuh | **UANG NYANGKUT** · BESOK LIBUR | Ikut cemas |
 | 3 | 0:05,9–0:08,6 | Dia nyari nomor CS di Google. | Kolom pencarian digambar ulang tanpa logo, kalimat diketik cepat | nomor cs aplikasi pembayaran · "contoh" | Cepat, terburu-buru |
-| 4 | 0:08,6–0:12,3 | Paling atas, jawaban AI. Rapi, lengkap sama nomornya. | Kotak ringkasan AI terbuka paling atas, nomornya berupa titik-titik dan menyala | **RINGKASAN AI** · Hubungi CS di 08•• •••• •••• · "contoh" | Lega, seperti menemukan jalan |
-| 5 | 0:12,3–0:16,5 | Ditelepon, CS-nya ramah banget. Sampai dia minta... kode OTP. | Layar dibelah dua: **H3** di kiri (orang tanpa wajah, melambai ramah), **H4** di kanan (Rani tersenyum lega). Di akhir, balon merah muncul di tengah | **"BOLEH MINTA KODE OTP-NYA, KAK?"** | Manis, lalu jeda dan turun di "kode OTP" |
-| 6 | 0:16,5–0:19,3 | Untung HP-nya keburu disambar Bu Tini. | H1 lagi, kamera mulai dari HP lalu mundur | **NYARIS** | Lega, geli sedikit |
-| 7 | 0:19,3–0:22,5 | Kok bisa? AI itu ngutip dari internet, | Kotak ringkasan AI terbuka, garis-garis tipis menghubungkannya ke kartu situs, forum, dan peta | **AI NGUTIP DARI INTERNET** | Menerangkan santai |
-| 8 | 0:22,5–0:26,1 | dan penipu rajin nyebar nomor palsu di sana. | **H5**: orang tanpa wajah menempel kertas kecil di papan. Titik-titik nomor muncul di kertasnya lewat kode | **PENIPU NYEBAR NOMORNYA DI SANA** | Curiga |
-| 9 | 0:26,1–0:32,0 | April lalu BCA ngingetin, nomor palsunya nongol di situs pemerintah sama lembaga pendidikan. | Dua kartu situs polos (gedung bertiang dan topi toga), stiker merah menempel di atasnya | **DI SITUS PEMERINTAH DAN LEMBAGA PENDIDIKAN** · kecil "BCA, 13 Apr 2026" | Heran, serius |
-| 10 | 0:32,0–0:34,7 | Bulan ini, giliran Google yang ngingetin. | Kartu kutipan bersih | Awas nomor bantuan palsu di situs yang dibobol dan forum · kecil "Google, 10 Des 2026, diringkas" | Tegas |
-| 11 | 0:34,7–0:39,7 | AI-nya nggak niat bohong. Dia cuma nggak tahu mana yang penipu. | Dua nomor bertitik yang bentuknya persis sama, tanda tanya di atas kotak AI. Lalu yang satu berubah merah | **AI NGGAK TAHU MANA YANG PENIPU** | Opini akun ini, tenang |
-| 12 | 0:39,7–0:42,5 | Makanya nomor CS jangan dicari. Diambil. | **H6**: Bu Tini mengangkat telunjuk, menatap di atas kacamata | ~~DICARI~~ **DIAMBIL** | Seperti ibu yang menasihati, tegas |
-| 13 | 0:42,5–0:46,1 | Buka aplikasinya, cari menu Bantuan, hubungi dari situ. | **H7**: Rani mengetuk HP, Bu Tini menunjuk. Layar aplikasi polos digambar ulang di sampingnya, menu "Bantuan" menyala | **1. BUKA APLIKASINYA · 2. MENU BANTUAN** · kecil "namanya bisa Pusat Bantuan. Atau situs resmi yang kamu ketik sendiri" | Pelan, satu per satu |
-| 14 | 0:46,1–0:52,0 | Terus, siapa pun yang minta OTP, tutup. CS yang asli nggak bakal minta. | **H8**: Rani menelungkupkan HP ke meja, menatap kamera | **MINTA OTP? TUTUP.** | Tegas |
-| 15 | 0:52,0–0:56,1 | Telanjur ngasih? Langsung hubungi bankmu, baru lapor ke OJK. | Dua kartu langkah muncul berurutan | **1. BANKMU, LEWAT APLIKASINYA · 2. iasc.ojk.go.id atau 157** | Menenangkan |
-| 16 | 0:56,1–0:58,8 | Simpan ini buat hari kamu panik. | Tiga langkah tadi jadi satu kartu, ikon simpan jatuh | **SIMPAN BUAT HARI KAMU PANIK** · @aikepake | Hangat, mengajak |
-| 17 | 0:58,8–1:02,6 | Soalnya kalau lagi panik, kita semua bakal bilang... | **H2** kembali, Rani menatap HP dengan panik. Bayangan tangan Bu Tini masuk dari kiri, lalu potong ke H1 | **KITA SEMUA BAKAL BILANG...** | Menggantung. Menyambung ke kalimat pertama |
+| 4 | 0:08,6–0:13,6 | Yang nongol paling atas, kebetulan jawaban AI. Rapi, lengkap sama nomornya. | Kotak ringkasan AI terbuka paling atas, nomornya berupa titik-titik dan menyala | **RINGKASAN AI** · Hubungi CS di 08•• •••• •••• · "contoh" | Lega, seperti menemukan jalan |
+| 5 | 0:13,6–0:17,9 | Ditelepon, CS-nya ramah banget. Sampai dia minta... kode OTP. | Layar dibelah dua: **H3** di kiri (orang tanpa wajah, melambai ramah), **H4** di kanan (Rani tersenyum lega). Di akhir, balon merah muncul di tengah | **"BOLEH MINTA KODE OTP-NYA, KAK?"** | Manis, lalu jeda dan turun di "kode OTP" |
+| 6 | 0:17,9–0:20,6 | Untung HP-nya keburu disambar Bu Tini. | H1 lagi, kamera mulai dari HP lalu mundur | **NYARIS** | Lega, geli sedikit |
+| 7 | 0:20,6–0:23,8 | Kok bisa? AI itu ngutip dari internet, | Kotak ringkasan AI terbuka, garis-garis tipis menghubungkannya ke kartu situs, forum, dan peta | **AI NGUTIP DARI INTERNET** | Menerangkan santai |
+| 8 | 0:23,8–0:27,5 | dan penipu rajin nyebar nomor palsu di sana. | **H5**: orang tanpa wajah menempel kertas kecil di papan. Titik-titik nomor muncul di kertasnya lewat kode | **PENIPU NYEBAR NOMORNYA DI SANA** | Curiga |
+| 9 | 0:27,5–0:33,4 | April lalu BCA ngingetin, nomor palsunya nongol di situs pemerintah sama lembaga pendidikan. | Dua kartu situs polos (gedung bertiang dan topi toga), stiker merah menempel di atasnya | **DI SITUS PEMERINTAH DAN LEMBAGA PENDIDIKAN** · kecil "BCA, 13 Apr 2026" | Heran, serius |
+| 10 | 0:33,4–0:36,1 | Bulan ini, giliran Google yang ngingetin. | Kartu kutipan bersih | Awas nomor bantuan palsu di situs yang dibobol dan forum · kecil "Google, 10 Des 2026, diringkas" | Tegas |
+| 11 | 0:36,1–0:41,1 | AI-nya nggak niat bohong. Dia cuma nggak tahu mana yang penipu. | Dua nomor bertitik yang bentuknya persis sama, tanda tanya di atas kotak AI. Lalu yang satu berubah merah | **AI NGGAK TAHU MANA YANG PENIPU** | Opini akun ini, tenang |
+| 12 | 0:41,1–0:43,8 | Makanya nomor CS jangan dicari. Diambil. | **H6**: Bu Tini mengangkat telunjuk, menatap di atas kacamata | ~~DICARI~~ **DIAMBIL** | Seperti ibu yang menasihati, tegas |
+| 13 | 0:43,8–0:47,5 | Buka aplikasinya, cari menu Bantuan, hubungi dari situ. | **H7**: Rani mengetuk HP, Bu Tini menunjuk. Layar aplikasi polos digambar ulang di sampingnya, menu "Bantuan" menyala | **1. BUKA APLIKASINYA · 2. MENU BANTUAN** · kecil "namanya bisa Pusat Bantuan. Atau situs resmi yang kamu ketik sendiri" | Pelan, satu per satu |
+| 14 | 0:47,5–0:53,4 | Terus, siapa pun yang minta OTP, tutup. CS yang asli nggak bakal minta. | **H8**: Rani menelungkupkan HP ke meja, menatap kamera | **MINTA OTP? TUTUP.** | Tegas |
+| 15 | 0:53,4–0:57,5 | Telanjur ngasih? Langsung hubungi bankmu, baru lapor ke OJK. | Dua kartu langkah muncul berurutan | **1. BANKMU, LEWAT APLIKASINYA · 2. iasc.ojk.go.id atau 157** | Menenangkan |
+| 16 | 0:57,5–1:00,2 | Simpan ini buat hari kamu panik. | Tiga langkah tadi jadi satu kartu, ikon simpan jatuh | **SIMPAN BUAT HARI KAMU PANIK** · @aikepake | Hangat, mengajak |
+| 17 | 1:00,2–1:04,0 | Soalnya kalau lagi panik, kita semua bakal bilang... | **H2** kembali, Rani menatap HP dengan panik. Bayangan tangan Bu Tini masuk dari kiri, lalu potong ke H1 | **KITA SEMUA BAKAL BILANG...** | Menggantung. Menyambung ke kalimat pertama |
 
 Catatan visual:
 - Semua adegan bertokoh diberi tulisan **"gambar AI, ilustrasi"**. Kolom pencarian dan ringkasan AI digambar ulang tanpa logo, tanpa nama aplikasi, dan **tanpa nomor telepon** (semuanya titik).
@@ -304,25 +304,59 @@ Teks alternatif: "Ibu menyambar HP anaknya yang sedang menelepon nomor CS dari j
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"DARI GOOGLE KOK PENIPU?!"** di gaya A dan B.
-- Sampul gaya A: Bu Tini menyambar HP Rani (H1). Sampul gaya B: kotak jawaban pencarian dengan nomor bertitik dan cap merah "PENIPU".
+- Judul sampul: **"DARI GOOGLE, KOK PENIPU?!"** di gaya A, **"DARI GOOGLE, KOK PENIPU?!"** di gaya B.
+- Sampul gaya A: Bu Tini menyambar HP Rani (H1). Sampul gaya B: kotak pencarian dan ringkasan AI dengan nomor bertitik dan cap merah PENIPU.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-16-nomor-cs-palsu-jawaban-ai-google.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±540 kredit ElevenLabs |
 | 8 prompt Muse, 2 hasil per prompt | 4 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP-mu (sekali saja, sekitar 1 menit)
-Buka Google di HP, ketik `nomor customer service` lalu nama satu bank atau dompet digital yang kamu pakai. Kirim tangkapan layar paling atasnya, ada ringkasan AI atau tidak. **Nomornya jangan ditelepon.**
-
-Gunanya supaya kotak ringkasan di adegan 4 mirip dengan yang dilihat penonton. Kalau ringkasannya tidak muncul, adegannya tetap jalan karena memang ditandai contoh, dan VO saya ubah jadi "kadang paling atas ada jawaban AI".
+### Hasil uji di HP-mu (30 Des 2026): ada satu penyesuaian
+Di pencarianmu yang muncul paling atas situs resmi banknya, tanpa jawaban AI. Jadi jawaban AI memang tidak selalu muncul. Akibatnya:
+- VO berbunyi "**kebetulan** jawaban AI", bukan "pasti jawaban AI".
+- Di adegan 4 ada tulisan kecil "ringkasan AI nggak selalu muncul", dan kotaknya ditandai "contoh".
+- Caption menyebut hal yang sama.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Berarti Google nggak aman?"** Sebagian besar hasilnya aman. Yang perlu hati-hati khusus nomor telepon, karena sekali salah orang, uangmu taruhannya.
 - **"Kalau aplikasinya nggak bisa dibuka?"** Ketik sendiri alamat situs resminya di browser, atau datang ke kantor cabangnya kalau buka.
 - **"Aku udah telanjur kasih OTP."** Hubungi bank atau aplikasinya sekarang lewat kanal resmi dan minta akunnya diamankan. Simpan buktinya, lalu lapor di iasc.ojk.go.id atau telepon 157.
 - **"Nomor yang centang hijau atau biru aman?"** Cek dulu dari aplikasi atau situs resminya. Foto profil dan nama bisa ditiru siapa saja.
+
+## Shot list final
+
+Sesuai video jadi (63,3 detik). Ceritanya sama dengan storyboard yang kamu setujui. Satu yang berubah dari hasil ujimu: di shot 4 dan 5 ada tulisan "ringkasan AI nggak selalu muncul".
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,1 | Nomornya dari Google, Bu! Masa penipu?! | Tidak terima, membela diri | Bu Tini menyambar HP Rani di tengah telepon | H1, Muse Image 2.0 | DARI GOOGLE, BU! · PENIPU?! · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:03,1–0:06,5 | Uang jualan Rani nyangkut, besok tanggal merah. | Ikut cemas | Rani panik di sebelah tumpukan nasi kotak, lembar kalender 1 Januari jatuh | H2, Muse Image 2.0 | UANG NYANGKUT · 1 JANUARI · besok libur |
+| 3 | 0:06,5–0:08,6 | Dia nyari nomor CS di Google. | Cepat, terburu-buru | Kolom pencarian digambar ulang tanpa logo, kalimat diketik cepat | Animasi | CARI DI GOOGLE · nomor cs aplikasi pembayaran · contoh |
+| 4 | 0:08,6–0:11,8 | Yang nongol paling atas, kebetulan jawaban AI. | Lega, seperti menemukan jalan | Kotak ringkasan AI terbuka paling atas | Animasi | JAWABAN AI · ringkasan AI nggak selalu muncul · contoh |
+| 5 | 0:11,8–0:14,2 | Rapi, lengkap sama nomornya. | Yakin | Kamera mendekat, nomor bertitik menyala hijau | Animasi | RAPI BANGET · ADA NOMORNYA! · 08•• •••• •••• |
+| 6 | 0:14,2–0:16,8 | Ditelepon, CS-nya ramah banget. | Manis | Layar dibelah dua: orang tanpa wajah melambai ramah, Rani tersenyum lega | H3 dan H4, Muse Image 2.0 | RAMAH BANGET |
+| 7 | 0:16,8–0:19,4 | Sampai dia minta... kode OTP. | Jeda, lalu turun di "kode OTP" | Kamera ke orang tanpa wajah, balon merah muncul | H3 | KODE OTP?! · Boleh minta kode OTP-nya, Kak? |
+| 8 | 0:19,4–0:21,9 | Untung HP-nya keburu disambar Bu Tini. | Lega, geli sedikit | Kembali ke HP yang disambar Bu Tini | H1 | NYARIS! |
+| 9 | 0:21,9–0:25,0 | Kok bisa? AI itu ngutip dari internet, | Menerangkan santai | Garis-garis menghubungkan kotak AI ke kartu Situs, Forum, dan Artikel | Animasi | AI NGUTIP INTERNET |
+| 10 | 0:25,0–0:27,8 | dan penipu rajin nyebar nomor palsu di sana. | Curiga | Orang tanpa wajah menempel kertas bernomor titik di papan | H5, Muse Image 2.0, nomor bertitik lewat kode | PENIPU NYEBAR NOMOR PALSU |
+| 11 | 0:27,8–0:33,5 | April lalu BCA ngingetin, nomor palsunya nongol di situs pemerintah sama lembaga pendidikan. | Heran, serius | Dua kartu situs polos (gedung bertiang dan topi toga) ditempeli stiker merah | Animasi | BCA NGINGETIN · Peringatan BCA, 13 April 2026 |
+| 12 | 0:33,5–0:36,4 | Bulan ini, giliran Google yang ngingetin. | Tegas | Kartu ringkasan peringatan di atas papan tadi | Animasi + H5 | GOOGLE JUGA · Awas nomor bantuan palsu di situs yang dibobol dan di forum. · Google, 10 Desember 2026, diringkas |
+| 13 | 0:36,4–0:40,3 | AI-nya nggak niat bohong. Dia cuma nggak tahu mana yang penipu. | Opini akun ini, tenang | Dua nomor bertitik yang bentuknya persis sama, satu berubah merah | Animasi | AI NGGAK BOHONG · YANG MANA PENIPU? |
+| 14 | 0:40,3–0:43,9 | Makanya nomor CS jangan dicari. Diambil. | Seperti ibu yang menasihati | Bu Tini mengangkat telunjuk, menatap di atas kacamata | H6, Muse Image 2.0 | DICARI (dicoret) · DIAMBIL |
+| 15 | 0:43,9–0:47,5 | Buka aplikasinya, cari menu Bantuan, hubungi dari situ. | Pelan, satu per satu | Rani mengetuk HP, Bu Tini menunjuk. Panel aplikasi contoh di bawahnya, menu "Bantuan" menyala | H7, Muse Image 2.0 | 1. BUKA APLIKASINYA · 2. MENU BANTUAN · contoh aplikasi, bisa juga bernama Pusat Bantuan |
+| 16 | 0:47,5–0:50,8 | Terus, siapa pun yang minta OTP, tutup. | Tegas | Rani menahan HP yang tertelungkup di meja, menatap kamera | H8, Muse Image 2.0 | MINTA OTP? · TUTUP. |
+| 17 | 0:50,8–0:53,1 | CS yang asli nggak bakal minta. | Yakin | Kamera mendekat ke Rani | H8 | CS YANG ASLI · NGGAK MINTA OTP |
+| 18 | 0:53,1–0:57,1 | Telanjur ngasih? Langsung hubungi bankmu, baru lapor ke OJK. | Menenangkan | Dua kartu langkah muncul berurutan | Animasi | TELANJUR NGASIH? · 1. Hubungi bankmu lewat aplikasinya · 2. Lapor ke OJK, iasc.ojk.go.id atau 157 |
+| 19 | 0:57,1–0:59,2 | Simpan ini buat hari kamu panik. | Hangat, mengajak | Tiga langkah tadi jadi satu kartu, ikon simpan jatuh | Animasi | SIMPAN INI · Ambil dari menu Bantuan · Ada yang minta OTP? tutup · Telanjur ngasih? bankmu, lalu iasc.ojk.go.id · @aikepake |
+| 20 | 0:59,2–1:03,3 | Soalnya kalau lagi panik, kita semua bakal bilang... | Menggantung. Menyambung ke kalimat pertama | Rani panik lagi, lalu potong ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | H2 dan H1 | KITA SEMUA... · DARI GOOGLE, BU! |
+
+**Cek pengucapan:** kata-kata yang rawan sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "CS" di 0:08 dan 0:51, "AI" di 0:11 dan 0:23, "BCA ngingetin" di 0:29, "bankmu" di 0:55.
+
+**Biaya nyata untuk tiga video:** **12,5 kredit Higgsfield** (50 gambar Muse 2K, batas 15, tidak ada yang gagal) dan **1.683 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-16-nomor-cs-palsu-jawaban-ai-google.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-16-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-16/`, lembar tokoh di `tokoh/`.

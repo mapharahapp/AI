@@ -45,7 +45,7 @@ E14 = dict(
   ('Gemini bisa dipakai gratis, ada batasnya', GEM),
   ('Cari email terkirim per bulan (bonus komentar)', '[Bantuan Gmail](https://support.google.com/mail/answer/7190): operator `from:me`, `after:2004/04/16`, dan `before:2004/04/18`'),
   ('Data 300 karyawan', 'Cerita video 04, contoh buatan kita'),
-  ('Gemini benar-benar bertanya satu per satu mulai Januari', '**[perlu dicek]** Menunggu uji di HP-mu, lihat bagian 12'),
+  ('Gemini benar-benar bertanya satu per satu mulai Januari', '**Lolos uji di HP-mu, 30 Des 2026.** Pertanyaan pertamanya soal Januari 2026, lanjut setelah dijawab'),
  ],
  buang=[
   ('"Pakai cara ini, gajimu pasti naik."', 'Janji penghasilan. VO malah bilang naik gajinya belum tentu.'),
@@ -130,12 +130,12 @@ E14 = dict(
   ('8 prompt Muse, 2 hasil per prompt', '4 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP-mu (sekali saja, sekitar 2 menit)
-Buka aplikasi Gemini, salin ini, lalu kirim tangkapan layar jawaban pertamanya:
+ uji='''### Hasil uji di HP-mu (30 Des 2026): lolos
+Perintah yang diuji:
 ```
 Wawancarai aku soal kerjaanku tahun 2026. Tanya satu per satu, mulai dari Januari. Habis itu ringkas jadi lima hasil kerja. Yang nggak aku sebut, jangan dikarang.
 ```
-Yang saya cek: dia bertanya satu per satu atau langsung memberondong, dan benar mulai dari Januari atau tidak. Jawab bebas dengan cerita karangan, jangan pakai data kerjamu yang asli. Kalau hasilnya beda, adegan 7 sampai 9 saya sesuaikan.''',
+Gemini bertanya satu per satu dan mulai dari Januari 2026. Pertanyaan di adegan 11 diambil dari situ, dipendekkan. Jawabanmu sendiri tidak dipakai di video dan tidak disimpan di berkas mana pun.''',
  jawab=[
   ('Di ChatGPT bisa juga?', 'Bisa dicoba, perintahnya biasa saja dan tidak terikat satu aplikasi. Yang kami uji di Gemini.'),
   ('Kok dia nanya sekaligus sepuluh?', 'Balas: "Satu pertanyaan dulu, tunggu jawabanku."'),
@@ -204,7 +204,7 @@ E15 = dict(
   ('AI bisa salah baca struk', SALAH),
   ('Gemini bisa dipakai gratis, ada batasnya', GEM + '. Gemini membaca foto nota sudah lolos uji di video 06'),
   ('GoPay punya Split Bill yang membaca foto struk (bonus komentar)', '[Blog GoPay, 4 Okt 2024](https://gopay.co.id/blog/patungan-pakai-fitur-split-bill-ai): struk dibaca otomatis, teman ditagih lewat aplikasi, yang belum punya akun diberi tahu lewat WhatsApp'),
-  ('Gemini memberi hasil 20.000, 75.000, 75.000, dan 130.000', '**[perlu dicek]** Menunggu uji di HP-mu, lihat bagian 12'),
+  ('Gemini memberi hasil 20.000, 75.000, 75.000, dan 130.000', '**Lolos uji di HP-mu, 30 Des 2026.** Angkanya sama persis dan jumlahnya 300.000. Pesan tagihannya juga lengkap: nama, jumlah, batas bayar'),
  ],
  buang=[
   ('"Pasti dibayar kalau pakai cara ini."', 'Tidak ada yang bisa menjamin temanmu.'),
@@ -261,7 +261,7 @@ E15 = dict(
   ('Tapi ngitung itu gampang. Yang susah, nagihnya.', '**H7**: besok paginya, Bayu bengong di sebelah panggangan yang sudah dingin', '**YANG SUSAH: NAGIHNYA**', 'Berbalik, jujur'),
   ('Habis tahun baru, yang tadinya ramai mendadak centang satu.', 'H7 mendekat. Chat grup digambar ulang: pesan Bayu bercentang satu, tidak ada balasan', 'Guys, jangan lupa ya... ✓ · "contoh"', 'Pahit tapi lucu'),
   ('Sekalian minta: tulis pesan tagihan yang santai, ada nama, jumlah, sama batas bayarnya.', 'Layar Gemini lagi, perintah kedua diketik', '**TAMBAHIN:** Tulis pesan tagihan yang santai, ada nama, jumlah, dan batas bayarnya.', 'Semangat, pelan di tiga syaratnya'),
-  ('Kirim malam itu juga, mumpung masih kumpul.', 'Kartu pesan jadi: nama, jumlah, dan batas bayar. Tombol kirim ditekan, centangnya jadi dua', 'Bayu 20rb · Rani 75rb · Nadia 75rb · Bu Erna 130rb · **paling lambat besok malam ya** · "contoh"', 'Mendorong, ringan'),
+  ('Kirim malam itu juga, mumpung masih kumpul.', 'Kartu pesan jadi: nama, jumlah, dan batas bayar. Tombol kirim ditekan, centangnya jadi dua', 'Bayu 20rb · Rani 75rb · Nadia 75rb · Bu Erna 130rb · **paling lambat hari Jumat, 1 Januari 2027 ya** · "contoh"', 'Mendorong, ringan'),
   ('Kirim video ini ke grup bakar-bakarmu, sebelum arangnya nyala.', '**H8**: Bayu menunjukkan HP ke Rani dan Nadia, arangnya masih hitam. Ikon kirim terbang', '**KIRIM KE GRUP BAKAR-BAKARMU** · @aikepake', 'Mengajak, agak jahil'),
   ('Daripada nanti ada yang teriak...', 'Tangan Bu Erna dari H1 masuk pelan dari kiri, lalu potong ke H1', '**ADA YANG TERIAK...**', 'Menggantung. Menyambung ke kalimat pertama'),
  ],
@@ -293,17 +293,15 @@ E15 = dict(
   ('9 prompt Muse, 2 hasil per prompt', '4,5 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP-mu (sekali saja, sekitar 2 menit)
-1. Simpan gambar struk contoh ini ke HP: `/mnt/project-files/uji-hp/aikepake-15-contoh-struk.jpg`
-2. Buka Gemini, lampirkan gambarnya, salin ini:
+ uji='''### Hasil uji di HP-mu (30 Des 2026): lolos
+Gambar yang diuji: `uji-hp/aikepake-15-contoh-struk.jpg`. Perintahnya dua, di chat yang sama:
 ```
 Bagi struk ini buat 4 orang: Bayu, Rani, Nadia, Bu Erna. Daging 1 pak punya Bu Erna, 1 pak lagi berdua Rani dan Nadia. Jagung satu-satu. Sisanya bagi rata. Totalnya harus sama dengan struk.
 ```
-3. Lanjutkan di chat yang sama:
 ```
 Tulis pesan tagihan yang santai, ada nama, jumlah, dan batas bayarnya.
 ```
-4. Kirim tangkapan layar dua jawabannya. Hasil yang benar: Bayu 20.000, Rani 75.000, Nadia 75.000, Bu Erna 130.000.''',
+Hasilnya Bayu 20.000, Rani 75.000, Nadia 75.000, Bu Erna 130.000, jumlahnya 300.000. Pesan tagihannya memberi batas bayar Jumat, 1 Januari 2027. Pesan di adegan 19 diambil dari situ, dipendekkan.''',
  jawab=[
   ('Pakai GoPay aja, gampang.', 'Betul, itu enak kalau semuanya mau ditagih di sana. Cara ini buat yang dompet digitalnya beda-beda atau makanannya dimakan rame-rame.'),
   ('Ribet, bagi rata aja.', 'Kalau makannya mirip, memang mending bagi rata. Ini buat yang bedanya jauh.'),
@@ -404,7 +402,7 @@ E16 = dict(
  ],
  vo=[
   '[angry] Nomornya dari Google, Bu! Masa penipu?!',
-  '[curious] Uang jualan Rani nyangkut, besok tanggal merah. Dia nyari nomor CS di Google. Paling atas, jawaban AI. Rapi, lengkap sama nomornya.',
+  '[curious] Uang jualan Rani nyangkut, besok tanggal merah. Dia nyari nomor CS di Google. Yang nongol paling atas, kebetulan jawaban AI. Rapi, lengkap sama nomornya.',
   '[curious] Ditelepon, CS-nya ramah banget. Sampai dia minta... kode OTP. [dramatic] Untung HP-nya keburu disambar Bu Tini.',
   '[curious] Kok bisa? AI itu ngutip dari internet, dan penipu rajin nyebar nomor palsu di sana. April lalu BCA ngingetin, nomor palsunya nongol di situs pemerintah sama lembaga pendidikan. [dramatic] Bulan ini, giliran Google yang ngingetin.',
   '[dramatic] AI-nya nggak niat bohong. Dia cuma nggak tahu mana yang penipu.',
@@ -417,7 +415,7 @@ E16 = dict(
   ('Nomornya dari Google, Bu! Masa penipu?!', '**H1** memenuhi layar: Bu Tini menyambar HP, Rani menggapai sambil protes', '**"DARI GOOGLE, BU!"** · kecil "gambar AI, ilustrasi"', 'Tidak terima, membela diri'),
   ('Uang jualan Rani nyangkut, besok tanggal merah.', '**H2**: Rani panik di sebelah tumpukan nasi kotak. Lembar kalender 1 Januari merah jatuh', '**UANG NYANGKUT** · BESOK LIBUR', 'Ikut cemas'),
   ('Dia nyari nomor CS di Google.', 'Kolom pencarian digambar ulang tanpa logo, kalimat diketik cepat', 'nomor cs aplikasi pembayaran · "contoh"', 'Cepat, terburu-buru'),
-  ('Paling atas, jawaban AI. Rapi, lengkap sama nomornya.', 'Kotak ringkasan AI terbuka paling atas, nomornya berupa titik-titik dan menyala', '**RINGKASAN AI** · Hubungi CS di 08•• •••• •••• · "contoh"', 'Lega, seperti menemukan jalan'),
+  ('Yang nongol paling atas, kebetulan jawaban AI. Rapi, lengkap sama nomornya.', 'Kotak ringkasan AI terbuka paling atas, nomornya berupa titik-titik dan menyala', '**RINGKASAN AI** · Hubungi CS di 08•• •••• •••• · "contoh"', 'Lega, seperti menemukan jalan'),
   ('Ditelepon, CS-nya ramah banget. Sampai dia minta... kode OTP.', 'Layar dibelah dua: **H3** di kiri (orang tanpa wajah, melambai ramah), **H4** di kanan (Rani tersenyum lega). Di akhir, balon merah muncul di tengah', '**"BOLEH MINTA KODE OTP-NYA, KAK?"**', 'Manis, lalu jeda dan turun di "kode OTP"'),
   ('Untung HP-nya keburu disambar Bu Tini.', 'H1 lagi, kamera mulai dari HP lalu mundur', '**NYARIS**', 'Lega, geli sedikit'),
   ('Kok bisa? AI itu ngutip dari internet,', 'Kotak ringkasan AI terbuka, garis-garis tipis menghubungkannya ke kartu situs, forum, dan peta', '**AI NGUTIP DARI INTERNET**', 'Menerangkan santai'),
@@ -458,10 +456,11 @@ E16 = dict(
   ('8 prompt Muse, 2 hasil per prompt', '4 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP-mu (sekali saja, sekitar 1 menit)
-Buka Google di HP, ketik `nomor customer service` lalu nama satu bank atau dompet digital yang kamu pakai. Kirim tangkapan layar paling atasnya, ada ringkasan AI atau tidak. **Nomornya jangan ditelepon.**
-
-Gunanya supaya kotak ringkasan di adegan 4 mirip dengan yang dilihat penonton. Kalau ringkasannya tidak muncul, adegannya tetap jalan karena memang ditandai contoh, dan VO saya ubah jadi "kadang paling atas ada jawaban AI".''',
+ uji='''### Hasil uji di HP-mu (30 Des 2026): ada satu penyesuaian
+Di pencarianmu yang muncul paling atas situs resmi banknya, tanpa jawaban AI. Jadi jawaban AI memang tidak selalu muncul. Akibatnya:
+- VO berbunyi "**kebetulan** jawaban AI", bukan "pasti jawaban AI".
+- Di adegan 4 ada tulisan kecil "ringkasan AI nggak selalu muncul", dan kotaknya ditandai "contoh".
+- Caption menyebut hal yang sama.''',
  jawab=[
   ('Berarti Google nggak aman?', 'Sebagian besar hasilnya aman. Yang perlu hati-hati khusus nomor telepon, karena sekali salah orang, uangmu taruhannya.'),
   ('Kalau aplikasinya nggak bisa dibuka?', 'Ketik sendiri alamat situs resminya di browser, atau datang ke kantor cabangnya kalau buka.'),
@@ -470,7 +469,7 @@ Gunanya supaya kotak ringkasan di adegan 4 mirip dengan yang dilihat penonton. K
  ],
  caption='''Nomor CS palsu bisa nongol di Google, bahkan ikut dikutip jawaban AI yang kelihatan rapi.
 
-Jawaban AI disusun dari isi internet, dan penipu menaruh nomor mereka di sana. April 2026 BCA mengingatkan ada nomor Halo BCA palsu di situs pemerintah dan lembaga pendidikan. Tanggal 10 Desember 2026 Google juga mengingatkan soal nomor bantuan palsu di forum dan situs yang dibobol.
+Nggak semua pencarian memunculkan jawaban AI. Tapi kalau muncul, isinya disusun dari internet, dan penipu menaruh nomor mereka di sana. April 2026 BCA mengingatkan ada nomor Halo BCA palsu di situs pemerintah dan lembaga pendidikan. Tanggal 10 Desember 2026 Google juga mengingatkan soal nomor bantuan palsu di forum dan situs yang dibobol.
 
 Jadi nomor call center jangan dicari, ambil dari sumbernya:
 1. Buka aplikasinya, masuk ke menu Bantuan.

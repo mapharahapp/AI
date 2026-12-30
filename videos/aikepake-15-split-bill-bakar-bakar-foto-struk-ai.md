@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Urusan harian (patungan, bagi tagihan)**.
 Tayang: **Kamis 31 Desember 2026, 11.00–12.00 WIB.** Orang sedang belanja dan mengatur patungan untuk malam nanti.
-Durasi: **sekitar 76 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (30 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **71,9 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A/B selesai 30 Des 2026, menunggu kamu dengarkan dan pilih sampulnya.** Naskah dan biaya kamu setujui 30 Des 10.27 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -58,7 +58,7 @@ Solusinya **foto struknya, kirim ke Gemini, lalu sebutkan siapa makan apa**. Yan
 | AI bisa salah baca struk | [Bantuan Google](https://support.google.com/gemini/answer/16279220): Gemini "can hallucinate and present inaccurate information as factual" |
 | Gemini bisa dipakai gratis, ada batasnya | [Bantuan Google](https://support.google.com/gemini/answer/16275805): pengguna tanpa paket mendapat batas standar yang diisi ulang tiap 5 jam sampai batas mingguan. Dibaca lagi 30 Des 2026. Gemini membaca foto nota sudah lolos uji di video 06 |
 | GoPay punya Split Bill yang membaca foto struk (bonus komentar) | [Blog GoPay, 4 Okt 2024](https://gopay.co.id/blog/patungan-pakai-fitur-split-bill-ai): struk dibaca otomatis, teman ditagih lewat aplikasi, yang belum punya akun diberi tahu lewat WhatsApp |
-| Gemini memberi hasil 20.000, 75.000, 75.000, dan 130.000 | **[perlu dicek]** Menunggu uji di HP-mu, lihat bagian 12 |
+| Gemini memberi hasil 20.000, 75.000, 75.000, dan 130.000 | **Lolos uji di HP-mu, 30 Des 2026.** Angkanya sama persis dan jumlahnya 300.000. Pesan tagihannya juga lengkap: nama, jumlah, batas bayar |
 
 ### Sengaja tidak dipakai
 - **"Pasti dibayar kalau pakai cara ini."** Tidak ada yang bisa menjamin temanmu.
@@ -106,7 +106,7 @@ Solusinya **foto struknya, kirim ke Gemini, lalu sebutkan siapa makan apa**. Yan
 [excited] Kirim video ini ke grup bakar-bakarmu, sebelum arangnya nyala. [dramatic] Daripada nanti ada yang teriak...
 ```
 
-**165 kata**, perkiraan 76 detik.
+**165 kata**, hasil rekamannya 71,9 detik.
 
 Kalau hasil rekamannya lewat 85 detik, buang "Kirim malam itu juga, mumpung masih kumpul". Yang tidak boleh dibuang: "Totalnya harus sama dengan struk" dan "AI bisa salah baca struk".
 
@@ -114,7 +114,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "str
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -134,7 +134,7 @@ Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
 | 14 | 0:52,6–0:55,8 | Tapi ngitung itu gampang. Yang susah, nagihnya. | **H7**: besok paginya, Bayu bengong di sebelah panggangan yang sudah dingin | **YANG SUSAH: NAGIHNYA** | Berbalik, jujur |
 | 15 | 0:55,8–0:59,9 | Habis tahun baru, yang tadinya ramai mendadak centang satu. | H7 mendekat. Chat grup digambar ulang: pesan Bayu bercentang satu, tidak ada balasan | Guys, jangan lupa ya... ✓ · "contoh" | Pahit tapi lucu |
 | 16 | 0:59,9–1:05,8 | Sekalian minta: tulis pesan tagihan yang santai, ada nama, jumlah, sama batas bayarnya. | Layar Gemini lagi, perintah kedua diketik | **TAMBAHIN:** Tulis pesan tagihan yang santai, ada nama, jumlah, dan batas bayarnya. | Semangat, pelan di tiga syaratnya |
-| 17 | 1:05,8–1:09,0 | Kirim malam itu juga, mumpung masih kumpul. | Kartu pesan jadi: nama, jumlah, dan batas bayar. Tombol kirim ditekan, centangnya jadi dua | Bayu 20rb · Rani 75rb · Nadia 75rb · Bu Erna 130rb · **paling lambat besok malam ya** · "contoh" | Mendorong, ringan |
+| 17 | 1:05,8–1:09,0 | Kirim malam itu juga, mumpung masih kumpul. | Kartu pesan jadi: nama, jumlah, dan batas bayar. Tombol kirim ditekan, centangnya jadi dua | Bayu 20rb · Rani 75rb · Nadia 75rb · Bu Erna 130rb · **paling lambat hari Jumat, 1 Januari 2027 ya** · "contoh" | Mendorong, ringan |
 | 18 | 1:09,0–1:13,1 | Kirim video ini ke grup bakar-bakarmu, sebelum arangnya nyala. | **H8**: Bayu menunjukkan HP ke Rani dan Nadia, arangnya masih hitam. Ikon kirim terbang | **KIRIM KE GRUP BAKAR-BAKARMU** · @aikepake | Mengajak, agak jahil |
 | 19 | 1:13,1–1:15,5 | Daripada nanti ada yang teriak... | Tangan Bu Erna dari H1 masuk pelan dari kiri, lalu potong ke H1 | **ADA YANG TERIAK...** | Menggantung. Menyambung ke kalimat pertama |
 
@@ -324,32 +324,64 @@ Teks alternatif: "Orang yang cuma makan satu jagung ditagih sama rata dengan ora
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"1 JAGUNG, Rp75.000?!"** di gaya A dan B.
-- Sampul gaya A: Bayu memegang jagung di depan gunung daging Bu Erna (H1). Sampul gaya B: struk panjang yang dilingkari merah di "JAGUNG 1" dengan cap "BAGI RATA?!".
+- Judul sampul: **"1 JAGUNG = Rp75.000?!"** di gaya A, **"MAKAN 1 JAGUNG, BAYAR Rp75.000?!"** di gaya B.
+- Sampul gaya A: Bayu memegang satu jagung di depan gunung daging Bu Erna (H1). Sampul gaya B: struk contoh di taplak kotak-kotak, dibagi 4 dengan tulisan tangan, daging dan jagung di sampingnya.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-15-split-bill-bakar-bakar-foto-struk-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±660 kredit ElevenLabs |
 | 9 prompt Muse, 2 hasil per prompt | 4,5 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP-mu (sekali saja, sekitar 2 menit)
-1. Simpan gambar struk contoh ini ke HP: `/mnt/project-files/uji-hp/aikepake-15-contoh-struk.jpg`
-2. Buka Gemini, lampirkan gambarnya, salin ini:
+### Hasil uji di HP-mu (30 Des 2026): lolos
+Gambar yang diuji: `uji-hp/aikepake-15-contoh-struk.jpg`. Perintahnya dua, di chat yang sama:
 ```
 Bagi struk ini buat 4 orang: Bayu, Rani, Nadia, Bu Erna. Daging 1 pak punya Bu Erna, 1 pak lagi berdua Rani dan Nadia. Jagung satu-satu. Sisanya bagi rata. Totalnya harus sama dengan struk.
 ```
-3. Lanjutkan di chat yang sama:
 ```
 Tulis pesan tagihan yang santai, ada nama, jumlah, dan batas bayarnya.
 ```
-4. Kirim tangkapan layar dua jawabannya. Hasil yang benar: Bayu 20.000, Rani 75.000, Nadia 75.000, Bu Erna 130.000.
+Hasilnya Bayu 20.000, Rani 75.000, Nadia 75.000, Bu Erna 130.000, jumlahnya 300.000. Pesan tagihannya memberi batas bayar Jumat, 1 Januari 2027. Pesan di adegan 19 diambil dari situ, dipendekkan.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Pakai GoPay aja, gampang."** Betul, itu enak kalau semuanya mau ditagih di sana. Cara ini buat yang dompet digitalnya beda-beda atau makanannya dimakan rame-rame.
 - **"Ribet, bagi rata aja."** Kalau makannya mirip, memang mending bagi rata. Ini buat yang bedanya jauh.
 - **"Temenku tetap nggak bayar."** Lain kali kumpulin uangnya sebelum belanja. AI nggak bisa maksa orang bayar.
 - **"Kalau struknya hilang?"** Ketik saja daftar belanjaannya dan harganya, perintahnya sama.
+
+## Shot list final
+
+Sesuai video jadi (71,9 detik). Ceritanya sama dengan storyboard yang kamu setujui. Beberapa kalimat panjang dipecah jadi dua shot. Batas bayar di shot 19 mengikuti jawaban Gemini waktu kamu uji: Jumat, 1 Januari 2027.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:04,0 | Aku cuma makan jagung satu, Bu! Masa bayarnya sama rata?! | Tidak terima, sedikit berlebihan supaya lucu | Bu Erna menagih sambil memegang sepiring gunung daging, Bayu mengangkat satu jagung bakar | H1, Muse Image 2.0 | 1 JAGUNG = Rp75.000?! · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:04,0–0:08,5 | Bakar-bakar tahun baru, 4 orang, habis 300 ribu. | Hangat, mulai bercerita | Bayu, Bu Erna, Rani, dan Nadia mengelilingi panggangan | H2, Muse Image 2.0 | 4 ORANG · Rp300.000 |
+| 3 | 0:08,5–0:12,3 | Kata Bu Erna, bagi rata aja, 75 ribu seorang. | Datar, seperti menghitung | Hitungan muncul, lalu empat foto profil masing-masing dapat 75rb | Animasi | 300.000 ÷ 4 · 75rb · angka contoh |
+| 4 | 0:12,3–0:15,9 | Padahal daging 1 pak, dia habisin sendirian. | Pelan, lalu ditekan di "sendirian" | Bu Erna menyantap daging sendirian | H3, Muse Image 2.0 | DAGING 1 PAK · SENDIRIAN! |
+| 5 | 0:15,9–0:19,2 | Protes, dibilang pelit. Diam, nombok. | Serba salah | Bayu membuka dompet yang kosong sambil memegang jagungnya | H4, Muse Image 2.0 | PROTES = PELIT · DIAM = NOMBOK |
+| 6 | 0:19,2–0:23,0 | Bagi rata itu adil... kalau makannya juga rata. | Opini akun ini, tenang | Timbangan: jagung di satu sisi, daging di sisi lain. Baru rata kalau isinya sama | Animasi | BAGI RATA ITU ADIL · KALAU MAKANNYA RATA |
+| 7 | 0:23,0–0:25,2 | Foto struknya, kirim ke Gemini, terus | Semangat | Bayu memotret struk contoh, kamera mendekat ke struknya | H5, Muse Image 2.0, isi struk dicetak lewat kode | FOTO STRUKNYA · KIRIM KE GEMINI |
+| 8 | 0:25,2–0:27,9 | ketik: bagi struk ini buat 4 orang. | Pelan, supaya bisa disalin | Kolom Gemini digambar ulang dengan gambar struk terlampir, kalimat pertama diketik | Animasi | KETIK INI · Bagi struk ini buat 4 orang · Gemini gratis bisa, ada batas pakai |
+| 9 | 0:27,9–0:32,5 | Daging 1 pak punya Bu Erna, 1 pak lagi berdua Rani sama Nadia. | Menerangkan satu per satu | Daging dibagi ke pemiliknya: 1 pak ke Bu Erna, 1 pak ke Rani dan Nadia | Animasi | SIAPA MAKAN APA · 1 pak · Rp110.000 · harga contoh |
+| 10 | 0:32,5–0:35,4 | Jagung satu-satu. Sisanya bagi rata. | Ringan | Jagung ke tiap orang, sisanya dibagi empat | Animasi | JAGUNG SATU-SATU · SISANYA BAGI RATA · Arang + saus + minuman 60.000 ÷ 4 |
+| 11 | 0:35,4–0:37,5 | Totalnya harus sama dengan struk. | Ditekan | Perintah lengkap, kalimat terakhirnya distabilo | Animasi | TOTALNYA HARUS SAMA |
+| 12 | 0:37,5–0:43,1 | Nah, ketahuan. Bayu cuma 20 ribu. Rani sama Nadia, 75. | Puas | Batang tiga orang naik: Bayu 20.000, Rani dan Nadia 75.000 | Animasi | KETAHUAN! · jawaban Gemini · angka contoh |
+| 13 | 0:43,1–0:46,0 | Bu Erna... 130 ribu. | Jeda, lalu geli | Bu Erna kaget melihat HP, piring di depannya sudah kosong | H6, Muse Image 2.0 | BU ERNA: Rp130.000 |
+| 14 | 0:46,0–0:49,5 | Jumlahin lagi pakai kalkulator, ya. AI bisa salah baca struk. | Mengingatkan teman | Kalkulator menjumlah 20 + 75 + 75 + 130 | Animasi | JUMLAHIN LAGI · AI BISA SALAH BACA · 300 · Sama dengan total struk ✓ |
+| 15 | 0:49,5–0:53,5 | Tapi ngitung itu gampang. Yang susah, nagihnya. | Pahit tapi lucu | Bayu duduk sendirian besok paginya di depan panggangan yang sudah dingin | H7, Muse Image 2.0 | NGITUNG: GAMPANG · NAGIH: SUSAH |
+| 16 | 0:53,5–0:57,5 | Habis tahun baru, yang tadinya ramai mendadak centang satu. | Datar, kecewa | Kamera mendekat ke HP Bayu, chat grup digambar ulang | H7 | Grup bakar-bakar: Guys, jangan lupa ya... · CENTANG SATU · chat contoh |
+| 17 | 0:57,5–1:00,5 | Sekalian minta: tulis pesan tagihan yang santai, | Semangat, pelan | Kolom Gemini lagi, perintah kedua diketik | Animasi | TAMBAHIN INI · Tulis pesan tagihan yang santai, |
+| 18 | 1:00,5–1:03,4 | ada nama, jumlah, sama batas bayarnya. | Pelan di tiga syaratnya | Kalimatnya selesai, tiga syaratnya menyala satu per satu | Animasi | TAMBAHIN INI · ada nama, jumlah, dan batas bayarnya. |
+| 19 | 1:03,4–1:05,8 | Kirim malam itu juga, mumpung masih kumpul. | Mendorong, ringan | Pesan tagihan dari Gemini terkirim, centangnya jadi dua | Animasi | KIRIM MALAM ITU JUGA · Bayu Rp20.000 · Rani Rp75.000 · Nadia Rp75.000 · Bu Erna Rp130.000 · paling lambat hari Jumat, 1 Januari 2027 ya · dipendekkan · Batas bayarnya bisa kamu ganti |
+| 20 | 1:05,8–1:09,4 | Kirim video ini ke grup bakar-bakarmu, sebelum arangnya nyala. | Mengajak, agak jahil | Bayu menunjukkan HP ke Rani dan Nadia di depan arang yang masih hitam, ikon kirim terbang | H8, Muse Image 2.0 | KIRIM KE GRUP BAKAR-BAKARMU · @aikepake |
+| 21 | 1:09,4–1:11,9 | Daripada nanti ada yang teriak... | Menggantung. Menyambung ke kalimat pertama | Kembali ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | H1 | ADA YANG TERIAK... · 1 JAGUNG = Rp75.000?! |
+
+**Cek pengucapan:** kata-kata yang rawan sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "Gemini" di 0:25, "AI" di 0:48.
+
+**Biaya nyata untuk tiga video:** **12,5 kredit Higgsfield** (50 gambar Muse 2K, batas 15, tidak ada yang gagal) dan **1.683 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-15-split-bill-bakar-bakar-foto-struk-ai.mp4` dan `.srt`, `sampul/flyer-carousel/aikepake-15-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-15/`, lembar tokoh di `tokoh/`.
