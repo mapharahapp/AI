@@ -290,8 +290,6 @@ No text, no letters, no numbers, no logos, no brand marks, no watermark, no extr
 | Tidak ada yang cocok | Yang tampil cuma HP polos | tidak perlu dicari |
 
 - Ini video peringatan penipuan. Kalau ditempeli jualan, orang bisa ragu niatnya. Biarkan video ini membangun kepercayaan, afiliasinya di video 14 dan 15.
-- Produk tidak diberi ajakan beli di VO, supaya ajakan penutupnya tetap satu.
-- Beri tulisan **"tautan afiliasi"** di mana pun tautannya ditaruh. Harga, stok, dan mutunya belum saya cek.
 
 ## 10. SEO
 

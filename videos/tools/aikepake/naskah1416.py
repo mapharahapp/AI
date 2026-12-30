@@ -50,7 +50,8 @@ def naskah(d):
     o.append("## 8. Prompt gambar Muse Image 2.0 (Higgsfield)\n\n" + d['cara'] + "\n")
     o.append(md(d['prompt']))
     o.append(f"## 9. Produk Shopee: {d['shopee_judul']}\n\n| Produk | Muncul di | Kata kunci pencarian di Shopee |\n|---|---|---|\n" + '\n'.join(f"| {x} | {y} | {z} |" for x, y, z in d['shopee']) + "\n")
-    o.append('\n'.join('- ' + x for x in d['shopee_catatan']) + "\n- Produk tidak diberi ajakan beli di VO, supaya ajakan penutupnya tetap satu.\n- Beri tulisan **\"tautan afiliasi\"** di mana pun tautannya ditaruh. Harga, stok, dan mutunya belum saya cek.\n")
+    aturan = "\n- Produk tidak diberi ajakan beli di VO, supaya ajakan penutupnya tetap satu.\n- Beri tulisan **\"tautan afiliasi\"** di mana pun tautannya ditaruh. Harga, stok, dan mutunya belum saya cek.\n" if d['shopee_judul'].startswith('ADA') else '\n'
+    o.append('\n'.join('- ' + x for x in d['shopee_catatan']) + aturan)
     o.append("## 10. SEO\n\n| Kata kunci | Pencarian per bulan di YouTube Indonesia (vidIQ) | Dipakai di |\n|---|---|---|\n" + '\n'.join(f"| {x} | {y} | {z} |" for x, y, z in d['seo']) + f"\n\nTeks alternatif: \"{d['alt']}\".\n")
     o.append(f"## 11. Judul sampul, caption, komentar sematan\n\n- Judul sampul: **\"{d['sampul']}\"** di gaya A dan B.\n- Sampul gaya A: {d['sampulA']} Sampul gaya B: {d['sampulB']}\n- Caption lengkap: `/mnt/project-files/caption/{d['file']}.md`\n")
     o.append("## 12. Biaya dan catatan produksi\n\n| Yang dibayar | Perkiraan |\n|---|---|\n" + '\n'.join(f"| {x} | {y} |" for x, y in d['biaya']) + "\n")
