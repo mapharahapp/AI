@@ -1,0 +1,168 @@
+1
+00:00:00,030 --> 00:00:01,440
+Jangan dibuka, Bu!
+
+2
+00:00:01,610 --> 00:00:02,990
+Itu bukan ucapan,
+
+3
+00:00:03,010 --> 00:00:04,320
+itu aplikasi!
+
+4
+00:00:04,610 --> 00:00:05,940
+Pagi ini Bu Tini dapat
+
+5
+00:00:05,960 --> 00:00:07,450
+kiriman dari Bu Erna.
+
+6
+00:00:07,600 --> 00:00:11,430
+Nama filenya, ucapan tahun baru 2027.
+
+7
+00:00:11,650 --> 00:00:13,560
+Nggak dibuka, nggak enak.
+
+8
+00:00:13,710 --> 00:00:15,180
+Nadia lihat buntutnya:
+
+9
+00:00:15,320 --> 00:00:17,430
+titik APK.
+
+10
+00:00:17,560 --> 00:00:19,050
+Ucapan itu gambar,
+
+11
+00:00:19,070 --> 00:00:20,780
+video, atau tulisan.
+
+12
+00:00:20,980 --> 00:00:22,170
+Kalau minta dipasang,
+
+13
+00:00:22,190 --> 00:00:23,680
+itu aplikasi.
+
+14
+00:00:23,810 --> 00:00:25,770
+Kata Bu Tini, ambil aja,
+
+15
+00:00:25,790 --> 00:00:27,670
+saldo Ibu paling 12 ribu.
+
+16
+00:00:27,730 --> 00:00:28,610
+Bu...
+
+17
+00:00:28,630 --> 00:00:30,960
+yang diincar bukan saldo Ibu aja.
+
+18
+00:00:31,100 --> 00:00:32,600
+Nama Ibu juga.
+
+19
+00:00:32,720 --> 00:00:33,540
+Di Sulawesi Selatan,
+
+20
+00:00:33,560 --> 00:00:36,060
+ada yang ngeklik undangan APK.
+
+21
+00:00:36,260 --> 00:00:37,470
+WhatsApp-nya dibajak,
+
+22
+00:00:37,490 --> 00:00:39,710
+terus kenalannya ditagih pakai namanya.
+
+23
+00:00:39,830 --> 00:00:42,290
+Yang hilang, 50 juta.
+
+24
+00:00:42,370 --> 00:00:43,620
+Jadi kalau ragu,
+
+25
+00:00:43,640 --> 00:00:44,730
+jangan disentuh.
+
+26
+00:00:44,900 --> 00:00:46,180
+Tangkap layar chatnya,
+
+27
+00:00:46,200 --> 00:00:47,220
+kirim ke Gemini,
+
+28
+00:00:47,240 --> 00:00:49,210
+terus tanya: ini file apa,
+
+29
+00:00:49,230 --> 00:00:50,270
+aman dibuka nggak?
+
+30
+00:00:50,460 --> 00:00:51,440
+Jelasin singkat,
+
+31
+00:00:51,460 --> 00:00:53,300
+kayak ke ibu umur 57.
+
+32
+00:00:53,400 --> 00:00:55,200
+Jawabannya, jangan dibuka ya,
+
+33
+00:00:55,220 --> 00:00:55,670
+Bu.
+
+34
+00:00:55,840 --> 00:00:57,490
+Tapi AI bisa salah,
+
+35
+00:00:57,510 --> 00:00:59,590
+jadi telepon biasa juga orangnya.
+
+36
+00:00:59,650 --> 00:01:00,920
+Bu Erna ditelepon,
+
+37
+00:01:00,950 --> 00:01:02,000
+jawabnya...
+
+38
+00:01:02,020 --> 00:01:03,100
+ucapan apa?
+
+39
+00:01:03,230 --> 00:01:04,770
+Aku aja baru bangun!
+
+40
+00:01:04,800 --> 00:01:06,520
+Simpan ini, terus tunjukin ke
+
+41
+00:01:06,540 --> 00:01:08,230
+orang tuamu hari ini juga.
+
+42
+00:01:08,340 --> 00:01:09,930
+Sebelum kamu yang teriak...
+

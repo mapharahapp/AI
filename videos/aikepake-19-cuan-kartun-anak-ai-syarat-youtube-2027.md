@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kabar AI dan kerja sampingan (janji uang dari kartun AI, syarat baru YouTube)**.
 Tayang: **Jumat 1 Januari 2027, 17.00–18.00 WIB.** Sore hari libur, orang rebahan sambil scroll, dan niat cari tambahan uang tahun ini lagi tinggi-tingginya.
-Durasi: **sekitar 69 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (31 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **67,9 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A dan B selesai 31 Des 2026, menunggu kamu tonton dan pilih sampulnya.** Naskah dan biaya kamu setujui 31 Des 10.45 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -60,7 +60,7 @@ Solusinya **suruh AI membantah, bukan mengiyakan**. Satu perintah meminta Gemini
 | Bikin kartun pakai AI itu boleh | Halaman yang sama: seri dengan tokoh yang sama antar episode termasuk contoh yang boleh, dan AI boleh dipakai untuk tokoh serta cerita buatanmu sendiri |
 | Konten anak penghasilannya bisa lebih kecil (caption) | [Bantuan YouTube](https://support.google.com/youtube/answer/9527654): tidak ada iklan yang dipersonalisasi, komentar dimatikan, dan "may result in a decrease in revenue for some creators" |
 | AI bisa ngarang | [Bantuan Google](https://support.google.com/gemini/answer/16279220): Gemini "can hallucinate and present inaccurate information as factual" |
-| Perintahnya membuat Gemini menemukan syarat baru itu | **Menunggu uji di HP-mu** (bagian 12) |
+| Perintahnya membuat Gemini menemukan syarat baru itu | Uji 31 Des 2026, 10.52 WIB: jawabannya menyebut 1 Februari 2027, 1.000 subscriber, 8.000 jam tayang (sebelumnya 4.000), 20 juta tayangan Shorts, dan tautan Bantuan YouTube. **Cocok dengan sumber resminya.** Perintah versi pertama tidak lolos (bagian 12) |
 
 ### Sengaja tidak dipakai
 - **"Penghasilannya setara 2 kali UMR Jakarta."** Itu janji di video rujukan, tidak ada buktinya. Mengulangnya pun kita hindari.
@@ -91,32 +91,34 @@ Solusinya **suruh AI membantah, bukan mengiyakan**. Satu perintah meminta Gemini
 | **Hook** | 1 | Pak Yudi menyodorkan video yang "hilang 1 Januari" |
 | **Latar belakang** | 2–5 | Sudah tanggal 1 dan videonya masih ada. Isinya janji uang dari kartun AI, dan jutaan orang menontonnya |
 | **Permasalahan** | 6–9 | Syarat uang iklan YouTube naik dua kali lipat mulai 1 Februari, dan kartun cetakan massal bisa ditolak |
-| **Solusi** | 10–15 | Suruh Gemini membantah, buka tautannya, dan tetap adil: bikin kartun pakai AI itu boleh |
-| **CTA dan akhir** | 16–17 | Simpan untuk janji berikutnya, lalu Pak Yudi datang lagi |
+| **Solusi** | 10–16 | Suruh Gemini membantah, buka tautannya, dan tetap adil: bikin kartun pakai AI itu boleh |
+| **CTA dan akhir** | 17–18 | Simpan untuk janji berikutnya, lalu Pak Yudi datang lagi |
 
 ## 6. Naskah VO (siap direkam di ElevenLabs)
 
 ```
 [excited] Buruan, Bay! Videonya hilang tanggal satu Januari!
 [curious] Bayu nengok kalender. [dramatic] Pak... ini udah tanggal satu. Videonya masih ada.
-[curious] Isinya manis: bikin kartun anak pakai AI, unggah ke YouTube, tinggal nunggu uang. Yang kayak gini lagi ramai. Satu videonya aja ditonton empat juta kali.
+[curious] Isinya manis: bikin kartun anak pakai AI, unggah ke YouTube, tinggal nunggu uang. Satu video kayak gini aja ditonton empat juta kali.
 [dramatic] Yang nggak disebut: mulai Februari, syarat uang iklan YouTube naik dua kali lipat. [curious] Buat channel baru, dari empat ribu jadi delapan ribu jam tonton setahun, plus seribu subscriber.
 [curious] Kartun yang dicetak massal pakai templat juga bisa ditolak.
-[excited] Jadi sebelum ikut, suruh AI ngebantah dulu. Buka Gemini, ketik: ada video janjiin uang dari kartun anak buatan AI. Jangan setuju dulu. Cek syarat resminya sekarang, sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut di video itu.
-[curious] Tautannya dibuka ya, AI bisa ngarang.
+[excited] Jadi sebelum ikut, suruh AI ngebantah dulu. Buka Gemini, ketik: ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut.
+[curious] Nama aplikasinya wajib ditulis. Waktu dites tanpa itu, jawabannya nyasar. [dramatic] Tautannya juga dibuka ya, AI bisa ngarang.
 [dramatic] Bikin kartun pakai AI itu boleh. Yang ngawur, janji tinggal nunggu.
 [excited] Simpan perintahnya buat janji cuan berikutnya. [dramatic] Soalnya sebentar lagi pasti ada yang bilang...
 ```
 
-**150 kata**, perkiraan 69 detik.
+**159 kata**, hasil rekamannya 67,9 detik.
 
-Kalau rekamannya lewat 85 detik, buang "Yang kayak gini lagi ramai". Yang tidak boleh dibuang: "Buat channel baru" dan "Tautannya dibuka ya".
+Kalau rekamannya lewat 85 detik, buang "Waktu dites tanpa itu, jawabannya nyasar". Yang tidak boleh dibuang: "Buat channel baru" dan "Tautannya juga dibuka ya".
+
+Perintah di layar sedikit lebih panjang daripada yang dibacakan ("termasuk yang berubah 2027"), karena versi di layar itulah yang lolos uji.
 
 Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "YouTube", "channel", "subscriber", dan "templat" dicek khusus. Subtitle memakai angka: 1 Januari, 4 juta, 1 Februari, 4.000, 8.000, 1.000.
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -124,19 +126,20 @@ Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
 | 2 | 0:03,2–0:08,4 | Bayu nengok kalender. Pak... ini udah tanggal satu. Videonya masih ada. | **H2**: Bayu memegang kalender. Tanggalnya dicetak lewat kode, lalu potongan H1 dengan video yang masih berputar | **JUMAT, 1 JANUARI 2027** | Datar sekali. Jeda di titik-titik |
 | 3 | 0:08,4–0:11,5 | Isinya manis: bikin kartun anak pakai AI, | Kartun bebek sederhana digambar lewat kode, melompat-lompat di layar HP | 1. BIKIN KARTUN ANAK PAKAI AI · "contoh" | Manis, seperti iklan |
 | 4 | 0:11,5–0:14,3 | unggah ke YouTube, tinggal nunggu uang. | **H3**: Pak Yudi melamun dengan mata terpejam. Koin digambar lewat kode berjatuhan | 2. UNGGAH · 3. **TINGGAL NUNGGU UANG** | Makin manis, mulai menyindir |
-| 5 | 0:14,3–0:19,7 | Yang kayak gini lagi ramai. Satu videonya aja ditonton empat juta kali. | Penghitung tayangan berputar sampai 4,2 juta | **4,2 JUTA TAYANGAN** · kecil "satu video, vidIQ, 31 Des 2026" | Heran |
-| 6 | 0:19,7–0:25,6 | Yang nggak disebut: mulai Februari, syarat uang iklan YouTube naik dua kali lipat. | Lembar kalender jatuh ke 1 Februari, lalu mistar pengukur melompat ke atas | **MULAI 1 FEB 2027: SYARATNYA 2X LIPAT** | Rendah, seperti membuka rahasia |
-| 7 | 0:25,6–0:28,4 | Buat channel baru, dari empat ribu | Batang pertama tumbuh | 4.000 JAM · "sampai 31 Jan 2027" | Menerangkan |
-| 8 | 0:28,4–0:32,5 | jadi delapan ribu jam tonton setahun, plus seribu subscriber. | Batang kedua tumbuh dua kali lebih tinggi sampai lewat judul | **8.000 JAM** + 1.000 SUBSCRIBER · kecil "atau 20 juta tayangan Shorts per 90 hari. Yang sudah gabung nggak kena. Sumber: YouTube" | Pelan di angkanya |
-| 9 | 0:32,5–0:36,5 | Kartun yang dicetak massal pakai templat juga bisa ditolak. | Kartun bebek tadi keluar berderet dari mesin, persis sama semua. Cap merah jatuh | **BISA DITOLAK** · kecil "kebijakan konten tidak autentik YouTube" | Tegas |
-| 10 | 0:36,5–0:39,7 | Jadi sebelum ikut, suruh AI ngebantah dulu. | **H4**: Bayu menahan HP Pak Yudi di meja | **SURUH AI NGEBANTAH** | Naik, yakin |
-| 11 | 0:39,7–0:45,2 | Buka Gemini, ketik: ada video janjiin uang dari kartun anak buatan AI. | Layar Gemini digambar ulang, kalimat diketik mengikuti suara | **KETIK INI:** Ada video janjiin uang dari kartun anak buatan AI. · kecil "Gemini gratis bisa, ada batas pakai" | Pelan, supaya bisa disalin |
-| 12 | 0:45,2–0:50,2 | Jangan setuju dulu. Cek syarat resminya sekarang, sebut tanggal dan tautannya, | Ketikan berlanjut, "Jangan setuju dulu" distabilo | **Jangan setuju dulu.** Cek syarat resminya sekarang, sebut tanggal dan tautannya, | Tegas di "jangan setuju dulu" |
-| 13 | 0:50,2–0:54,7 | terus kasih tahu apa yang nggak disebut di video itu. | Kalimat terakhir, lalu jawabannya muncul (isinya dari hasil uji di HP-mu) | terus kasih tahu apa yang nggak disebut di video itu. · **JAWABANNYA:** [diisi dari hasil uji] | Pelan, lalu penasaran |
-| 14 | 0:54,7–0:57,5 | Tautannya dibuka ya, AI bisa ngarang. | **H5**: Bayu dan Pak Yudi membaca HP yang sama | **BUKA TAUTANNYA** · support.google.com/youtube | Mengingatkan teman |
-| 15 | 0:57,5–1:02,5 | Bikin kartun pakai AI itu boleh. Yang ngawur, janji tinggal nunggu. | **H6**: Pak Yudi menunggu di depan HP sampai ada sarang laba-laba | BIKIN KARTUN: BOLEH · ~~TINGGAL NUNGGU~~ | Opini akun ini. Adil, lalu menyindir |
-| 16 | 1:02,5–1:05,2 | Simpan perintahnya buat janji cuan berikutnya. | **H7**: Bayu menatap kamera. Perintahnya jadi satu kartu, ikon simpan jatuh | **SIMPAN BUAT JANJI BERIKUTNYA** · @aikepake | Hangat, mengajak |
-| 17 | 1:05,2–1:08,5 | Soalnya sebentar lagi pasti ada yang bilang... | **H8**: Pak Yudi berlari ke arah kamera sambil melambaikan HP, lalu potong ke H1 | **PASTI ADA YANG BILANG...** | Menggantung. Menyambung ke kalimat pertama |
+| 5 | 0:14,3–0:18,4 | Satu video kayak gini aja ditonton empat juta kali. | Penghitung tayangan berputar sampai 4,2 juta | **4,2 JUTA TAYANGAN** · kecil "satu video, vidIQ, 31 Des 2026" | Heran |
+| 6 | 0:18,4–0:24,3 | Yang nggak disebut: mulai Februari, syarat uang iklan YouTube naik dua kali lipat. | Lembar kalender jatuh ke 1 Februari, lalu mistar pengukur melompat ke atas | **MULAI 1 FEB 2027: SYARATNYA 2X LIPAT** | Rendah, seperti membuka rahasia |
+| 7 | 0:24,3–0:27,0 | Buat channel baru, dari empat ribu | Batang pertama tumbuh | 4.000 JAM · "sampai 31 Jan 2027" | Menerangkan |
+| 8 | 0:27,0–0:31,1 | jadi delapan ribu jam tonton setahun, plus seribu subscriber. | Batang kedua tumbuh dua kali lebih tinggi sampai lewat judul | **8.000 JAM** + 1.000 SUBSCRIBER · kecil "atau 20 juta tayangan Shorts per 90 hari. Yang sudah gabung nggak kena. Sumber: YouTube" | Pelan di angkanya |
+| 9 | 0:31,1–0:35,2 | Kartun yang dicetak massal pakai templat juga bisa ditolak. | Kartun bebek tadi keluar berderet dari mesin, persis sama semua. Cap merah jatuh | **BISA DITOLAK** · kecil "kebijakan konten tidak autentik YouTube" | Tegas |
+| 10 | 0:35,2–0:38,4 | Jadi sebelum ikut, suruh AI ngebantah dulu. | **H4**: Bayu menahan HP Pak Yudi di meja | **SURUH AI NGEBANTAH** | Naik, yakin |
+| 11 | 0:38,4–0:44,7 | Buka Gemini, ketik: ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. | Layar Gemini digambar ulang, kalimat diketik mengikuti suara | **KETIK INI:** Ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. · kecil "Gemini gratis bisa, ada batas pakai" | Pelan, supaya bisa disalin |
+| 12 | 0:44,7–0:48,8 | Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, | Ketikan berlanjut, "Jangan setuju dulu" distabilo | **Jangan setuju dulu.** Cek syarat uang iklan YouTube terbaru, termasuk yang berubah 2027. | Tegas di "jangan setuju dulu" |
+| 13 | 0:48,8–0:53,8 | sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut. | Kalimat terakhir selesai diketik, tombol kirim ditekan | Sebut tanggal dan tautannya, terus kasih tahu apa yang biasanya nggak disebut di video kayak gitu. | Pelan, lalu penasaran |
+| 14 | 0:53,8–0:58,4 | Nama aplikasinya wajib ditulis. Waktu dites tanpa itu, jawabannya nyasar. | Dua jawaban Gemini digambar ulang dan dipendekkan: tanpa kata YouTube malah membahas hoaks bagi-bagi uang, dengan kata YouTube menemukan syarat barunya | TANPA "YOUTUBE": hoaks dan modus penipuan ✗ · PAKAI "YOUTUBE": **berlaku 1 Februari 2027, 8.000 jam tayang** ✓ | Mengingatkan, sedikit geli |
+| 15 | 0:58,4–1:01,5 | Tautannya juga dibuka ya, AI bisa ngarang. | **H5**: Bayu dan Pak Yudi membaca HP yang sama | **BUKA TAUTANNYA** · support.google.com/youtube | Mengingatkan teman |
+| 16 | 1:01,5–1:06,5 | Bikin kartun pakai AI itu boleh. Yang ngawur, janji tinggal nunggu. | **H6**: Pak Yudi menunggu di depan HP sampai ada sarang laba-laba | BIKIN KARTUN: BOLEH · ~~TINGGAL NUNGGU~~ | Opini akun ini. Adil, lalu menyindir |
+| 17 | 1:06,5–1:09,3 | Simpan perintahnya buat janji cuan berikutnya. | **H7**: Bayu menatap kamera. Perintahnya jadi satu kartu, ikon simpan jatuh | **SIMPAN BUAT JANJI BERIKUTNYA** · @aikepake | Hangat, mengajak |
+| 18 | 1:09,3–1:12,6 | Soalnya sebentar lagi pasti ada yang bilang... | **H8**: Pak Yudi berlari ke arah kamera sambil melambaikan HP, lalu potong ke H1 | **PASTI ADA YANG BILANG...** | Menggantung. Menyambung ke kalimat pertama |
 
 Catatan visual:
 - Semua adegan bertokoh diberi tulisan **"gambar AI, ilustrasi"**. Video janji cuan di layar HP digambar sendiri dan ditandai "contoh", bukan tangkapan layar video orang.
@@ -333,29 +336,62 @@ Teks alternatif: "Bos menyodorkan video janji uang dari kartun anak buatan AI ya
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"HILANG 1 JANUARI? INI UDAH TANGGAL 1"** di gaya A dan B.
-- Sampul gaya A: Pak Yudi menyodorkan HP, Bayu memegang kalender (H1 dan H2). Sampul gaya B: lembar kalender sobek "1 JANUARI" yang menempel di layar HP, dengan cap merah "MASIH ADA".
+- Judul sampul: **"HILANG 1 JANUARI? INI UDAH TANGGAL 1!"** di gaya A, **"HILANG 1 JANUARI? INI UDAH TANGGAL 1!"** di gaya B.
+- Sampul gaya A: Pak Yudi menyodorkan HP, kalender 1 Januari di meja Bayu (H1). Sampul gaya B: kalender 1 Januari dan HP berisi video bebek, dengan cap hijau MASIH ADA.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-19-cuan-kartun-anak-ai-syarat-youtube-2027.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±640 kredit ElevenLabs |
 | 2 lembar tokoh baru dan 8 adegan Muse, 2 hasil per prompt | 5 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Yang perlu kamu coba di HP (2 menit)
-Buka obrolan baru di Gemini, tanpa gambar. Tempel ini:
-```
-Ada video janjiin uang dari kartun anak buatan AI. Jangan setuju dulu. Cek syarat resminya sekarang, sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut di video itu.
-```
-Kirim tangkapan layar jawabannya ke sini, dari atas sampai bawah.
+### Hasil uji di HP, 31 Desember 2026: LOLOS di percobaan kedua
+**Percobaan pertama tidak lolos.** Perintahnya belum menyebut YouTube, jadi Gemini menjawab "nama akun/platform yang menyebarkan video itu belum disebutkan" lalu membahas hoaks bagi-bagi uang.
 
-**Lolos kalau** Gemini menyebut syarat YouTube, memberi tautan, dan menyebut aturan baru Februari 2027. Kalau aturan barunya tidak disebut, perintahnya saya tambah "termasuk aturan yang mulai berlaku 2027", lalu kita uji sekali lagi.
+**Percobaan kedua lolos.** Ini perintah yang dipakai di video:
+```
+Ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, termasuk yang berubah 2027. Sebut tanggal dan tautannya, terus kasih tahu apa yang biasanya nggak disebut di video kayak gitu.
+```
+Jawabannya menyebut syarat baru yang berlaku 1 Februari 2027 (1.000 subscriber plus 8.000 jam tayang, sebelumnya 4.000, atau 20 juta tayangan Shorts), lengkap dengan tautan Bantuan YouTube dan blog resminya. Angkanya sama dengan halaman resmi yang saya baca.
+
+Gemini juga menulis beberapa hal yang tidak saya pakai di video karena belum saya cek sendiri, misalnya syarat menjaga status aktif dan gelombang pencabutan monetisasi.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Berarti bikin kartun AI nggak bisa dapat uang?"** Bisa, asal tokoh dan ceritanya buatanmu sendiri dan nggak dicetak massal. Yang nggak bener itu janji "tinggal nunggu".
 - **"Aku udah masuk program YouTube, kena juga?"** Nggak. Kata YouTube, yang sudah gabung statusnya nggak berubah. Tapi cek YouTube Studio, ada syarat baru yang harus disetujui sampai 31 Januari 2027.
 - **"Kalau daftar sebelum 1 Februari?"** Syarat sekarang masih 4.000 jam atau 10 juta tayangan Shorts. Soal pendaftaran yang masih diproses saat aturannya berganti, YouTube belum menjelaskan di halaman yang aku baca.
 - **"Akun mana yang kamu maksud?"** Nggak perlu disebut. Janjinya mirip-mirip, yang penting cara ngeceknya.
+
+## Shot list final
+
+Sesuai video jadi (67,9 detik). Yang berubah dari storyboard yang kamu setujui: perintahnya memakai versi yang lolos di uji kedua, dan ada shot baru yang membandingkan dua jawaban Gemini. Pesannya jadi "tulis nama aplikasinya".
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,6 | Buruan, Bay! Videonya hilang tanggal 1 Januari! | Heboh, tergesa-gesa | Pak Yudi menyodorkan HP, Bayu menatapnya datar | H1, Muse Image 2.0, layar HP dan kalender lewat kode | VIDEO INI HILANG 1 JANUARI! · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:03,6–0:07,4 | Bayu nengok kalender. Pak... ini udah tanggal 1. | Datar sekali. Jeda di titik-titik | Bayu memegang kalender | H2, Muse Image 2.0, tanggal lewat kode | JUMAT · 1 JANUARI 2027 |
+| 3 | 0:07,4–0:08,9 | Videonya masih ada. | Datar, geli | Videonya masih berputar di HP, cap hijau jatuh | Animasi | MASIH ADA · contoh |
+| 4 | 0:08,9–0:12,0 | Isinya manis: bikin kartun anak pakai AI, | Manis, seperti iklan | Kartun bebek buatan sendiri melompat-lompat | Animasi | 1. BIKIN KARTUN ANAK PAKAI AI · contoh |
+| 5 | 0:12,0–0:14,4 | unggah ke YouTube, tinggal nunggu uang. | Makin manis, mulai menyindir | Pak Yudi melamun, koin berjatuhan | H3, Muse Image 2.0 + Animasi | 2. UNGGAH · 3. TINGGAL NUNGGU UANG |
+| 6 | 0:14,4–0:17,7 | Satu video kayak gini aja ditonton 4 juta kali. | Heran | Penghitung tayangan berputar | Animasi | SATU VIDEO AJA · 4,2 juta tayangan · vidIQ, 31 Des 2026 |
+| 7 | 0:17,7–0:22,9 | Yang nggak disebut: mulai Februari, syarat uang iklan YouTube naik dua kali lipat. | Rendah, seperti membuka rahasia | Lembar kalender Januari jatuh, berganti 1 Februari | Animasi | YANG NGGAK DISEBUT · mulai 1 Februari 2027 · SYARATNYA 2X LIPAT |
+| 8 | 0:22,9–0:28,9 | Buat channel baru, dari 4.000 jadi 8.000 jam tonton setahun, plus 1.000 subscriber. | Menerangkan, pelan di angkanya | Dua batang tumbuh, yang kedua dua kali lebih tinggi | Animasi | CHANNEL BARU WAJIB · 4.000 jam tonton, sampai 31 Jan 2027 · 8.000 jam tonton, mulai 1 Feb 2027 · + 1.000 subscriber · atau 20 juta tayangan Shorts per 90 hari. Yang sudah gabung nggak kena. Sumber: YouTube |
+| 9 | 0:28,9–0:32,2 | Kartun yang dicetak massal pakai templat juga bisa ditolak. | Tegas | Bebek yang sama persis keluar berderet dari mesin, cap merah jatuh | Animasi | DICETAK MASSAL? · BISA DITOLAK · kebijakan konten tidak autentik YouTube |
+| 10 | 0:32,2–0:35,2 | Jadi sebelum ikut, suruh AI ngebantah dulu. | Naik, yakin | Bayu menahan HP Pak Yudi di meja | H4, Muse Image 2.0 | SEBELUM IKUT · SURUH AI NGEBANTAH |
+| 11 | 0:35,2–0:41,4 | Buka Gemini, ketik: ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. | Pelan, supaya bisa disalin | Kolom Gemini digambar ulang, kalimat pertama diketik | Animasi | BUKA GEMINI, KETIK INI · Ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. · Gemini gratis bisa, ada batas pakai |
+| 12 | 0:41,4–0:44,9 | Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, | Tegas di "jangan setuju dulu" | Kalimat kedua distabilo, kalimat ketiga menyusul | Animasi | KUNCI: JANGAN SETUJU · Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, termasuk yang berubah 2027. |
+| 13 | 0:44,9–0:48,9 | sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut. | Pelan, lalu penasaran | Kalimat terakhir selesai diketik, tombol kirim ditekan | Animasi | MINTA TANGGAL + TAUTAN · Sebut tanggal dan tautannya, terus kasih tahu apa yang biasanya nggak disebut di video kayak gitu. |
+| 14 | 0:48,9–0:53,9 | Nama aplikasinya wajib ditulis. Waktu dites tanpa itu, jawabannya nyasar. | Mengingatkan, sedikit geli | Dua jawaban Gemini dari ujimu disandingkan, dipendekkan | Animasi | TULIS NAMA APLIKASINYA · Pakai kata "YouTube": berlaku 1 Februari 2027, 8.000 jam tayang (sebelumnya 4.000 jam) ✓ · Tanpa kata "YouTube": "hoaks atau modus penipuan" ✗ |
+| 15 | 0:53,9–0:56,9 | Tautannya juga dibuka ya, AI bisa ngarang. | Mengingatkan teman | Bayu dan Pak Yudi membaca HP yang sama | H5, Muse Image 2.0 | BUKA TAUTANNYA · support.google.com/youtube |
+| 16 | 0:56,9–1:01,5 | Bikin kartun pakai AI itu boleh. Yang ngawur, janji tinggal nunggu. | Opini akun ini. Adil, lalu menyindir | Pak Yudi menunggu di depan HP sampai malam, ada sarang laba-laba | H6, Muse Image 2.0 | BIKIN KARTUN: BOLEH · TINGGAL NUNGGU (dicoret) |
+| 17 | 1:01,5–1:04,2 | Simpan perintahnya buat janji cuan berikutnya. | Hangat, mengajak | Bayu menatap kamera. Perintahnya jadi satu kartu, ikon simpan jatuh | H7, Muse Image 2.0 | ketik di Gemini: (perintah lengkap) · @aikepake |
+| 18 | 1:04,2–1:07,9 | Soalnya sebentar lagi pasti ada yang bilang... | Menggantung. Menyambung ke kalimat pertama | Pak Yudi berlari ke arah kamera, lalu potong ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | H8 dan H1, Muse Image 2.0 | SEBENTAR LAGI PASTI ADA YANG BILANG... |
+
+**Cek pengucapan:** kata-kata yang rawan sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "AI" di 0:11 dan 0:55, "templat" di 0:30, "ngebantah" di 0:34, "nyasar" di 0:53.
+
+**Biaya nyata untuk tiga video:** **15,25 kredit Higgsfield** (55 gambar Muse dan 2 gambar Nano Banana 3, batas 18) dan **1.697 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-19-cuan-kartun-anak-ai-syarat-youtube-2027.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-19-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-19/`, lembar tokoh di `tokoh/`.

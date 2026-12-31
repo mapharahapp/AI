@@ -1,0 +1,152 @@
+1
+00:00:00,020 --> 00:00:02,870
+40 foto, aku nggak ada satu pun!
+
+2
+00:00:03,040 --> 00:00:04,550
+Semalam bakar-bakar,
+
+3
+00:00:04,620 --> 00:00:06,170
+yang motoin Rani terus.
+
+4
+00:00:06,250 --> 00:00:07,600
+Kata Bu Erna, ya kan
+
+5
+00:00:07,620 --> 00:00:09,200
+kamu yang megang HP-nya.
+
+6
+00:00:09,370 --> 00:00:10,160
+Tiap keluarga punya
+
+7
+00:00:10,180 --> 00:00:11,690
+satu orang kayak gini.
+
+8
+00:00:11,780 --> 00:00:13,120
+Paling rajin motoin,
+
+9
+00:00:13,140 --> 00:00:14,480
+paling nggak ada di foto.
+
+10
+00:00:14,620 --> 00:00:15,620
+Mau foto ulang?
+
+11
+00:00:15,730 --> 00:00:16,970
+Arangnya udah dingin,
+
+12
+00:00:16,990 --> 00:00:18,350
+orangnya udah pulang.
+
+13
+00:00:18,370 --> 00:00:20,500
+Nah, ini bisa ditolong AI.
+
+14
+00:00:20,640 --> 00:00:21,840
+Pilih satu foto rame-rame,
+
+15
+00:00:21,860 --> 00:00:24,360
+sama satu foto kamu dari malam itu.
+
+16
+00:00:24,390 --> 00:00:25,950
+Kirim dua-duanya ke Gemini,
+
+17
+00:00:25,970 --> 00:00:27,440
+terus ketik: masukkan orang
+
+18
+00:00:27,460 --> 00:00:29,350
+di foto dua ke foto satu,
+
+19
+00:00:29,370 --> 00:00:30,750
+berdiri paling kanan.
+
+20
+00:00:30,770 --> 00:00:32,010
+Jangan ubah wajah,
+
+21
+00:00:32,040 --> 00:00:33,780
+baju, dan posisi orang lain.
+
+22
+00:00:33,800 --> 00:00:35,050
+Samakan cahayanya.
+
+23
+00:00:35,090 --> 00:00:35,840
+Dan...
+
+24
+00:00:35,860 --> 00:00:37,780
+Rani akhirnya ikut foto!
+
+25
+00:00:37,850 --> 00:00:39,650
+Tapi jangan langsung dikirim ke grup.
+
+26
+00:00:39,670 --> 00:00:40,830
+Hitung orangnya,
+
+27
+00:00:40,850 --> 00:00:42,880
+cek mukanya, lihat jarinya.
+
+28
+00:00:42,910 --> 00:00:45,320
+AI bisa ngubah muka orang tanpa bilang.
+
+29
+00:00:45,380 --> 00:00:46,340
+Bohong nggak, sih?
+
+30
+00:00:46,420 --> 00:00:47,530
+Menurutku nggak,
+
+31
+00:00:47,550 --> 00:00:49,910
+soalnya kamu memang ada di sana.
+
+32
+00:00:49,990 --> 00:00:51,180
+Yang bohong itu masukin
+
+33
+00:00:51,200 --> 00:00:52,660
+orang yang nggak datang.
+
+34
+00:00:52,680 --> 00:00:54,700
+Dan bilang aja kalau fotonya diedit.
+
+35
+00:00:54,730 --> 00:00:55,860
+Simpan perintahnya,
+
+36
+00:00:55,880 --> 00:00:57,610
+nanti pasti kepake lagi.
+
+37
+00:00:57,680 --> 00:00:59,600
+Soalnya di grup keluargamu,
+
+38
+00:00:59,620 --> 00:01:01,350
+pasti ada yang lagi ngomel...
+

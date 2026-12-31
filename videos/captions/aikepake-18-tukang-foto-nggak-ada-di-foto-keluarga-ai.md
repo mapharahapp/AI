@@ -31,7 +31,9 @@ Sumber bonus: [Tom's Guide](https://www.tomsguide.com/how-to/how-to-use-the-iPho
 
 **Judul cadangan:** FOTO KELUARGAMU KURANG SATU ORANG
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** saran A, `sampul/flyer-carousel/aikepake-18-A.png`. Pilihan lain: `aikepake-18-B.png`. Tinggal kamu pilih.
+
+**Video dan subtitle:** `video/aikepake-18-tukang-foto-nggak-ada-di-foto-keluarga-ai.mp4` dan `video/aikepake-18-tukang-foto-nggak-ada-di-foto-keluarga-ai.srt`.
 
 **Jadwal:** Jumat 1 Januari 2027, 11.00–12.00 WIB.
 

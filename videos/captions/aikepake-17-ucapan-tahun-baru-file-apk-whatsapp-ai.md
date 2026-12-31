@@ -33,7 +33,9 @@ Sumber bonus: [Owrite, 14 Des 2026](https://www.owrite.id/cari-tahu/2026/12/14/w
 
 **Judul cadangan:** SALDONYA CUMA 12 RIBU, TETAP KENA
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** saran A, `sampul/flyer-carousel/aikepake-17-A.png`. Pilihan lain: `aikepake-17-B.png`. Tinggal kamu pilih.
+
+**Video dan subtitle:** `video/aikepake-17-ucapan-tahun-baru-file-apk-whatsapp-ai.mp4` dan `video/aikepake-17-ucapan-tahun-baru-file-apk-whatsapp-ai.srt`.
 
 **Jadwal:** Jumat 1 Januari 2027, 07.00–08.00 WIB.
 

@@ -1,6 +1,6 @@
 # Caption @aikepake 19: Buruan, Bay! Videonya Hilang Tanggal Satu Januari!
 
-**Judul:** "HILANG 1 JANUARI? INI UDAH TANGGAL 1"
+**Judul:** "HILANG 1 JANUARI? INI UDAH TANGGAL 1!"
 
 **Caption:**
 ```
@@ -11,9 +11,9 @@ Mulai 1 Februari 2027, channel baru butuh 1.000 subscriber plus 8.000 jam tonton
 Bikin kartun pakai AI tetap boleh. Yang bisa ditolak itu yang dicetak massal pakai templat.
 
 Sebelum ikut janji cuan apa pun, buka Gemini AI, ketik:
-"Ada video janjiin uang dari kartun anak buatan AI. Jangan setuju dulu. Cek syarat resminya sekarang, sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut di video itu."
+"Ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, termasuk yang berubah 2027. Sebut tanggal dan tautannya, terus kasih tahu apa yang biasanya nggak disebut di video kayak gitu."
 
-Buka tautannya, karena AI bisa ngarang.
+Nama aplikasinya jangan dihapus. Pas dites tanpa kata "YouTube", jawabannya malah soal hoaks bagi-bagi uang. Tautannya juga dibuka, karena AI bisa ngarang.
 
 Janji cuan paling aneh yang lewat di berandamu apa?
 
@@ -31,7 +31,9 @@ Sumber bonus: [Bantuan YouTube](https://support.google.com/youtube/answer/128430
 
 **Judul cadangan:** TINGGAL NUNGGU UANG? NUNGGU APA?
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** saran A, `sampul/flyer-carousel/aikepake-19-A.png`. Pilihan lain: `aikepake-19-B.png`. Tinggal kamu pilih.
+
+**Video dan subtitle:** `video/aikepake-19-cuan-kartun-anak-ai-syarat-youtube-2027.mp4` dan `video/aikepake-19-cuan-kartun-anak-ai-syarat-youtube-2027.srt`.
 
 **Jadwal:** Jumat 1 Januari 2027, 17.00–18.00 WIB.
 

@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Urusan harian (edit foto keluarga)**.
 Tayang: **Jumat 1 Januari 2027, 11.00–12.00 WIB.** Orang baru bangun, foto semalam mulai masuk ke grup, dan yang motoin baru sadar dia nggak ada.
-Durasi: **sekitar 70 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (31 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **62,0 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A dan B selesai 31 Des 2026, menunggu kamu tonton dan pilih sampulnya.** Naskah dan biaya kamu setujui 31 Des 10.45 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -56,7 +56,7 @@ Solusinya **kirim dua foto ke Gemini**: satu foto rame-rame, satu foto kamu dari
 | AI bisa mengubah muka orang | [Kartu model Nano Banana 3, Google DeepMind](https://deepmind.google/models/model-cards/nano-banana-3/): "Character consistency is not always perfect between input images and generated output image" |
 | Hasilnya punya tanda tersembunyi bahwa itu buatan AI (caption) | [Google, 8 Des 2026](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): semua gambarnya membawa tanda SynthID yang tidak kelihatan mata |
 | Minta izin orang yang ada di foto (caption) | [Pusat Privasi Gemini](https://support.google.com/gemini/answer/13594961): unggah dan edit hanya konten yang kamu punya hak dan izinnya |
-| Perintahnya benar-benar memasukkan Rani tanpa mengubah yang lain | **Menunggu uji di HP-mu** (bagian 12) |
+| Perintahnya benar-benar memasukkan Rani tanpa mengubah yang lain | **Uji di HP 31 Des 2026: lolos.** Rani berdiri paling kanan, muka dan baju dua orang lainnya tetap sama |
 
 ### Sengaja tidak dipakai
 - **"Hasilnya pasti nggak ketahuan."** Belum tentu, dan bukan itu tujuannya.
@@ -104,7 +104,7 @@ Solusinya **kirim dua foto ke Gemini**: satu foto rame-rame, satu foto kamu dari
 [excited] Simpan perintahnya, nanti pasti kepake lagi. [dramatic] Soalnya di grup keluargamu, pasti ada yang lagi ngomel...
 ```
 
-**154 kata**, perkiraan 70 detik.
+**154 kata**, hasil rekamannya 62,0 detik.
 
 Kalau rekamannya lewat 85 detik, buang "Paling rajin motoin, paling nggak ada di foto". Yang tidak boleh dibuang: "cek mukanya" dan "bilang aja kalau fotonya diedit".
 
@@ -112,7 +112,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "mot
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -315,28 +315,28 @@ Teks alternatif: "Perempuan yang memotret semua orang di acara bakar-bakar prote
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"40 FOTO, AKU: 0"** di gaya A dan B.
-- Sampul gaya A: Rani menunjuk dirinya, Bu Erna mengangkat bahu (H1). Sampul gaya B: foto keluarga tercetak yang ditempel selotip, di ujung kanannya ada bentuk orang yang digunting bolong dengan tulisan "AKU?".
+- Judul sampul: **"40 FOTO, AKU: 0"** di gaya A, **"40 FOTO, AKU NGGAK ADA!"** di gaya B.
+- Sampul gaya A: Rani menunjuk dirinya di depan Bu Erna (H1). Sampul gaya B: foto cetak berselotip dengan lubang berbentuk orang bertulisan "aku?".
 - Caption lengkap: `/mnt/project-files/caption/aikepake-18-tukang-foto-nggak-ada-di-foto-keluarga-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±640 kredit ElevenLabs |
 | 8 prompt Muse, 2 hasil per prompt | 4 kredit Higgsfield (0,25 per gambar 2K) |
 | F3 dengan Nano Banana 3, 2 hasil | ±1,5 kredit Higgsfield |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Yang perlu kamu coba di HP (3 menit)
+### Hasil uji di HP, 31 Desember 2026: LOLOS
+Rani muncul berdiri paling kanan. Muka, baju, dan posisi dua orang lainnya tetap sama. Gambar hasil di video dibuat ulang dengan perintah yang sama persis, memakai dua foto contoh dari cerita ini.
+
+### Langkah yang diuji
 1. Unggah dua gambar ke Gemini, urutannya jangan terbalik: `uji-hp/aikepake-18-foto-1-rame-rame.jpg`, lalu `uji-hp/aikepake-18-foto-2-sendiri.jpg`. Semua orang di situ tokoh buatan AI, bukan orang asli.
 2. Tempel perintah ini:
 ```
 Masukkan orang di foto 2 ke foto 1, berdiri paling kanan. Jangan ubah wajah, baju, dan posisi orang lain. Samakan cahayanya.
 ```
-3. Kirim gambar hasilnya ke sini.
-
-**Lolos kalau** orangnya jadi tiga, Rani berdiri di kanan, dan muka dua orang lainnya tetap sama. Latar kedua foto sengaja saya bikin beda supaya ujiannya lebih berat daripada contoh di video. Kalau ada muka yang berubah, itu jadi bahan adegan 14.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Bukannya itu manipulasi?"** Iya, itu editan, makanya bilang. Kalau orangnya memang ada di sana, menurutku wajar. Buat bukti atau dokumen resmi, jangan.
@@ -344,3 +344,36 @@ Masukkan orang di foto 2 ke foto 1, berdiri paling kanan. Jangan ubah wajah, baj
 - **"Aman nggak ngunggah foto keluarga?"** Obrolan bisa ditinjau orang untuk peningkatan layanan, tergantung setelan riwayatmu. Pilih foto yang nggak keberatan dilihat orang lain, dan minta izin dulu.
 - **"Di HP-ku nggak bisa edit foto orang."** Fitur mengedit foto cuma untuk akun 18 tahun ke atas, dan ada batas harian. Coba lagi besok.
 - **"Pakai ChatGPT bisa?"** Yang aku coba di sini Gemini. Aplikasi lain mungkin bisa, tapi belum aku uji.
+
+## Shot list final
+
+Sesuai video jadi (62,0 detik). Ceritanya sama dengan storyboard yang kamu setujui. Foto hasilnya dibuat dengan perintah yang sama persis dengan di layar, memakai Nano Banana 3, model gambar yang juga dipakai Gemini.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,0 | 40 foto, aku nggak ada satu pun! | Tidak terima, sedikit merajuk | Rani menunjuk dirinya sambil memegang HP, Bu Erna mengangkat bahu | H1, Muse Image 2.0 | 40 FOTO · AKU: 0 · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:03,0–0:06,2 | Semalam bakar-bakar, yang motoin Rani terus. | Santai, bercerita | Rani dari belakang, tiga orang bergaya di depannya | H2, Muse Image 2.0 | YANG MOTOIN: RANI TERUS |
+| 3 | 0:06,2–0:09,3 | Kata Bu Erna, ya kan kamu yang megang HP-nya. | Menirukan Bu Erna, polos | Kamera bergeser ke Bu Erna | H1 | "YA KAN KAMU YANG MEGANG HP" |
+| 4 | 0:09,3–0:11,7 | Tiap keluarga punya satu orang kayak gini. | Mengajak penonton mengingat | Sembilan foto galeri, di tiap foto muncul garis putus-putus berbentuk orang | F1, Muse Image 2.0 + Animasi | TIAP KELUARGA PUNYA |
+| 5 | 0:11,7–0:14,5 | Paling rajin motoin, paling nggak ada di foto. | Geli, sayang | Rani berjinjit di bangku demi satu foto | H3, Muse Image 2.0 | PALING RAJIN MOTOIN · PALING NGGAK ADA |
+| 6 | 0:14,5–0:18,3 | Mau foto ulang? Arangnya udah dingin, orangnya udah pulang. | Turun, agak sedih | Rani sendirian di sebelah panggangan dingin | H4, Muse Image 2.0 | MAU FOTO ULANG? · UDAH PULANG |
+| 7 | 0:18,3–0:20,6 | Nah, ini bisa ditolong AI. | Naik lagi, cerah | Dua foto masuk dari kiri dan kanan | F1 dan F2, Muse Image 2.0 | BISA DITOLONG AI · 2 foto + 1 perintah |
+| 8 | 0:20,6–0:24,3 | Pilih satu foto rame-rame, sama satu foto kamu dari malam itu. | Pelan, menunjuk satu per satu | Foto rame-rame, lalu foto Rani sendiri | F1 dan F2 | FOTO 1: RAME-RAME · FOTO 2: KAMU SENDIRI · nggak punya? foto sekarang, bajunya disamain |
+| 9 | 0:24,3–0:26,8 | Kirim dua-duanya ke Gemini, terus ketik: | Semangat | Kolom Gemini digambar ulang, dua foto jadi lampiran | Animasi | KIRIM KE GEMINI · gratis bisa, ada batas pakai, 18 tahun ke atas |
+| 10 | 0:26,8–0:30,8 | masukkan orang di foto dua ke foto satu, berdiri paling kanan. | Pelan, supaya bisa disalin | Kalimat pertama diketik mengikuti suara | Animasi | KETIK INI · Masukkan orang di foto 2 ke foto 1, berdiri paling kanan. |
+| 11 | 0:30,8–0:35,0 | Jangan ubah wajah, baju, dan posisi orang lain. Samakan cahayanya. | Pelan, tegas di "jangan ubah" | Dua kalimat berikutnya diketik, "Jangan ubah" distabilo, tombol kirim ditekan | Animasi | KUNCI: JANGAN UBAH · Jangan ubah wajah, baju, dan posisi orang lain. Samakan cahayanya. |
+| 12 | 0:35,0–0:37,8 | Dan... Rani akhirnya ikut foto! | Jeda, lalu lega dan senang | Foto lama digeser seperti tirai menjadi foto berempat | F1 dan F3, Nano Banana 3 | SEBELUM · RANI IKUT FOTO! · gambar AI, hasil perintah tadi |
+| 13 | 0:37,8–0:39,6 | Tapi jangan langsung dikirim ke grup. | Mengingatkan | Foto berempat memenuhi layar | F3 | TAHAN DULU |
+| 14 | 0:39,6–0:42,8 | Hitung orangnya, cek mukanya, lihat jarinya. | Satu per satu | Angka 1 sampai 4 di atas kepala, lalu kamera mendekat ke muka dan jari | F3 | 1. JUMLAH ORANG · 2. MUKA · 3. JARI |
+| 15 | 0:42,8–0:45,3 | AI bisa ngubah muka orang tanpa bilang. | Sedikit misterius | Muka Bu Erna sebelum dan sesudah disandingkan | F1 dan F3 | BANDINGIN MUKANYA · Sebelum · Sesudah · yang ini masih sama |
+| 16 | 0:45,3–0:49,9 | Bohong nggak, sih? Menurutku nggak, soalnya kamu memang ada di sana. | Opini akun ini, jujur dan ringan | Rani mengangkat tangan kanan seperti bersumpah | H5, Muse Image 2.0 | BOHONG NGGAK, SIH? · KAMU MEMANG ADA DI SANA |
+| 17 | 0:49,9–0:52,6 | Yang bohong itu masukin orang yang nggak datang. | Geli, lalu tegas | Potongan Pak Yudi ditempel di foto, lalu dicoret merah | F3 + lembar tokoh lama | YANG NGGAK DATANG JANGAN DITEMPEL · contoh yang jangan ditiru |
+| 18 | 0:52,6–0:54,7 | Dan bilang aja kalau fotonya diedit. | Enteng | Chat grup digambar ulang, foto berempat terkirim | Animasi + F3 | BILANG AJA DIEDIT · Aku nyusul masuk foto, diedit pakai AI · contoh |
+| 19 | 0:54,7–0:57,6 | Simpan perintahnya, nanti pasti kepake lagi. | Hangat, mengajak | HP di tripod, akhirnya berempat. Perintahnya jadi satu kartu, ikon simpan jatuh | H6, Muse Image 2.0 | ke Gemini, kirim bareng 2 foto: (perintah lengkap) · @aikepake |
+| 20 | 0:57,6–1:02,0 | Soalnya di grup keluargamu, pasti ada yang lagi ngomel... | Menggantung. Menyambung ke kalimat pertama | Foto terus masuk ke grup, Rani mulai mengetik, lalu potong ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | Animasi dan H1 | GRUP KELUARGAMU · Fotonya bagus-bagus! · Rani mengetik... |
+
+**Cek pengucapan:** kata-kata yang rawan sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "motoin" di 0:04, "AI" di 0:19 dan 0:42, "Gemini" di 0:25.
+
+**Biaya nyata untuk tiga video:** **15,25 kredit Higgsfield** (55 gambar Muse dan 2 gambar Nano Banana 3, batas 18) dan **1.697 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-18-tukang-foto-nggak-ada-di-foto-keluarga-ai.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-18-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-18/`, lembar tokoh di `tokoh/`.

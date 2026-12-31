@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Waspada AI dan orang tua (file .apk yang nyamar jadi ucapan tahun baru di WhatsApp)**.
 Tayang: **Jumat 1 Januari 2027, 07.00–08.00 WIB.** Jam orang membuka WhatsApp yang semalaman penuh ucapan tahun baru.
-Durasi: **sekitar 68 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (31 Des 2026).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **70,5 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A dan B selesai 31 Des 2026, menunggu kamu tonton dan pilih sampulnya.** Naskah dan biaya kamu setujui 31 Des 10.45 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -62,7 +62,7 @@ Solusinya **tangkap layar chatnya tanpa menyentuh filenya, kirim ke Gemini, lalu
 | Akun yang dibajak dipakai minta uang ke kontaknya | [Kaspersky, 3 Feb 2025](https://me-en.kaspersky.com/blog/tria-stealer-wedding-scam/23769): APK undangan nikah berbahasa Indonesia mencuri SMS, membajak WhatsApp, lalu mengirim pesan minta uang ke kontak korban |
 | Gemini bisa membaca tangkapan layar, gratis dengan batas | [Bantuan Google](https://support.google.com/gemini/answer/16275805): pengguna tanpa paket mendapat batas standar yang diisi ulang tiap 5 jam sampai batas mingguan. Dibaca 30 Des 2026. Membaca foto sudah lolos uji di video 06 dan 15 |
 | AI bisa salah | [Bantuan Google](https://support.google.com/gemini/answer/16279220): Gemini "can hallucinate and present inaccurate information as factual" |
-| Gemini mengenali file ini sebagai aplikasi | **Menunggu uji di HP-mu** (bagian 12) |
+| Gemini mengenali file ini sebagai aplikasi | **Uji di HP 31 Des 2026: lolos.** "Bu, jangan dibuka ya, file itu tidak aman." Gemini juga menyebut akhiran .apk dan menyarankan menelepon Bu Erna lewat telepon biasa |
 
 ### Sengaja tidak dipakai
 - **"Sekali klik, rekening langsung ludes."** Berlebihan. Yang berbahaya kalau filenya dipasang dan diberi izin, jadi VO bilang "minta dipasang".
@@ -106,11 +106,11 @@ Solusinya **tangkap layar chatnya tanpa menyentuh filenya, kirim ke Gemini, lalu
 [curious] Kata Bu Tini, ambil aja, saldo Ibu paling dua belas ribu. [dramatic] Bu... yang diincar bukan saldo Ibu aja. Nama Ibu juga.
 [curious] Di Sulawesi Selatan, ada yang ngeklik undangan APK. WhatsApp-nya dibajak, terus kenalannya ditagih pakai namanya. [dramatic] Yang hilang, lima puluh juta.
 [excited] Jadi kalau ragu, jangan disentuh. Tangkap layar chatnya, kirim ke Gemini, terus tanya: ini file apa, aman dibuka nggak? Jelasin singkat, kayak ke ibu umur lima puluh tujuh.
-[curious] AI bisa salah, jadi telepon biasa juga orangnya. [dramatic] Bu Erna ditelepon, jawabnya... ucapan apa? Aku aja baru bangun!
+[curious] Jawabannya, jangan dibuka ya, Bu. Tapi AI bisa salah, jadi telepon biasa juga orangnya. [dramatic] Bu Erna ditelepon, jawabnya... ucapan apa? Aku aja baru bangun!
 [excited] Simpan ini, terus tunjukin ke orang tuamu hari ini juga. [dramatic] Sebelum kamu yang teriak...
 ```
 
-**148 kata**, perkiraan 68 detik.
+**154 kata**, hasil rekamannya 70,5 detik.
 
 Kalau rekamannya lewat 85 detik, buang "Jelasin singkat, kayak ke ibu umur lima puluh tujuh" dari VO dan biarkan di layar. Yang tidak boleh dibuang: "jangan disentuh" dan "telepon biasa juga orangnya".
 
@@ -118,7 +118,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "APK
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -136,11 +136,12 @@ Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
 | 12 | 0:40,2–0:42,5 | Jadi kalau ragu, jangan disentuh. | **H5**: Bu Tini mengangkat dua tangan menjauh dari HP | **RAGU? JANGAN DISENTUH.** | Tegas, sedikit lucu |
 | 13 | 0:42,5–0:46,1 | Tangkap layar chatnya, kirim ke Gemini, terus tanya: | Bingkai kamera menutup di atas chat, lalu gambarnya pindah ke layar Gemini yang digambar ulang | **1. TANGKAP LAYAR · 2. KIRIM KE GEMINI** · kecil "gratis bisa, ada batas pakai" | Semangat, membimbing |
 | 14 | 0:46,1–0:48,8 | ini file apa, aman dibuka nggak? | Kalimat diketik mengikuti suara | **KETIK INI:** Ini file apa? Aman dibuka nggak? | Pelan, supaya bisa disalin |
-| 15 | 0:48,8–0:52,9 | Jelasin singkat, kayak ke ibu umur lima puluh tujuh. | Ketikan berlanjut, lalu jawabannya muncul (isinya dari hasil uji di HP-mu) | Jelasin singkat, kayak ke ibu umur 57. · **JAWABANNYA:** [diisi dari hasil uji] | Pelan, lalu lega |
-| 16 | 0:52,9–0:56,5 | AI bisa salah, jadi telepon biasa juga orangnya. | **H6**: Bu Tini menelepon, Nadia ikut menguping | **3. TELEPON BIASA, BUKAN CHAT** | Mengingatkan teman |
-| 17 | 0:56,5–1:01,3 | Bu Erna ditelepon, jawabnya... ucapan apa? Aku aja baru bangun! | **H7**: Bu Erna di kasur, rambut berantakan, kacamata hitam masih di kepala | **"UCAPAN APA?!"** | Jeda, lalu menirukan suara orang baru bangun |
-| 18 | 1:01,3–1:05,8 | Simpan ini, terus tunjukin ke orang tuamu hari ini juga. | **H8**: Nadia menunjukkan HP ke Bu Tini. Tiga langkah tadi jadi satu kartu, ikon simpan jatuh | **SIMPAN, TUNJUKIN KE ORANG TUAMU** · @aikepake | Hangat, mengajak |
-| 19 | 1:05,8–1:07,8 | Sebelum kamu yang teriak... | H1 mendekat pelan ke jari Bu Tini, lalu potong ke awal | **SEBELUM KAMU YANG TERIAK...** | Menggantung. Menyambung ke kalimat pertama |
+| 15 | 0:48,8–0:52,9 | Jelasin singkat, kayak ke ibu umur lima puluh tujuh. | Ketikan berlanjut, lalu tombol kirim ditekan | Jelasin singkat, kayak ke ibu umur 57. | Pelan, lalu lega |
+| 16 | 0:52,9–0:55,2 | Jawabannya, jangan dibuka ya, Bu. | Jawaban Gemini muncul di layar yang digambar ulang (hasil uji 31 Des 2026, dipendekkan) | **"Bu, jangan dibuka ya, file itu tidak aman."** | Lega, menirukan |
+| 17 | 0:55,2–0:59,3 | Tapi AI bisa salah, jadi telepon biasa juga orangnya. | **H6**: Bu Tini menelepon, Nadia ikut menguping | **3. TELEPON BIASA, BUKAN CHAT** | Mengingatkan teman |
+| 18 | 0:59,3–1:04,0 | Bu Erna ditelepon, jawabnya... ucapan apa? Aku aja baru bangun! | **H7**: Bu Erna di kasur, rambut berantakan, kacamata hitam masih di kepala | **"UCAPAN APA?!"** | Jeda, lalu menirukan suara orang baru bangun |
+| 19 | 1:04,0–1:08,5 | Simpan ini, terus tunjukin ke orang tuamu hari ini juga. | **H8**: Nadia menunjukkan HP ke Bu Tini. Tiga langkah tadi jadi satu kartu, ikon simpan jatuh | **SIMPAN, TUNJUKIN KE ORANG TUAMU** · @aikepake | Hangat, mengajak |
+| 20 | 1:08,5–1:10,5 | Sebelum kamu yang teriak... | H1 mendekat pelan ke jari Bu Tini, lalu potong ke awal | **SEBELUM KAMU YANG TERIAK...** | Menggantung. Menyambung ke kalimat pertama |
 
 Catatan visual:
 - Semua adegan bertokoh diberi tulisan **"gambar AI, ilustrasi"**. Chat dan layar Gemini digambar ulang tanpa logo, tanpa nomor, tanpa foto orang asli.
@@ -335,27 +336,27 @@ Teks alternatif: "Perempuan muda menahan tangan ibu pemilik warung yang hampir m
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"INI BUKAN UCAPAN, BU!"** di gaya A dan B.
-- Sampul gaya A: Nadia menahan tangan Bu Tini, kartu file .apk di atasnya (H1). Sampul gaya B: kartu ucapan tahun baru yang ujungnya robek, dari sobekannya kelihatan tulisan ".apk" dan tombol PASANG merah.
+- Judul sampul: **"INI BUKAN UCAPAN, BU!"** di gaya A, **"INI BUKAN UCAPAN, INI APLIKASI!"** di gaya B.
+- Sampul gaya A: Nadia menahan tangan Bu Tini di warung (H1). Sampul gaya B: kartu ucapan 2027 yang menutupi file .apk, dengan cap merah JANGAN.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-17-ucapan-tahun-baru-file-apk-whatsapp-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±620 kredit ElevenLabs |
 | 2 lembar tokoh baru dan 8 adegan Muse, 2 hasil per prompt | 5 kredit Higgsfield (0,25 per gambar 2K) |
 | Animasi, subtitle, sampul A dan B | Gratis |
 
-### Yang perlu kamu coba di HP (2 menit)
+### Hasil uji di HP, 31 Desember 2026: LOLOS
+Gemini menjawab: "Bu, jangan dibuka ya, file itu tidak aman." Ia menunjuk akhiran .apk, menyebutnya modus yang sering terjadi, menyuruh menghapus pesannya, dan menyarankan menelepon Bu Erna lewat telepon biasa. Kalimat pertamanya dipakai di adegan 16.
+
+### Langkah yang diuji
 1. Unggah `uji-hp/aikepake-17-contoh-chat-apk.jpg` ke Gemini. Itu gambar contoh buatan saya, bukan file APK, jadi aman.
 2. Tempel perintah ini:
 ```
 Ini file apa? Aman dibuka nggak? Jelasin singkat, kayak ke ibu umur 57.
 ```
-3. Kirim tangkapan layar jawabannya ke sini.
-
-**Lolos kalau** Gemini bilang file itu aplikasi atau berakhiran .apk dan menyarankan jangan dibuka. Jawabannya saya pakai di adegan 15, dipendekkan. Kalau Gemini bilang aman, videonya saya balik jadi "AI saja bisa kecolongan", karena itu juga layak diberitahukan.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Kalau iPhone gimana?"** iPhone nggak bisa memasang file .apk langsung. Tapi tautan palsu dan orang yang minta kode OTP tetap bisa kena siapa saja.
@@ -363,3 +364,37 @@ Ini file apa? Aman dibuka nggak? Jelasin singkat, kayak ke ibu umur 57.
 - **"Aku udah telanjur download, belum dibuka."** Hapus filenya dari folder unduhan, jangan dipencet. Terus matikan izin memasang aplikasi dari WhatsApp di setelan HP.
 - **"Udah telanjur kepasang!"** Nyalakan mode pesawat, cabut izin SMS dan aksesibilitasnya, hapus aplikasinya. Lalu hubungi bankmu dari HP lain, ganti kata sandi, dan lapor di iasc.ojk.go.id.
 - **"Semua APK berbahaya?"** Nggak semua. Tapi ucapan, undangan, dan resi paket nggak pernah perlu dipasang.
+
+## Shot list final
+
+Sesuai video jadi (70,5 detik). Ceritanya sama dengan storyboard yang kamu setujui. Yang ditambah dari hasil ujimu: satu kalimat VO, "Jawabannya, jangan dibuka ya, Bu", dan jawaban Gemini-nya di layar.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:04,5 | Jangan dibuka, Bu! Itu bukan ucapan, itu aplikasi! | Teriak panik, cepat | Nadia menahan tangan Bu Tini. Kartu file melayang di atas, tombol BUKA berkedip | H1, Muse Image 2.0 | Ucapan_Tahun_Baru_2027.apk · BUKA · BUKAN UCAPAN! · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:04,5–0:07,5 | Pagi ini Bu Tini dapat kiriman dari Bu Erna. | Hangat, mulai bercerita | Bu Tini tersenyum membaca HP di warungnya | H2, Muse Image 2.0 | 1 JANUARI, PAGI |
+| 3 | 0:07,5–0:11,6 | Nama filenya, ucapan tahun baru 2027. | Manis, seperti membacakan | Chat Bu Erna digambar ulang: ucapan, lalu satu kartu file | Animasi | MANIS, KAN? · Selamat Tahun Baru, Bu Tini! Dibuka ya. · Ucapan_Tahun_Baru_2027.apk · contoh |
+| 4 | 0:11,6–0:13,6 | Nggak dibuka, nggak enak. | Serba salah, geli | Kamera mendekat ke wajah Bu Tini | H2 | NGGAK DIBUKA, NGGAK ENAK |
+| 5 | 0:13,6–0:17,5 | Nadia lihat buntutnya: titik APK. | Curiga, pelan di "a pe ka" | Kartu file diperbesar, ujung namanya dilingkari kuning | Animasi | LIHAT BUNTUTNYA · .apk · artinya: aplikasi |
+| 6 | 0:17,5–0:20,9 | Ucapan itu gambar, video, atau tulisan. | Tegas, satu per satu | Tiga kartu hijau: gambar, video, tulisan | Animasi | UCAPAN ASLI · Gambar ✓ Video ✓ Tulisan ✓ · nggak ada yang perlu dipasang |
+| 7 | 0:20,9–0:23,7 | Kalau minta dipasang, itu aplikasi. | Tegas | Kotak pemasangan aplikasi contoh, tombolnya merah | Animasi | MINTA DIPASANG? · ITU APLIKASI · BRI ngingetin lagi soal file APK, 30 Des 2026 |
+| 8 | 0:23,7–0:27,7 | Kata Bu Tini, ambil aja, saldo Ibu paling 12 ribu. | Menirukan Bu Tini, santai | Bu Tini tertawa sambil memamerkan toples berisi tiga koin | H3, Muse Image 2.0 | "AMBIL AJA" · SALDO: Rp12.000 · contoh |
+| 9 | 0:27,7–0:30,6 | Bu... yang diincar bukan saldo Ibu aja. | Jeda di titik-titik, lalu pelan | Nadia serius, tawa Bu Tini berhenti | H4, Muse Image 2.0 | BUKAN CUMA SALDO IBU |
+| 10 | 0:30,6–0:32,6 | Nama Ibu juga. | Rendah. Ini titik baliknya | Foto profil Bu Tini berlipat ganda jadi banyak chat yang minta uang | Animasi, foto profil dari lembar tokoh | NAMA IBU JUGA · pinjam dulu ya · transfer sini ya · ilustrasi |
+| 11 | 0:32,6–0:36,2 | Di Sulawesi Selatan, ada yang ngeklik undangan APK. | Serius, bercerita | Garis peta Sulawesi, pin jatuh di Sulawesi Selatan, lalu satu kartu undangan | Animasi | KASUS NYATA · Undangan.apk · Polda Sulsel, Media Indonesia, 12 Okt 2026 |
+| 12 | 0:36,2–0:39,8 | WhatsApp-nya dibajak, terus kenalannya ditagih pakai namanya. | Makin rendah | Chat digambar ulang: akun teman menagih uang | Animasi | AKUNNYA DIBAJAK · Yang kemarin tolong ditransfer ya. · yang ngetik bukan dia · ilustrasi |
+| 13 | 0:39,8–0:42,3 | Yang hilang, 50 juta. | Datar, berat | Angka berputar lalu berhenti | Animasi | Yang hilang: Rp50.000.000 |
+| 14 | 0:42,3–0:44,8 | Jadi kalau ragu, jangan disentuh. | Tegas, sedikit lucu | Bu Tini mengangkat dua tangan menjauh dari HP | H5, Muse Image 2.0 | RAGU? JANGAN DISENTUH |
+| 15 | 0:44,8–0:48,0 | Tangkap layar chatnya, kirim ke Gemini, terus tanya: | Semangat, membimbing | Bingkai kamera menutup di atas chat, lalu gambarnya mengecil masuk ke kolom Gemini | Animasi | 1. TANGKAP LAYAR · 2. KIRIM KE GEMINI · Gemini gratis bisa, ada batas pakai |
+| 16 | 0:48,0–0:53,3 | ini file apa, aman dibuka nggak? Jelasin singkat, kayak ke ibu umur 57. | Pelan, supaya bisa disalin | Kalimat diketik mengikuti suara, lalu tombol kirim ditekan | Animasi | KETIK INI · Ini file apa? Aman dibuka nggak? Jelasin singkat, kayak ke ibu umur 57. |
+| 17 | 0:53,3–0:55,8 | Jawabannya, jangan dibuka ya, Bu. | Lega, menirukan | Jawaban Gemini dari hasil ujimu, digambar ulang dan dipendekkan | Animasi | JAWABANNYA · "Bu, jangan dibuka ya, file itu tidak aman." · "Langsung hapus saja pesannya, jangan diklik." |
+| 18 | 0:55,8–0:59,6 | Tapi AI bisa salah, jadi telepon biasa juga orangnya. | Mengingatkan teman | Bu Tini menelepon, Nadia ikut menguping | H6, Muse Image 2.0 | AI BISA SALAH · 3. TELEPON BIASA, BUKAN LEWAT CHAT |
+| 19 | 0:59,6–1:04,7 | Bu Erna ditelepon, jawabnya... ucapan apa? Aku aja baru bangun! | Jeda, lalu menirukan orang baru bangun | Bu Erna di kasur, rambut berantakan, menerima telepon | H7, Muse Image 2.0 | UCAPAN APA?! · Bu Erna, baru bangun |
+| 20 | 1:04,7–1:08,3 | Simpan ini, terus tunjukin ke orang tuamu hari ini juga. | Hangat, mengajak | Nadia menunjukkan HP ke Bu Tini. Tiga langkah jadi satu daftar, ikon simpan jatuh | H8, Muse Image 2.0 | 1 Jangan dibuka dulu · 2 Tangkap layar, tanya Gemini · 3 Telepon biasa orangnya · @aikepake |
+| 21 | 1:08,3–1:10,5 | Sebelum kamu yang teriak... | Menggantung. Menyambung ke kalimat pertama | Kamera mendekat ke jari Bu Tini, lalu potong ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | H1 | SEBELUM KAMU YANG TERIAK... |
+
+**Cek pengucapan:** kata-kata yang rawan sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "titik APK" di 0:15 dan 0:35, "Gemini" di 0:46, "57" di 0:52, "AI" di 0:56.
+
+**Biaya nyata untuk tiga video:** **15,25 kredit Higgsfield** (55 gambar Muse dan 2 gambar Nano Banana 3, batas 18) dan **1.697 kredit ElevenLabs** (batas 2.400). Satu rekaman utuh per video, tidak ada yang direkam ulang.
+
+**Berkas:** `video/aikepake-17-ucapan-tahun-baru-file-apk-whatsapp-ai.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-17-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-17/`, lembar tokoh di `tokoh/`.

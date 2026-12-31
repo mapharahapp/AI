@@ -51,7 +51,7 @@ E17 = dict(
   ('Akun yang dibajak dipakai minta uang ke kontaknya', '[Kaspersky, 3 Feb 2025](https://me-en.kaspersky.com/blog/tria-stealer-wedding-scam/23769): APK undangan nikah berbahasa Indonesia mencuri SMS, membajak WhatsApp, lalu mengirim pesan minta uang ke kontak korban'),
   ('Gemini bisa membaca tangkapan layar, gratis dengan batas', GEM + '. Membaca foto sudah lolos uji di video 06 dan 15'),
   ('AI bisa salah', SALAH),
-  ('Gemini mengenali file ini sebagai aplikasi', '**Menunggu uji di HP-mu** (bagian 12)'),
+  ('Gemini mengenali file ini sebagai aplikasi', '**Uji di HP 31 Des 2026: lolos.** "Bu, jangan dibuka ya, file itu tidak aman." Gemini juga menyebut akhiran .apk dan menyarankan menelepon Bu Erna lewat telepon biasa'),
  ],
  buang=[
   ('"Sekali klik, rekening langsung ludes."', 'Berlebihan. Yang berbahaya kalau filenya dipasang dan diberi izin, jadi VO bilang "minta dipasang".'),
@@ -87,7 +87,7 @@ E17 = dict(
   '[curious] Kata Bu Tini, ambil aja, saldo Ibu paling dua belas ribu. [dramatic] Bu... yang diincar bukan saldo Ibu aja. Nama Ibu juga.',
   '[curious] Di Sulawesi Selatan, ada yang ngeklik undangan APK. WhatsApp-nya dibajak, terus kenalannya ditagih pakai namanya. [dramatic] Yang hilang, lima puluh juta.',
   '[excited] Jadi kalau ragu, jangan disentuh. Tangkap layar chatnya, kirim ke Gemini, terus tanya: ini file apa, aman dibuka nggak? Jelasin singkat, kayak ke ibu umur lima puluh tujuh.',
-  '[curious] AI bisa salah, jadi telepon biasa juga orangnya. [dramatic] Bu Erna ditelepon, jawabnya... ucapan apa? Aku aja baru bangun!',
+  '[curious] Jawabannya, jangan dibuka ya, Bu. Tapi AI bisa salah, jadi telepon biasa juga orangnya. [dramatic] Bu Erna ditelepon, jawabnya... ucapan apa? Aku aja baru bangun!',
   '[excited] Simpan ini, terus tunjukin ke orang tuamu hari ini juga. [dramatic] Sebelum kamu yang teriak...',
  ],
  vo_catatan='Kalau rekamannya lewat 85 detik, buang "Jelasin singkat, kayak ke ibu umur lima puluh tujuh" dari VO dan biarkan di layar. Yang tidak boleh dibuang: "jangan disentuh" dan "telepon biasa juga orangnya".\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "APK" ditulis **a pe ka** dan dicek khusus di dua tempat. "Gemini" dibaca biasa. Subtitle memakai angka dan singkatan: 2027, .APK, Rp12.000, Rp50 juta, umur 57.',
@@ -106,8 +106,9 @@ E17 = dict(
   ('Jadi kalau ragu, jangan disentuh.', '**H5**: Bu Tini mengangkat dua tangan menjauh dari HP', '**RAGU? JANGAN DISENTUH.**', 'Tegas, sedikit lucu'),
   ('Tangkap layar chatnya, kirim ke Gemini, terus tanya:', 'Bingkai kamera menutup di atas chat, lalu gambarnya pindah ke layar Gemini yang digambar ulang', '**1. TANGKAP LAYAR · 2. KIRIM KE GEMINI** · kecil "gratis bisa, ada batas pakai"', 'Semangat, membimbing'),
   ('ini file apa, aman dibuka nggak?', 'Kalimat diketik mengikuti suara', '**KETIK INI:** Ini file apa? Aman dibuka nggak?', 'Pelan, supaya bisa disalin'),
-  ('Jelasin singkat, kayak ke ibu umur lima puluh tujuh.', 'Ketikan berlanjut, lalu jawabannya muncul (isinya dari hasil uji di HP-mu)', 'Jelasin singkat, kayak ke ibu umur 57. · **JAWABANNYA:** [diisi dari hasil uji]', 'Pelan, lalu lega'),
-  ('AI bisa salah, jadi telepon biasa juga orangnya.', '**H6**: Bu Tini menelepon, Nadia ikut menguping', '**3. TELEPON BIASA, BUKAN CHAT**', 'Mengingatkan teman'),
+  ('Jelasin singkat, kayak ke ibu umur lima puluh tujuh.', 'Ketikan berlanjut, lalu tombol kirim ditekan', 'Jelasin singkat, kayak ke ibu umur 57.', 'Pelan, lalu lega'),
+  ('Jawabannya, jangan dibuka ya, Bu.', 'Jawaban Gemini muncul di layar yang digambar ulang (hasil uji 31 Des 2026, dipendekkan)', '**"Bu, jangan dibuka ya, file itu tidak aman."**', 'Lega, menirukan'),
+  ('Tapi AI bisa salah, jadi telepon biasa juga orangnya.', '**H6**: Bu Tini menelepon, Nadia ikut menguping', '**3. TELEPON BIASA, BUKAN CHAT**', 'Mengingatkan teman'),
   ('Bu Erna ditelepon, jawabnya... ucapan apa? Aku aja baru bangun!', '**H7**: Bu Erna di kasur, rambut berantakan, kacamata hitam masih di kepala', '**"UCAPAN APA?!"**', 'Jeda, lalu menirukan suara orang baru bangun'),
   ('Simpan ini, terus tunjukin ke orang tuamu hari ini juga.', '**H8**: Nadia menunjukkan HP ke Bu Tini. Tiga langkah tadi jadi satu kartu, ikon simpan jatuh', '**SIMPAN, TUNJUKIN KE ORANG TUAMU** · @aikepake', 'Hangat, mengajak'),
   ('Sebelum kamu yang teriak...', 'H1 mendekat pelan ke jari Bu Tini, lalu potong ke awal', '**SEBELUM KAMU YANG TERIAK...**', 'Menggantung. Menyambung ke kalimat pertama'),
@@ -136,15 +137,15 @@ E17 = dict(
   ('2 lembar tokoh baru dan 8 adegan Muse, 2 hasil per prompt', '5 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Yang perlu kamu coba di HP (2 menit)
+ uji='''### Hasil uji di HP, 31 Desember 2026: LOLOS
+Gemini menjawab: "Bu, jangan dibuka ya, file itu tidak aman." Ia menunjuk akhiran .apk, menyebutnya modus yang sering terjadi, menyuruh menghapus pesannya, dan menyarankan menelepon Bu Erna lewat telepon biasa. Kalimat pertamanya dipakai di adegan 16.
+
+### Langkah yang diuji
 1. Unggah `uji-hp/aikepake-17-contoh-chat-apk.jpg` ke Gemini. Itu gambar contoh buatan saya, bukan file APK, jadi aman.
 2. Tempel perintah ini:
 ```
 Ini file apa? Aman dibuka nggak? Jelasin singkat, kayak ke ibu umur 57.
-```
-3. Kirim tangkapan layar jawabannya ke sini.
-
-**Lolos kalau** Gemini bilang file itu aplikasi atau berakhiran .apk dan menyarankan jangan dibuka. Jawabannya saya pakai di adegan 15, dipendekkan. Kalau Gemini bilang aman, videonya saya balik jadi "AI saja bisa kecolongan", karena itu juga layak diberitahukan.''',
+```''',
  jawab=[
   ('Kalau iPhone gimana?', 'iPhone nggak bisa memasang file .apk langsung. Tapi tautan palsu dan orang yang minta kode OTP tetap bisa kena siapa saja.'),
   ('Bukannya Android sekarang sudah ngeblokir APK?', 'Baru sebagian. Sejak 30 September 2026 pengecekan pembuat aplikasi di Indonesia berlaku untuk aplikasi dari tujuh toko dulu. File .apk yang dipasang langsung belum tercakup.'),
@@ -216,7 +217,7 @@ E18 = dict(
   ('AI bisa mengubah muka orang', '[Kartu model Nano Banana 3, Google DeepMind](https://deepmind.google/models/model-cards/nano-banana-3/): "Character consistency is not always perfect between input images and generated output image"'),
   ('Hasilnya punya tanda tersembunyi bahwa itu buatan AI (caption)', '[Google, 8 Des 2026](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/): semua gambarnya membawa tanda SynthID yang tidak kelihatan mata'),
   ('Minta izin orang yang ada di foto (caption)', '[Pusat Privasi Gemini](https://support.google.com/gemini/answer/13594961): unggah dan edit hanya konten yang kamu punya hak dan izinnya'),
-  ('Perintahnya benar-benar memasukkan Rani tanpa mengubah yang lain', '**Menunggu uji di HP-mu** (bagian 12)'),
+  ('Perintahnya benar-benar memasukkan Rani tanpa mengubah yang lain', '**Uji di HP 31 Des 2026: lolos.** Rani berdiri paling kanan, muka dan baju dua orang lainnya tetap sama'),
  ],
  buang=[
   ('"Hasilnya pasti nggak ketahuan."', 'Belum tentu, dan bukan itu tujuannya.'),
@@ -306,15 +307,15 @@ E18 = dict(
   ('F3 dengan Nano Banana 3, 2 hasil', '±1,5 kredit Higgsfield'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Yang perlu kamu coba di HP (3 menit)
+ uji='''### Hasil uji di HP, 31 Desember 2026: LOLOS
+Rani muncul berdiri paling kanan. Muka, baju, dan posisi dua orang lainnya tetap sama. Gambar hasil di video dibuat ulang dengan perintah yang sama persis, memakai dua foto contoh dari cerita ini.
+
+### Langkah yang diuji
 1. Unggah dua gambar ke Gemini, urutannya jangan terbalik: `uji-hp/aikepake-18-foto-1-rame-rame.jpg`, lalu `uji-hp/aikepake-18-foto-2-sendiri.jpg`. Semua orang di situ tokoh buatan AI, bukan orang asli.
 2. Tempel perintah ini:
 ```
 Masukkan orang di foto 2 ke foto 1, berdiri paling kanan. Jangan ubah wajah, baju, dan posisi orang lain. Samakan cahayanya.
-```
-3. Kirim gambar hasilnya ke sini.
-
-**Lolos kalau** orangnya jadi tiga, Rani berdiri di kanan, dan muka dua orang lainnya tetap sama. Latar kedua foto sengaja saya bikin beda supaya ujiannya lebih berat daripada contoh di video. Kalau ada muka yang berubah, itu jadi bahan adegan 14.''',
+```''',
  jawab=[
   ('Bukannya itu manipulasi?', 'Iya, itu editan, makanya bilang. Kalau orangnya memang ada di sana, menurutku wajar. Buat bukti atau dokumen resmi, jangan.'),
   ('Mukaku jadi beda!', 'Pakai foto yang lebih terang dan menghadap depan, lalu tambahkan: "Samakan wajahnya persis dengan foto 2."'),
@@ -388,7 +389,7 @@ E19 = dict(
   ('Bikin kartun pakai AI itu boleh', 'Halaman yang sama: seri dengan tokoh yang sama antar episode termasuk contoh yang boleh, dan AI boleh dipakai untuk tokoh serta cerita buatanmu sendiri'),
   ('Konten anak penghasilannya bisa lebih kecil (caption)', '[Bantuan YouTube](https://support.google.com/youtube/answer/9527654): tidak ada iklan yang dipersonalisasi, komentar dimatikan, dan "may result in a decrease in revenue for some creators"'),
   ('AI bisa ngarang', SALAH),
-  ('Perintahnya membuat Gemini menemukan syarat baru itu', '**Menunggu uji di HP-mu** (bagian 12)'),
+  ('Perintahnya membuat Gemini menemukan syarat baru itu', 'Uji 31 Des 2026, 10.52 WIB: jawabannya menyebut 1 Februari 2027, 1.000 subscriber, 8.000 jam tayang (sebelumnya 4.000), 20 juta tayangan Shorts, dan tautan Bantuan YouTube. **Cocok dengan sumber resminya.** Perintah versi pertama tidak lolos (bagian 12)'),
  ],
  buang=[
   ('"Penghasilannya setara 2 kali UMR Jakarta."', 'Itu janji di video rujukan, tidak ada buktinya. Mengulangnya pun kita hindari.'),
@@ -413,36 +414,37 @@ E19 = dict(
   ('Hook', '1', 'Pak Yudi menyodorkan video yang "hilang 1 Januari"'),
   ('Latar belakang', '2–5', 'Sudah tanggal 1 dan videonya masih ada. Isinya janji uang dari kartun AI, dan jutaan orang menontonnya'),
   ('Permasalahan', '6–9', 'Syarat uang iklan YouTube naik dua kali lipat mulai 1 Februari, dan kartun cetakan massal bisa ditolak'),
-  ('Solusi', '10–15', 'Suruh Gemini membantah, buka tautannya, dan tetap adil: bikin kartun pakai AI itu boleh'),
-  ('CTA dan akhir', '16–17', 'Simpan untuk janji berikutnya, lalu Pak Yudi datang lagi'),
+  ('Solusi', '10–16', 'Suruh Gemini membantah, buka tautannya, dan tetap adil: bikin kartun pakai AI itu boleh'),
+  ('CTA dan akhir', '17–18', 'Simpan untuk janji berikutnya, lalu Pak Yudi datang lagi'),
  ],
  vo=[
   '[excited] Buruan, Bay! Videonya hilang tanggal satu Januari!',
   '[curious] Bayu nengok kalender. [dramatic] Pak... ini udah tanggal satu. Videonya masih ada.',
-  '[curious] Isinya manis: bikin kartun anak pakai AI, unggah ke YouTube, tinggal nunggu uang. Yang kayak gini lagi ramai. Satu videonya aja ditonton empat juta kali.',
+  '[curious] Isinya manis: bikin kartun anak pakai AI, unggah ke YouTube, tinggal nunggu uang. Satu video kayak gini aja ditonton empat juta kali.',
   '[dramatic] Yang nggak disebut: mulai Februari, syarat uang iklan YouTube naik dua kali lipat. [curious] Buat channel baru, dari empat ribu jadi delapan ribu jam tonton setahun, plus seribu subscriber.',
   '[curious] Kartun yang dicetak massal pakai templat juga bisa ditolak.',
-  '[excited] Jadi sebelum ikut, suruh AI ngebantah dulu. Buka Gemini, ketik: ada video janjiin uang dari kartun anak buatan AI. Jangan setuju dulu. Cek syarat resminya sekarang, sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut di video itu.',
-  '[curious] Tautannya dibuka ya, AI bisa ngarang.',
+  '[excited] Jadi sebelum ikut, suruh AI ngebantah dulu. Buka Gemini, ketik: ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut.',
+  '[curious] Nama aplikasinya wajib ditulis. Waktu dites tanpa itu, jawabannya nyasar. [dramatic] Tautannya juga dibuka ya, AI bisa ngarang.',
   '[dramatic] Bikin kartun pakai AI itu boleh. Yang ngawur, janji tinggal nunggu.',
   '[excited] Simpan perintahnya buat janji cuan berikutnya. [dramatic] Soalnya sebentar lagi pasti ada yang bilang...',
  ],
- vo_catatan='Kalau rekamannya lewat 85 detik, buang "Yang kayak gini lagi ramai". Yang tidak boleh dibuang: "Buat channel baru" dan "Tautannya dibuka ya".\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "YouTube", "channel", "subscriber", dan "templat" dicek khusus. Subtitle memakai angka: 1 Januari, 4 juta, 1 Februari, 4.000, 8.000, 1.000.',
+ vo_catatan='Kalau rekamannya lewat 85 detik, buang "Waktu dites tanpa itu, jawabannya nyasar". Yang tidak boleh dibuang: "Buat channel baru" dan "Tautannya juga dibuka ya".\n\nPerintah di layar sedikit lebih panjang daripada yang dibacakan ("termasuk yang berubah 2027"), karena versi di layar itulah yang lolos uji.\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "YouTube", "channel", "subscriber", dan "templat" dicek khusus. Subtitle memakai angka: 1 Januari, 4 juta, 1 Februari, 4.000, 8.000, 1.000.',
  shots=[
   ('Buruan, Bay! Videonya hilang tanggal satu Januari!', '**H1** memenuhi layar: Pak Yudi menyodorkan HP. Layarnya diisi lewat kode: video tegak dengan tulisan besar', '**"VIDEO INI HILANG 1 JANUARI 2027"** · "contoh" · kecil "gambar AI, ilustrasi"', 'Heboh, tergesa-gesa'),
   ('Bayu nengok kalender. Pak... ini udah tanggal satu. Videonya masih ada.', '**H2**: Bayu memegang kalender. Tanggalnya dicetak lewat kode, lalu potongan H1 dengan video yang masih berputar', '**JUMAT, 1 JANUARI 2027**', 'Datar sekali. Jeda di titik-titik'),
   ('Isinya manis: bikin kartun anak pakai AI,', 'Kartun bebek sederhana digambar lewat kode, melompat-lompat di layar HP', '1. BIKIN KARTUN ANAK PAKAI AI · "contoh"', 'Manis, seperti iklan'),
   ('unggah ke YouTube, tinggal nunggu uang.', '**H3**: Pak Yudi melamun dengan mata terpejam. Koin digambar lewat kode berjatuhan', '2. UNGGAH · 3. **TINGGAL NUNGGU UANG**', 'Makin manis, mulai menyindir'),
-  ('Yang kayak gini lagi ramai. Satu videonya aja ditonton empat juta kali.', 'Penghitung tayangan berputar sampai 4,2 juta', '**4,2 JUTA TAYANGAN** · kecil "satu video, vidIQ, 31 Des 2026"', 'Heran'),
+  ('Satu video kayak gini aja ditonton empat juta kali.', 'Penghitung tayangan berputar sampai 4,2 juta', '**4,2 JUTA TAYANGAN** · kecil "satu video, vidIQ, 31 Des 2026"', 'Heran'),
   ('Yang nggak disebut: mulai Februari, syarat uang iklan YouTube naik dua kali lipat.', 'Lembar kalender jatuh ke 1 Februari, lalu mistar pengukur melompat ke atas', '**MULAI 1 FEB 2027: SYARATNYA 2X LIPAT**', 'Rendah, seperti membuka rahasia'),
   ('Buat channel baru, dari empat ribu', 'Batang pertama tumbuh', '4.000 JAM · "sampai 31 Jan 2027"', 'Menerangkan'),
   ('jadi delapan ribu jam tonton setahun, plus seribu subscriber.', 'Batang kedua tumbuh dua kali lebih tinggi sampai lewat judul', '**8.000 JAM** + 1.000 SUBSCRIBER · kecil "atau 20 juta tayangan Shorts per 90 hari. Yang sudah gabung nggak kena. Sumber: YouTube"', 'Pelan di angkanya'),
   ('Kartun yang dicetak massal pakai templat juga bisa ditolak.', 'Kartun bebek tadi keluar berderet dari mesin, persis sama semua. Cap merah jatuh', '**BISA DITOLAK** · kecil "kebijakan konten tidak autentik YouTube"', 'Tegas'),
   ('Jadi sebelum ikut, suruh AI ngebantah dulu.', '**H4**: Bayu menahan HP Pak Yudi di meja', '**SURUH AI NGEBANTAH**', 'Naik, yakin'),
-  ('Buka Gemini, ketik: ada video janjiin uang dari kartun anak buatan AI.', 'Layar Gemini digambar ulang, kalimat diketik mengikuti suara', '**KETIK INI:** Ada video janjiin uang dari kartun anak buatan AI. · kecil "Gemini gratis bisa, ada batas pakai"', 'Pelan, supaya bisa disalin'),
-  ('Jangan setuju dulu. Cek syarat resminya sekarang, sebut tanggal dan tautannya,', 'Ketikan berlanjut, "Jangan setuju dulu" distabilo', '**Jangan setuju dulu.** Cek syarat resminya sekarang, sebut tanggal dan tautannya,', 'Tegas di "jangan setuju dulu"'),
-  ('terus kasih tahu apa yang nggak disebut di video itu.', 'Kalimat terakhir, lalu jawabannya muncul (isinya dari hasil uji di HP-mu)', 'terus kasih tahu apa yang nggak disebut di video itu. · **JAWABANNYA:** [diisi dari hasil uji]', 'Pelan, lalu penasaran'),
-  ('Tautannya dibuka ya, AI bisa ngarang.', '**H5**: Bayu dan Pak Yudi membaca HP yang sama', '**BUKA TAUTANNYA** · support.google.com/youtube', 'Mengingatkan teman'),
+  ('Buka Gemini, ketik: ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI.', 'Layar Gemini digambar ulang, kalimat diketik mengikuti suara', '**KETIK INI:** Ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. · kecil "Gemini gratis bisa, ada batas pakai"', 'Pelan, supaya bisa disalin'),
+  ('Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru,', 'Ketikan berlanjut, "Jangan setuju dulu" distabilo', '**Jangan setuju dulu.** Cek syarat uang iklan YouTube terbaru, termasuk yang berubah 2027.', 'Tegas di "jangan setuju dulu"'),
+  ('sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut.', 'Kalimat terakhir selesai diketik, tombol kirim ditekan', 'Sebut tanggal dan tautannya, terus kasih tahu apa yang biasanya nggak disebut di video kayak gitu.', 'Pelan, lalu penasaran'),
+  ('Nama aplikasinya wajib ditulis. Waktu dites tanpa itu, jawabannya nyasar.', 'Dua jawaban Gemini digambar ulang dan dipendekkan: tanpa kata YouTube malah membahas hoaks bagi-bagi uang, dengan kata YouTube menemukan syarat barunya', 'TANPA "YOUTUBE": hoaks dan modus penipuan ✗ · PAKAI "YOUTUBE": **berlaku 1 Februari 2027, 8.000 jam tayang** ✓', 'Mengingatkan, sedikit geli'),
+  ('Tautannya juga dibuka ya, AI bisa ngarang.', '**H5**: Bayu dan Pak Yudi membaca HP yang sama', '**BUKA TAUTANNYA** · support.google.com/youtube', 'Mengingatkan teman'),
   ('Bikin kartun pakai AI itu boleh. Yang ngawur, janji tinggal nunggu.', '**H6**: Pak Yudi menunggu di depan HP sampai ada sarang laba-laba', 'BIKIN KARTUN: BOLEH · ~~TINGGAL NUNGGU~~', 'Opini akun ini. Adil, lalu menyindir'),
   ('Simpan perintahnya buat janji cuan berikutnya.', '**H7**: Bayu menatap kamera. Perintahnya jadi satu kartu, ikon simpan jatuh', '**SIMPAN BUAT JANJI BERIKUTNYA** · @aikepake', 'Hangat, mengajak'),
   ('Soalnya sebentar lagi pasti ada yang bilang...', '**H8**: Pak Yudi berlari ke arah kamera sambil melambaikan HP, lalu potong ke H1', '**PASTI ADA YANG BILANG...**', 'Menggantung. Menyambung ke kalimat pertama'),
@@ -471,14 +473,16 @@ E19 = dict(
   ('2 lembar tokoh baru dan 8 adegan Muse, 2 hasil per prompt', '5 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Yang perlu kamu coba di HP (2 menit)
-Buka obrolan baru di Gemini, tanpa gambar. Tempel ini:
-```
-Ada video janjiin uang dari kartun anak buatan AI. Jangan setuju dulu. Cek syarat resminya sekarang, sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut di video itu.
-```
-Kirim tangkapan layar jawabannya ke sini, dari atas sampai bawah.
+ uji='''### Hasil uji di HP, 31 Desember 2026: LOLOS di percobaan kedua
+**Percobaan pertama tidak lolos.** Perintahnya belum menyebut YouTube, jadi Gemini menjawab "nama akun/platform yang menyebarkan video itu belum disebutkan" lalu membahas hoaks bagi-bagi uang.
 
-**Lolos kalau** Gemini menyebut syarat YouTube, memberi tautan, dan menyebut aturan baru Februari 2027. Kalau aturan barunya tidak disebut, perintahnya saya tambah "termasuk aturan yang mulai berlaku 2027", lalu kita uji sekali lagi.''',
+**Percobaan kedua lolos.** Ini perintah yang dipakai di video:
+```
+Ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, termasuk yang berubah 2027. Sebut tanggal dan tautannya, terus kasih tahu apa yang biasanya nggak disebut di video kayak gitu.
+```
+Jawabannya menyebut syarat baru yang berlaku 1 Februari 2027 (1.000 subscriber plus 8.000 jam tayang, sebelumnya 4.000, atau 20 juta tayangan Shorts), lengkap dengan tautan Bantuan YouTube dan blog resminya. Angkanya sama dengan halaman resmi yang saya baca.
+
+Gemini juga menulis beberapa hal yang tidak saya pakai di video karena belum saya cek sendiri, misalnya syarat menjaga status aktif dan gelombang pencabutan monetisasi.''',
  jawab=[
   ('Berarti bikin kartun AI nggak bisa dapat uang?', 'Bisa, asal tokoh dan ceritanya buatanmu sendiri dan nggak dicetak massal. Yang nggak bener itu janji "tinggal nunggu".'),
   ('Aku udah masuk program YouTube, kena juga?', 'Nggak. Kata YouTube, yang sudah gabung statusnya nggak berubah. Tapi cek YouTube Studio, ada syarat baru yang harus disetujui sampai 31 Januari 2027.'),
@@ -492,9 +496,9 @@ Mulai 1 Februari 2027, channel baru butuh 1.000 subscriber plus 8.000 jam tonton
 Bikin kartun pakai AI tetap boleh. Yang bisa ditolak itu yang dicetak massal pakai templat.
 
 Sebelum ikut janji cuan apa pun, buka Gemini AI, ketik:
-"Ada video janjiin uang dari kartun anak buatan AI. Jangan setuju dulu. Cek syarat resminya sekarang, sebut tanggal dan tautannya, terus kasih tahu apa yang nggak disebut di video itu."
+"Ada video janjiin uang dari YouTube, modalnya kartun anak buatan AI. Jangan setuju dulu. Cek syarat uang iklan YouTube terbaru, termasuk yang berubah 2027. Sebut tanggal dan tautannya, terus kasih tahu apa yang biasanya nggak disebut di video kayak gitu."
 
-Buka tautannya, karena AI bisa ngarang.
+Nama aplikasinya jangan dihapus. Pas dites tanpa kata "YouTube", jawabannya malah soal hoaks bagi-bagi uang. Tautannya juga dibuka, karena AI bisa ngarang.
 
 Janji cuan paling aneh yang lewat di berandamu apa?
 
