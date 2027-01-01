@@ -3,7 +3,7 @@
 Niche: **AI untuk masalah nyata**, kelompok **Urusan harian (menyambung foto lama yang sobek)**.
 Tayang: **Sabtu 2 Januari 2027, 17.00–18.00 WIB.** Sabtu sore, jam kumpul di rumah, habis beres-beres awal tahun.
 Durasi: **65,6 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **video, subtitle, dan sampul A dan B selesai 1 Jan 2027, menunggu kamu tonton dan pilih sampulnya.** Naskah, biaya, dan tokoh kamu setujui 1 Jan 10.59 WIB. Belum ada yang diunggah atau dijadwalkan.
+Status: **video, subtitle, dan sampul selesai 1 Jan 2027. Kamu memilih sampul A (1 Jan 19.25 WIB).** Naskah, biaya, dan tokoh kamu setujui 1 Jan 10.59 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -403,4 +403,4 @@ Sesuai video jadi (65,6 detik). Ceritanya sama dengan storyboard yang kamu setuj
 
 **Biaya nyata untuk tiga video:** **17 kredit Higgsfield** (batas 20) dan **3.601 kredit ElevenLabs** (batas 2.400, **lewat 1.201**). Penyebabnya perkiraan harga per huruf yang saya pakai terlalu rendah, bukan rekaman ulang: satu rekaman utuh per video.
 
-**Berkas:** `video/aikepake-22-foto-nikahan-sobek-disambung-ai.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-22-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-22/`, lembar tokoh di `tokoh/`.
+**Berkas:** `video/aikepake-22-foto-nikahan-sobek-disambung-ai.mp4` dan `.srt`, sampul terpilih `sampul/flyer-carousel/aikepake-22-A.png` (cadangan `-B.png`), gambar adegan di `higgsfield/aikepake-22/`, lembar tokoh di `tokoh/`.

@@ -34,7 +34,7 @@ Sumber bonus: [Ohio State University, 2016](https://news.osu.edu/the-6-elements-
 
 **Judul cadangan:** TENTU! INI VERSI YANG LEBIH MENYESAL
 
-**Sampul:** saran A, `sampul/flyer-carousel/aikepake-21-A.png`. Pilihan lain: `aikepake-21-B.png`. Tinggal kamu pilih.
+**Sampul yang dipakai:** A, `sampul/flyer-carousel/aikepake-21-A.png` (dipilih 1 Jan 2027). Cadangan: `aikepake-21-B.png`.
 
 **Video dan subtitle:** `video/aikepake-21-surat-maaf-ketahuan-pakai-ai.mp4` dan `video/aikepake-21-surat-maaf-ketahuan-pakai-ai.srt`.
 

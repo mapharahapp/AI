@@ -140,7 +140,7 @@ def main():
         dt = f'{dur:.1f}'.replace('.', ',')
         s = naskah(d)
         s = ganti(s, r'Durasi: \*\*sekitar \d+ detik\*\*', f'Durasi: **{dt} detik**')
-        s = ganti(s, r'\nStatus: .*', '\nStatus: **video, subtitle, dan sampul A dan B selesai 1 Jan 2027, menunggu kamu tonton dan pilih sampulnya.** Naskah, biaya, dan tokoh kamu setujui 1 Jan 10.59 WIB. Belum ada yang diunggah atau dijadwalkan.')
+        s = ganti(s, r'\nStatus: .*', '\nStatus: **video, subtitle, dan sampul selesai 1 Jan 2027. Kamu memilih sampul A (1 Jan 19.25 WIB).** Naskah, biaya, dan tokoh kamu setujui 1 Jan 10.59 WIB. Belum ada yang diunggah atau dijadwalkan.')
         s = ganti(s, r'kata\*\*, perkiraan \d+ detik\.', f'kata**, hasil rekamannya {dt} detik.')
         s = ganti(s, r'Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara\.', 'Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.')
         s = ganti(s, r'\| Yang dibayar \| Perkiraan \|', '| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |')
@@ -159,10 +159,10 @@ Sesuai video jadi ({dt} detik). {CATATAN[ep]}
 
 {BIAYA}
 
-**Berkas:** `video/{slug}.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-{ep}-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-{ep}/`, lembar tokoh di `tokoh/`.
+**Berkas:** `video/{slug}.mp4` dan `.srt`, sampul terpilih `sampul/flyer-carousel/aikepake-{ep}-A.png` (cadangan `-B.png`), gambar adegan di `higgsfield/aikepake-{ep}/`, lembar tokoh di `tokoh/`.
 """
         c = caption(d)
-        c = ganti(c, r'\*\*Sampul:\*\* .*', f'**Sampul:** saran A, `sampul/flyer-carousel/aikepake-{ep}-A.png`. Pilihan lain: `aikepake-{ep}-B.png`. Tinggal kamu pilih.\n\n**Video dan subtitle:** `video/{slug}.mp4` dan `video/{slug}.srt`.')
+        c = ganti(c, r'\*\*Sampul:\*\* .*', f'**Sampul yang dipakai:** A, `sampul/flyer-carousel/aikepake-{ep}-A.png` (dipilih 1 Jan 2027). Cadangan: `aikepake-{ep}-B.png`.\n\n**Video dan subtitle:** `video/{slug}.mp4` dan `video/{slug}.srt`.')
         tulis((f'{slug}.md', f'naskah/{slug}.md'), s)
         tulis((f'captions/{slug}.md', f'caption/{slug}.md'), c)
         print(slug, len(s), pakai, 'kata', dt, 'detik')

@@ -29,7 +29,7 @@ Sumber bonus: [Arsip Nasional Inggris](https://blog.nationalarchives.gov.uk/top-
 
 **Judul cadangan:** MUKANYA MULUS. TAPI ITU BUKAN IBU.
 
-**Sampul:** saran A, `sampul/flyer-carousel/aikepake-22-A.png`. Pilihan lain: `aikepake-22-B.png`. Tinggal kamu pilih.
+**Sampul yang dipakai:** A, `sampul/flyer-carousel/aikepake-22-A.png` (dipilih 1 Jan 2027). Cadangan: `aikepake-22-B.png`.
 
 **Video dan subtitle:** `video/aikepake-22-foto-nikahan-sobek-disambung-ai.mp4` dan `video/aikepake-22-foto-nikahan-sobek-disambung-ai.srt`.
 

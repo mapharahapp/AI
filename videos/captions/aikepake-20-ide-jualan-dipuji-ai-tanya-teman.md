@@ -33,7 +33,7 @@ Sumber bonus: [AI Security Institute Inggris, 28 Apr 2026](https://www.aisi.gov.
 
 **Judul cadangan:** ES KRIM SAMBAL TERASI. KATA AI: JENIUS.
 
-**Sampul:** saran A, `sampul/flyer-carousel/aikepake-20-A.png`. Pilihan lain: `aikepake-20-B.png`. Tinggal kamu pilih.
+**Sampul yang dipakai:** A, `sampul/flyer-carousel/aikepake-20-A.png` (dipilih 1 Jan 2027). Cadangan: `aikepake-20-B.png`.
 
 **Video dan subtitle:** `video/aikepake-20-ide-jualan-dipuji-ai-tanya-teman.mp4` dan `video/aikepake-20-ide-jualan-dipuji-ai-tanya-teman.srt`.
 
