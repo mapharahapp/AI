@@ -1,6 +1,6 @@
 # Caption @aikepake 21: Bayu, Ini yang Minta Maaf Kamu, Apa AI?!
 
-**Judul:** "YANG MINTA MAAF KAMU, APA AI?"
+**Judul:** "YANG MINTA MAAF KAMU, APA AI?!"
 
 **Caption:**
 ```
@@ -34,7 +34,9 @@ Sumber bonus: [Ohio State University, 2016](https://news.osu.edu/the-6-elements-
 
 **Judul cadangan:** TENTU! INI VERSI YANG LEBIH MENYESAL
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** saran A, `sampul/flyer-carousel/aikepake-21-A.png`. Pilihan lain: `aikepake-21-B.png`. Tinggal kamu pilih.
+
+**Video dan subtitle:** `video/aikepake-21-surat-maaf-ketahuan-pakai-ai.mp4` dan `video/aikepake-21-surat-maaf-ketahuan-pakai-ai.srt`.
 
 **Jadwal:** Sabtu 2 Januari 2027, 11.00–12.00 WIB.
 

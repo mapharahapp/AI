@@ -1,0 +1,172 @@
+1
+00:00:00,040 --> 00:00:02,340
+Bayu, ini yang minta maaf kamu,
+
+2
+00:00:02,360 --> 00:00:03,340
+apa AI?!
+
+3
+00:00:03,600 --> 00:00:05,830
+Pak Yudi nerima surat maaf dari Bayu,
+
+4
+00:00:05,950 --> 00:00:07,030
+rapi banget.
+
+5
+00:00:07,260 --> 00:00:08,660
+Sayangnya, baris
+
+6
+00:00:08,680 --> 00:00:10,440
+pertamanya ikut kesalin:
+
+7
+00:00:10,680 --> 00:00:13,470
+tentu, ini versi yang lebih menyesal.
+
+8
+00:00:13,740 --> 00:00:16,690
+Ceritanya, laporan Bayu telat dua hari.
+
+9
+00:00:16,820 --> 00:00:18,120
+Yang dimarahin klien,
+
+10
+00:00:18,140 --> 00:00:18,970
+Pak Yudi.
+
+11
+00:00:19,060 --> 00:00:20,670
+Terus isi suratnya apa?
+
+12
+00:00:20,790 --> 00:00:23,180
+Mohon maaf atas ketidaknyamanannya.
+
+13
+00:00:23,280 --> 00:00:25,290
+Salahnya apa, nggak disebut.
+
+14
+00:00:25,490 --> 00:00:27,050
+Ini pernah kejadian beneran,
+
+15
+00:00:27,070 --> 00:00:28,030
+di Amerika.
+
+16
+00:00:28,190 --> 00:00:30,730
+Puluhan mahasiswa minta maaf ke dosennya
+
+17
+00:00:30,750 --> 00:00:32,800
+pakai kalimat yang nyaris sama.
+
+18
+00:00:32,860 --> 00:00:35,420
+Sama dosennya dibacain di depan kelas.
+
+19
+00:00:35,440 --> 00:00:36,520
+Biar nggak gitu,
+
+20
+00:00:36,540 --> 00:00:37,680
+tulis sendiri dulu,
+
+21
+00:00:37,700 --> 00:00:38,980
+jelek nggak apa-apa.
+
+22
+00:00:39,030 --> 00:00:41,270
+Isinya tiga: salahku apa,
+
+23
+00:00:41,290 --> 00:00:42,510
+siapa yang kena,
+
+24
+00:00:42,580 --> 00:00:43,890
+kapan aku beresin.
+
+25
+00:00:44,000 --> 00:00:45,470
+Baru kirim ke Gemini,
+
+26
+00:00:45,510 --> 00:00:47,860
+terus ketik: rapikan tulisanku ini,
+
+27
+00:00:47,910 --> 00:00:49,540
+maksimal empat kalimat.
+
+28
+00:00:49,630 --> 00:00:50,780
+Jangan tambah alasan,
+
+29
+00:00:50,800 --> 00:00:52,880
+dan tetap pakai gaya bicaraku.
+
+30
+00:00:52,970 --> 00:00:54,070
+Hasilnya pendek,
+
+31
+00:00:54,090 --> 00:00:55,690
+dan langsung ke intinya.
+
+32
+00:00:55,740 --> 00:00:57,910
+Laporan buat klien telat dua hari,
+
+33
+00:00:58,030 --> 00:00:59,280
+itu salah saya.
+
+34
+00:00:59,360 --> 00:01:00,950
+Di penelitian Ohio State,
+
+35
+00:01:00,970 --> 00:01:03,390
+yang paling penting memang ngaku salah.
+
+36
+00:01:03,520 --> 00:01:05,920
+Nomor dua, tawaran buat beresin.
+
+37
+00:01:06,000 --> 00:01:08,960
+Menurutku, AI boleh ngerapiin kalimatmu.
+
+38
+00:01:09,060 --> 00:01:10,590
+Tapi ngaku salahnya,
+
+39
+00:01:10,610 --> 00:01:11,580
+tetap harus kamu.
+
+40
+00:01:11,670 --> 00:01:12,860
+Simpan tiga isinya,
+
+41
+00:01:12,880 --> 00:01:14,260
+dan baca ulang baris
+
+42
+00:01:14,280 --> 00:01:16,010
+pertamanya sebelum dikirim.
+
+43
+00:01:16,060 --> 00:01:17,510
+Biar kamu nggak ditanya...
+

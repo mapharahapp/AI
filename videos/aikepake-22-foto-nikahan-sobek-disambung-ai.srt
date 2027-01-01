@@ -1,0 +1,164 @@
+1
+00:00:00,100 --> 00:00:01,820
+Foto nikahan kok disobek?!
+
+2
+00:00:02,090 --> 00:00:03,060
+Siapa yang nyobek,
+
+3
+00:00:03,080 --> 00:00:03,430
+Bu?!
+
+4
+00:00:03,620 --> 00:00:05,110
+Ibu sendiri.
+
+5
+00:00:05,300 --> 00:00:08,010
+Dulu, waktu lagi marahan sama Bapak.
+
+6
+00:00:08,130 --> 00:00:09,840
+Rani nemunya di kaleng biskuit,
+
+7
+00:00:09,860 --> 00:00:11,330
+yang isinya bukan biskuit.
+
+8
+00:00:11,580 --> 00:00:12,910
+Sobek jadi enam,
+
+9
+00:00:12,930 --> 00:00:14,480
+satu potongnya hilang.
+
+10
+00:00:14,580 --> 00:00:16,020
+Persis di muka Ibu.
+
+11
+00:00:16,180 --> 00:00:18,180
+Potongannya dijejerin di kain polos,
+
+12
+00:00:18,200 --> 00:00:19,530
+difoto dari atas,
+
+13
+00:00:19,550 --> 00:00:21,200
+terus dikirim ke Gemini.
+
+14
+00:00:21,360 --> 00:00:23,040
+Ketik: sambungkan potongan
+
+15
+00:00:23,060 --> 00:00:25,120
+foto ini jadi satu foto utuh.
+
+16
+00:00:25,190 --> 00:00:26,060
+Jadi!
+
+17
+00:00:26,090 --> 00:00:27,260
+Mulus banget, lho!
+
+18
+00:00:27,280 --> 00:00:29,230
+Tapi Bu Tini malah bengong.
+
+19
+00:00:29,490 --> 00:00:30,260
+Ini...
+
+20
+00:00:30,280 --> 00:00:31,170
+siapa?
+
+21
+00:00:31,240 --> 00:00:33,000
+Soalnya, bagian yang hilang
+
+22
+00:00:33,020 --> 00:00:34,610
+itu nggak ditemuin AI.
+
+23
+00:00:34,630 --> 00:00:35,540
+Cuma ditebak.
+
+24
+00:00:35,640 --> 00:00:37,110
+Makanya tambahin:
+
+25
+00:00:37,130 --> 00:00:39,320
+bagian yang hilang biarkan kosong,
+
+26
+00:00:39,340 --> 00:00:40,280
+jangan ditebak,
+
+27
+00:00:40,300 --> 00:00:41,900
+dan jangan ubah wajah.
+
+28
+00:00:41,940 --> 00:00:43,600
+Sekarang fotonya nyambung,
+
+29
+00:00:43,640 --> 00:00:45,380
+cuma muka Ibu yang bolong.
+
+30
+00:00:45,440 --> 00:00:46,980
+Bapak lihat sebentar,
+
+31
+00:00:47,100 --> 00:00:48,490
+terus buka dompetnya.
+
+32
+00:00:48,800 --> 00:00:49,980
+Potongan itu...
+
+33
+00:00:50,080 --> 00:00:51,130
+ada di situ.
+
+34
+00:00:51,360 --> 00:00:53,090
+Tiga puluh dua tahun.
+
+35
+00:00:53,190 --> 00:00:54,860
+Ditaruh, difoto ulang,
+
+36
+00:00:54,880 --> 00:00:55,850
+lengkap deh.
+
+37
+00:00:55,870 --> 00:00:58,040
+Menurutku, mending fotonya bolong
+
+38
+00:00:58,060 --> 00:00:59,590
+daripada mukanya dikarang.
+
+39
+00:00:59,610 --> 00:01:00,810
+Simpan perintahnya,
+
+40
+00:01:00,830 --> 00:01:02,820
+terus cek kaleng biskuit di rumahmu.
+
+41
+00:01:02,910 --> 00:01:05,070
+Siapa tahu kamu juga bakal teriak...
+

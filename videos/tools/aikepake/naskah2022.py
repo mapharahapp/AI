@@ -26,7 +26,7 @@ def naskah(d):
     o.append(f"Niche: **AI untuk masalah nyata**, kelompok **{d['kelompok']}**.")
     o.append(f"Tayang: **Sabtu 2 Januari 2027, {d['jam']} WIB.** {d['kenapa_jam']}")
     o.append(f"Durasi: **sekitar {round(tot)} detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.")
-    o.append("Status: **naskah menunggu persetujuanmu (1 Jan 2027).** Belum ada gambar, suara, atau unggahan yang dibuat.\n\n---\n")
+    o.append("Status: **naskah, biaya, dan tokoh disetujui Arif 1 Jan 2027, 10.59 WIB.** Hasil uji di HP sudah dimasukkan. Belum ada yang diunggah.\n\n---\n")
     o.append(f"## 1. Masalah yang dipilih\n\n**{d['masalah']}**\n\n{d['solusi']}\n\n**Skor: {d['skor']}/10.** {d['skor_catatan']}\n")
     o.append("| Saringan topik | Jawaban |\n|---|---|\n" + '\n'.join(f"| {x} | {y} |" for x, y in d['saringan']) + "\n")
     if d.get('perlu_tahu'): o.append(f"**Satu hal yang perlu kamu tahu:** {d['perlu_tahu']}\n")

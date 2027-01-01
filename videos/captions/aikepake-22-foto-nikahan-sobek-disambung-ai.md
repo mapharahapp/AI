@@ -29,7 +29,9 @@ Sumber bonus: [Arsip Nasional Inggris](https://blog.nationalarchives.gov.uk/top-
 
 **Judul cadangan:** MUKANYA MULUS. TAPI ITU BUKAN IBU.
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** saran A, `sampul/flyer-carousel/aikepake-22-A.png`. Pilihan lain: `aikepake-22-B.png`. Tinggal kamu pilih.
+
+**Video dan subtitle:** `video/aikepake-22-foto-nikahan-sobek-disambung-ai.mp4` dan `video/aikepake-22-foto-nikahan-sobek-disambung-ai.srt`.
 
 **Jadwal:** Sabtu 2 Januari 2027, 17.00–18.00 WIB.
 

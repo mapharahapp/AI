@@ -1,12 +1,14 @@
-# Caption @aikepake 20: Bu, Kata AI Ideku Bagus! Minta Modal Lima Juta, Ya!
+# Caption @aikepake 20: Bu, Kata AI Ideku Jenius! Minta Modal Lima Juta, Ya!
 
-**Judul:** "KATA AI IDEKU BAGUS!"
+**Judul:** "KATA AI IDEKU JENIUS!"
 
 **Caption:**
 ```
-Ide usaha kamu dipuji AI? Jangan keluar modal dulu.
+Ide usaha kamu dipuji AI? Jangan keluar modal dulu, baca jawabannya sampai bawah.
 
-Cara nanyanya sering bikin AI mengiyakan. Peneliti Stanford menguji 11 AI. Waktu dicurhati atau dimintai saran, AI membenarkan kita 49% lebih sering dibanding manusia.
+Waktu dicoba, Gemini nulis ide es krim sambal terasi ini "jenius" di kalimat pertama. Paragraf berikutnya: "berisiko tinggi banget". Gampang banget berhenti di pujiannya.
+
+Peneliti Stanford menguji 11 AI. Waktu dicurhati atau dimintai saran, AI membenarkan kita 49% lebih sering dibanding manusia.
 
 Coba ganti cara nanyanya. Buka obrolan baru di Gemini AI, terus ketik:
 "Temanku mau jualan [barangnya], modalnya [berapa]. Apa 3 alasan paling kuat ini bisa gagal? Dan cara paling murah buat ngetesnya gimana?"
@@ -29,9 +31,11 @@ Bonus: kalimat yakin bisa diubah jadi pertanyaan. "Aku yakin harga 15 ribu udah 
 ```
 Sumber bonus: [AI Security Institute Inggris, 28 Apr 2026](https://www.aisi.gov.uk/blog/ask-dont-tell-reducing-sycophancy-in-large-language-models-2), dibaca ulang 1 Jan 2027.
 
-**Judul cadangan:** ES KRIM SAMBAL TERASI. KATA AI: BAGUS.
+**Judul cadangan:** ES KRIM SAMBAL TERASI. KATA AI: JENIUS.
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** saran A, `sampul/flyer-carousel/aikepake-20-A.png`. Pilihan lain: `aikepake-20-B.png`. Tinggal kamu pilih.
+
+**Video dan subtitle:** `video/aikepake-20-ide-jualan-dipuji-ai-tanya-teman.mp4` dan `video/aikepake-20-ide-jualan-dipuji-ai-tanya-teman.srt`.
 
 **Jadwal:** Sabtu 2 Januari 2027, 07.00–08.00 WIB.
 

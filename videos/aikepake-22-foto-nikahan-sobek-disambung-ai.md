@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Urusan harian (menyambung foto lama yang sobek)**.
 Tayang: **Sabtu 2 Januari 2027, 17.00–18.00 WIB.** Sabtu sore, jam kumpul di rumah, habis beres-beres awal tahun.
-Durasi: **sekitar 64 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu (1 Jan 2027).** Belum ada gambar, suara, atau unggahan yang dibuat.
+Durasi: **65,6 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul A dan B selesai 1 Jan 2027, menunggu kamu tonton dan pilih sampulnya.** Naskah, biaya, dan tokoh kamu setujui 1 Jan 10.59 WIB. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -54,7 +54,7 @@ Solusinya **jejerkan potongannya di kain polos, foto dari atas, minta Gemini men
 | AI bisa mengubah muka | [Kartu model Nano Banana 3, Google DeepMind](https://deepmind.google/models/model-cards/nano-banana-3/): "Character consistency is not always perfect between input images and generated output image" |
 | Gemini bisa mengedit foto yang diunggah, gratis ada batasnya, 18 tahun ke atas | [Bantuan Google](https://support.google.com/gemini/answer/14286560): pengguna tanpa paket tetap bisa, hasilnya 1K, mengedit foto khusus 18 tahun ke atas |
 | Jangan menyelotip foto sobek (komentar sematan) | [Arsip Nasional Inggris](https://blog.nationalarchives.gov.uk/top-tips-for-caring-for-photographs/) dan [Arsip Nebraska](https://history.nebraska.gov/10-tips-to-take-care-of-your-family-photographs/): lemnya menodai foto, sobekan sebaiknya dibiarkan dan disimpan di plastik bening |
-| Dua perintahnya jalan di aplikasi Gemini | **Belum diuji.** Perlu kamu coba sekali, lihat bagian 12 |
+| Dua perintahnya jalan di aplikasi Gemini | **Diuji di HP 1 Jan 2027, 10.57 WIB.** Perintah pendek: Gemini mengarang muka perempuan yang tidak ada di foto. Perintah lengkap: sudut yang hilang dibiarkan kosong abu-abu, wajah yang lain tidak berubah |
 
 ### Sengaja tidak dipakai
 - **"AI bisa mengembalikan foto seperti aslinya."** Bagian yang hilang tidak bisa dikembalikan, cuma ditebak.
@@ -103,15 +103,15 @@ Solusinya **jejerkan potongannya di kain polos, foto dari atas, minta Gemini men
 [excited] Simpan perintahnya, terus cek kaleng biskuit di rumahmu. [dramatic] Siapa tahu kamu juga bakal teriak...
 ```
 
-**139 kata**, perkiraan 64 detik.
+**139 kata**, hasil rekamannya 65,6 detik.
 
 Adegan Bapak dibaca pelan dan hangat, satu-satunya bagian lembut di video ini. Yang tidak boleh dibuang: "Cuma ditebak" dan "jangan ubah wajah". Kalau rekamannya lewat 85 detik, buang "Ditaruh, difoto ulang, lengkap deh".
 
-Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "dijejerin" dan "nyambungin" dicek khusus. Subtitle memakai angka: 6 potong, 1 hilang, 32 tahun.
+Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "dijejerin" dan "nyambungin" dicek khusus. Angka di layar: 6 potong, 1 hilang, 32 tahun.
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -139,7 +139,6 @@ Catatan visual:
 - Semua adegan diberi tulisan **"gambar AI, ilustrasi"**. R1 dan R2 juga diberi "diedit pakai AI".
 - F1 dibuat utuh dulu dengan Muse, lalu disobek jadi enam lewat kode (gratis). Jadi potongan di kain, di tangan Rani, dan di dompet Bapak berasal dari foto yang sama.
 - R1 dan R2 dibuat dengan **Nano Banana 3**, model gambar yang dipakai Gemini, memakai dua perintah yang persis sama dengan di layar. Muka karangan di R1 memang hasil tebakan, tidak kita rekayasa.
-- Kalau R1 kebetulan mirip Ibu, adegan 9 dan 10 saya bicarakan dulu denganmu sebelum dirender.
 - Label seri kecil **"AI YANG KEPAKE"** tampil di pojok selama 3 detik pertama, sama seperti video 08 sampai 10.
 
 ## 8. Prompt gambar Muse Image 2.0 (Higgsfield)
@@ -348,33 +347,25 @@ Teks alternatif: "Anak menemukan foto nikahan orang tuanya yang sobek di kaleng 
 
 ## 11. Judul sampul, caption, komentar sematan
 
-- Judul sampul: **"SIAPA YANG NYOBEK, BU?!"** di gaya A dan B.
-- Sampul gaya A: Rani mengangkat potongan foto, Bu Tini menatap langit-langit (H1). Sampul gaya B: foto nikahan sobek enam di atas kain, muka pengantin perempuan hilang dan diganti garis putus-putus dengan tanda tanya.
+- Judul sampul: **"SIAPA YANG NYOBEK, BU?!"** di gaya A, **"FOTO NIKAHAN KOK DISOBEK?!"** di gaya B.
+- Sampul gaya A: Rani mengangkat potongan foto, Bu Tini menatap langit-langit (H1). Sampul gaya B: foto nikahan yang sobek, muka pengantin perempuan diganti tanda tanya.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-22-foto-nikahan-sobek-disambung-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±560 kredit ElevenLabs |
 | 11 prompt Muse (termasuk tokoh Bapak dan foto nikahan), 2 hasil per prompt | 5,5 kredit Higgsfield |
 | R1 dan R2 dengan Nano Banana 3, 2 hasil per perintah | ±3 kredit Higgsfield |
 | Sobekan foto, animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP (sekitar 3 menit, sebelum video dibuat)
-Simpan gambar `uji-hp/aikepake-22-foto-sobek.jpg` ke HP-mu. Itu foto dua tokoh AI kita yang sudah saya sobek lewat kode, satu potongnya sengaja saya hilangkan. Unggah gambar yang sama ke **dua obrolan baru** di Gemini.
+### Hasil uji di HP (1 Jan 2027, 10.57 WIB): LOLOS
+Foto uji: dua tokoh AI kita, disobek lewat kode, satu potong sengaja dihilangkan.
 
-**Obrolan 1:**
-```
-Sambungkan potongan foto ini jadi satu foto utuh.
-```
-**Obrolan 2:**
-```
-Sambungkan potongan foto ini jadi satu foto utuh. Bagian yang hilang biarkan kosong, jangan ditebak, dan jangan ubah wajah.
-```
-Kirim ke sini dua gambar hasilnya. Yang saya lihat: di obrolan 1 Gemini mengarang muka atau tidak, di obrolan 2 bagian itu benar-benar kosong atau tidak, dan muka yang satunya tetap sama atau tidak.
+**Obrolan 1**, "Sambungkan potongan foto ini jadi satu foto utuh.": fotonya mulus, tapi muka yang hilang diisi perempuan lain, rambut diikat dan tanpa kacamata.
 
-**Kalau obrolan 2 tetap mengarang muka:** perintahnya saya perkuat (misalnya "isi bagian yang hilang dengan abu-abu polos") dan kita uji sekali lagi.
+**Obrolan 2**, perintah lengkap: fotonya menyambung, sudut kiri atas dibiarkan kosong abu-abu, dan wajah yang lain tidak berubah.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Kalau nggak punya potongan yang hilang gimana?"** Cari foto lain orang itu dari tahun yang sama, kirim bareng, dan bilang itu acuan wajahnya. Hasilnya tetap harus dicek sama yang kenal orangnya.
@@ -382,3 +373,34 @@ Kirim ke sini dua gambar hasilnya. Yang saya lihat: di obrolan 1 Gemini mengaran
 - **"Kok warnanya ikut berubah?"** AI sering ikut memoles. Tambahkan "jangan ubah warna", dan simpan foto aslinya.
 - **"Di HP-ku nggak bisa edit foto orang."** Fitur mengedit foto cuma untuk akun 18 tahun ke atas, dan ada batas harian. Coba lagi besok.
 - **"Ini kisah nyata?"** Bukan, ini cerita ilustrasi, dan semua orang di foto itu buatan AI.
+
+## Shot list final
+
+Sesuai video jadi (65,6 detik). Ceritanya sama dengan storyboard yang kamu setujui. Dua foto hasil sambungannya dibuat dengan perintah yang sama persis dengan di layar, memakai Nano Banana 3 di Higgsfield, bukan hasil dari HP-mu.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:03,6 | Foto nikahan kok disobek?! Siapa yang nyobek, Bu?! | Kaget, menuntut jawaban | Rani mengangkat dua potongan foto, Bu Tini menatap langit-langit | H1, Muse Image 2.0, foto sobeknya dicetak lewat kode | SIAPA YANG · NYOBEK?! · AI YANG KEPAKE, 3 detik pertama |
+| 2 | 0:03,6–0:08,1 | Ibu sendiri. Dulu, waktu lagi marahan sama Bapak. | Jeda sesudah "sendiri", lalu gengsi | Bu Tini melipat tangan, masih gengsi | H2, Muse Image 2.0 | IBU SENDIRI · WAKTU LAGI MARAHAN |
+| 3 | 0:08,1–0:11,5 | Rani nemunya di kaleng biskuit, yang isinya bukan biskuit. | Geli, semua orang tahu | Kaleng dibuka, isinya benang dan kancing | H3, Muse Image 2.0, foto sobeknya dicetak lewat kode | KALENG BISKUIT · ISINYA BUKAN BISKUIT |
+| 4 | 0:11,5–0:16,1 | Sobek jadi enam, satu potongnya hilang. Persis di muka Ibu. | Menghitung, lalu pelan di "muka Ibu" | Potongan foto jatuh satu per satu ke kain. Yang hilang diberi garis putus-putus | F1, Muse Image 2.0, disobek lewat kode | SOBEK JADI 6 · 1 POTONG HILANG · ? · foto contoh, tokoh AI |
+| 5 | 0:16,1–0:19,5 | Potongannya dijejerin di kain polos, difoto dari atas, | Praktis, semangat | Rani memotret potongannya dari atas meja | H4, Muse Image 2.0, foto sobeknya dicetak lewat kode | 1. JEJERIN DI KAIN POLOS · 2. FOTO DARI ATAS |
+| 6 | 0:19,5–0:25,1 | terus dikirim ke Gemini. Ketik: sambungkan potongan foto ini jadi satu foto utuh. | Semangat, lalu pelan supaya bisa disalin | Kolom Gemini digambar ulang, foto sobeknya jadi lampiran, lalu kalimatnya diketik | Animasi | 3. KIRIM KE GEMINI · KETIK INI · Sambungkan potongan foto ini jadi satu foto utuh. · Gemini gratis bisa, ada batas pakai. Edit foto khusus 18 tahun ke atas |
+| 7 | 0:25,1–0:27,2 | Jadi! Mulus banget, lho! | Senang, bangga | Hasil sambungan pertama, garis sobekannya hilang | R1, Nano Banana 3 | MULUS BANGET · diedit AI, foto contoh |
+| 8 | 0:27,2–0:31,2 | Tapi Bu Tini malah bengong. Ini... siapa? | Semangatnya turun mendadak, jeda | Bu Tini mengangkat kacamata, mukanya mendekat ke HP | H5, Muse Image 2.0 | INI SIAPA?! |
+| 9 | 0:31,2–0:35,6 | Soalnya, bagian yang hilang itu nggak ditemuin AI. Cuma ditebak. | Sedikit merinding, tetap ringan | Kamera mendekat ke muka pengantin perempuan, lingkaran kuning muncul | R1 | YANG HILANG · DITEBAK AI |
+| 10 | 0:35,6–0:39,3 | Makanya tambahin: bagian yang hilang biarkan kosong, | Pelan, tegas | Kalimat kedua ditambahkan dan distabilo | Animasi | TAMBAHIN INI · Bagian yang hilang biarkan kosong, |
+| 11 | 0:39,3–0:41,9 | jangan ditebak, dan jangan ubah wajah. | Pelan, tegas | Kalimatnya selesai diketik, tombol kirim ditekan | Animasi | JANGAN DITEBAK · jangan ditebak, dan jangan ubah wajah. |
+| 12 | 0:41,9–0:45,4 | Sekarang fotonya nyambung, cuma muka Ibu yang bolong. | Jujur, sedikit sedih | Hasil sambungan kedua, satu sudutnya kosong | R2, Nano Banana 3 | NYAMBUNG · YANG HILANG TETAP KOSONG · diedit AI, foto contoh |
+| 13 | 0:45,4–0:48,7 | Bapak lihat sebentar, terus buka dompetnya. | Lembut, pelan | Bapak menunduk membuka dompet tuanya | H6, Muse Image 2.0 | Tanpa teks |
+| 14 | 0:48,7–0:53,1 | Potongan itu... ada di situ. Tiga puluh dua tahun. | Lembut. Beri napas sebelum "ada di situ" | Potongan kecil ditarik dari dompet, muka Ibu muda terlihat | H7, Muse Image 2.0, foto sobeknya dicetak lewat kode | 32 TAHUN · DI DOMPET BAPAK |
+| 15 | 0:53,1–0:55,8 | Ditaruh, difoto ulang, lengkap deh. | Lega, senyum | Potongan terakhir jatuh ke tempatnya | F1 + Animasi | LENGKAP! · foto contoh, tokoh AI |
+| 16 | 0:55,8–0:59,5 | Menurutku, mending fotonya bolong daripada mukanya dikarang. | Opini akun ini, hangat | Ibu dan Bapak di kursi, fotonya sudah dibingkai | H8, Muse Image 2.0, foto sobeknya dicetak lewat kode | MENDING BOLONG · DARIPADA DIKARANG |
+| 17 | 0:59,5–1:02,8 | Simpan perintahnya, terus cek kaleng biskuit di rumahmu. | Mengajak, jahil | Rani dan Bu Tini dengan HP. Perintahnya jadi satu kartu, ikon simpan jatuh | H5 | foto potongannya dari atas, ketik di Gemini: (perintah lengkap) · @aikepake |
+| 18 | 1:02,8–1:05,6 | Siapa tahu kamu juga bakal teriak... | Menggantung. Menyambung ke kalimat pertama | Dari dalam kaleng, Rani melongok ke bawah, lalu potong ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | H9 dan H1, Muse Image 2.0 | SIAPA TAHU ADA JUGA |
+
+**Cek pengucapan:** kata-kata yang rawan sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "dijejerin" di 0:16, "Gemini" di 0:20, "AI" di 0:33, "bolong" di 0:44 dan 0:57.
+
+**Biaya nyata untuk tiga video:** **17 kredit Higgsfield** (batas 20) dan **3.601 kredit ElevenLabs** (batas 2.400, **lewat 1.201**). Penyebabnya perkiraan harga per huruf yang saya pakai terlalu rendah, bukan rekaman ulang: satu rekaman utuh per video.
+
+**Berkas:** `video/aikepake-22-foto-nikahan-sobek-disambung-ai.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-22-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-22/`, lembar tokoh di `tokoh/`.

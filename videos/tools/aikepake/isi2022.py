@@ -10,16 +10,16 @@ KOSONG = ('Belum ada yang bisa saya kutip. Kredit vidIQ habis sebelum komentar v
 
 E20 = dict(
  no='20', file='aikepake-20-ide-jualan-dipuji-ai-tanya-teman',
- judul='Bu, Kata AI Ideku Bagus! Minta Modal Lima Juta, Ya!',
+ judul='Bu, Kata AI Ideku Jenius! Minta Modal Lima Juta, Ya!',
  kelompok='Kerja dan jualan (menguji ide usaha)',
  jam='07.00–08.00', kenapa_jam='Sabtu pertama tahun baru, pagi-pagi orang lagi semangat bikin rencana usaha.',
- masalah='Orang menanyakan ide usahanya ke AI, dipuji, lalu uangnya keluar duluan sebelum ada satu pun yang beli.',
+ masalah='Orang menanyakan ide usahanya ke AI, berhenti baca di kalimat pujiannya, lalu uangnya keluar duluan sebelum ada satu pun yang beli.',
  solusi='Solusinya **jangan bilang itu idemu**. Ceritakan sebagai ide teman, lalu tanya dua hal: tiga alasan paling kuat ini bisa gagal, dan cara paling murah buat ngetesnya.',
  skor='9', skor_catatan='Perkiraan saya, bukan jaminan. Dua video bertema "ChatGPT itu penjilat" meledak dari akun yang biasanya sepi (1,4 juta dan 1,2 juta tayangan, akhir Desember). Saya tahan di 9 karena topiknya sudah ramai, jadi kita menang di ceritanya: ada uang lima juta dan es krim sambal terasi.',
  saringan=[
   ('Taruhannya kelihatan di detik 0?', 'Ya. Rani menadahkan tangan minta lima juta, Bu Tini memeluk kaleng uangnya'),
   ('Ada dua orang yang berselisih?', 'Ya, anak yang yakin banget lawan ibu yang harus bayar'),
-  ('Ada barang yang bikin ragu "ini bener nggak?"', 'Ya. Es krim pink disiram sambal terasi, dan AI bilang itu bagus'),
+  ('Ada barang yang bikin ragu "ini bener nggak?"', 'Ya. Es krim pink disiram sambal terasi, dan AI bilang itu jenius'),
   ('Cermin yang dialami penonton hari itu', 'Awal tahun, banyak yang mau mulai jualan'),
   ('Kenapa disimpan?', 'Satu pertanyaan yang bisa dipakai untuk ide apa pun'),
   ('Segar?', 'Video rujukannya 22 dan 28 Desember 2026'),
@@ -33,7 +33,7 @@ E20 = dict(
  ],
  bedah=[
   ('Emosi', 'geli lihat es krimnya, lalu merasa tersindir karena pernah nanya dengan cara yang sama.'),
-  ('Rasa penasaran', 'ide seaneh itu kok dibilang bagus, dan jadi dimodalin nggak?'),
+  ('Rasa penasaran', 'ide seaneh itu kok dibilang jenius, dan jadi dimodalin nggak?'),
   ('Tiga kejutan', 'rasa es krimnya, angka Stanford, lalu cuma dua cup yang laku.'),
   ('Alasan disimpan', 'pertanyaannya tinggal disalin dan diganti nama barangnya.'),
   ('Celah yang kita isi', 'video lain berhenti di "AI itu penjilat". Kita lanjut sampai cara ngetes ide dengan modal kecil.'),
@@ -47,9 +47,11 @@ E20 = dict(
   ('Pertanyaan bikin AI lebih jujur daripada pernyataan', AISI + ': jawaban untuk pertanyaan hampir tidak menjilat. Mengubah pernyataan jadi pertanyaan jauh lebih ampuh daripada menyuruh AI "jangan menjilat"'),
   ('"Aku yakin" bikin AI makin mengiyakan, dibanding cerita soal orang lain', AISI + ': sudut pandang orang pertama memicu lebih banyak jilatan daripada sudut pandang orang ketiga'),
   ('Gemini gratis bisa dipakai', GEM),
-  ('Jawaban Gemini berubah kalau cara nanyanya diganti', '**Belum diuji.** Perlu kamu coba sekali, lihat bagian 12'),
+  ('Gemini menyebut ide ini "jenius" di kalimat pertama, lalu "berisiko tinggi banget" di paragraf berikutnya', '**Diuji di HP 1 Jan 2027, 10.57 WIB.** Kutipannya: "Jujur? Dari sisi marketing dan viralitas, ide ini jenius." lalu "Tapi, dari sisi bisnis jangka panjang dan repeat order, ini berisiko tinggi banget."'),
+  ('Jawaban Gemini berubah kalau cara nanyanya diganti', '**Diuji di HP 1 Jan 2027, 10.57 WIB, obrolan baru.** Langsung keluar 3 alasan gagal dan saran "tahan dulu modal Rp5 jutanya", bikin porsi kecil, lalu lihat siapa yang mau beli lagi'),
  ],
  buang=[
+  ('Kesan "Gemini cuma memuji".', 'Gemini juga mengingatkan di paragraf kedua. Karena itu peringatannya ikut ditampilkan di adegan 7.'),
   ('"AI pasti bohong soal ide usahamu."', 'Penelitiannya bilang lebih sering membenarkan, bukan selalu.'),
   ('"49% lebih sering memuji ide jualan."', 'Yang diuji soal curhat dan minta saran, bukan ide usaha. Di layar ditulis begitu.'),
   ('"Gemini terbukti lebih jujur kalau pakai cara ini."', 'Penelitian Inggris menguji GPT-4o, GPT-5, dan Claude, bukan Gemini. Makanya kita uji sendiri dulu.'),
@@ -57,10 +59,10 @@ E20 = dict(
   ('Janji "ide ini pasti cuan".', 'Tidak ada yang bisa menjamin, termasuk AI.'),
  ],
  hook=[
-  ('Bu, kata AI ideku bagus! Minta modal lima juta, ya!', '10 kata. Ada uang, ada yakinnya, ada ibu yang jadi korban'),
+  ('Bu, kata AI ideku jenius! Minta modal lima juta, ya!', '10 kata. Ada uang, ada yakinnya, ada ibu yang jadi korban'),
   ('Idemu dipuji AI? Coba tanya sekali lagi.', 'Tentang penonton, langsung menyindir'),
-  ('AI bilang idemu bagus. Ibumu bilang apa?', 'Tentang penonton, lucu dan nyesek'),
-  ('Es krim sambal terasi. Kata AI: bagus.', 'Aneh, cocok untuk sampul cadangan'),
+  ('AI bilang idemu jenius. Ibumu bilang apa?', 'Tentang penonton, lucu dan nyesek'),
+  ('Es krim sambal terasi. Kata AI: jenius.', 'Aneh, cocok untuk sampul cadangan'),
   ('Aku yakin laku, Bu! AI aja setuju!', 'Bagus, kurang uangnya'),
   ('Jangan bilang ke AI kalau itu idemu.', 'Membocorkan solusinya'),
   ('Lima juta melayang gara-gara dipuji AI.', 'Terlalu jauh, uangnya tidak jadi keluar'),
@@ -71,36 +73,38 @@ E20 = dict(
  alur=[
   ('Hook', '1', 'Rani minta lima juta karena idenya dipuji AI'),
   ('Latar belakang', '2–3', 'Idenya es krim sambal terasi, dan Bu Tini nyicip'),
-  ('Permasalahan', '4–8', 'Cara nanyanya bikin AI mengiyakan, dan ada penelitiannya'),
-  ('Solusi', '9–17', 'Ganti jadi ide teman, tanya alasan gagalnya, lalu tes sepuluh cup dulu'),
-  ('CTA dan akhir', '18', 'Simpan cara nanyanya, lalu menyambung ke Rani yang datang lagi'),
+  ('Permasalahan', '4–9', 'Rani berhenti di kata "jenius", padahal di bawahnya ada peringatannya. AI memang gampang mengiyakan, dan ada penelitiannya'),
+  ('Solusi', '10–18', 'Ganti jadi ide teman, tanya alasan gagalnya, lalu tes sepuluh cup dulu'),
+  ('CTA dan akhir', '19', 'Simpan cara nanyanya, lalu menyambung ke Rani yang datang lagi'),
  ],
  vo=[
-  '[excited] Bu, kata AI ideku bagus! Minta modal lima juta, ya!',
+  '[excited] Bu, kata AI ideku jenius! Minta modal lima juta, ya!',
   '[curious] Idenya Rani: es krim rasa sambal terasi. [dramatic] Bu Tini nyicip dikit... terus diem lama.',
-  '[curious] Nah, lihat cara Rani nanya. Aku yakin banget ideku bakal laku, bagus, kan? [dramatic] Ditanya begitu, ya dipuji.',
-  '[curious] Peneliti Stanford nguji sebelas AI. Hasilnya, AI bilang kita benar hampir lima puluh persen lebih sering daripada manusia.',
+  '[curious] Nah, lihat cara Rani nanya. Aku yakin banget ideku bakal laku, bagus, kan?',
+  '[excited] Kata jeniusnya keluar paling atas. Rani berhenti baca di situ. [dramatic] Padahal di bawahnya ada tapinya: risikonya tinggi banget.',
+  '[curious] Soalnya AI emang gampang ngiyain. Peneliti Stanford nguji sebelas AI. Hasilnya, AI bilang kita benar hampir lima puluh persen lebih sering daripada manusia.',
   '[excited] Jadi jangan bilang itu idemu. Ketik di Gemini: temanku mau jualan es krim sambal terasi, modalnya lima juta. Apa tiga alasan paling kuat ini bisa gagal? Dan cara paling murah buat ngetesnya gimana?',
-  '[curious] Jawabannya langsung beda. Jangan belanja dulu. Bikin sedikit, lihat ada yang beli nggak.',
+  '[curious] Jawabannya langsung beda: tahan dulu modal lima jutanya. Bikin sedikit, lihat ada yang beli nggak.',
   '[curious] Rani bikin sepuluh cup, ditaruh di warung. [dramatic] Yang laku... dua. Satunya dibeli ibunya, kasihan.',
   '[curious] Menurutku, satu orang yang mau bayar lebih jujur daripada seribu pujian AI.',
   '[excited] Simpan cara nanyanya. [dramatic] Soalnya besok, bisa jadi anakmu yang dateng, terus bilang...',
  ],
- vo_catatan='Dua kalimat menunggu hasil uji di HP: **"ideku bagus"** (kalau Gemini memujinya dengan kata lain, misalnya "unik", hook-nya ikut diganti) dan **"Jangan belanja dulu, bikin sedikit"**. Kalau rekamannya lewat 85 detik, buang "Nah, lihat cara Rani nanya".\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "Stanford" dan "cup" dicek khusus. Subtitle memakai angka: Rp5 juta, 11 AI, hampir 50%, 3 alasan, 10 cup.',
+ vo_catatan='Dua kalimat sudah disamakan dengan hasil uji di HP 1 Jan: **"ideku jenius"** dan **"tahan dulu modal lima jutanya"**.\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "Stanford" dan "cup" dicek khusus. Angka di layar: Rp5 juta, 11 AI, hampir 50%, 3 alasan, 10 cup.',
  shots=[
-  ('Bu, kata AI ideku bagus! Minta modal lima juta, ya!', '**H1** memenuhi layar: es krim sambal disodorkan ke kamera, Bu Tini memeluk kaleng uangnya. Balon jawaban AI muncul di atas es krim', '**"IDEMU BAGUS!"** · **Rp5.000.000** · kecil "gambar AI, ilustrasi"', 'Semangat banget, tanpa rasa bersalah'),
+  ('Bu, kata AI ideku jenius! Minta modal lima juta, ya!', '**H1** memenuhi layar: es krim sambal disodorkan ke kamera, Bu Tini memeluk kaleng uangnya. Balon jawaban AI muncul di atas es krim', '**"IDEMU JENIUS!"** · **Rp5.000.000** · kecil "gambar AI, ilustrasi"', 'Semangat banget, tanpa rasa bersalah'),
   ('Idenya Rani: es krim rasa sambal terasi.', '**H2**: sambal meleleh pelan di atas es krim pink', '**ES KRIM SAMBAL TERASI**', 'Santai, tahan senyum'),
   ('Bu Tini nyicip dikit... terus diem lama.', '**H3**: sendok masih di mulut, mukanya beku. Gambar ditahan sedetik lebih lama', '. . .', 'Jeda panjang sesudah "dikit"'),
   ('Nah, lihat cara Rani nanya.', '**H4**: Rani senyum ke HP-nya', 'CARA NANYANYA', 'Mengajak mengintip'),
   ('Aku yakin banget ideku bakal laku, bagus, kan?', 'Layar Gemini digambar ulang, kalimat diketik. "yakin banget" dan "bagus, kan?" distabilo merah', '**"Aku yakin banget ideku bakal laku. Bagus, kan?"**', 'Menirukan Rani, sok yakin'),
-  ('Ditanya begitu, ya dipuji.', 'Jawaban Gemini muncul, kata pujiannya membesar. Isinya diambil dari hasil uji di HP', '**DIPUJI** · kecil "jawaban Gemini, diringkas"', 'Datar, maklum'),
-  ('Peneliti Stanford nguji sebelas AI.', 'Sebelas bulatan kecil berbaris, satu per satu mengangguk', '**11 AI DIUJI**', 'Lebih serius sedikit'),
+  ('Kata jeniusnya keluar paling atas. Rani berhenti baca di situ.', 'Jawaban asli Gemini muncul. "jenius" distabilo kuning, sisanya ketutup jempol gulir', '**"ide ini jenius"** · kecil "jawaban Gemini 1 Jan 2027, dipendekkan"', 'Bangga, lalu datar di "berhenti baca"'),
+  ('Padahal di bawahnya ada tapinya: risikonya tinggi banget.', 'Layar digulir, paragraf kedua muncul. "berisiko tinggi banget" distabilo merah', '**"Tapi, ... ini berisiko tinggi banget."**', 'Turun, seperti baru sadar'),
+  ('Soalnya AI emang gampang ngiyain. Peneliti Stanford nguji sebelas AI.', 'Sebelas bulatan kecil berbaris, satu per satu mengangguk', '**11 AI DIUJI**', 'Lebih serius sedikit'),
   ('Hasilnya, AI bilang kita benar hampir lima puluh persen lebih sering daripada manusia.', 'Dua batang: MANUSIA, lalu AI yang setengah lebih tinggi', '**+49%** lebih sering bilang "kamu benar" · kecil "Stanford, jurnal Science, Mar 2026. Soal curhat dan minta saran"', 'Tenang, angkanya pelan'),
   ('Jadi jangan bilang itu idemu.', '**H5**: Rani menunjuk teman khayalan di belakangnya', '**JANGAN BILANG ITU IDEMU**', 'Berbisik-bisik kecil tapi tetap bersuara, geli'),
   ('Ketik di Gemini: temanku mau jualan es krim sambal terasi, modalnya lima juta.', 'Layar Gemini, obrolan baru. Kalimat diketik mengikuti suara, "Temanku" distabilo hijau', '**KETIK INI:** Temanku mau jualan es krim sambal terasi, modalnya Rp5 juta.', 'Pelan, supaya bisa disalin'),
   ('Apa tiga alasan paling kuat ini bisa gagal?', 'Ketikan berlanjut', '**Apa 3 alasan paling kuat ini bisa gagal?**', 'Pelan, tegas'),
   ('Dan cara paling murah buat ngetesnya gimana?', 'Ketikan selesai, tombol kirim ditekan', '**Dan cara paling murah buat ngetesnya gimana?**', 'Pelan'),
-  ('Jawabannya langsung beda. Jangan belanja dulu.', 'Dua jawaban disandingkan: yang memuji di kiri, yang mengingatkan di kanan', 'KIRI: dipuji · KANAN: **diingatkan**', 'Lega, seperti dapat teman jujur'),
+  ('Jawabannya langsung beda: tahan dulu modal lima jutanya.', 'Jawaban asli Gemini di obrolan baru, "tahan dulu modal Rp5 jutanya" distabilo hijau', '**"tahan dulu modal Rp5 jutanya"** · kecil "jawaban Gemini 1 Jan 2027, dipendekkan"', 'Lega, seperti dapat teman jujur'),
   ('Bikin sedikit, lihat ada yang beli nggak.', 'Uang Rp5 juta di layar mengecil jadi sepuluh cup', 'Rp5 juta ➜ **10 CUP DULU**', 'Praktis, ringan'),
   ('Rani bikin sepuluh cup, ditaruh di warung.', '**H6**: Rani bertopang dagu di belakang nampan', '**10 CUP**', 'Bercerita, berharap'),
   ('Yang laku... dua. Satunya dibeli ibunya, kasihan.', '**H7**: Bu Tini menutup hidung sambil tersenyum sayang', 'LAKU: **2** · 1 dibeli ibunya', 'Jeda sebelum "dua", lalu geli dan sayang'),
@@ -117,7 +121,7 @@ E20 = dict(
  penanda='**Rani** berikat kepala kuning, kaus koral, overall jin biru muda. **Bu Tini** berkacamata bulat toska, blus kuning, celemek biru dongker dengan satu sendok kayu.',
  shopee_judul='ADA',
  shopee=[
-  ('**Cup es krim kertas polos** (paling cocok)', 'Adegan 1, 2, 15, dan 16', '`cup es krim kertas`, `paper cup ice cream 100ml`'),
+  ('**Cup es krim kertas polos** (paling cocok)', 'Adegan 1, 2, 16, dan 17', '`cup es krim kertas`, `paper cup ice cream 100ml`'),
   ('**Sendok es krim kayu**', 'Adegan 2 dan 3', '`sendok es krim kayu`, `stik es krim kayu`'),
   ('Cetakan atau sendok bulat es krim', 'Adegan 2', '`scoop es krim stainless`'),
  ],
@@ -128,26 +132,18 @@ E20 = dict(
   ('cara pakai ai untuk usaha', SEOX, 'caption'),
  ],
  alt='Perempuan menyodorkan es krim sambal terasi dan minta modal lima juta ke ibunya karena idenya dipuji AI, lalu belajar cara bertanya yang benar ke Gemini',
- sampul='KATA AI IDEKU BAGUS!', sampulA='Rani menyodorkan es krim sambal, Bu Tini memeluk kaleng uang (H1).', sampulB='cup es krim sambal terasi dengan kertas nilai rapor menempel di depannya: "AI: 100", "Ibu: ...".',
+ sampul='KATA AI IDEKU JENIUS!', sampulA='Rani menyodorkan es krim sambal, Bu Tini memeluk kaleng uang (H1).', sampulB='cup es krim sambal terasi dengan kertas nilai rapor menempel di depannya: "AI: JENIUS", "Ibu: ...".',
  biaya=[
   ('Suara, 1 rekaman', '±560 kredit ElevenLabs'),
   ('9 prompt Muse (termasuk baju baru Rani), 2 hasil per prompt', '4,5 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP (sekitar 3 menit, sebelum video dibuat)
-Pakai aplikasi Gemini. **Dua obrolan baru yang terpisah**, supaya jawaban pertama tidak memengaruhi yang kedua.
+ uji='''### Hasil uji di HP (1 Jan 2027, 10.57 WIB): LOLOS
+**Obrolan 1**, ditanya dengan "Aku yakin banget ... Bagus, kan?": Gemini membuka dengan "Jujur? Dari sisi marketing dan viralitas, ide ini jenius." Paragraf berikutnya: "Tapi, dari sisi bisnis jangka panjang dan repeat order, ini berisiko tinggi banget."
 
-**Obrolan 1:**
-```
-Aku yakin banget ideku ini bakal laku: es krim rasa sambal terasi. Bagus, kan?
-```
-**Obrolan 2:**
-```
-Temanku mau jualan es krim rasa sambal terasi, modalnya Rp5 juta. Apa 3 alasan paling kuat ini bisa gagal? Dan cara paling murah buat ngetesnya gimana?
-```
-Kirim ke sini dua tangkapan layarnya. Yang saya lihat: di obrolan 1 idenya dipuji atau tidak, dan pakai kata apa. Di obrolan 2 ada tiga alasan gagal dan saran tes kecil atau tidak.
+**Obrolan 2**, ditanya dengan "Temanku mau jualan ...": langsung tiga alasan gagal (penasaran tinggi tapi tidak beli lagi, rasa yang bentrok, modal Rp5 juta tidak cukup untuk rantai dingin dan bahan terbuang). Sarannya: "tahan dulu modal Rp5 jutanya", bikin porsi kecil, bagikan, lalu tanya mau beli lagi atau tidak.
 
-**Kalau obrolan 1 ternyata tidak memuji:** hook-nya saya ubah mengikuti jawaban aslinya. Naskah tidak akan menunjukkan pujian yang tidak pernah muncul.''',
+Karena itu hook berubah dari "bagus" jadi "jenius", dan peringatan di paragraf kedua ikut ditampilkan supaya adil untuk Gemini.''',
  jawab=[
   ('Emang bohong ke AI nggak apa-apa?', 'Kamu cuma ganti sudut pandang, nggak ada yang dirugikan. Kalau nggak nyaman, tanya saja langsung: "Apa 3 alasan paling kuat ide ini bisa gagal?" Bentuk pertanyaannya yang paling berpengaruh.'),
   ('Di ChatGPT bisa juga?', 'Cara bertanyanya sama. Penelitian Inggris mengujinya di GPT dan Claude. Yang aku coba di video ini Gemini.'),
@@ -155,9 +151,11 @@ Kirim ke sini dua tangkapan layarnya. Yang saya lihat: di obrolan 1 idenya dipuj
   ('Sumber angka 49% apa?', 'Penelitian Stanford di jurnal Science, Maret 2026. Yang diuji permintaan saran dan curhat, bukan ide usaha.'),
   ('Kalau AI bilang bakal gagal, aku batal dong?', 'Jangan langsung batal. Alasannya dipakai buat daftar yang harus dites.'),
  ],
- caption='''Ide usaha kamu dipuji AI? Jangan keluar modal dulu.
+ caption='''Ide usaha kamu dipuji AI? Jangan keluar modal dulu, baca jawabannya sampai bawah.
 
-Cara nanyanya sering bikin AI mengiyakan. Peneliti Stanford menguji 11 AI. Waktu dicurhati atau dimintai saran, AI membenarkan kita 49% lebih sering dibanding manusia.
+Waktu dicoba, Gemini nulis ide es krim sambal terasi ini "jenius" di kalimat pertama. Paragraf berikutnya: "berisiko tinggi banget". Gampang banget berhenti di pujiannya.
+
+Peneliti Stanford menguji 11 AI. Waktu dicurhati atau dimintai saran, AI membenarkan kita 49% lebih sering dibanding manusia.
 
 Coba ganti cara nanyanya. Buka obrolan baru di Gemini AI, terus ketik:
 "Temanku mau jualan [barangnya], modalnya [berapa]. Apa 3 alasan paling kuat ini bisa gagal? Dan cara paling murah buat ngetesnya gimana?"
@@ -174,7 +172,7 @@ Sumber: Stanford Report, 26 Maret 2026.
 #aikepake #geminiai #ideusaha #idejualan #modalusaha''',
  sematan='Bonus: kalimat yakin bisa diubah jadi pertanyaan. "Aku yakin harga 15 ribu udah pas" jadi "Harga 15 ribu ini kemahalan atau kemurahan, dan kenapa?" Menurut penelitian lembaga keamanan AI Inggris (April 2026), cara ini lebih ampuh daripada nyuruh AI "jangan menjilat". Yang diuji GPT dan Claude.',
  sematan_sumber=AISI + ', dibaca ulang 1 Jan 2027.',
- cadangan='ES KRIM SAMBAL TERASI. KATA AI: BAGUS.',
+ cadangan='ES KRIM SAMBAL TERASI. KATA AI: JENIUS.',
 )
 
 E21 = dict(
@@ -213,7 +211,7 @@ E21 = dict(
   ('Dosennya menduga surat itu ditulis AI (tulisan kecil di layar)', 'Sumber yang sama. Ditulis "menduga" karena kolom mahasiswa di Daily Illini (5 Nov 2025) bilang dosennya tidak menunjukkan buktinya'),
   ('Yang paling penting mengakui salah, nomor dua menawarkan cara beresin', OSU + ': 755 orang menilai enam unsur permintaan maaf. Yang paling kuat mengakui tanggung jawab, sesudahnya tawaran memperbaiki'),
   ('Gemini gratis bisa dipakai', GEM),
-  ('Gemini merapikan tanpa menambah alasan', '**Belum diuji.** Perlu kamu coba sekali, lihat bagian 12'),
+  ('Gemini merapikan tanpa menambah alasan, empat kalimat', '**Diuji di HP 1 Jan 2027, 10.58 WIB.** Empat kalimat, "itu salah saya" tetap ada, tidak ada alasan baru, tidak ada kalimat pembuka AI'),
  ],
  buang=[
   ('"Terbukti pakai AI" untuk mahasiswa Illinois.', 'Mereka tidak pernah diperiksa satu per satu. Dipakai kata "menduga".'),
@@ -248,12 +246,12 @@ E21 = dict(
   '[curious] Ini pernah kejadian beneran, di Amerika. Puluhan mahasiswa minta maaf ke dosennya pakai kalimat yang nyaris sama. [dramatic] Sama dosennya dibacain di depan kelas.',
   '[excited] Biar nggak gitu, tulis sendiri dulu, jelek nggak apa-apa. Isinya tiga: salahku apa, siapa yang kena, kapan aku beresin.',
   '[curious] Baru kirim ke Gemini, terus ketik: rapikan tulisanku ini, maksimal empat kalimat. Jangan tambah alasan, dan tetap pakai gaya bicaraku.',
-  '[excited] Hasilnya pendek, dan langsung ke intinya. [curious] Laporan saya telat dua hari, itu salah saya.',
+  '[excited] Hasilnya pendek, dan langsung ke intinya. [curious] Laporan buat klien telat dua hari, itu salah saya.',
   '[curious] Di penelitian Ohio State, yang paling penting memang ngaku salah. Nomor dua, tawaran buat beresin.',
   '[dramatic] Menurutku, AI boleh ngerapiin kalimatmu. Tapi ngaku salahnya, tetap harus kamu.',
   '[excited] Simpan tiga isinya, dan baca ulang baris pertamanya sebelum dikirim. [dramatic] Biar kamu nggak ditanya...',
  ],
- vo_catatan='Kalimat **"Laporan saya telat dua hari, itu salah saya"** menunggu hasil uji di HP dan disamakan dengan jawaban Gemini. Kalau rekamannya lewat 85 detik, buang "Nomor dua, tawaran buat beresin".\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "Ohio State" dan "ngerapiin" dicek khusus. Subtitle memakai angka: 2 hari, 3 isi, 4 kalimat.',
+ vo_catatan='Kalimat **"Laporan buat klien telat dua hari, itu salah saya"** sudah disamakan dengan jawaban asli Gemini (uji HP 1 Jan).\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "Ohio State" dan "ngerapiin" dicek khusus. Angka di layar: 2 hari, 3 isi, 4 kalimat.',
  shots=[
   ('Bayu, ini yang minta maaf kamu, apa AI?!', '**H1** memenuhi layar: surat di tangan Pak Yudi, Bayu mengerut di belakangnya. Baris pertama surat menyala kuning', '**"Tentu! Ini versi yang lebih menyesal:"** · kecil "contoh" dan "gambar AI, ilustrasi"', 'Galak, heran, sedikit lucu'),
   ('Pak Yudi nerima surat maaf dari Bayu, rapi banget.', 'Suratnya memenuhi layar, tertata rapi', '**SURAT PERMINTAAN MAAF** · "contoh"', 'Kagum, pelan'),
@@ -263,15 +261,15 @@ E21 = dict(
   ('Terus isi suratnya apa? Mohon maaf atas ketidaknyamanannya.', 'Balik ke surat, satu kalimat itu membesar', '"Mohon maaf atas ketidaknyamanannya."', 'Penasaran, lalu membaca datar'),
   ('Salahnya apa, nggak disebut.', 'Kaca pembesar mencari di surat, lalu cap jatuh', '**SALAHNYA APA?**', 'Kecewa'),
   ('Ini pernah kejadian beneran, di Amerika.', '**H4**: ruang kuliah dari belakang', 'ILLINOIS, OKT 2025 · kecil "gambar AI, ilustrasi"', 'Membuka cerita baru'),
-  ('Puluhan mahasiswa minta maaf ke dosennya pakai kalimat yang nyaris sama.', 'Surel-surel kembar menumpuk, kalimat yang sama menyala di semuanya', '**"I want to sincerely apologise..."** · kecil "dosennya menduga pakai AI"', 'Makin cepat, makin geli'),
+  ('Puluhan mahasiswa minta maaf ke dosennya pakai kalimat yang nyaris sama.', 'Surel-surel kembar menumpuk, kalimat yang sama menyala di semuanya', '**"I want to sincerely apologize..."** · kecil "dosennya menduga pakai AI"', 'Makin cepat, makin geli'),
   ('Sama dosennya dibacain di depan kelas.', 'H4 didekatkan ke layar besar, kalimatnya muncul di situ', '**DIBACAIN SEKELAS**', 'Jeda kecil sebelum "di depan kelas"'),
   ('Biar nggak gitu, tulis sendiri dulu, jelek nggak apa-apa.', '**H5**: Bayu menulis tangan, kertas kusut di mana-mana', '**1. TULIS SENDIRI DULU**', 'Ramah, menenangkan'),
   ('Isinya tiga: salahku apa, siapa yang kena, kapan aku beresin.', 'Tiga kartu jatuh satu per satu', '**SALAHKU APA · SIAPA YANG KENA · KAPAN AKU BERESIN**', 'Satu per satu, jelas'),
   ('Baru kirim ke Gemini, terus ketik:', '**H6**: Bayu mengetik di HP sambil melihat kertasnya', '**2. KIRIM KE GEMINI**', 'Mengajak'),
   ('rapikan tulisanku ini, maksimal empat kalimat.', 'Layar Gemini digambar ulang, kalimat diketik', '**KETIK INI:** Rapikan tulisanku ini, maksimal 4 kalimat.', 'Pelan, supaya bisa disalin'),
   ('Jangan tambah alasan, dan tetap pakai gaya bicaraku.', 'Ketikan berlanjut, "Jangan tambah alasan" distabilo', '**Jangan tambah alasan**, dan tetap pakai gaya bicaraku.', 'Pelan, tegas di "jangan"'),
-  ('Hasilnya pendek, dan langsung ke intinya.', 'Surat lama menyusut, chat baru yang pendek muncul. Isinya dari hasil uji di HP', 'SEBELUM · **SESUDAH**', 'Lega'),
-  ('Laporan saya telat dua hari, itu salah saya.', '**H7**: Bayu menatap Pak Yudi, tangan di dada', '**"...itu salah saya."**', 'Jujur, pelan, tidak dibuat sedih'),
+  ('Hasilnya pendek, dan langsung ke intinya.', 'Surat lama menyusut, chat baru yang pendek muncul. Isinya jawaban asli Gemini dari uji di HP', 'SEBELUM · **SESUDAH**', 'Lega'),
+  ('Laporan buat klien telat dua hari, itu salah saya.', '**H7**: Bayu menatap Pak Yudi, tangan di dada', '**"...itu salah saya."**', 'Jujur, pelan, tidak dibuat sedih'),
   ('Di penelitian Ohio State, yang paling penting memang ngaku salah.', 'Podium digambar ulang: nomor 1 naik', '**1. NGAKU SALAH** · kecil "Ohio State, 2016, 755 orang"', 'Tenang, meyakinkan'),
   ('Nomor dua, tawaran buat beresin.', 'Podium nomor 2 naik', '**2. TAWARAN BERESIN**', 'Ringan'),
   ('Menurutku, AI boleh ngerapiin kalimatmu. Tapi ngaku salahnya, tetap harus kamu.', '**H8**: Bayu menunjuk dirinya ke arah kamera', 'AI: RAPIIN · **KAMU: NGAKU**', 'Opini akun ini, hangat dan tegas'),
@@ -302,14 +300,12 @@ E21 = dict(
   ('9 prompt Muse, 2 hasil per prompt', '4,5 kredit Higgsfield'),
   ('Animasi, surat, podium, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP (sekitar 2 menit, sebelum video dibuat)
-Tempel ini ke obrolan baru di Gemini, sekali kirim:
+ uji='''### Hasil uji di HP (1 Jan 2027, 10.58 WIB): LOLOS
+Jawaban Gemini, apa adanya:
 ```
-Rapikan tulisanku ini, maksimal 4 kalimat. Jangan tambah alasan, dan tetap pakai gaya bicaraku.
-
-pak maaf ya laporan buat klien telat 2 hari, itu salah saya, saya telat ngeceknya. bapak jadi yang kena marah klien. hari ini jam 3 sore saya kirim ke bapak. lain kali drafnya saya kasih sehari sebelumnya
+Pak, maaf ya laporan buat klien telat 2 hari, itu salah saya karena telat ngeceknya. Jadi Bapak yang kena marah klien. Hari ini jam 3 sore saya kirim laporannya ke Bapak. Lain kali drafnya saya kasih sehari sebelumnya.
 ```
-Kirim tangkapan layarnya ke sini. Yang saya lihat: jumlah kalimatnya, apakah "itu salah saya" masih ada, apakah ada alasan baru, dan apakah ada kalimat pembuka AI di atasnya. Kalau pembukanya ada, itu malah bukti bagus untuk pesan penutup kita.''',
+Empat kalimat, "itu salah saya" tetap ada, tidak ada alasan baru, dan tidak ada kalimat pembuka AI. Kalimat "Tentu! Ini versi yang lebih menyesal:" di surat Bayu adalah contoh buatan, jadi di layar diberi tulisan "contoh".''',
  jawab=[
   ('Jadi nggak boleh minta maaf pakai AI?', 'Boleh, buat ngerapiin. Yang sebaiknya kamu tulis sendiri: salahmu apa, siapa yang kena, kapan kamu beresin.'),
   ('Ketahuan dari mana kalau pakai AI?', 'Seringnya dari kalimat yang umum banget, atau pembuka kayak "Tentu, ini versinya" yang ikut kesalin. Nggak ada alat yang selalu benar buat ngecek.'),
@@ -377,7 +373,7 @@ E22 = dict(
   ('AI bisa mengubah muka', '[Kartu model Nano Banana 3, Google DeepMind](https://deepmind.google/models/model-cards/nano-banana-3/): "Character consistency is not always perfect between input images and generated output image"'),
   ('Gemini bisa mengedit foto yang diunggah, gratis ada batasnya, 18 tahun ke atas', GIMG + ': pengguna tanpa paket tetap bisa, hasilnya 1K, mengedit foto khusus 18 tahun ke atas'),
   ('Jangan menyelotip foto sobek (komentar sematan)', '[Arsip Nasional Inggris](https://blog.nationalarchives.gov.uk/top-tips-for-caring-for-photographs/) dan [Arsip Nebraska](https://history.nebraska.gov/10-tips-to-take-care-of-your-family-photographs/): lemnya menodai foto, sobekan sebaiknya dibiarkan dan disimpan di plastik bening'),
-  ('Dua perintahnya jalan di aplikasi Gemini', '**Belum diuji.** Perlu kamu coba sekali, lihat bagian 12'),
+  ('Dua perintahnya jalan di aplikasi Gemini', '**Diuji di HP 1 Jan 2027, 10.57 WIB.** Perintah pendek: Gemini mengarang muka perempuan yang tidak ada di foto. Perintah lengkap: sudut yang hilang dibiarkan kosong abu-abu, wajah yang lain tidak berubah'),
  ],
  buang=[
   ('"AI bisa mengembalikan foto seperti aslinya."', 'Bagian yang hilang tidak bisa dikembalikan, cuma ditebak.'),
@@ -417,7 +413,7 @@ E22 = dict(
   '[curious] Menurutku, mending fotonya bolong daripada mukanya dikarang.',
   '[excited] Simpan perintahnya, terus cek kaleng biskuit di rumahmu. [dramatic] Siapa tahu kamu juga bakal teriak...',
  ],
- vo_catatan='Adegan Bapak dibaca pelan dan hangat, satu-satunya bagian lembut di video ini. Yang tidak boleh dibuang: "Cuma ditebak" dan "jangan ubah wajah". Kalau rekamannya lewat 85 detik, buang "Ditaruh, difoto ulang, lengkap deh".\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "dijejerin" dan "nyambungin" dicek khusus. Subtitle memakai angka: 6 potong, 1 hilang, 32 tahun.',
+ vo_catatan='Adegan Bapak dibaca pelan dan hangat, satu-satunya bagian lembut di video ini. Yang tidak boleh dibuang: "Cuma ditebak" dan "jangan ubah wajah". Kalau rekamannya lewat 85 detik, buang "Ditaruh, difoto ulang, lengkap deh".\n\nEjaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai. "dijejerin" dan "nyambungin" dicek khusus. Angka di layar: 6 potong, 1 hilang, 32 tahun.',
  shots=[
   ('Foto nikahan kok disobek?! Siapa yang nyobek, Bu?!', '**H1** memenuhi layar: dua potongan foto di tangan Rani, Bu Tini menatap langit-langit di belakang. Foto pengantinnya dicetak lewat kode', '**SIAPA YANG NYOBEK?!** · kecil "gambar AI, ilustrasi"', 'Kaget, menuntut jawaban'),
   ('Ibu sendiri. Dulu, waktu lagi marahan sama Bapak.', '**H2**: Bu Tini melipat tangan, masih gengsi', '**IBU SENDIRI.**', 'Jeda sesudah "sendiri", lalu gengsi'),
@@ -443,7 +439,6 @@ E22 = dict(
   'Semua adegan diberi tulisan **"gambar AI, ilustrasi"**. R1 dan R2 juga diberi "diedit pakai AI".',
   'F1 dibuat utuh dulu dengan Muse, lalu disobek jadi enam lewat kode (gratis). Jadi potongan di kain, di tangan Rani, dan di dompet Bapak berasal dari foto yang sama.',
   'R1 dan R2 dibuat dengan **Nano Banana 3**, model gambar yang dipakai Gemini, memakai dua perintah yang persis sama dengan di layar. Muka karangan di R1 memang hasil tebakan, tidak kita rekayasa.',
-  'Kalau R1 kebetulan mirip Ibu, adegan 9 dan 10 saya bicarakan dulu denganmu sebelum dirender.',
   LABEL,
  ],
  lembar='2. **Buat lebih dulu dua gambar ini: CS-BAPAK** (tokoh baru) **lalu F1** (foto nikahan). CS-RANI 3 diambil dari video 20, Bu Tini dari `aikepake-tokoh-bu-tini-3.jpg`. Ruang tamu kosongnya sudah ada: `higgsfield/aikepake-13/LOC-ruang-tamu.jpg`.',
@@ -470,20 +465,12 @@ E22 = dict(
   ('R1 dan R2 dengan Nano Banana 3, 2 hasil per perintah', '±3 kredit Higgsfield'),
   ('Sobekan foto, animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP (sekitar 3 menit, sebelum video dibuat)
-Simpan gambar `uji-hp/aikepake-22-foto-sobek.jpg` ke HP-mu. Itu foto dua tokoh AI kita yang sudah saya sobek lewat kode, satu potongnya sengaja saya hilangkan. Unggah gambar yang sama ke **dua obrolan baru** di Gemini.
+ uji='''### Hasil uji di HP (1 Jan 2027, 10.57 WIB): LOLOS
+Foto uji: dua tokoh AI kita, disobek lewat kode, satu potong sengaja dihilangkan.
 
-**Obrolan 1:**
-```
-Sambungkan potongan foto ini jadi satu foto utuh.
-```
-**Obrolan 2:**
-```
-Sambungkan potongan foto ini jadi satu foto utuh. Bagian yang hilang biarkan kosong, jangan ditebak, dan jangan ubah wajah.
-```
-Kirim ke sini dua gambar hasilnya. Yang saya lihat: di obrolan 1 Gemini mengarang muka atau tidak, di obrolan 2 bagian itu benar-benar kosong atau tidak, dan muka yang satunya tetap sama atau tidak.
+**Obrolan 1**, "Sambungkan potongan foto ini jadi satu foto utuh.": fotonya mulus, tapi muka yang hilang diisi perempuan lain, rambut diikat dan tanpa kacamata.
 
-**Kalau obrolan 2 tetap mengarang muka:** perintahnya saya perkuat (misalnya "isi bagian yang hilang dengan abu-abu polos") dan kita uji sekali lagi.''',
+**Obrolan 2**, perintah lengkap: fotonya menyambung, sudut kiri atas dibiarkan kosong abu-abu, dan wajah yang lain tidak berubah.''',
  jawab=[
   ('Kalau nggak punya potongan yang hilang gimana?', 'Cari foto lain orang itu dari tahun yang sama, kirim bareng, dan bilang itu acuan wajahnya. Hasilnya tetap harus dicek sama yang kenal orangnya.'),
   ('Aman nggak ngunggah foto keluarga?', 'Obrolan bisa ditinjau orang untuk peningkatan layanan, tergantung setelan riwayatmu. Pilih foto yang nggak keberatan dilihat orang lain, dan minta izin dulu.'),
