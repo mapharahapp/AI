@@ -31,7 +31,9 @@ Sumber bonus: [Dukungan Apple](https://support.apple.com/en-us/118428), dibaca 2
 
 **Judul cadangan:** APLIKASINYA HILANG, TAGIHANNYA NGGAK
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** `sampul/flyer-carousel/aikepake-25-A.png` (disarankan) atau `aikepake-25-B.png`.
+
+**Video dan subtitle:** `video/aikepake-25-aplikasi-dihapus-langganan-masih-dipotong-ai.mp4` dan `video/aikepake-25-aplikasi-dihapus-langganan-masih-dipotong-ai.srt`.
 
 **Jadwal:** Minggu 3 Januari 2027, 17.00–18.00 WIB.
 

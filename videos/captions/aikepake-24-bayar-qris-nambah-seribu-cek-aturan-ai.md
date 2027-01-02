@@ -31,7 +31,9 @@ Sumber bonus: [Bank Indonesia, Cerita BI, Okt 2026](https://www.bi.go.id/id/publ
 
 **Judul cadangan:** SERIBUNYA BUAT SIAPA, BU?
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** `sampul/flyer-carousel/aikepake-24-A.png` (disarankan) atau `aikepake-24-B.png`.
+
+**Video dan subtitle:** `video/aikepake-24-bayar-qris-nambah-seribu-cek-aturan-ai.mp4` dan `video/aikepake-24-bayar-qris-nambah-seribu-cek-aturan-ai.srt`.
 
 **Jadwal:** Minggu 3 Januari 2027, 11.00–12.00 WIB.
 

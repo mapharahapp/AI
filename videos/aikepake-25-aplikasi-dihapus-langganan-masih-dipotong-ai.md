@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Urusan harian (tagihan dan langganan aplikasi)**.
 Tayang: **Minggu 3 Januari 2027, 17.00–18.00 WIB.** Minggu sore, orang santai pegang HP. Ngecek langganan cuma butuh satu menit.
-Durasi: **sekitar 71 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu, ditulis 2 Jan 2027.** Belum diuji di HP. Belum ada suara atau gambar berbayar yang dibuat.
+Durasi: **71,1 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul selesai 2 Jan 2027.** Naskah, biaya, dan baju baru kamu setujui 2 Jan 12.10 WIB. Uji Gemini di HP belum dilakukan. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -52,10 +52,10 @@ Solusinya **dua langkah**: batalkan lewat menu Langganan di Play Store, dan lain
 | Klaim di video | Sumber |
 |---|---|
 | Menghapus aplikasi tidak menghentikan langganan | [Bantuan Google Play](https://support.google.com/googleplay/answer/7018481?hl=id&co=GENIE.Platform%3DAndroid): "Penting: Jika Anda meng-uninstal aplikasi, langganan Anda tidak akan dibatalkan." |
-| Berhentinya lewat menu Langganan di Google Play | [Bantuan Google Play](https://support.google.com/googleplay/answer/7018481?hl=id&co=GENIE.Platform%3DAndroid): buka langganan, pilih, ketuk "Batalkan langganan". Urutan menu Play Store Indonesia menunggu ujimu |
+| Berhentinya lewat menu Langganan di Google Play | [Bantuan Google Play](https://support.google.com/googleplay/answer/7018481?hl=id&co=GENIE.Platform%3DAndroid): buka langganan, pilih, ketuk "Batalkan langganan". Urutan menunya belum dicocokkan dengan HP-mu |
 | Uji coba gratis berubah jadi bayar kalau tidak dibatalkan | [Bantuan Google Play](https://support.google.com/googleplay/answer/2476088?hl=id): batalkan sebelum masa uji coba berakhir |
 | Pembelian bisa disetujui pakai jempol | [Bantuan Google Play, verifikasi pembelian](https://support.google.com/googleplay/answer/1626831?hl=id): biometrik dapat dipakai untuk memverifikasi pembelian, dan setelan bawaannya meminta verifikasi setiap kali |
-| Gemini bisa membaca tangkapan layar | [Bantuan Google](https://support.google.com/gemini/answer/16275805): pengguna tanpa paket mendapat batas standar yang diisi ulang tiap 5 jam sampai batas mingguan. Dibaca 30 Des 2026. Sudah lolos uji di video 06 dan 15. Halaman contohnya sendiri menunggu ujimu |
+| Gemini bisa membaca tangkapan layar | [Bantuan Google](https://support.google.com/gemini/answer/16275805): pengguna tanpa paket mendapat batas standar yang diisi ulang tiap 5 jam sampai batas mingguan. Dibaca 30 Des 2026. Sudah lolos uji di video 06 dan 15. Halaman contoh di video ini belum diuji |
 | AI bisa salah baca | [Bantuan Google](https://support.google.com/gemini/answer/16279220): Gemini "can hallucinate and present inaccurate information as factual" |
 
 ### Sengaja tidak dipakai
@@ -103,7 +103,7 @@ Solusinya **dua langkah**: batalkan lewat menu Langganan di Play Store, dan lain
 [excited] Simpan caranya, terus cek langgananmu sekarang juga. [dramatic] Apalagi kalau HP-mu habis dipinjam...
 ```
 
-**155 kata**, perkiraan 71 detik.
+**155 kata**, hasil rekamannya 71,1 detik.
 
 Kalimat jempol dibaca sebagai Nadia yang balik menyerang, cepat dan jahil. Yang tidak boleh dibuang: "Hapus aplikasi itu beda sama berhenti langganan" dan "AI bisa salah baca".
 
@@ -111,7 +111,7 @@ Ejaan untuk mesin suara: "AI" ditulis **/ˌeɪˈaɪ/** supaya dibaca ei-ai (munc
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -130,7 +130,7 @@ Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
 | 13 | 0:44,5–0:49,1 | Biar nggak keulang, sebelum pencet coba gratis, screenshot dulu halamannya. | Halaman "Coba gratis 3 hari" digambar lewat kode, layar berkedip seperti difoto | **JANGAN PENCET DULU** · **SCREENSHOT** | Mengajak, praktis |
 | 14 | 0:49,1–0:53,2 | Kirim ke Gemini, tanya: kapan aku mulai ditagih, berapa, | Kolom Gemini, gambarnya terlampir, kalimat diketik | **KETIK:** Kapan aku mulai ditagih, berapa, · kecil "gratis bisa, ada batas pakai" | Pelan, supaya bisa disalin |
 | 15 | 0:53,2–0:56,4 | tiap berapa lama, dan gimana cara berhentinya? | Ketikan selesai, empat pertanyaan diberi nomor | tiap berapa lama, dan gimana cara berhentinya? | Pelan |
-| 16 | 0:56,4–1:00,9 | Tulisan kecilnya langsung ketahuan. Habis tiga hari, bayarnya tiap minggu! | Jawaban Gemini dari hasil ujimu. Di sebelahnya tulisan abu-abu kecil di halaman tadi ikut membesar | **Rp129.000 TIAP MINGGU** · kecil "halaman contoh" | Kaget di "tiap minggu" |
+| 16 | 0:56,4–1:00,9 | Tulisan kecilnya langsung ketahuan. Habis tiga hari, bayarnya tiap minggu! | Contoh jawaban Gemini. Di belakangnya tulisan abu-abu kecil di halaman tadi ikut membesar | **TIAP MINGGU!** · kecil "contoh jawaban, halaman contoh" | Kaget di "tiap minggu" |
 | 17 | 1:00,9–1:05,0 | Tetap cocokin sama layarnya ya, AI bisa salah baca. | **H7**: Nadia dan Bayu mencocokkan dua HP | **COCOKIN LAGI** | Jujur, santai |
 | 18 | 1:05,0–1:08,2 | Simpan caranya, terus cek langgananmu sekarang juga. | Kartu empat langkah dan empat pertanyaan, ikon simpan jatuh ke pojok | **SIMPAN. TERUS CEK.** · @aikepake | Mengajak |
 | 19 | 1:08,2–1:10,6 | Apalagi kalau HP-mu habis dipinjam... | **H8**: Nadia mengulurkan tangan mau pinjam, Bayu memeluk HP-nya. Potong ke notifikasi di adegan 1 | . . . | Menggantung. Menyambung ke kalimat pertama |
@@ -321,18 +321,18 @@ Teks alternatif: "Saldo terpotong langganan aplikasi yang sudah dihapus, lalu di
 ## 11. Judul sampul, caption, komentar sematan
 
 - Judul sampul: **"SALDOKU KOK KEPOTONG?!"** di gaya A dan B.
-- Sampul gaya A: Bayu menyodorkan HP ke muka Nadia yang membeku, notifikasi Rp129.000 besar di antara mereka (H1). Sampul gaya B: struk panjang dengan tulisan "aplikasi: sudah dihapus" dan "tagihan: jalan terus" dilingkari spidol merah.
+- Sampul gaya A: Bayu menyodorkan HP ke muka Nadia, notifikasi Rp129.000 besar di bawah (H1). Sampul gaya B: struk panjang: "Aplikasi: sudah dihapus", "Tagihan: jalan terus" dilingkari merah.
 - Caption lengkap: `/mnt/project-files/caption/aikepake-25-aplikasi-dihapus-langganan-masih-dipotong-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±1.206 kredit ElevenLabs |
 | 9 prompt Muse (termasuk baju baru Nadia), 2 hasil per prompt | 4,5 kredit Higgsfield |
 | Notifikasi, layar Play Store, animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP (belum dilakukan, perlu kamu coba sekali)
+### Uji di HP (belum dilakukan, sebaiknya kamu coba sekali sebelum tayang)
 **Uji 1, menunya.** Buka Play Store, ketuk foto profil, lalu cari "Pembayaran & langganan" dan "Langganan". Kirim nama menu yang benar-benar kamu lihat. Tutupi alamat emailmu, dan tidak perlu membatalkan apa pun.
 
 **Uji 2, Gemini.** Simpan gambar `uji-hp/aikepake-25-contoh-coba-gratis.jpg`, kirim ke Gemini di obrolan baru, lalu ketik:
@@ -347,3 +347,35 @@ Yang benar: ditagih setelah 3 hari, Rp129.000, tiap minggu, dibatalkan di Google
 - **"Kalau langganannya lewat pulsa operator?"** Yang dibeli langsung di operator nggak muncul di Play Store. Ceknya di aplikasi operatormu.
 - **"Kalau dibatalkan sekarang, langsung nggak bisa dipakai?"** Biasanya masih bisa dipakai sampai masa yang sudah dibayar habis. Buat masa uji coba, baca dulu tulisannya, soalnya bisa beda.
 - **"Aman nggak kirim screenshot ke Gemini?"** Halaman coba gratis biasanya nggak ada data pribadinya. Kalau ada email atau nomor kartu, tutup dulu.
+
+## Shot list final
+
+Sesuai video jadi (71,1 detik). Ceritanya sama dengan storyboard yang kamu setujui. **Jawaban Gemini di layar masih contoh buatan saya, belum hasil dari HP-mu,** dan labelnya menulis begitu.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:04,0 | Nad, kamu apain HP-ku?! Kok saldoku kepotong?! | Panik, menuduh | Notifikasi pembayaran memenuhi layar sejak frame pertama. Di "Kok saldoku" mengecil, di belakangnya Bayu menyodorkan HP ke muka Nadia | H1, Muse Image 2.0 + animasi | FotoKartun Pro · Rp129.000 berhasil dibayar · AI YANG KEPAKE, 2 detik pertama |
+| 2 | 0:04,0–0:06,6 | Seratus dua puluh sembilan ribu! | Setiap angka ditekan, sakit | Saldo Bayu turun sesuai angka yang diucapkan | Animasi | -Rp129.000 · Saldo Bayu · contoh |
+| 3 | 0:06,6–0:09,7 | Padahal aplikasinya udah nggak ada di HP Bayu. | Bingung | Bayu menggeser layar mencari aplikasinya | H2, Muse Image 2.0 | APLIKASINYA MANA?! |
+| 4 | 0:09,7–0:15,5 | Nadia ngaku. Minggu lalu dia pinjam, nyobain foto jadi kartun pakai AI. | Pelan, merasa bersalah | Nadia selfie dengan muka dibuat imut, lalu fotonya berubah jadi kartun | H3, Muse Image 2.0, efek kartun lewat kode | MINGGU LALU · FOTO JADI KARTUN |
+| 5 | 0:15,5–0:18,7 | Gratis tiga hari, terus aplikasinya dihapus. | Santai, merasa beres | Ikon aplikasi karangan jatuh ke tempat sampah | Animasi | GRATIS 3 HARI · DIHAPUS |
+| 6 | 0:18,7–0:22,2 | Lagian kan kamu sendiri yang nempelin jempol, pas lagi makan mi! | Nadia balik menyerang, jahil | Bayu makan mi sambil menempelkan jempol tanpa melihat, kamera mendekat ke HP-nya | H4, Muse Image 2.0 | JEMPOL SIAPA INI?! |
+| 7 | 0:22,2–0:27,9 | Nah, masalahnya di sini. Hapus aplikasi itu beda sama berhenti langganan. | Jelas, pelan | Dua saklar: "Aplikasi" mati, "Langganan" masih menyala | Animasi | MASALAHNYA DI SINI · HAPUS ≠ BERHENTI · SUDAH DIHAPUS · JALAN TERUS |
+| 8 | 0:27,9–0:31,0 | Google Play nulis sendiri, langganannya tetap jalan. | Datar, membiarkan kalimatnya bicara | Kalimat dari halaman bantuan Google Play, distabilo | Animasi | KATA GOOGLE PLAY: · "Jika Anda meng-uninstal aplikasi, langganan Anda tidak akan dibatalkan." · support.google.com/googleplay |
+| 9 | 0:31,0–0:35,8 | Berhentinya lewat Play Store. Pencet foto profil, Pembayaran dan langganan, | Pelan, mengikuti jari | Layar Play Store digambar ulang, jari menekan satu per satu | Animasi | LEWAT PLAY STORE · 1. FOTO PROFIL · 2. PEMBAYARAN & LANGGANAN |
+| 10 | 0:35,8–0:38,1 | pilih Langganan, terus batalkan. | Pelan | Dua layar berikutnya, tombol batalkan ditekan | Animasi | 3. LANGGANAN · 4. BATALKAN |
+| 11 | 0:38,1–0:41,0 | Bayu buka daftarnya. Lho, kok ada tiga?! | Kaget | Nadia menunjuk tiga jari, daftar langganan contoh turun dari atas | H5, Muse Image 2.0 | FotoKartun Pro · Aplikasi diet · Belajar bahasa Korea · ADA TIGA?! |
+| 12 | 0:41,0–0:45,0 | Yang dua lagi ternyata ulah dia sendiri, dari tahun lalu. | Geli, puas | Nadia melipat tangan menang, Bayu sembunyi di balik HP | H6, Muse Image 2.0 | DIET · BAHASA KOREA · PUNYA BAYU |
+| 13 | 0:45,0–0:49,3 | Biar nggak keulang, sebelum pencet coba gratis, screenshot dulu halamannya. | Mengajak, praktis | Halaman "Coba gratis" contoh, layar berkedip seperti difoto | Animasi | JANGAN PENCET DULU · SCREENSHOT DULU · halaman contoh |
+| 14 | 0:49,3–0:53,4 | Kirim ke Gemini, tanya: kapan aku mulai ditagih, berapa, | Pelan, supaya bisa disalin | Kolom Gemini, gambarnya terlampir, kalimat diketik | Animasi | KIRIM KE GEMINI · KAPAN? BERAPA? · Kapan aku mulai ditagih, berapa, · Gemini gratis bisa, ada batas pakai |
+| 15 | 0:53,4–0:56,2 | tiap berapa lama, dan gimana cara berhentinya? | Pelan | Ketikan selesai, tombol kirim ditekan | Animasi | CARA BERHENTINYA? · tiap berapa lama, dan gimana cara berhentinya? |
+| 16 | 0:56,2–1:01,0 | Tulisan kecilnya langsung ketahuan. Habis tiga hari, bayarnya tiap minggu! | Kaget di "tiap minggu" | Tulisan kecil di halaman tadi membesar dan menghitam, lalu contoh jawaban Gemini muncul | Animasi | TULISAN KECILNYA · TIAP MINGGU! · Mulai ditagih setelah 3 hari, Rp129.000 tiap minggu, sampai kamu batalkan. · contoh jawaban, halaman contoh |
+| 17 | 1:01,0–1:04,5 | Tetap cocokin sama layarnya ya, AI bisa salah baca. | Jujur, santai | Nadia dan Bayu mencocokkan dua HP | H7, Muse Image 2.0 | COCOKIN LAGI · AI BISA SALAH BACA |
+| 18 | 1:04,5–1:07,8 | Simpan caranya, terus cek langgananmu sekarang juga. | Mengajak | Empat langkah dan empat pertanyaan jadi satu kartu, ikon simpan jatuh | H7 | CEK LANGGANANMU · SEBELUM COBA GRATIS · (langkah dan pertanyaan lengkap) · @aikepake |
+| 19 | 1:07,8–1:11,1 | Apalagi kalau HP-mu habis dipinjam... | Menggantung. Menyambung ke kalimat pertama | Nadia mengulurkan tangan mau pinjam, Bayu memeluk HP-nya, lalu potong ke notifikasi. Bingkai akhirnya sama dengan detik 0 | H8 dan H1, Muse Image 2.0 | PINJAM HP BENTAR, YA? |
+
+**Cek pengucapan:** semua kata sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "HP-ku" di 0:01, "AI" di 0:14 dan 1:02, "Google Play" di 0:27, "Play Store" di 0:32, "screenshot" di 0:47.
+
+**Biaya nyata untuk tiga video:** **15,75 kredit Higgsfield** (batas 18; 63 gambar, termasuk 6 gambar perbaikan) dan **3.777 kredit ElevenLabs** (batas 4.200; satu rekaman utuh per video: 1.265, 1.306, dan 1.206).
+
+**Berkas:** `video/aikepake-25-aplikasi-dihapus-langganan-masih-dipotong-ai.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-25-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-25/`, lembar tokoh di `tokoh/`.

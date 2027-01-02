@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja dan jualan (aturan QRIS untuk pembeli dan pedagang)**.
 Tayang: **Minggu 3 Januari 2027, 11.00–12.00 WIB.** Minggu siang, orang jajan dan makan di luar. Kejadiannya bisa pas banget.
-Durasi: **sekitar 78 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu, ditulis 2 Jan 2027.** Belum diuji di HP. Belum ada suara atau gambar berbayar yang dibuat.
+Durasi: **76,3 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul selesai 2 Jan 2027.** Naskah, biaya, dan baju baru kamu setujui 2 Jan 12.10 WIB. Uji Gemini di HP belum dilakukan. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -60,7 +60,7 @@ Solusinya **tanya Gemini dengan tiga tambahan**: pakai aturan terbaru, sebut ber
 | Usaha mikro nol sampai Rp500.000 | [Bank Indonesia, Cerita BI, Okt 2026](https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-QRIS.aspx): usaha mikro 0% sampai Rp500.000, di atasnya 0,3% |
 | Aturannya baru berubah Oktober | [Bank Indonesia, Cerita BI, Okt 2026](https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-QRIS.aspx), merujuk siaran pers Bank Indonesia 17 Agustus 2026 |
 | Bisa dilaporkan | [The Stance, 26 Agu 2026](https://thestance.id/bank-indonesia-tak-ada-biaya-admin-transaksi-qris-pemungut-bisa-kena-sanksi): Deputi Gubernur Filianingsih Hendarta bilang "Enggak boleh. Laporkan saja itu." Laporannya ke penyedia QRIS pedagang itu. Kontak Bank Indonesia di [Bank Indonesia, Cerita BI, Okt 2026](https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-QRIS.aspx): telepon 131, Senin sampai Jumat jam 08.00 sampai 16.00 |
-| Gemini menjawab "nggak boleh" | **[perlu dicek] Belum diuji.** Menunggu uji di HP-mu (bagian 12). Aturannya sendiri sudah pasti dari Bank Indonesia |
+| Gemini menjawab "nggak boleh" | **Belum diuji di HP.** Di video diberi label "contoh jawaban, bisa beda di HP kamu". Aturannya sendiri sudah pasti dari Bank Indonesia |
 | AI bisa memakai informasi yang salah | [Bantuan Google](https://support.google.com/gemini/answer/16279220): Gemini "can hallucinate and present inaccurate information as factual" |
 | Link di jawaban Gemini tidak selalu muncul | [Bantuan Gemini](https://support.google.com/gemini/answer/14143489?hl=id&co=GENIE.Platform%3DAndroid): "Tidak semua respons akan disertai dengan link terkait atau sumber." Karena itu linknya diminta, lalu dibuka |
 | Ada pedagang yang memang tidak tahu kalau dilarang | Judul berita Kompas.com, 25 Agu 2026, tentang pedagang di Margonda, Depok: "Enggak Tahu Kalau Dilarang". Isinya tidak bisa saya buka, jadi yang dipakai hanya sebatas itu |
@@ -113,7 +113,7 @@ Solusinya **tanya Gemini dengan tiga tambahan**: pakai aturan terbaru, sebut ber
 [excited] Simpan dulu aturannya, buat ditunjukin pas kamu jajan. [dramatic] Soalnya besoknya Nadia jajan di warung sebelah, terus...
 ```
 
-**172 kata**, perkiraan 78 detik.
+**172 kata**, hasil rekamannya 76,3 detik.
 
 Bu Tini di sini bukan orang jahat, jadi suaranya santai dan lucu. Yang tidak boleh dibuang: "buat semua pedagang" dan "linknya dibuka, dibaca beneran". Kalau rekamannya lewat 85 detik, buang "Usaha mikro malah sampai lima ratus ribu" (tetap tampil di layar).
 
@@ -121,7 +121,7 @@ Ejaan untuk mesin suara: **"QRIS" dibaca "kris"**, dicek khusus di kalimat perta
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -130,7 +130,7 @@ Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
 | 3 | 0:06,4–0:09,5 | Kata Bu Tini: kan dipotong bank, Nad! | **H2** mendekat ke Bu Tini yang kipas-kipas | "Kan dipotong bank, Nad!" | Menirukan Bu Tini, santai banget |
 | 4 | 0:09,5–0:12,3 | Nadia males debat. Dia tanya Gemini: | **H3**: Nadia duduk di bangku merah, menyedot es teh sambil mengetik | **TANYA DULU** | Kalem, punya rencana |
 | 5 | 0:12,3–0:15,9 | pedagang boleh nambahin biaya QRIS ke pembeli nggak? | Kolom Gemini digambar ulang, kalimat diketik mengikuti suara | **KETIK:** Pedagang boleh nambahin biaya QRIS ke pembeli nggak? · kecil "gratis bisa, ada batas pakai" | Pelan, supaya bisa disalin |
-| 6 | 0:15,9–0:20,0 | Jawabannya jelas, nggak boleh. Tapi jangan langsung dipamerin dulu. | Jawaban Gemini dari hasil ujimu, lalu cap "TUNGGU" jatuh di atasnya | NGGAK BOLEH · **TUNGGU DULU** | Senang, lalu ditahan |
+| 6 | 0:15,9–0:20,0 | Jawabannya jelas, nggak boleh. Tapi jangan langsung dipamerin dulu. | Contoh jawaban Gemini, lalu cap "TUNGGU" jatuh di atasnya | NGGAK BOLEH · **TUNGGU DULU** · kecil "contoh jawaban, bisa beda di HP kamu" | Senang, lalu ditahan |
 | 7 | 0:20,0–0:25,9 | Aturan QRIS baru berubah Oktober kemarin, dan AI bisa aja pakai yang lama. | Kalender Oktober 2026. Dua lembar aturan: yang lama memudar, yang baru menyala | **BERUBAH 1 OKTOBER 2026** · kecil "Bank Indonesia" | Serius sedikit, seperti mengingatkan teman |
 | 8 | 0:25,9–0:30,0 | Makanya tambahin: pakai aturan terbaru, sebut berlaku sejak kapan, | Ketikan berlanjut di kotak yang sama | **+ PAKAI ATURAN TERBARU** · **+ BERLAKU SEJAK KAPAN** | Pelan, tegas |
 | 9 | 0:30,0–0:32,7 | terus kasih link resmi Bank Indonesia. | Ketikan selesai, kata "link resmi" distabilo | **+ LINK RESMI BANK INDONESIA** | Tegas |
@@ -337,18 +337,18 @@ Teks alternatif: "Pembeli protes karena bayar QRIS di warung ditambah seribu rup
 ## 11. Judul sampul, caption, komentar sematan
 
 - Judul sampul: **"QRIS KOK NAMBAH SERIBU?!"** di gaya A dan B.
-- Sampul gaya A: Nadia menunjuk kertasnya, Bu Tini kipas-kipas santai di belakang meja (H2 dengan kertas di depan). Sampul gaya B: kertas kardus "QRIS + Rp1.000" yang sudah sobek dua, ditempel struk kecil bertuliskan "potongan: Rp0".
+- Sampul gaya A: Nadia menunjuk, Bu Tini kipas-kipas santai, kertas "QRIS + Rp1.000" di depan (H2). Sampul gaya B: kertas kardus "QRIS + Rp1.000" yang sobek dua, ditempel struk "potongan: Rp0".
 - Caption lengkap: `/mnt/project-files/caption/aikepake-24-bayar-qris-nambah-seribu-cek-aturan-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±1.306 kredit ElevenLabs |
 | 9 prompt Muse, 2 hasil per prompt | 4,5 kredit Higgsfield |
 | Tulisan kertas, tabel, struk, animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP (belum dilakukan, perlu kamu coba sekali)
+### Uji di HP (belum dilakukan, sebaiknya kamu coba sekali sebelum tayang)
 Buka Gemini, dua obrolan baru, kirim tangkapan layarnya ke sini.
 
 **Obrolan 1:**
@@ -369,3 +369,37 @@ Yang saya cari: apakah obrolan 1 menyebut angka lama, dan apakah obrolan 2 menye
 - **"Kalau dibilang minimal belanja 20 ribu buat QRIS?"** Itu soal lain, dan aku belum nemu aturan resminya. Yang jelas dilarang itu biaya tambahannya.
 - **"Lapornya ke mana?"** Kata Bank Indonesia ke penyedia QRIS pedagang itu. Kalau bingung, telepon 131 di hari kerja, atau email bicara@bi.go.id. Siapkan nama toko dan lokasinya.
 - **"SPBU sama sekolah sama juga?"** Sampai seratus ribu sama-sama nol. Di atas itu tarifnya beda: pendidikan 0,6%, SPBU 0,4%.
+
+## Shot list final
+
+Sesuai video jadi (76,3 detik). Ceritanya sama dengan storyboard yang kamu setujui. **Jawaban Gemini di layar masih contoh buatan saya, belum hasil dari HP-mu,** dan labelnya menulis begitu.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:02,4 | Bayar QRIS kok nambah seribu, Bu?! | Protes, tapi masih sopan | Kertas kardus bertulisan tangan memenuhi layar, telunjuk Nadia mengetuknya | H1, Muse Image 2.0, tulisannya dicetak lewat kode | BAYAR QRIS NAMBAH?! · QRIS + Rp1.000 · AI YANG KEPAKE, 2 detik pertama |
+| 2 | 0:02,4–0:06,3 | Es tehnya lima ribu, bayarnya jadi enam ribu. | Nggak percaya | Nadia menunjuk es tehnya, harganya berubah | H2, Muse Image 2.0 | ES TEH · Rp5.000, lalu Rp6.000 |
+| 3 | 0:06,3–0:09,1 | Kata Bu Tini: kan dipotong bank, Nad! | Menirukan Bu Tini, santai banget | Kamera mendekat ke Bu Tini yang kipas-kipas | H2, Muse Image 2.0 | Kan dipotong bank, Nad! |
+| 4 | 0:09,1–0:12,0 | Nadia males debat. Dia tanya Gemini: | Kalem, punya rencana | Nadia duduk di bangku merah, menyedot es teh sambil mengetik | H3, Muse Image 2.0 | NGGAK USAH DEBAT · TANYA DULU |
+| 5 | 0:12,0–0:14,8 | pedagang boleh nambahin biaya QRIS ke pembeli nggak? | Pelan, supaya bisa disalin | Kolom Gemini digambar ulang, kalimat diketik mengikuti suara | Animasi | KETIK DI GEMINI · Pedagang boleh nambahin biaya QRIS ke pembeli nggak? · Gemini gratis bisa, ada batas pakai |
+| 6 | 0:14,8–0:19,6 | Jawabannya jelas, nggak boleh. Tapi jangan langsung dipamerin dulu. | Senang, lalu ditahan | Contoh jawaban Gemini, lalu cap merah jatuh di atasnya | Animasi | NGGAK BOLEH · TUNGGU DULU · contoh jawaban, bisa beda di HP kamu |
+| 7 | 0:19,6–0:24,5 | Aturan QRIS baru berubah Oktober kemarin, dan AI bisa aja pakai yang lama. | Serius sedikit, seperti mengingatkan teman | Kalender 1 Oktober 2026. Aturan lama dicoret, yang baru menyala | Animasi | ATURANNYA BARU BERUBAH · AI bisa aja pakai yang lama · Bank Indonesia: berlaku 1 Oktober 2026 |
+| 8 | 0:24,5–0:29,2 | Makanya tambahin: pakai aturan terbaru, sebut berlaku sejak kapan, | Pelan, tegas | Ketikan berlanjut di kotak yang sama | Animasi | TAMBAHIN INI · + BERLAKU SEJAK KAPAN · Pakai aturan terbaru, sebut berlaku sejak kapan, |
+| 9 | 0:29,2–0:31,6 | terus kasih link resmi Bank Indonesia. | Tegas | Ketikan selesai, "link resmi" distabilo, tombol kirim ditekan | Animasi | + LINK RESMI BI · dan kasih link resmi Bank Indonesia. |
+| 10 | 0:31,6–0:34,8 | Habis itu linknya dibuka, dibaca beneran. | Menekankan "beneran" | Nadia dan Bu Tini membaca satu HP bareng | H4, Muse Image 2.0 | BUKA LINKNYA · BACA BENERAN · cek alamatnya: bi.go.id |
+| 11 | 0:34,8–0:40,0 | Ketemu! Transaksi sampai seratus ribu, potongannya nol, buat semua pedagang. | Lega, seperti nemu jawaban | Tabel digambar ulang dari halaman Bank Indonesia, baris pertama menyala | Animasi | KETEMU! · SAMPAI Rp100.000: 0% · *kategori reguler. Bank Indonesia, MDR QRIS, berlaku 1 Oktober 2026 |
+| 12 | 0:40,0–0:42,3 | Usaha mikro malah sampai lima ratus ribu. | Naik sedikit | Baris kedua menyala | Animasi | USAHA MIKRO: Rp500.000 · 0% |
+| 13 | 0:42,3–0:45,3 | Jadi es teh tadi nggak kepotong sama sekali. | Pelan, membiarkan angkanya masuk | Struk contoh: es teh Rp5.000, potongan Rp0 | Animasi | POTONGANNYA Rp0 · struk contoh |
+| 14 | 0:45,3–0:49,5 | Bu Tini bengong. Lho, terus yang seribu itu buat siapa? | Jeda sesudah "bengong", lalu menirukan Bu Tini | Bu Tini membeku, kipasnya berhenti di udara | H5, Muse Image 2.0 | SERIBUNYA BUAT SIAPA? |
+| 15 | 0:49,5–0:52,2 | Ternyata dia cuma ikut-ikutan warung sebelah. | Geli, sayang | Bu Tini mengintip kertas di warung sebelah sambil menyalin | H6, Muse Image 2.0, tulisannya dicetak lewat kode | IKUT-IKUTAN WARUNG SEBELAH |
+| 16 | 0:52,2–0:56,3 | Kertasnya langsung disobek, seribunya dibalikin, plus bakwan dua. | Cepat, ceria | Kertas yang sudah sobek dari dekat, lalu kamera mundur ke bakwan dan koinnya | H7, Muse Image 2.0, tulisannya dicetak lewat kode | DISOBEK! · BALIK Rp1.000 · + 2 BAKWAN |
+| 17 | 0:56,3–1:01,5 | Jadi kalau kamu kena juga, tunjukin halamannya dulu, jangan langsung marah. | Hangat, opini akun ini | Nadia menunjukkan HP-nya sambil senyum | H8, Muse Image 2.0 | TUNJUKIN HALAMANNYA · JANGAN MARAH |
+| 18 | 1:01,5–1:03,6 | Bisa jadi dia memang belum tahu. | Hangat | Kamera mendekat ke Bu Tini | H8, Muse Image 2.0 | BISA JADI DIA BELUM TAHU |
+| 19 | 1:03,6–1:08,1 | Kalau masih ngotot, lapor aja ke Bank Indonesia, telepon satu tiga satu. | Tegas, tetap santai | Kartu kontak digambar lewat kode | Animasi | MASIH NGOTOT? LAPOR · Bank Indonesia 131 · bicara@bi.go.id · Senin sampai Jumat, 08.00 sampai 16.00 |
+| 20 | 1:08,1–1:11,6 | Simpan dulu aturannya, buat ditunjukin pas kamu jajan. | Mengajak | Larangan, dua batas, dan sumbernya jadi satu kartu, ikon simpan jatuh | H8 | Biaya QRIS nggak boleh dibebankan ke pembeli · (dua batas 0%) · Sumber: bi.go.id. Lapor: telepon 131 · @aikepake |
+| 21 | 1:11,6–1:16,3 | Soalnya besoknya Nadia jajan di warung sebelah, terus... | Menggantung. Menyambung ke kalimat pertama | Kepala Nadia menoleh ke kertas di meja warung sebelah, lalu potong ke gambar pembuka. Bingkai akhirnya sama dengan detik 0 | H9 dan H1, Muse Image 2.0, tulisannya dicetak lewat kode | BESOKNYA... · QRIS + Rp1.000 |
+
+**Cek pengucapan:** semua kata sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "QRIS" (dibaca "kris") di 0:00, 0:13, dan 0:20, "Gemini" di 0:11, "AI" di 0:22, "satu tiga satu" di 1:07.
+
+**Biaya nyata untuk tiga video:** **15,75 kredit Higgsfield** (batas 18; 63 gambar, termasuk 6 gambar perbaikan) dan **3.777 kredit ElevenLabs** (batas 4.200; satu rekaman utuh per video: 1.265, 1.306, dan 1.206).
+
+**Berkas:** `video/aikepake-24-bayar-qris-nambah-seribu-cek-aturan-ai.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-24-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-24/`, lembar tokoh di `tokoh/`.

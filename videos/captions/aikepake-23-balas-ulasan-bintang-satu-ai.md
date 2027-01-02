@@ -31,7 +31,9 @@ Sumber bonus: [Bantuan Google Profil Bisnis](https://support.google.com/business
 
 **Judul cadangan:** AYAMNYA HABIS, BINTANGNYA SATU
 
-**Sampul:** dibuat dua gaya (A dan B) setelah naskah disetujui.
+**Sampul:** `sampul/flyer-carousel/aikepake-23-A.png` (disarankan) atau `aikepake-23-B.png`.
+
+**Video dan subtitle:** `video/aikepake-23-balas-ulasan-bintang-satu-ai.mp4` dan `video/aikepake-23-balas-ulasan-bintang-satu-ai.srt`.
 
 **Jadwal:** Minggu 3 Januari 2027, 07.00–08.00 WIB.
 

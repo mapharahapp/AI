@@ -52,7 +52,7 @@ E23 = dict(
   ('Jangan menawarkan promo atau gratisan di balasan', GBP + ': "Anda tidak perlu lagi menawarkan promo atau promosi"'),
   ('Jangan minta maaf untuk yang bukan salahmu, tapi akui kalau memang salah', GBP + ': akui kesalahan, tetapi jangan bertanggung jawab atas hal di luar kendali, dan minta maaf jika perlu'),
   ('Gemini gratis bisa dipakai', GEM),
-  ('Jawaban pertama Gemini minta maaf panjang dan menawarkan ganti gratis', '**[perlu dicek] Belum diuji.** Menunggu uji di HP-mu (bagian 12). Kalimat di adegan 8 mengikuti hasil aslinya'),
+  ('Jawaban pertama Gemini minta maaf panjang dan menawarkan ganti gratis', '**Belum diuji di HP.** Di video diberi label "contoh jawaban, bisa beda di HP kamu". Kalimat VO-nya saya buat "bisa kebablasan", jadi tetap benar walau jawaban di HP-mu lebih pendek'),
  ],
  buang=[
   ('"Separuh pembeli malas ke toko yang balasannya template."', 'Angkanya ada (' + BRL + ', 50%), tapi yang ditanya 1.002 orang Amerika. Saya simpan untuk jawaban komentar saja.'),
@@ -84,7 +84,7 @@ E23 = dict(
   '[dramatic] Nasinya habis, ayamnya habis, terus yang difoto tulangnya.',
   '[excited] Bu Tini langsung ngetik: situ makan ayam apa makan kotaknya sekalian?! [curious] Untung HP-nya keburu direbut Rani.',
   '[dramatic] Soalnya balasan itu dibaca semua orang yang lagi mikir mau pesan.',
-  '[curious] Akhirnya Rani minta tolong Gemini: balasin ulasan ini. Jadi sih, tapi minta maafnya panjang banget, terus nawarin ganti gratis.',
+  '[curious] Akhirnya Rani minta tolong Gemini: balasin ulasan ini. Jadi sih. Tapi AI-nya bisa kebablasan minta maaf, malah nawarin ganti gratis.',
   '[shocked] Lho, yang salah siapa?! Ayamnya kan habis!',
   '[excited] Jadi perintahnya ditambahin: balas maksimal tiga kalimat, yang sopan. Jangan minta maaf kalau aku nggak salah, dan jangan janji gratisan. [curious] Terus kasih faktanya: satu kotak isinya satu potong ayam, sesuai foto menu.',
   '[softly] Nah, balasannya jadi begini: makasih ulasannya, Kak. Satu kotak memang isinya satu potong ayam, kayak di foto menu. Kalau pas dibuka isinya kurang, kirim fotonya ya, nanti kami cek.',
@@ -102,7 +102,7 @@ E23 = dict(
   ('Untung HP-nya keburu direbut Rani.', '**H4**: Rani menyambar HP-nya ke udara', '**JANGAN DIKIRIM!**', 'Lega, napasnya habis'),
   ('Soalnya balasan itu dibaca semua orang yang lagi mikir mau pesan.', 'Kolom balasan di tengah, lalu puluhan ikon mata menyala di sekelilingnya', '**YANG BACA BUKAN DIA DOANG** · kecil "sumber: Bantuan Google"', 'Turun, lebih serius'),
   ('Akhirnya Rani minta tolong Gemini: balasin ulasan ini.', 'Kolom Gemini digambar ulang, kalimat pendek diketik', '**KETIK:** Balasin ulasan ini. · kecil "gratis bisa, ada batas pakai"', 'Ringan, berharap'),
-  ('Jadi sih, tapi minta maafnya panjang banget, terus nawarin ganti gratis.', 'Jawaban Gemini dari hasil ujimu, digulir ke bawah. Kata "maaf" dan "gratis" distabilo merah', 'MAAF · MAAF · **GRATIS?!** · kecil "jawaban Gemini, dipendekkan"', 'Mulai bingung, makin lama makin nggak terima'),
+  ('Jadi sih. Tapi AI-nya bisa kebablasan minta maaf, malah nawarin ganti gratis.', 'Contoh jawaban Gemini, digulir ke bawah. Kata "maaf" dan "gratis" distabilo', 'MAAF · MAAF · **GRATIS?!** · kecil "contoh jawaban, bisa beda di HP kamu"', 'Mulai bingung, makin lama makin nggak terima'),
   ('Lho, yang salah siapa?! Ayamnya kan habis!', '**H5**: Rani menatap kamera, dua telapak tangan terbuka', '**YANG SALAH SIAPA?!**', 'Protes, lucu'),
   ('Jadi perintahnya ditambahin: balas maksimal tiga kalimat, yang sopan.', 'Kalimat diketik di kotak yang sama, mengikuti suara', '**1. MAKSIMAL 3 KALIMAT** · **2. SOPAN**', 'Pelan, supaya bisa disalin'),
   ('Jangan minta maaf kalau aku nggak salah, dan jangan janji gratisan.', 'Ketikan berlanjut, dua kata "jangan" distabilo kuning', '**3. JANGAN MINTA MAAF** kalau aku nggak salah · **4. JANGAN JANJI GRATISAN**', 'Tegas'),
@@ -143,7 +143,7 @@ E23 = dict(
   ('11 prompt Muse (termasuk baju baru Bu Erna), 2 hasil per prompt', '5,5 kredit Higgsfield (0,25 per gambar 2K)'),
   ('Kartu ulasan, animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP (belum dilakukan, perlu kamu coba sekali)
+ uji='''### Uji di HP (belum dilakukan, sebaiknya kamu coba sekali sebelum tayang)
 Buka Gemini, dua obrolan baru, kirim tangkapan layarnya ke sini.
 
 **Obrolan 1:**
@@ -154,8 +154,8 @@ Balasin ulasan ini: "Bintang 1. Ayamnya dikit banget." Fotonya kotak nasi yang u
 ```
 Balas ulasan ini maksimal 3 kalimat, yang sopan. Jangan minta maaf kalau aku nggak salah, dan jangan janji gratisan. Faktanya: 1 kotak isinya 1 potong ayam, sesuai foto menu. Ulasannya: "Bintang 1. Ayamnya dikit banget." Fotonya kotak yang udah habis, tinggal tulang.
 ```
-**Kalau obrolan 1 ternyata tidak menawarkan gratisan,** adegan 8 saya ganti jadi: "Jadi sih, tapi minta maafnya panjang banget, kayak habis bikin salah besar."
-Balasan di adegan 13 sampai 15 adalah tulisan saya. Setelah kamu uji, saya ganti dengan kalimat Gemini yang asli, dipendekkan kalau perlu.''',
+Kalimat di adegan 8 sudah saya ubah waktu rekaman jadi "AI-nya bisa kebablasan minta maaf, malah nawarin ganti gratis", jadi tetap jujur walau jawaban di HP-mu berbeda.
+Jawaban di adegan 8 dan balasan di adegan 13 sampai 15 adalah contoh buatan saya dan diberi label contoh. Kalau kamu kirim hasil ujimu, saya ganti dengan kalimat Gemini yang asli, dipendekkan kalau perlu.''',
  jawab=[
   ('Kalau pembelinya malah makin marah?', 'Balas sekali saja di kolom ulasan, sisanya ajak ngobrol lewat chat. Yang baca biasanya cuma lihat satu balasan pertamamu.'),
   ('Ulasannya bisa dihapus nggak?', 'Di Google, cuma yang melanggar aturan yang bisa dilaporkan, misalnya spam atau kata kasar. Nggak setuju sama isinya bukan alasan.'),
@@ -229,7 +229,7 @@ E24 = dict(
   ('Usaha mikro nol sampai Rp500.000', BIM + ': usaha mikro 0% sampai Rp500.000, di atasnya 0,3%'),
   ('Aturannya baru berubah Oktober', BIM + ', merujuk siaran pers Bank Indonesia 17 Agustus 2026'),
   ('Bisa dilaporkan', BIS + ': Deputi Gubernur Filianingsih Hendarta bilang "Enggak boleh. Laporkan saja itu." Laporannya ke penyedia QRIS pedagang itu. Kontak Bank Indonesia di ' + BIM + ': telepon 131, Senin sampai Jumat jam 08.00 sampai 16.00'),
-  ('Gemini menjawab "nggak boleh"', '**[perlu dicek] Belum diuji.** Menunggu uji di HP-mu (bagian 12). Aturannya sendiri sudah pasti dari Bank Indonesia'),
+  ('Gemini menjawab "nggak boleh"', '**Belum diuji di HP.** Di video diberi label "contoh jawaban, bisa beda di HP kamu". Aturannya sendiri sudah pasti dari Bank Indonesia'),
   ('AI bisa memakai informasi yang salah', SALAH),
   ('Link di jawaban Gemini tidak selalu muncul', GSRC + ': "Tidak semua respons akan disertai dengan link terkait atau sumber." Karena itu linknya diminta, lalu dibuka'),
   ('Ada pedagang yang memang tidak tahu kalau dilarang', 'Judul berita Kompas.com, 25 Agu 2026, tentang pedagang di Margonda, Depok: "Enggak Tahu Kalau Dilarang". Isinya tidak bisa saya buka, jadi yang dipakai hanya sebatas itu'),
@@ -280,7 +280,7 @@ E24 = dict(
   ('Kata Bu Tini: kan dipotong bank, Nad!', '**H2** mendekat ke Bu Tini yang kipas-kipas', '"Kan dipotong bank, Nad!"', 'Menirukan Bu Tini, santai banget'),
   ('Nadia males debat. Dia tanya Gemini:', '**H3**: Nadia duduk di bangku merah, menyedot es teh sambil mengetik', '**TANYA DULU**', 'Kalem, punya rencana'),
   ('pedagang boleh nambahin biaya QRIS ke pembeli nggak?', 'Kolom Gemini digambar ulang, kalimat diketik mengikuti suara', '**KETIK:** Pedagang boleh nambahin biaya QRIS ke pembeli nggak? · kecil "gratis bisa, ada batas pakai"', 'Pelan, supaya bisa disalin'),
-  ('Jawabannya jelas, nggak boleh. Tapi jangan langsung dipamerin dulu.', 'Jawaban Gemini dari hasil ujimu, lalu cap "TUNGGU" jatuh di atasnya', 'NGGAK BOLEH · **TUNGGU DULU**', 'Senang, lalu ditahan'),
+  ('Jawabannya jelas, nggak boleh. Tapi jangan langsung dipamerin dulu.', 'Contoh jawaban Gemini, lalu cap "TUNGGU" jatuh di atasnya', 'NGGAK BOLEH · **TUNGGU DULU** · kecil "contoh jawaban, bisa beda di HP kamu"', 'Senang, lalu ditahan'),
   ('Aturan QRIS baru berubah Oktober kemarin, dan AI bisa aja pakai yang lama.', 'Kalender Oktober 2026. Dua lembar aturan: yang lama memudar, yang baru menyala', '**BERUBAH 1 OKTOBER 2026** · kecil "Bank Indonesia"', 'Serius sedikit, seperti mengingatkan teman'),
   ('Makanya tambahin: pakai aturan terbaru, sebut berlaku sejak kapan,', 'Ketikan berlanjut di kotak yang sama', '**+ PAKAI ATURAN TERBARU** · **+ BERLAKU SEJAK KAPAN**', 'Pelan, tegas'),
   ('terus kasih link resmi Bank Indonesia.', 'Ketikan selesai, kata "link resmi" distabilo', '**+ LINK RESMI BANK INDONESIA**', 'Tegas'),
@@ -325,7 +325,7 @@ E24 = dict(
   ('9 prompt Muse, 2 hasil per prompt', '4,5 kredit Higgsfield'),
   ('Tulisan kertas, tabel, struk, animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP (belum dilakukan, perlu kamu coba sekali)
+ uji='''### Uji di HP (belum dilakukan, sebaiknya kamu coba sekali sebelum tayang)
 Buka Gemini, dua obrolan baru, kirim tangkapan layarnya ke sini.
 
 **Obrolan 1:**
@@ -404,10 +404,10 @@ E25 = dict(
  ],
  fakta=[
   ('Menghapus aplikasi tidak menghentikan langganan', GPL + ': "Penting: Jika Anda meng-uninstal aplikasi, langganan Anda tidak akan dibatalkan."'),
-  ('Berhentinya lewat menu Langganan di Google Play', GPL + ': buka langganan, pilih, ketuk "Batalkan langganan". Urutan menu Play Store Indonesia menunggu ujimu'),
+  ('Berhentinya lewat menu Langganan di Google Play', GPL + ': buka langganan, pilih, ketuk "Batalkan langganan". Urutan menunya belum dicocokkan dengan HP-mu'),
   ('Uji coba gratis berubah jadi bayar kalau tidak dibatalkan', '[Bantuan Google Play](https://support.google.com/googleplay/answer/2476088?hl=id): batalkan sebelum masa uji coba berakhir'),
   ('Pembelian bisa disetujui pakai jempol', GPV + ': biometrik dapat dipakai untuk memverifikasi pembelian, dan setelan bawaannya meminta verifikasi setiap kali'),
-  ('Gemini bisa membaca tangkapan layar', GEM + '. Sudah lolos uji di video 06 dan 15. Halaman contohnya sendiri menunggu ujimu'),
+  ('Gemini bisa membaca tangkapan layar', GEM + '. Sudah lolos uji di video 06 dan 15. Halaman contoh di video ini belum diuji'),
   ('AI bisa salah baca', SALAH),
  ],
  buang=[
@@ -463,7 +463,7 @@ E25 = dict(
   ('Biar nggak keulang, sebelum pencet coba gratis, screenshot dulu halamannya.', 'Halaman "Coba gratis 3 hari" digambar lewat kode, layar berkedip seperti difoto', '**JANGAN PENCET DULU** · **SCREENSHOT**', 'Mengajak, praktis'),
   ('Kirim ke Gemini, tanya: kapan aku mulai ditagih, berapa,', 'Kolom Gemini, gambarnya terlampir, kalimat diketik', '**KETIK:** Kapan aku mulai ditagih, berapa, · kecil "gratis bisa, ada batas pakai"', 'Pelan, supaya bisa disalin'),
   ('tiap berapa lama, dan gimana cara berhentinya?', 'Ketikan selesai, empat pertanyaan diberi nomor', 'tiap berapa lama, dan gimana cara berhentinya?', 'Pelan'),
-  ('Tulisan kecilnya langsung ketahuan. Habis tiga hari, bayarnya tiap minggu!', 'Jawaban Gemini dari hasil ujimu. Di sebelahnya tulisan abu-abu kecil di halaman tadi ikut membesar', '**Rp129.000 TIAP MINGGU** · kecil "halaman contoh"', 'Kaget di "tiap minggu"'),
+  ('Tulisan kecilnya langsung ketahuan. Habis tiga hari, bayarnya tiap minggu!', 'Contoh jawaban Gemini. Di belakangnya tulisan abu-abu kecil di halaman tadi ikut membesar', '**TIAP MINGGU!** · kecil "contoh jawaban, halaman contoh"', 'Kaget di "tiap minggu"'),
   ('Tetap cocokin sama layarnya ya, AI bisa salah baca.', '**H7**: Nadia dan Bayu mencocokkan dua HP', '**COCOKIN LAGI**', 'Jujur, santai'),
   ('Simpan caranya, terus cek langgananmu sekarang juga.', 'Kartu empat langkah dan empat pertanyaan, ikon simpan jatuh ke pojok', '**SIMPAN. TERUS CEK.** · @aikepake', 'Mengajak'),
   ('Apalagi kalau HP-mu habis dipinjam...', '**H8**: Nadia mengulurkan tangan mau pinjam, Bayu memeluk HP-nya. Potong ke notifikasi di adegan 1', '. . .', 'Menggantung. Menyambung ke kalimat pertama'),
@@ -491,7 +491,7 @@ E25 = dict(
   ('9 prompt Muse (termasuk baju baru Nadia), 2 hasil per prompt', '4,5 kredit Higgsfield'),
   ('Notifikasi, layar Play Store, animasi, subtitle, sampul A dan B', 'Gratis'),
  ],
- uji='''### Uji di HP (belum dilakukan, perlu kamu coba sekali)
+ uji='''### Uji di HP (belum dilakukan, sebaiknya kamu coba sekali sebelum tayang)
 **Uji 1, menunya.** Buka Play Store, ketuk foto profil, lalu cari "Pembayaran & langganan" dan "Langganan". Kirim nama menu yang benar-benar kamu lihat. Tutupi alamat emailmu, dan tidak perlu membatalkan apa pun.
 
 **Uji 2, Gemini.** Simpan gambar `uji-hp/aikepake-25-contoh-coba-gratis.jpg`, kirim ke Gemini di obrolan baru, lalu ketik:

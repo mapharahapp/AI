@@ -2,8 +2,8 @@
 
 Niche: **AI untuk masalah nyata**, kelompok **Kerja dan jualan (membalas ulasan buruk)**.
 Tayang: **Minggu 3 Januari 2027, 07.00–08.00 WIB.** Minggu pagi, waktu pedagang makanan buka toko dan baca ulasan yang masuk semalam.
-Durasi: **sekitar 78 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
-Status: **naskah menunggu persetujuanmu, ditulis 2 Jan 2027.** Belum diuji di HP. Belum ada suara atau gambar berbayar yang dibuat.
+Durasi: **75,0 detik** (batas 90), vertikal 9:16. Suara kloning milikmu di ElevenLabs. Tanpa wajah asli, musik, atau efek suara. Subtitle per kata, tanda air tipis **@aikepake**, master -15 LUFS.
+Status: **video, subtitle, dan sampul selesai 2 Jan 2027.** Naskah, biaya, dan baju baru kamu setujui 2 Jan 12.10 WIB. Uji Gemini di HP belum dilakukan. Belum ada yang diunggah atau dijadwalkan.
 
 ---
 
@@ -58,7 +58,7 @@ Solusinya **minta Gemini menulis balasan dengan empat batas**: maksimal tiga kal
 | Jangan menawarkan promo atau gratisan di balasan | [Bantuan Google Profil Bisnis](https://support.google.com/business/answer/3474122?hl=id): "Anda tidak perlu lagi menawarkan promo atau promosi" |
 | Jangan minta maaf untuk yang bukan salahmu, tapi akui kalau memang salah | [Bantuan Google Profil Bisnis](https://support.google.com/business/answer/3474122?hl=id): akui kesalahan, tetapi jangan bertanggung jawab atas hal di luar kendali, dan minta maaf jika perlu |
 | Gemini gratis bisa dipakai | [Bantuan Google](https://support.google.com/gemini/answer/16275805): pengguna tanpa paket mendapat batas standar yang diisi ulang tiap 5 jam sampai batas mingguan. Dibaca 30 Des 2026 |
-| Jawaban pertama Gemini minta maaf panjang dan menawarkan ganti gratis | **[perlu dicek] Belum diuji.** Menunggu uji di HP-mu (bagian 12). Kalimat di adegan 8 mengikuti hasil aslinya |
+| Jawaban pertama Gemini minta maaf panjang dan menawarkan ganti gratis | **Belum diuji di HP.** Di video diberi label "contoh jawaban, bisa beda di HP kamu". Kalimat VO-nya saya buat "bisa kebablasan", jadi tetap benar walau jawaban di HP-mu lebih pendek |
 
 ### Sengaja tidak dipakai
 - **"Separuh pembeli malas ke toko yang balasannya template."** Angkanya ada ([BrightLocal, 11 Feb 2026](https://www.brightlocal.com/research/local-consumer-review-survey/), 50%), tapi yang ditanya 1.002 orang Amerika. Saya simpan untuk jawaban komentar saja.
@@ -98,7 +98,7 @@ Solusinya **minta Gemini menulis balasan dengan empat batas**: maksimal tiga kal
 [dramatic] Nasinya habis, ayamnya habis, terus yang difoto tulangnya.
 [excited] Bu Tini langsung ngetik: situ makan ayam apa makan kotaknya sekalian?! [curious] Untung HP-nya keburu direbut Rani.
 [dramatic] Soalnya balasan itu dibaca semua orang yang lagi mikir mau pesan.
-[curious] Akhirnya Rani minta tolong Gemini: balasin ulasan ini. Jadi sih, tapi minta maafnya panjang banget, terus nawarin ganti gratis.
+[curious] Akhirnya Rani minta tolong Gemini: balasin ulasan ini. Jadi sih. Tapi AI-nya bisa kebablasan minta maaf, malah nawarin ganti gratis.
 [shocked] Lho, yang salah siapa?! Ayamnya kan habis!
 [excited] Jadi perintahnya ditambahin: balas maksimal tiga kalimat, yang sopan. Jangan minta maaf kalau aku nggak salah, dan jangan janji gratisan. [curious] Terus kasih faktanya: satu kotak isinya satu potong ayam, sesuai foto menu.
 [softly] Nah, balasannya jadi begini: makasih ulasannya, Kak. Satu kotak memang isinya satu potong ayam, kayak di foto menu. Kalau pas dibuka isinya kurang, kirim fotonya ya, nanti kami cek.
@@ -108,7 +108,7 @@ Solusinya **minta Gemini menulis balasan dengan empat batas**: maksimal tiga kal
 [curious] Besoknya Bu Erna pesan lagi, dua kotak malah! [dramatic] Habis itu HP Rani bunyi...
 ```
 
-**171 kata**, perkiraan 78 detik.
+**172 kata**, hasil rekamannya 75,0 detik.
 
 Balasan di adegan 13 sampai 15 dibaca kalem, hampir datar. Kalemnya itu yang lucu. Yang tidak boleh dibuang: "jangan minta maaf kalau aku nggak salah" dan "Kecuali kamu yang salah". Kalau rekamannya lewat 85 detik, buang "Sopan banget. Tapi yang baca langsung paham".
 
@@ -116,7 +116,7 @@ Tidak ada kata asing yang sulit di naskah ini. "Gemini" dan "direbut" tetap dice
 
 ## 7. Storyboard
 
-Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
+Ini storyboard yang kamu setujui, detiknya masih perkiraan. Versi yang sama persis dengan video ada di bagian **Shot list final** paling bawah.
 
 | # | Detik | VO | Visual | Teks layar | Arahan suara |
 |---|---|---|---|---|---|
@@ -127,19 +127,19 @@ Detiknya perkiraan dari jumlah kata, nanti dikunci mengikuti rekaman suara.
 | 5 | 0:12,7–0:15,0 | Untung HP-nya keburu direbut Rani. | **H4**: Rani menyambar HP-nya ke udara | **JANGAN DIKIRIM!** | Lega, napasnya habis |
 | 6 | 0:15,0–0:20,0 | Soalnya balasan itu dibaca semua orang yang lagi mikir mau pesan. | Kolom balasan di tengah, lalu puluhan ikon mata menyala di sekelilingnya | **YANG BACA BUKAN DIA DOANG** · kecil "sumber: Bantuan Google" | Turun, lebih serius |
 | 7 | 0:20,0–0:23,6 | Akhirnya Rani minta tolong Gemini: balasin ulasan ini. | Kolom Gemini digambar ulang, kalimat pendek diketik | **KETIK:** Balasin ulasan ini. · kecil "gratis bisa, ada batas pakai" | Ringan, berharap |
-| 8 | 0:23,6–0:28,6 | Jadi sih, tapi minta maafnya panjang banget, terus nawarin ganti gratis. | Jawaban Gemini dari hasil ujimu, digulir ke bawah. Kata "maaf" dan "gratis" distabilo merah | MAAF · MAAF · **GRATIS?!** · kecil "jawaban Gemini, dipendekkan" | Mulai bingung, makin lama makin nggak terima |
-| 9 | 0:28,6–0:31,8 | Lho, yang salah siapa?! Ayamnya kan habis! | **H5**: Rani menatap kamera, dua telapak tangan terbuka | **YANG SALAH SIAPA?!** | Protes, lucu |
-| 10 | 0:31,8–0:35,9 | Jadi perintahnya ditambahin: balas maksimal tiga kalimat, yang sopan. | Kalimat diketik di kotak yang sama, mengikuti suara | **1. MAKSIMAL 3 KALIMAT** · **2. SOPAN** | Pelan, supaya bisa disalin |
-| 11 | 0:35,9–0:40,9 | Jangan minta maaf kalau aku nggak salah, dan jangan janji gratisan. | Ketikan berlanjut, dua kata "jangan" distabilo kuning | **3. JANGAN MINTA MAAF** kalau aku nggak salah · **4. JANGAN JANJI GRATISAN** | Tegas |
-| 12 | 0:40,9–0:46,4 | Terus kasih faktanya: satu kotak isinya satu potong ayam, sesuai foto menu. | **H6**: Rani menunjukkan kotak nasi yang baru dikemas, ketikannya selesai di bawah | **+ FAKTANYA:** 1 kotak = 1 potong ayam | Jelas, sedikit bangga |
-| 13 | 0:46,4–0:49,5 | Nah, balasannya jadi begini: makasih ulasannya, Kak. | Kartu ulasan yang tadi kembali, balasan penjual muncul di bawahnya | Balasan penjual: "Makasih ulasannya, Kak." | Kalem |
-| 14 | 0:49,5–0:54,5 | Satu kotak memang isinya satu potong ayam, kayak di foto menu. | **H6** di kiri, foto K1 di kanan: sebelum dan sesudah | **SEBELUM** · **SESUDAH** | Kalem, hampir datar |
-| 15 | 0:54,5–0:59,5 | Kalau pas dibuka isinya kurang, kirim fotonya ya, nanti kami cek. | Balasan utuh terbaca di kartu, diam dua detik | Balasan lengkap, tiga kalimat | Kalem, ramah |
-| 16 | 0:59,5–1:02,7 | Sopan banget. Tapi yang baca langsung paham. | **H7**: Bu Erna membaca balasannya, tangan menutup mulut | **KALEM, TAPI KENA** | Geli, ditahan |
-| 17 | 1:02,7–1:08,2 | Kecuali kamu yang salah, ya. Kalau itu, ngaku aja terus minta maaf. | Dua kartu: "pembeli ngawur" dijawab fakta, "kita yang salah" dijawab maaf | KITA YANG SALAH? **NGAKU, MINTA MAAF** | Jujur, opini akun ini |
-| 18 | 1:08,2–1:11,8 | Simpan perintahnya, buat jaga-jaga kalau dapat bintang satu. | Perintah utuh dalam satu kartu, ikon simpan jatuh ke pojoknya | **SIMPAN PERINTAHNYA** · @aikepake | Mengajak |
-| 19 | 1:11,8–1:15,5 | Besoknya Bu Erna pesan lagi, dua kotak malah! | **H8**: Rani menyerahkan dua kotak, Bu Erna pura-pura nggak ada apa-apa | **2 KOTAK** | Kaget senang |
-| 20 | 1:15,5–1:17,9 | Habis itu HP Rani bunyi... | **H9**: Rani dan Bu Tini membeku menatap HP di meja. Potong ke kartu ulasan di adegan 1 | . . . | Menggantung. Menyambung ke kalimat pertama |
+| 8 | 0:23,6–0:29,1 | Jadi sih. Tapi AI-nya bisa kebablasan minta maaf, malah nawarin ganti gratis. | Contoh jawaban Gemini, digulir ke bawah. Kata "maaf" dan "gratis" distabilo | MAAF · MAAF · **GRATIS?!** · kecil "contoh jawaban, bisa beda di HP kamu" | Mulai bingung, makin lama makin nggak terima |
+| 9 | 0:29,1–0:32,3 | Lho, yang salah siapa?! Ayamnya kan habis! | **H5**: Rani menatap kamera, dua telapak tangan terbuka | **YANG SALAH SIAPA?!** | Protes, lucu |
+| 10 | 0:32,3–0:36,4 | Jadi perintahnya ditambahin: balas maksimal tiga kalimat, yang sopan. | Kalimat diketik di kotak yang sama, mengikuti suara | **1. MAKSIMAL 3 KALIMAT** · **2. SOPAN** | Pelan, supaya bisa disalin |
+| 11 | 0:36,4–0:41,4 | Jangan minta maaf kalau aku nggak salah, dan jangan janji gratisan. | Ketikan berlanjut, dua kata "jangan" distabilo kuning | **3. JANGAN MINTA MAAF** kalau aku nggak salah · **4. JANGAN JANJI GRATISAN** | Tegas |
+| 12 | 0:41,4–0:46,8 | Terus kasih faktanya: satu kotak isinya satu potong ayam, sesuai foto menu. | **H6**: Rani menunjukkan kotak nasi yang baru dikemas, ketikannya selesai di bawah | **+ FAKTANYA:** 1 kotak = 1 potong ayam | Jelas, sedikit bangga |
+| 13 | 0:46,8–0:50,0 | Nah, balasannya jadi begini: makasih ulasannya, Kak. | Kartu ulasan yang tadi kembali, balasan penjual muncul di bawahnya | Balasan penjual: "Makasih ulasannya, Kak." | Kalem |
+| 14 | 0:50,0–0:55,0 | Satu kotak memang isinya satu potong ayam, kayak di foto menu. | **H6** di kiri, foto K1 di kanan: sebelum dan sesudah | **SEBELUM** · **SESUDAH** | Kalem, hampir datar |
+| 15 | 0:55,0–1:00,0 | Kalau pas dibuka isinya kurang, kirim fotonya ya, nanti kami cek. | Balasan utuh terbaca di kartu, diam dua detik | Balasan lengkap, tiga kalimat | Kalem, ramah |
+| 16 | 1:00,0–1:03,2 | Sopan banget. Tapi yang baca langsung paham. | **H7**: Bu Erna membaca balasannya, tangan menutup mulut | **KALEM, TAPI KENA** | Geli, ditahan |
+| 17 | 1:03,2–1:08,6 | Kecuali kamu yang salah, ya. Kalau itu, ngaku aja terus minta maaf. | Dua kartu: "pembeli ngawur" dijawab fakta, "kita yang salah" dijawab maaf | KITA YANG SALAH? **NGAKU, MINTA MAAF** | Jujur, opini akun ini |
+| 18 | 1:08,6–1:12,3 | Simpan perintahnya, buat jaga-jaga kalau dapat bintang satu. | Perintah utuh dalam satu kartu, ikon simpan jatuh ke pojoknya | **SIMPAN PERINTAHNYA** · @aikepake | Mengajak |
+| 19 | 1:12,3–1:15,9 | Besoknya Bu Erna pesan lagi, dua kotak malah! | **H8**: Rani menyerahkan dua kotak, Bu Erna pura-pura nggak ada apa-apa | **2 KOTAK** | Kaget senang |
+| 20 | 1:15,9–1:18,4 | Habis itu HP Rani bunyi... | **H9**: Rani dan Bu Tini membeku menatap HP di meja. Potong ke kartu ulasan di adegan 1 | . . . | Menggantung. Menyambung ke kalimat pertama |
 
 Catatan visual:
 - **Pembukanya diganti.** Detik 0 berisi kartu ulasan yang memenuhi layar, orangnya baru muncul di detik ke-2. Video 14 sampai 22 hampir semuanya dibuka dua orang dengan judul kuning merah di ruangan hangat. Kalau dijejerkan kelihatan kembar, dan semuanya berhenti di 301 tayangan ke bawah. Belum tentu itu sebabnya, tapi gratis untuk dites.
@@ -357,18 +357,18 @@ Teks alternatif: "Penjual nasi kotak membaca ulasan bintang satu yang fotonya ti
 ## 11. Judul sampul, caption, komentar sematan
 
 - Judul sampul: **"BINTANG SATU?! TINGGAL TULANG!"** di gaya A dan B.
-- Sampul gaya A: Rani dan Bu Tini melotot ke HP, foto kotak tinggal tulang menempel di pojok (H1 dan K1). Sampul gaya B: kartu ulasan bintang satu yang ditempel di dinding dapur, fotonya tulang ayam, dilingkari spidol merah dengan tulisan "ayamnya mana?".
+- Sampul gaya A: Rani dan Bu Tini melotot ke HP, foto kotak tinggal tulang di pojok (H1 dan K1). Sampul gaya B: kartu ulasan bintang satu berselotip di dinding dapur, tulangnya dilingkari spidol merah dengan tulisan "ayamnya mana?".
 - Caption lengkap: `/mnt/project-files/caption/aikepake-23-balas-ulasan-bintang-satu-ai.md`
 
 ## 12. Biaya dan catatan produksi
 
-| Yang dibayar | Perkiraan |
+| Yang dibayar | Perkiraan awal (angka nyatanya di Shot list final) |
 |---|---|
 | Suara, 1 rekaman | ±1.256 kredit ElevenLabs |
 | 11 prompt Muse (termasuk baju baru Bu Erna), 2 hasil per prompt | 5,5 kredit Higgsfield (0,25 per gambar 2K) |
 | Kartu ulasan, animasi, subtitle, sampul A dan B | Gratis |
 
-### Uji di HP (belum dilakukan, perlu kamu coba sekali)
+### Uji di HP (belum dilakukan, sebaiknya kamu coba sekali sebelum tayang)
 Buka Gemini, dua obrolan baru, kirim tangkapan layarnya ke sini.
 
 **Obrolan 1:**
@@ -379,8 +379,8 @@ Balasin ulasan ini: "Bintang 1. Ayamnya dikit banget." Fotonya kotak nasi yang u
 ```
 Balas ulasan ini maksimal 3 kalimat, yang sopan. Jangan minta maaf kalau aku nggak salah, dan jangan janji gratisan. Faktanya: 1 kotak isinya 1 potong ayam, sesuai foto menu. Ulasannya: "Bintang 1. Ayamnya dikit banget." Fotonya kotak yang udah habis, tinggal tulang.
 ```
-**Kalau obrolan 1 ternyata tidak menawarkan gratisan,** adegan 8 saya ganti jadi: "Jadi sih, tapi minta maafnya panjang banget, kayak habis bikin salah besar."
-Balasan di adegan 13 sampai 15 adalah tulisan saya. Setelah kamu uji, saya ganti dengan kalimat Gemini yang asli, dipendekkan kalau perlu.
+Kalimat di adegan 8 sudah saya ubah waktu rekaman jadi "AI-nya bisa kebablasan minta maaf, malah nawarin ganti gratis", jadi tetap jujur walau jawaban di HP-mu berbeda.
+Jawaban di adegan 8 dan balasan di adegan 13 sampai 15 adalah contoh buatan saya dan diberi label contoh. Kalau kamu kirim hasil ujimu, saya ganti dengan kalimat Gemini yang asli, dipendekkan kalau perlu.
 
 ### Jawaban siap pakai kalau ada yang bertanya
 - **"Kalau pembelinya malah makin marah?"** Balas sekali saja di kolom ulasan, sisanya ajak ngobrol lewat chat. Yang baca biasanya cuma lihat satu balasan pertamamu.
@@ -388,3 +388,36 @@ Balasan di adegan 13 sampai 15 adalah tulisan saya. Setelah kamu uji, saya ganti
 - **"Kelihatan dong kalau yang balas AI?"** Bisa. Baca dulu, ganti satu dua kata biar kayak cara kamu ngomong. Di survei BrightLocal 2026 di Amerika, separuh orang malas sama toko yang balasannya kelihatan template.
 - **"Di ChatGPT bisa?"** Perintahnya sama. Yang dipakai di video ini Gemini.
 - **"Ini kejadian asli?"** Ceritanya ilustrasi, orang dan fotonya buatan AI. Idenya dari video-video penjual yang lagi ramai.
+
+## Shot list final
+
+Sesuai video jadi (75,0 detik). Ceritanya sama dengan storyboard yang kamu setujui. Satu kalimat berubah waktu rekaman: dari "Jadi sih, tapi minta maafnya panjang banget, terus nawarin ganti gratis" ke "Jadi sih. Tapi AI-nya bisa kebablasan minta maaf, malah nawarin ganti gratis", supaya tetap jujur sebelum diuji. **Jawaban Gemini di layar masih contoh buatan saya, belum hasil dari HP-mu,** dan labelnya menulis begitu.
+
+| # | Waktu | VO | Arahan suara | Visual | Sumber gambar | Teks layar |
+|---|---|---|---|---|---|---|
+| 1 | 0:00,0–0:02,4 | Bintang satu, ayamnya dikit?! | Membaca sambil nggak percaya | Kartu ulasan memenuhi layar sejak frame pertama, satu bintang menyala, fotonya kotak nasi berisi dua tulang | K1, Muse Image 2.0 + animasi | Pembeli · Ayamnya dikit banget. · AI YANG KEPAKE, 2 detik pertama |
+| 2 | 0:02,4–0:04,1 | Ini kan udah tinggal tulang! | Meledak, tapi lucu | Rani dan Bu Tini melotot ke HP. Foto kotaknya jatuh ke atas, tulangnya dilingkari | H1 dan K1, Muse Image 2.0 | TINGGAL TULANG! |
+| 3 | 0:04,1–0:08,6 | Nasinya habis, ayamnya habis, terus yang difoto tulangnya. | Menghitung satu-satu, datar | Bu Erna mengelap mulut sambil memotret kotak kosongnya | H2, Muse Image 2.0 | NASI: HABIS · AYAM: HABIS · FOTO: TULANG |
+| 4 | 0:08,6–0:12,9 | Bu Tini langsung ngetik: situ makan ayam apa makan kotaknya sekalian?! | Menirukan Bu Tini, cepat dan pedas | Bu Tini mengetik pakai dua jempol, kalimatnya muncul di kolom balasan | H3, Muse Image 2.0 | Situ makan ayam apa makan kotaknya sekalian?! |
+| 5 | 0:12,9–0:15,3 | Untung HP-nya keburu direbut Rani. | Lega, napasnya habis | Rani merebut HP-nya ke udara | H4, Muse Image 2.0 | JANGAN DIKIRIM! |
+| 6 | 0:15,3–0:19,4 | Soalnya balasan itu dibaca semua orang yang lagi mikir mau pesan. | Turun, lebih serius | Kolom balasan di tengah, belasan mata menyala di sekelilingnya | Animasi | YANG BACA SEMUA ORANG · Bantuan Google: balasan pemilik usaha tampil untuk umum |
+| 7 | 0:19,4–0:23,0 | Akhirnya Rani minta tolong Gemini: balasin ulasan ini. | Ringan, berharap | Kolom Gemini digambar ulang, kalimat pendek diketik | Animasi | MINTA TOLONG GEMINI · Balasin ulasan ini. · Gemini gratis bisa, ada batas pakai |
+| 8 | 0:23,0–0:28,8 | Jadi sih. Tapi AI-nya bisa kebablasan minta maaf, malah nawarin ganti gratis. | Mulai bingung, makin lama makin nggak terima | Contoh jawaban Gemini digulir ke bawah, "minta maaf" dan "gratis" distabilo | Animasi | MAAF · MAAF · GRATIS?! · contoh jawaban, bisa beda di HP kamu |
+| 9 | 0:28,8–0:31,9 | Lho, yang salah siapa?! Ayamnya kan habis! | Protes, lucu | Rani menatap kamera, dua telapak tangan terbuka | H5, Muse Image 2.0 | YANG SALAH SIAPA?! · AYAMNYA HABIS, KOK |
+| 10 | 0:31,9–0:36,8 | Jadi perintahnya ditambahin: balas maksimal tiga kalimat, yang sopan. | Pelan, supaya bisa disalin | Kalimat perintah diketik mengikuti suara | Animasi | PERINTAHNYA DITAMBAH · 1. MAKS 3 KALIMAT · 2. SOPAN · Gemini gratis bisa, ada batas pakai |
+| 11 | 0:36,8–0:40,6 | Jangan minta maaf kalau aku nggak salah, dan jangan janji gratisan. | Tegas | Ketikan berlanjut, dua larangannya distabilo kuning | Animasi | 3. JANGAN MINTA MAAF · 4. JANGAN JANJI GRATISAN |
+| 12 | 0:40,6–0:45,8 | Terus kasih faktanya: satu kotak isinya satu potong ayam, sesuai foto menu. | Jelas, sedikit bangga | Rani menunjukkan kotak nasi yang baru dikemas, faktanya diketik di atas | H6, Muse Image 2.0 | + FAKTANYA · 1 kotak isinya 1 potong ayam, sesuai foto menu. |
+| 13 | 0:45,8–0:49,7 | Nah, balasannya jadi begini: makasih ulasannya, Kak. | Kalem | Kartu ulasan kembali, balasan penjual muncul di bawahnya | Animasi | BALASANNYA JADI GINI · Makasih ulasannya, Kak. |
+| 14 | 0:49,7–0:53,7 | Satu kotak memang isinya satu potong ayam, kayak di foto menu. | Kalem, hampir datar | Dua foto disandingkan: kotak waktu dikirim dan waktu difoto | H6 dan K1, Muse Image 2.0 | 1 KOTAK = 1 POTONG AYAM · PAS DIKIRIM · PAS DIFOTO |
+| 15 | 0:53,7–0:57,5 | Kalau pas dibuka isinya kurang, kirim fotonya ya, nanti kami cek. | Kalem, ramah | Balasan utuh terbaca di kartu | Animasi | 3 KALIMAT, BERES · contoh balasan |
+| 16 | 0:57,5–1:00,9 | Sopan banget. Tapi yang baca langsung paham. | Geli, ditahan | Bu Erna membaca balasannya, tangan menutup mulut | H7, Muse Image 2.0 | KALEM, TAPI KENA |
+| 17 | 1:00,9–1:05,4 | Kecuali kamu yang salah, ya. Kalau itu, ngaku aja terus minta maaf. | Jujur, opini akun ini | Dua kartu muncul bergantian | Animasi | SIAPA YANG SALAH? · Pembelinya ngawur: JAWAB PAKAI FAKTA · Kita yang salah: NGAKU, MINTA MAAF · pendapat kami |
+| 18 | 1:05,4–1:08,9 | Simpan perintahnya, buat jaga-jaga kalau dapat bintang satu. | Mengajak | Perintahnya jadi satu kartu, ikon simpan jatuh ke pojok | H6 | ketik di Gemini: (perintah lengkap, tinggal ganti faktamu dan ulasannya) · @aikepake |
+| 19 | 1:08,9–1:12,1 | Besoknya Bu Erna pesan lagi, dua kotak malah! | Kaget senang | Rani menyerahkan dua kotak, Bu Erna pura-pura nggak ada apa-apa | H8, Muse Image 2.0 | BU ERNA PESAN LAGI · 2 KOTAK! |
+| 20 | 1:12,1–1:15,0 | Habis itu HP Rani bunyi... | Menggantung. Menyambung ke kalimat pertama | Rani dan Bu Tini membeku menatap HP di meja, lalu potong ke kartu ulasan. Bingkai akhirnya sama dengan detik 0 | H9, Muse Image 2.0, layar HP dicetak lewat kode | Kartu ulasan di layar HP |
+
+**Cek pengucapan:** semua kata sudah dicocokkan dengan pengenal ucapan. Tetap dengarkan sekali sebelum tayang. Titik yang paling rawan: "direbut" di 0:14, "Gemini" di 0:20, "AI-nya" di 0:24, "Bu Erna" di 1:09.
+
+**Biaya nyata untuk tiga video:** **15,75 kredit Higgsfield** (batas 18; 63 gambar, termasuk 6 gambar perbaikan) dan **3.777 kredit ElevenLabs** (batas 4.200; satu rekaman utuh per video: 1.265, 1.306, dan 1.206).
+
+**Berkas:** `video/aikepake-23-balas-ulasan-bintang-satu-ai.mp4` dan `.srt`, sampul `sampul/flyer-carousel/aikepake-23-A.png` dan `-B.png`, gambar adegan di `higgsfield/aikepake-23/`, lembar tokoh di `tokoh/`.
